@@ -1,0 +1,26 @@
+modelId,model,benchmarkId,value,sourceUrl,harness,ci,note,variantId,observedAt
+claude-sonnet-3.5,Sonnet 3.5,metr-time-horizon,11.395377,https://metr.org/time-horizons/,METR,"[5.489734, 22.384214]",p50 horizon in minutes; state of the art at release; alias claude_3_5_sonnet_20240620_inspect,claude-sonnet-3.5@medium,2026-12-16
+claude-sonnet-3.6,Sonnet 3.6,metr-time-horizon,20.522872,https://metr.org/time-horizons/,METR,"[10.144026, 40.82028]",p50 horizon in minutes; state of the art at release; alias claude_3_5_sonnet_20241022_inspect,claude-sonnet-3.6@default,2026-12-16
+claude-sonnet-3.7,Sonnet 3.7,metr-time-horizon,60.388937,https://metr.org/time-horizons/,METR,"[33.006168, 104.226017]",p50 horizon in minutes; state of the art at release; alias claude_3_7_sonnet_inspect,claude-sonnet-3.7@medium,2026-12-16
+claude-opus-3,Opus 3,metr-time-horizon,3.952262,https://metr.org/time-horizons/,METR,"[1.706313, 8.76484]",p50 horizon in minutes; alias claude_3_opus_inspect,claude-opus-3@none,2026-12-16
+claude-opus-4.1,Opus 4.1,metr-time-horizon,100.472004,https://metr.org/time-horizons/,METR,"[59.272391, 159.451918]",p50 horizon in minutes; alias claude_4_1_opus_inspect,claude-opus-4.1@high,2026-12-16
+claude-opus-4,Opus 4,metr-time-horizon,100.366123,https://metr.org/time-horizons/,METR,"[59.994073, 163.454074]",p50 horizon in minutes; alias claude_4_opus_inspect,claude-opus-4@medium,2026-12-16
+claude-opus-4.5,Opus 4.5,metr-time-horizon,292.994594,https://metr.org/time-horizons/,METR,"[161.717714, 623.704698]",p50 horizon in minutes; state of the art at release; alias claude_opus_4_5_inspect,claude-opus-4.5@max,2026-12-16
+claude-opus-4.6,Opus 4.6,metr-time-horizon,718.80683,https://metr.org/time-horizons/,METR,"[316.685725, 3633.786163]",p50 horizon in minutes; state of the art at release; alias claude_opus_4_6_inspect,claude-opus-4.6@max,2026-12-16
+gpt-5.3-codex,GPT-5.3 Codex,metr-time-horizon,349.530732,https://metr.org/time-horizons/,METR,"[194.913134, 816.351994]",p50 horizon in minutes; alias gpt_5_3_codex,gpt-5.3-codex@xhigh,2026-12-16
+gemini-3-pro,Gemini 3 Pro,metr-time-horizon,224.325884,https://metr.org/time-horizons/,METR,"[139.565157, 379.235434]",p50 horizon in minutes; state of the art at release; alias gemini_3_pro,gemini-3-pro@high,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,metr-time-horizon,384.147435,https://metr.org/time-horizons/,METR,"[233.50073, 694.750898]",p50 horizon in minutes; alias gemini_3_1_pro,gemini-3.1-pro@high,2026-12-16
+gpt-2,GPT-2,metr-time-horizon,0.053778,https://metr.org/time-horizons/,METR,"[0.009994, 0.141825]",p50 horizon in minutes; state of the art at release; alias gpt2,gpt-2@default,2026-12-16
+gpt-3.5,GPT-3.5,metr-time-horizon,0.599247,https://metr.org/time-horizons/,METR,"[0.255148, 1.115905]",p50 horizon in minutes; state of the art at release; alias gpt_3_5_turbo_instruct,gpt-3.5@high,2026-12-16
+gpt-4,GPT-4,metr-time-horizon,3.987428,https://metr.org/time-horizons/,METR,"[1.93292, 7.995283]",p50 horizon in minutes; state of the art at release; alias gpt_4,gpt-4@none,2026-12-16
+gpt-4-turbo,GPT-4 Turbo,metr-time-horizon,4.044959,https://metr.org/time-horizons/,METR,"[1.866859, 8.443226]",p50 horizon in minutes; state of the art at release; alias gpt_4_1106_inspect,gpt-4-turbo@default,2026-12-16
+gpt-4-turbo,GPT-4 Turbo,metr-time-horizon,3.732787,https://metr.org/time-horizons/,METR,"[1.980046, 6.736613]",p50 horizon in minutes; alias gpt_4_turbo_inspect,gpt-4-turbo@high,2026-12-16
+gpt-4o,GPT-4o,metr-time-horizon,6.991195,https://metr.org/time-horizons/,METR,"[4.001482, 12.905741]",p50 horizon in minutes; state of the art at release; alias gpt_4o_inspect,gpt-4o@high,2026-12-16
+gpt-5.1-codex,GPT-5.1 Codex,metr-time-horizon,223.714694,https://metr.org/time-horizons/,METR,"[134.31077, 396.206723]",p50 horizon in minutes; alias gpt_5_1_codex_max_inspect,gpt-5.1-codex@max,2026-12-16
+gpt-5.2,GPT-5.2,metr-time-horizon,352.249302,https://metr.org/time-horizons/,METR,"[198.067494, 815.177445]",p50 horizon in minutes; state of the art at release; alias gpt_5_2,gpt-5.2@xhigh,2026-12-16
+gpt-5,GPT-5,metr-time-horizon,203.012577,https://metr.org/time-horizons/,METR,"[112.641357, 405.551565]",p50 horizon in minutes; state of the art at release; alias gpt_5_2025_08_07_inspect,gpt-5@high,2026-12-16
+gpt-5.4,GPT-5.4,metr-time-horizon,341.735276,https://metr.org/time-horizons/,METR,"[186.581591, 768.779526]",p50 horizon in minutes; alias gpt_5_4,gpt-5.4@xhigh,2026-12-16
+o1,o1,metr-time-horizon,38.831588,https://metr.org/time-horizons/,METR,"[21.164512, 64.95249]",p50 horizon in minutes; state of the art at release; alias o1_inspect,o1@high,2026-12-16
+o1-preview,o1-preview,metr-time-horizon,20.326586,https://metr.org/time-horizons/,METR,"[11.716193, 33.379877]",p50 horizon in minutes; state of the art at release; alias o1_preview,o1-preview@high,2026-12-16
+o3,o3,metr-time-horizon,119.732634,https://metr.org/time-horizons/,METR,"[74.615398, 190.943818]",p50 horizon in minutes; state of the art at release; alias o3_inspect,o3@high,2026-12-16
+claude-mythos-preview,Mythos Preview,metr-time-horizon,1044.780145,https://metr.org/time-horizons/,METR,"[508.876789, 3304.261235]",p50 horizon in minutes; state of the art at release; alias claude_mythos_preview_early_inspect,claude-mythos-preview@default,2026-12-16

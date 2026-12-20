@@ -1,0 +1,27 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gpt-6.2-astra,GPT-6.2 Astra,bg-gdpx,False,32.21208333333333,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,gpt-6.2-astra@max,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-gdpx,False,29.88458333333333,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,claude-fable-5.2@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-gdpx,False,26.365833333333335,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,gpt-6.2-sol@max,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-gdpx,False,24.720208333333332,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,claude-opus-5.5@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-gdpx,False,24.317708333333332,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,gpt-6-astra@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-gdpx,False,23.402708333333333,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,gpt-6.1-sol@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-gdpx,False,21.679583333333333,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,gemini-4-neon@xhigh,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-gdpx,False,20.741666666666667,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,claude-sonnet-5.5@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-gdpx,False,20.637083333333333,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,gpt-6.1-terra@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-gdpx,False,19.319166666666668,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,gemini-4-carbon@high,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-gdpx,False,18.161458333333336,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,claude-fable-5.1@max,2026-12-16
+aa-muse-wonder-full,Muse Wonder Full,bg-gdpx,True,16.774791666666665,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,aa-muse-wonder-full@default,2026-12-16
+qwen-4-max,Qwen 4 Max,bg-gdpx,False,14.400625,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,qwen-4-max@xhigh,2026-12-16
+gemini-4,Gemini 4 Argon,bg-gdpx,False,12.717083333333335,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,gemini-4@high,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-gdpx,True,12.299583333333334,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,aa-muse-wonder@default,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-gdpx,False,12.215,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,kimi-k3.1@max,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-gdpx,False,11.599375,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,claude-haiku-5.5@max,2026-12-16
+grok-4.7,Grok 4.7,bg-gdpx,False,10.306875,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,grok-4.7@xhigh,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-gdpx,True,9.895,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,qwen-3.8-max@default,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-gdpx,True,9.703333333333333,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,deepseek-v4.1-flash-1017@default,2026-12-16
+glm-5.3,GLM 5.3,bg-gdpx,False,9.035833333333333,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,glm-5.3@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-gdpx,False,8.817708333333334,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,gpt-6-luna@max,2026-12-16
+kimi-k3,Kimi K3,bg-gdpx,True,8.722708333333333,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,kimi-k3@default,2026-12-16
+minimax-m3.1,MiniMax M3.1,bg-gdpx,True,8.378125,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,minimax-m3.1@default,2026-12-16
+inkling,Inkling,bg-gdpx,True,5.438125,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,inkling@default,2026-12-16
+aa-muse-spark-open,Muse Spark Open,bg-gdpx,True,2.8249999999999997,https://gdpx.semianalysis.com/?domain=without-safety-classifiers&score=partial,aa-muse-spark-open@default,2026-12-16

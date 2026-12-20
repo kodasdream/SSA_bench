@@ -1,0 +1,35 @@
+modelId,model,benchmarkId,value,ci,harness,sourceUrl,note,variantId,observedAt
+claude-fable-5.2,Fable 5.2,swe-atlas-qna-v1-1,83.87,"[77.31, 90.43]",Claude Code,https://labs.scale.com/leaderboard/swe-atlas,Claude Fable 5.2 (Claude Code) max,claude-fable-5.2@max,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,swe-atlas-qna-v1-1,81.45,"[74.51, 88.39]",mini-swe-agent,https://labs.scale.com/leaderboard/swe-atlas,Qwen 3.8 Max (mini-swe-agent) max,qwen-3.8-max@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,swe-atlas-qna-v1-1,79.84,"[72.68, 87]",Antigravity CLI,https://labs.scale.com/leaderboard/swe-atlas,Gemini 4 Neon (Antigravity CLI) xhigh,gemini-4-neon@xhigh,2026-12-16
+claude-fable-5.1,Fable 5.1,swe-atlas-qna-v1-1,79.03,"[71.76, 86.3]",Claude Code,https://labs.scale.com/leaderboard/swe-atlas,Claude Fable 5.1 (Claude Code) max,claude-fable-5.1@max,2026-12-16
+claude-opus-5.5,Opus 5.5,swe-atlas-qna-v1-1,77.42,"[69.96000000000001, 84.88]",Claude Code,https://labs.scale.com/leaderboard/swe-atlas,Claude Opus 5.5 (Claude Code) max,claude-opus-5.5@max,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,swe-atlas-qna-v1-1,75,"[67.27, 82.73]",Antigravity CLI,https://labs.scale.com/leaderboard/swe-atlas,Gemini 4 Hydrogen (Antigravity CLI) xhigh,gemini-4-hydrogen@xhigh,2026-12-16
+inkling-2-small,Inkling 2 Small,swe-atlas-qna-v1-1,74.19,"[66.38, 82]",mini-swe-agent,https://labs.scale.com/leaderboard/swe-atlas,Inkling 2 Small (mini-swe-agent) xhigh,inkling-2-small@xhigh,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,swe-atlas-qna-v1-1,74.19,"[66.38, 82]",Claude Code,https://labs.scale.com/leaderboard/swe-atlas,Claude Sonnet 5.5 (Claude Code) max,claude-sonnet-5.5@max,2026-12-16
+grok-4.7,Grok 4.7,swe-atlas-qna-v1-1,73.39,"[65.5, 81.28]",Grok Build,https://labs.scale.com/leaderboard/swe-atlas,Grok 4.7 (Grok Build) xhigh,grok-4.7@xhigh,2026-12-16
+aa-muse-wonder,Muse Wonder,swe-atlas-qna-v1-1,73.39,"[65.5, 81.28]",Muse Code,https://labs.scale.com/leaderboard/swe-atlas,Muse Wonder 1.0 (Muse Code) max,aa-muse-wonder@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,swe-atlas-qna-v1-1,73.39,"[65.5, 81.28]",Antigravity CLI,https://labs.scale.com/leaderboard/swe-atlas,Gemini 4 Carbon (Antigravity CLI) high,gemini-4-carbon@high,2026-12-16
+aa-amazon-ergo,Amazon Ergo,swe-atlas-qna-v1-1,71.77,"[63.739999999999995, 79.8]",mini-swe-agent,https://labs.scale.com/leaderboard/swe-atlas,Ergo 1.0 (mini-swe-agent) max,aa-amazon-ergo@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,swe-atlas-qna-v1-1,70.97,"[62.87, 79.07]",DeepSeek Harness,https://labs.scale.com/leaderboard/swe-atlas,DeepSeek V4.1 Flash (DeepSeek Harness) max,deepseek-v4.1-flash@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,swe-atlas-qna-v1-1,70.97,"[62.87, 79.07]",Codex,https://labs.scale.com/leaderboard/swe-atlas,GPT 6.1 Sol (Codex) max,gpt-6.1-sol@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,swe-atlas-qna-v1-1,70.16,"[61.989999999999995, 78.33]",Kimi Code CLI,https://labs.scale.com/leaderboard/swe-atlas,Kimi K3.1 Pro (Kimi Code CLI) max,kimi-k3.1@max,2026-12-16
+glm-5.3,GLM 5.3,swe-atlas-qna-v1-1,70.16,"[61.989999999999995, 78.33]",mini-swe-agent,https://labs.scale.com/leaderboard/swe-atlas,GLM 5.3 (mini-swe-agent) max,glm-5.3@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,swe-atlas-qna-v1-1,70.16,"[61.989999999999995, 78.33]",Codex,https://labs.scale.com/leaderboard/swe-atlas,GPT 6 Astra (Codex) max,gpt-6-astra@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,swe-atlas-qna-v1-1,67.74,"[59.39999999999999, 76.08]",Codex,https://labs.scale.com/leaderboard/swe-atlas,GPT 6.2 Astra (Codex) max,gpt-6.2-astra@max,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,swe-atlas-qna-v1-1,66.94,"[58.54, 75.34]",mini-swe-agent,https://labs.scale.com/leaderboard/swe-atlas,GLM 5.3 Flash (mini-swe-agent) max,glm-5.3-flash@max,2026-12-16
+gemini-4,Gemini 4 Argon,swe-atlas-qna-v1-1,65.32,"[56.82999999999999, 73.80999999999999]",Antigravity CLI,https://labs.scale.com/leaderboard/swe-atlas,Gemini 4 Argon (Antigravity CLI) high,gemini-4@high,2026-12-16
+kimi-k3,Kimi K3,swe-atlas-qna-v1-1,65.32,"[56.82999999999999, 73.80999999999999]",Kimi Code CLI,https://labs.scale.com/leaderboard/swe-atlas,Kimi K3 (Kimi Code CLI) max,kimi-k3@max,2026-12-16
+claude-haiku-5.5,Haiku 5.5,swe-atlas-qna-v1-1,62.1,"[53.44, 70.76]",Claude Code,https://labs.scale.com/leaderboard/swe-atlas,Claude Haiku 5.5 (Claude Code) max,claude-haiku-5.5@max,2026-12-16
+aa-muse-ember,Muse Ember 1.0,swe-atlas-qna-v1-1,61.29,"[52.6, 69.98]",Muse Code,https://labs.scale.com/leaderboard/swe-atlas,Muse Ember 1.0 (Muse Code) max,aa-muse-ember@max,2026-12-16
+mistral-large-4,Mistral Large 4,swe-atlas-qna-v1-1,61.29,"[52.6, 69.98]",Mistral Vibe,https://labs.scale.com/leaderboard/swe-atlas,Mistral Large 4 (Mistral Vibe) high,mistral-large-4@high,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,swe-atlas-qna-v1-1,61.29,"[52.6, 69.98]",Codex,https://labs.scale.com/leaderboard/swe-atlas,GPT 6.2 Sol (Codex) max,gpt-6.2-sol@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,swe-atlas-qna-v1-1,54.03,"[45.14, 62.92]",Codex,https://labs.scale.com/leaderboard/swe-atlas,GPT 6.1 Terra (Codex) max,gpt-6.1-terra@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,swe-atlas-qna-v1-1,50.81,"[41.89, 59.730000000000004]",Codex,https://labs.scale.com/leaderboard/swe-atlas,GPT 6 Luna (Codex) max,gpt-6-luna@max,2026-12-16
+aa-muse-spark-open,Muse Spark Open,swe-atlas-qna-v1-1,50,"[41.08, 58.92]",Muse Code,https://labs.scale.com/leaderboard/swe-atlas,Muse Spark Open (Muse Code) xhigh,aa-muse-spark-open@xhigh,2026-12-16
+minimax-m3,MiniMax M3,swe-atlas-qna-v1-1,49.19,"[40.269999999999996, 58.11]",mini-swe-agent,https://labs.scale.com/leaderboard/swe-atlas,MiniMax M3 (mini-swe-agent) max,minimax-m3@max,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,swe-atlas-qna-v1-1,45.16,"[36.279999999999994, 54.04]",Antigravity CLI,https://labs.scale.com/leaderboard/swe-atlas,Gemini 3.8 Flash (Antigravity CLI) high,gemini-3.8-flash@high,2026-12-16
+aa-reflection-beam,Beam 1.0,swe-atlas-qna-v1-1,31.45,"[23.16, 39.739999999999995]",OpenCode,https://labs.scale.com/leaderboard/swe-atlas,Beam 1.0 (OpenCode) max,aa-reflection-beam@max,2026-12-16
+aa-nemotron-3-5-super-vl,Nemotron 3.5 Super VL,swe-atlas-qna-v1-1,26.61,"[18.72, 34.5]",mini-swe-agent,https://labs.scale.com/leaderboard/swe-atlas,Nemotron 3.5 Super VL (mini-swe-agent) max,aa-nemotron-3-5-super-vl@max,2026-12-16
+aa-nvidia-nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra 550B A55B,swe-atlas-qna-v1-1,21.77,"[14.399999999999999, 29.14]",mini-swe-agent,https://labs.scale.com/leaderboard/swe-atlas,Nemotron 3 Ultra (mini-swe-agent) max,aa-nvidia-nemotron-3-ultra-550b-a55b@max,2026-12-16
+gpt-oss-120b,gpt-oss-120b,swe-atlas-qna-v1-1,10.48,"[5.010000000000001, 15.95]",mini-swe-agent,https://labs.scale.com/leaderboard/swe-atlas,gpt-oss-120b (mini-swe-agent) high,gpt-oss-120b@high,2026-12-16

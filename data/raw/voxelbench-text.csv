@@ -1,0 +1,111 @@
+modelId,model,benchmarkId,value,rank,sourceUrl,ci,note,variantId,observedAt
+gpt-6-astra,GPT-6 Astra,voxelbench-text,2679,1,https://www.voxelbench.ai/leaderboard,"[2379.12, 2978.88]",6126 votes · 95.8% win rate · slug gpt-6-astra,gpt-6-astra@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,voxelbench-text,2561,2,https://www.voxelbench.ai/leaderboard,"[2296.4, 2825.6]",2863 votes · 90.8% win rate · slug gpt-6.1-sol,gpt-6.1-sol@max,2026-12-16
+claude-opus-5.5,Opus 5.5,voxelbench-text,2508,3,https://www.voxelbench.ai/leaderboard,"[2388.44, 2627.56]",3485 votes · 92.3% win rate · slug claude-opus-5-5,claude-opus-5.5@max,2026-12-16
+gpt-6-sol,GPT-6 Sol,voxelbench-text,2356,4,https://www.voxelbench.ai/leaderboard,"[2238.4, 2473.6]",1635 votes · 80.5% win rate · slug gpt-6-sol,gpt-6-sol@max,2026-12-16
+claude-opus-5,Opus 5,voxelbench-text,2233,5,https://www.voxelbench.ai/leaderboard,"[2121.28, 2344.72]",4138 votes · 81.3% win rate · slug claude-opus-5,claude-opus-5@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,voxelbench-text,2217,6,https://www.voxelbench.ai/leaderboard,"[2113.12, 2320.88]",5740 votes · 83.2% win rate · slug gpt-5.6-sol,gpt-5.6-sol@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,voxelbench-text,2217,7,https://www.voxelbench.ai/leaderboard,"[2158.2, 2275.8]",12318 votes · 82.2% win rate · slug gpt-6.1-terra,gpt-6.1-terra@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,voxelbench-text,2212,8,https://www.voxelbench.ai/leaderboard,"[2110.08, 2313.92]",2549 votes · 72.7% win rate · slug kimi-k3.1-pro,kimi-k3.1@max,2026-12-16
+gemini-4,Gemini 4 Argon,voxelbench-text,2203,9,https://www.voxelbench.ai/leaderboard,"[2093.24, 2312.76]",2699 votes · 77.0% win rate · slug gemini-4-argon,gemini-4@max,2026-12-16
+claude-fable-5,Fable 5,voxelbench-text,2069,10,https://www.voxelbench.ai/leaderboard,"[1961.2, 2176.8]",5958 votes · 82.2% win rate · slug claude-fable-5,claude-fable-5@max,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,voxelbench-text,2019,11,https://www.voxelbench.ai/leaderboard,"[1915.12, 2122.88]",1872 votes · 64.4% win rate · slug deepseek/deepseek-v4.1-flash-1017,deepseek-v4.1-flash-1017@max,2026-12-16
+grok-4.6,Grok 4.6,voxelbench-text,1994,12,https://www.voxelbench.ai/leaderboard,"[1886.2, 2101.8]",3777 votes · 68.0% win rate · slug x-ai/grok-4.6,grok-4.6@xhigh,2026-12-16
+gpt-5.5-pro,GPT-5.5 Pro,voxelbench-text,1990,13,https://www.voxelbench.ai/leaderboard,"[1884.16, 2095.84]",6661 votes · 78.4% win rate · slug gpt-5.5-pro,gpt-5.5-pro@xhigh,2026-12-16
+gpt-5.5,GPT-5.5,voxelbench-text,1936,14,https://www.voxelbench.ai/leaderboard,"[1836.04, 2035.96]",7404 votes · 77.3% win rate · slug gpt-5.5,gpt-5.5@xhigh,2026-12-16
+kimi-k3,Kimi K3,voxelbench-text,1905,16,https://www.voxelbench.ai/leaderboard,"[1805.04, 2004.96]",4989 votes · 67.9% win rate · slug moonshotai/kimi-k3,kimi-k3@max,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,voxelbench-text,1887,17,https://www.voxelbench.ai/leaderboard,"[1787.04, 1986.96]",3652 votes · 57.7% win rate · slug gpt-5.6-terra,gpt-5.6-terra@max,2026-12-16
+aa-muse-wonder,Muse Wonder,voxelbench-text,1884,18,https://www.voxelbench.ai/leaderboard,"[1776.2, 1991.8]",1710 votes · 54.4% win rate · slug meta/muse-wonder,aa-muse-wonder@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,voxelbench-text,1853,19,https://www.voxelbench.ai/leaderboard,"[1737.36, 1968.64]",3420 votes · 54.0% win rate · slug deepseek/deepseek-v4.1-flash,deepseek-v4.1-flash@max,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,voxelbench-text,1840,20,https://www.voxelbench.ai/leaderboard,"[1738.08, 1941.92]",3886 votes · 54.8% win rate · slug gemini-3.7-flash,gemini-3.7-flash@max,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,voxelbench-text,1836,21,https://www.voxelbench.ai/leaderboard,"[1728.2, 1943.8]",3683 votes · 52.2% win rate · slug gpt-5.6-luna,gpt-5.6-luna@max,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,voxelbench-text,1793,22,https://www.voxelbench.ai/leaderboard,"[1689.12, 1896.88]",4411 votes · 49.4% win rate · slug stealth/ox-alpha,glm-5.3-flash@max,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,voxelbench-text,1783,23,https://www.voxelbench.ai/leaderboard,"[1679.12, 1886.88]",3774 votes · 53.0% win rate · slug Qwen3.8-Max,qwen-3.8-max@max,2026-12-16
+claude-haiku-5.5,Haiku 5.5,voxelbench-text,1780,24,https://www.voxelbench.ai/leaderboard,"[1670.24, 1889.76]",1501 votes · 43.8% win rate · slug claude-haiku-5-5,claude-haiku-5.5@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,voxelbench-text,1775,25,https://www.voxelbench.ai/leaderboard,"[1661.32, 1888.68]",1587 votes · 44.3% win rate · slug gpt-6-luna,gpt-6-luna@max,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,voxelbench-text,1765,26,https://www.voxelbench.ai/leaderboard,"[1655.24, 1874.76]",3184 votes · 45.9% win rate · slug gemini-3.8-flash,gemini-3.8-flash@max,2026-12-16
+minimax-m3.1,MiniMax M3.1,voxelbench-text,1758,27,https://www.voxelbench.ai/leaderboard,"[1646.28, 1869.72]",1548 votes · 48.4% win rate · slug minimax/minimax-m3.1-flash:free,minimax-m3.1@max,2026-12-16
+glm-5.3,GLM 5.3,voxelbench-text,1750,28,https://www.voxelbench.ai/leaderboard,"[1646.12, 1853.88]",3851 votes · 47.8% win rate · slug glm-5.3,glm-5.3@max,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,voxelbench-text,1729,29,https://www.voxelbench.ai/leaderboard,"[1627.08, 1830.92]",4157 votes · 50.5% win rate · slug gemini-3.6-flash,gemini-3.6-flash@xhigh,2026-12-16
+grok-4.5,Grok 4.5,voxelbench-text,1723,30,https://www.voxelbench.ai/leaderboard,"[1619.12, 1826.88]",4684 votes · 51.9% win rate · slug grok-4.5,grok-4.5@max,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,voxelbench-text,1706,31,https://www.voxelbench.ai/leaderboard,"[1604.08, 1807.92]",5055 votes · 51.8% win rate · slug gemini-3.5-flash,gemini-3.5-flash@xhigh,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,voxelbench-text,1656,32,https://www.voxelbench.ai/leaderboard,"[1538.4, 1773.6]",2543 votes · 40.0% win rate · slug meta/muse-spark-1.3,muse-spark-1.3@max,2026-12-16
+claude-opus-4.8,Opus 4.8,voxelbench-text,1652,33,https://www.voxelbench.ai/leaderboard,"[1550.08, 1753.92]",4912 votes · 49.5% win rate · slug claude-opus-4-8-openrouter,claude-opus-4.8@max,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,voxelbench-text,1649,34,https://www.voxelbench.ai/leaderboard,"[1539.24, 1758.76]",3484 votes · 37.9% win rate · slug deepseek/deepseek-v4-pro-0813,deepseek-v4-pro@max,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,voxelbench-text,1642,35,https://www.voxelbench.ai/leaderboard,"[1536.16, 1747.84]",8072 votes · 69.6% win rate · slug gemini-3.1-pro-preview,gemini-3.1-pro@high,2026-12-16
+claude-sonnet-5,Sonnet 5,voxelbench-text,1608,36,https://www.voxelbench.ai/leaderboard,"[1498.24, 1717.76]",3917 votes · 40.0% win rate · slug claude-sonnet-5-xhigh,claude-sonnet-5@xhigh,2026-12-16
+qwen-3.7-max,Qwen 3.7 Max,voxelbench-text,1595,37,https://www.voxelbench.ai/leaderboard,"[1487.2, 1702.8]",4634 votes · 44.9% win rate · slug qwen/qwen3.7-max,qwen-3.7-max@max,2026-12-16
+glm-5.2,GLM 5.2,voxelbench-text,1566,38,https://www.voxelbench.ai/leaderboard,"[1458.2, 1673.8]",4740 votes · 43.1% win rate · slug z-ai/glm-5.2,glm-5.2@max,2026-12-16
+gemini-2.5-deep-think,Gemini 2.5 Deep Think,voxelbench-text,1553,39,https://www.voxelbench.ai/leaderboard,"[1437.36, 1668.64]",7312 votes · 68.3% win rate · slug gemini-2.5-deep-think,gemini-2.5-deep-think@default,2026-12-16
+gpt-5.4,GPT-5.4,voxelbench-text,1502,40,https://www.voxelbench.ai/leaderboard,"[1386.36, 1617.64]",5620 votes · 48.4% win rate · slug gpt-5.4,gpt-5.4@xhigh,2026-12-16
+gemini-3-deep-think,Gemini 3 Deep Think,voxelbench-text,1493,41,https://www.voxelbench.ai/leaderboard,"[1371.48, 1614.52]",4509 votes · 46.5% win rate · slug gemini-3-deep-think,gemini-3-deep-think@default,2026-12-16
+muse-spark-1.1,Muse Spark 1.1,voxelbench-text,1472,42,https://www.voxelbench.ai/leaderboard,"[1362.24, 1581.76]",3906 votes · 32.7% win rate · slug Muse-Spark-1.1,muse-spark-1.1@max,2026-12-16
+deepseek-v4-flash,DeepSeek V4 Flash,voxelbench-text,1455,43,https://www.voxelbench.ai/leaderboard,"[1347.2, 1562.8]",3843 votes · 26.7% win rate · slug deepseek/deepseek-v4-flash-0731,deepseek-v4-flash@max,2026-12-16
+claude-opus-4.6,Opus 4.6,voxelbench-text,1429,44,https://www.voxelbench.ai/leaderboard,"[1305.52, 1552.48]",5317 votes · 47.7% win rate · slug claude-opus-4-6,claude-opus-4.6@max,2026-12-16
+minimax-m3,MiniMax M3,voxelbench-text,1422,45,https://www.voxelbench.ai/leaderboard,"[1314.2, 1529.8]",4798 votes · 32.3% win rate · slug minimax/minimax-m3,minimax-m3@max,2026-12-16
+glm-5.1,GLM 5.1,voxelbench-text,1400,46,https://www.voxelbench.ai/leaderboard,"[1290.24, 1509.76]",5483 votes · 36.4% win rate · slug z-ai/glm-5.1,glm-5.1@max,2026-12-16
+claude-opus-4.5,Opus 4.5,voxelbench-text,1398,47,https://www.voxelbench.ai/leaderboard,"[1274.52, 1521.48]",4866 votes · 47.1% win rate · slug claude-opus-4-5,claude-opus-4.5@high,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,voxelbench-text,1397,48,https://www.voxelbench.ai/leaderboard,"[1118.68, 1675.32]",7354 votes · 48.0% win rate · slug gemini-2.5-pro,gemini-2.5-pro@high,2026-12-16
+gpt-5.2,GPT-5.2,voxelbench-text,1394,49,https://www.voxelbench.ai/leaderboard,"[1268.56, 1519.44]",4433 votes · 49.2% win rate · slug gpt-5.2-xhigh,gpt-5.2@xhigh,2026-12-16
+claude-opus-4.7,Opus 4.7,voxelbench-text,1394,50,https://www.voxelbench.ai/leaderboard,"[1276.4, 1511.6]",4812 votes · 37.4% win rate · slug claude-opus-4-7,claude-opus-4.7@max,2026-12-16
+gemini-3-pro,Gemini 3 Pro,voxelbench-text,1366,51,https://www.voxelbench.ai/leaderboard,"[1238.6, 1493.4]",4645 votes · 44.1% win rate · slug gemini-3-pro-preview-vertex,gemini-3-pro@high,2026-12-16
+gemini-3-flash,Gemini 3 Flash,voxelbench-text,1365,52,https://www.voxelbench.ai/leaderboard,"[1251.32, 1478.68]",6070 votes · 35.6% win rate · slug gemini-3-flash-preview,gemini-3-flash@high,2026-12-16
+qwen-3.6-plus,Qwen 3.6 Plus,voxelbench-text,1356,53,https://www.voxelbench.ai/leaderboard,"[1240.36, 1471.64]",4664 votes · 30.5% win rate · slug qwen/qwen3.6-plus-preview:free,qwen-3.6-plus@max,2026-12-16
+gpt-5,GPT-5,voxelbench-text,1338,54,https://www.voxelbench.ai/leaderboard,"[1214.52, 1461.48]",7403 votes · 53.3% win rate · slug gpt-5-high,gpt-5@high,2026-12-16
+gpt-5-pro,GPT-5 Pro,voxelbench-text,1280,56,https://www.voxelbench.ai/leaderboard,"[1154.56, 1405.44]",6916 votes · 50.9% win rate · slug gpt-5-pro-chatgpt,gpt-5-pro@high,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,voxelbench-text,1274,57,https://www.voxelbench.ai/leaderboard,"[1160.32, 1387.68]",8168 votes · 45.6% win rate · slug anthropic/claude-4.5-sonnet,claude-sonnet-4.5@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,voxelbench-text,2698,1,https://www.voxelbench.ai/leaderboard,"[2394.2, 3001.8]",6129 votes · 95.8% win rate · slug gpt-6-astra,gpt-6-astra@max,2026-12-17
+gpt-6.1-sol,GPT-6.1 Sol,voxelbench-text,2590,2,https://www.voxelbench.ai/leaderboard,"[2325.4, 2854.6]",2866 votes · 90.9% win rate · slug gpt-6.1-sol,gpt-6.1-sol@max,2026-12-17
+claude-opus-5.5,Opus 5.5,voxelbench-text,2515,3,https://www.voxelbench.ai/leaderboard,"[2393.48, 2636.52]",3497 votes · 92.3% win rate · slug claude-opus-5-5,claude-opus-5.5@max,2026-12-17
+gpt-6-sol,GPT-6 Sol,voxelbench-text,2374,4,https://www.voxelbench.ai/leaderboard,"[2258.36, 2489.64]",1646 votes · 80.5% win rate · slug gpt-6-sol,gpt-6-sol@max,2026-12-17
+gpt-6.1-terra,GPT-6.1 Terra,voxelbench-text,2243,5,https://www.voxelbench.ai/leaderboard,"[2186.16, 2299.84]",12484 votes · 82.2% win rate · slug gpt-6.1-terra,gpt-6.1-terra@max,2026-12-17
+claude-opus-5,Opus 5,voxelbench-text,2231,6,https://www.voxelbench.ai/leaderboard,"[2119.28, 2342.72]",4142 votes · 81.3% win rate · slug claude-opus-5,claude-opus-5@max,2026-12-17
+gemini-4,Gemini 4 Argon,voxelbench-text,2208,7,https://www.voxelbench.ai/leaderboard,"[2098.24, 2317.76]",2710 votes · 77.0% win rate · slug gemini-4-argon,gemini-4@max,2026-12-17
+gpt-5.6-sol,GPT-5.6 Sol,voxelbench-text,2202,8,https://www.voxelbench.ai/leaderboard,"[2096.16, 2307.84]",5749 votes · 83.2% win rate · slug gpt-5.6-sol,gpt-5.6-sol@max,2026-12-17
+kimi-k3.1,Kimi K3.1-Pro,voxelbench-text,2201,9,https://www.voxelbench.ai/leaderboard,"[2099.08, 2302.92]",2562 votes · 72.6% win rate · slug kimi-k3.1-pro,kimi-k3.1@max,2026-12-17
+claude-fable-5,Fable 5,voxelbench-text,2074,10,https://www.voxelbench.ai/leaderboard,"[1964.24, 2183.76]",5962 votes · 82.2% win rate · slug claude-fable-5,claude-fable-5@max,2026-12-17
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,voxelbench-text,2009,11,https://www.voxelbench.ai/leaderboard,"[1905.12, 2112.88]",1885 votes · 64.4% win rate · slug deepseek/deepseek-v4.1-flash-1017,deepseek-v4.1-flash-1017@max,2026-12-17
+gpt-5.5-pro,GPT-5.5 Pro,voxelbench-text,1989,12,https://www.voxelbench.ai/leaderboard,"[1883.16, 2094.84]",6666 votes · 78.4% win rate · slug gpt-5.5-pro,gpt-5.5-pro@xhigh,2026-12-17
+grok-4.6,Grok 4.6,voxelbench-text,1973,13,https://www.voxelbench.ai/leaderboard,"[1867.16, 2078.84]",3789 votes · 67.9% win rate · slug x-ai/grok-4.6,grok-4.6@xhigh,2026-12-17
+gpt-5.5,GPT-5.5,voxelbench-text,1925,14,https://www.voxelbench.ai/leaderboard,"[1823.08, 2026.92]",7410 votes · 77.2% win rate · slug gpt-5.5,gpt-5.5@xhigh,2026-12-17
+kimi-k3,Kimi K3,voxelbench-text,1909,15,https://www.voxelbench.ai/leaderboard,"[1809.04, 2008.96]",4996 votes · 67.9% win rate · slug moonshotai/kimi-k3,kimi-k3@max,2026-12-17
+gpt-5.6-terra,GPT-5.6 Terra,voxelbench-text,1886,17,https://www.voxelbench.ai/leaderboard,"[1784.08, 1987.92]",3663 votes · 57.7% win rate · slug gpt-5.6-terra,gpt-5.6-terra@max,2026-12-17
+aa-muse-wonder,Muse Wonder,voxelbench-text,1869,18,https://www.voxelbench.ai/leaderboard,"[1763.16, 1974.84]",1722 votes · 54.2% win rate · slug meta/muse-wonder,aa-muse-wonder@max,2026-12-17
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,voxelbench-text,1859,19,https://www.voxelbench.ai/leaderboard,"[1743.36, 1974.64]",3427 votes · 54.0% win rate · slug deepseek/deepseek-v4.1-flash,deepseek-v4.1-flash@max,2026-12-17
+gpt-5.6-luna,GPT-5.6 Luna,voxelbench-text,1839,20,https://www.voxelbench.ai/leaderboard,"[1731.2, 1946.8]",3694 votes · 52.1% win rate · slug gpt-5.6-luna,gpt-5.6-luna@max,2026-12-17
+gemini-3.7-flash,Gemini 3.7 Flash,voxelbench-text,1830,21,https://www.voxelbench.ai/leaderboard,"[1728.08, 1931.92]",3894 votes · 54.8% win rate · slug gemini-3.7-flash,gemini-3.7-flash@max,2026-12-17
+claude-haiku-5.5,Haiku 5.5,voxelbench-text,1807,22,https://www.voxelbench.ai/leaderboard,"[1697.24, 1916.76]",1506 votes · 43.9% win rate · slug claude-haiku-5-5,claude-haiku-5.5@max,2026-12-17
+qwen-3.8-max,Qwen 3.8 Max,voxelbench-text,1782,23,https://www.voxelbench.ai/leaderboard,"[1678.12, 1885.88]",3786 votes · 52.9% win rate · slug Qwen3.8-Max,qwen-3.8-max@max,2026-12-17
+glm-5.3-flash,GLM 5.3 Flash,voxelbench-text,1772,24,https://www.voxelbench.ai/leaderboard,"[1670.08, 1873.92]",4421 votes · 49.3% win rate · slug stealth/ox-alpha,glm-5.3-flash@max,2026-12-17
+gemini-3.8-flash,Gemini 3.8 Flash,voxelbench-text,1772,25,https://www.voxelbench.ai/leaderboard,"[1662.24, 1881.76]",3191 votes · 45.9% win rate · slug gemini-3.8-flash,gemini-3.8-flash@max,2026-12-17
+gpt-6-luna,GPT-6 Luna,voxelbench-text,1771,26,https://www.voxelbench.ai/leaderboard,"[1655.36, 1886.64]",1589 votes · 44.3% win rate · slug gpt-6-luna,gpt-6-luna@max,2026-12-17
+glm-5.3,GLM 5.3,voxelbench-text,1753,27,https://www.voxelbench.ai/leaderboard,"[1651.08, 1854.92]",3861 votes · 47.8% win rate · slug glm-5.3,glm-5.3@max,2026-12-17
+minimax-m3.1,MiniMax M3.1,voxelbench-text,1752,28,https://www.voxelbench.ai/leaderboard,"[1638.32, 1865.68]",1556 votes · 48.4% win rate · slug minimax/minimax-m3.1-flash:free,minimax-m3.1@max,2026-12-17
+grok-4.5,Grok 4.5,voxelbench-text,1725,29,https://www.voxelbench.ai/leaderboard,"[1623.08, 1826.92]",4697 votes · 51.9% win rate · slug grok-4.5,grok-4.5@max,2026-12-17
+gemini-3.6-flash,Gemini 3.6 Flash,voxelbench-text,1719,30,https://www.voxelbench.ai/leaderboard,"[1617.08, 1820.92]",4165 votes · 50.4% win rate · slug gemini-3.6-flash,gemini-3.6-flash@xhigh,2026-12-17
+gemini-3.5-flash,Gemini 3.5 Flash,voxelbench-text,1705,31,https://www.voxelbench.ai/leaderboard,"[1603.08, 1806.92]",5066 votes · 51.7% win rate · slug gemini-3.5-flash,gemini-3.5-flash@xhigh,2026-12-17
+claude-opus-4.8,Opus 4.8,voxelbench-text,1671,32,https://www.voxelbench.ai/leaderboard,"[1567.12, 1774.88]",4923 votes · 49.5% win rate · slug claude-opus-4-8-openrouter,claude-opus-4.8@max,2026-12-17
+muse-spark-1.3,Muse Spark 1.3,voxelbench-text,1651,33,https://www.voxelbench.ai/leaderboard,"[1533.4, 1768.6]",2550 votes · 40.0% win rate · slug meta/muse-spark-1.3,muse-spark-1.3@max,2026-12-17
+deepseek-v4-pro,DeepSeek V4 Pro,voxelbench-text,1650,34,https://www.voxelbench.ai/leaderboard,"[1540.24, 1759.76]",3495 votes · 37.9% win rate · slug deepseek/deepseek-v4-pro-0813,deepseek-v4-pro@max,2026-12-17
+gemini-3.1-pro,Gemini 3.1 Pro,voxelbench-text,1625,35,https://www.voxelbench.ai/leaderboard,"[1519.16, 1730.84]",8082 votes · 69.5% win rate · slug gemini-3.1-pro-preview,gemini-3.1-pro@high,2026-12-17
+claude-sonnet-5,Sonnet 5,voxelbench-text,1610,36,https://www.voxelbench.ai/leaderboard,"[1500.24, 1719.76]",3927 votes · 40.0% win rate · slug claude-sonnet-5-xhigh,claude-sonnet-5@xhigh,2026-12-17
+qwen-3.7-max,Qwen 3.7 Max,voxelbench-text,1590,37,https://www.voxelbench.ai/leaderboard,"[1480.24, 1699.76]",4642 votes · 44.8% win rate · slug qwen/qwen3.7-max,qwen-3.7-max@max,2026-12-17
+gemini-2.5-deep-think,Gemini 2.5 Deep Think,voxelbench-text,1564,38,https://www.voxelbench.ai/leaderboard,"[1446.4, 1681.6]",7316 votes · 68.3% win rate · slug gemini-2.5-deep-think,gemini-2.5-deep-think@default,2026-12-17
+glm-5.2,GLM 5.2,voxelbench-text,1563,39,https://www.voxelbench.ai/leaderboard,"[1453.24, 1672.76]",4747 votes · 43.1% win rate · slug z-ai/glm-5.2,glm-5.2@max,2026-12-17
+gpt-5.4,GPT-5.4,voxelbench-text,1500,40,https://www.voxelbench.ai/leaderboard,"[1382.4, 1617.6]",5623 votes · 48.3% win rate · slug gpt-5.4,gpt-5.4@xhigh,2026-12-17
+gemini-3-deep-think,Gemini 3 Deep Think,voxelbench-text,1489,41,https://www.voxelbench.ai/leaderboard,"[1365.52, 1612.48]",4513 votes · 46.5% win rate · slug gemini-3-deep-think,gemini-3-deep-think@default,2026-12-17
+muse-spark-1.1,Muse Spark 1.1,voxelbench-text,1476,42,https://www.voxelbench.ai/leaderboard,"[1366.24, 1585.76]",3913 votes · 32.6% win rate · slug Muse-Spark-1.1,muse-spark-1.1@max,2026-12-17
+deepseek-v4-flash,DeepSeek V4 Flash,voxelbench-text,1458,43,https://www.voxelbench.ai/leaderboard,"[1348.24, 1567.76]",3853 votes · 26.7% win rate · slug deepseek/deepseek-v4-flash-0731,deepseek-v4-flash@max,2026-12-17
+claude-opus-4.6,Opus 4.6,voxelbench-text,1426,44,https://www.voxelbench.ai/leaderboard,"[1300.56, 1551.44]",5324 votes · 47.6% win rate · slug claude-opus-4-6,claude-opus-4.6@max,2026-12-17
+minimax-m3,MiniMax M3,voxelbench-text,1421,45,https://www.voxelbench.ai/leaderboard,"[1311.24, 1530.76]",4807 votes · 32.3% win rate · slug minimax/minimax-m3,minimax-m3@max,2026-12-17
+glm-5.1,GLM 5.1,voxelbench-text,1406,46,https://www.voxelbench.ai/leaderboard,"[1294.28, 1517.72]",5491 votes · 36.4% win rate · slug z-ai/glm-5.1,glm-5.1@max,2026-12-17
+claude-opus-4.5,Opus 4.5,voxelbench-text,1395,47,https://www.voxelbench.ai/leaderboard,"[1269.56, 1520.44]",4870 votes · 47.1% win rate · slug claude-opus-4-5,claude-opus-4.5@high,2026-12-17
+claude-opus-4.7,Opus 4.7,voxelbench-text,1391,48,https://www.voxelbench.ai/leaderboard,"[1271.44, 1510.56]",4816 votes · 37.4% win rate · slug claude-opus-4-7,claude-opus-4.7@max,2026-12-17
+gpt-5.2,GPT-5.2,voxelbench-text,1388,49,https://www.voxelbench.ai/leaderboard,"[1260.6, 1515.4]",4437 votes · 49.1% win rate · slug gpt-5.2-xhigh,gpt-5.2@xhigh,2026-12-17
+gemini-3-pro,Gemini 3 Pro,voxelbench-text,1360,50,https://www.voxelbench.ai/leaderboard,"[1232.6, 1487.4]",4650 votes · 44.0% win rate · slug gemini-3-pro-preview-vertex,gemini-3-pro@high,2026-12-17
+qwen-3.6-plus,Qwen 3.6 Plus,voxelbench-text,1358,51,https://www.voxelbench.ai/leaderboard,"[1242.36, 1473.64]",4671 votes · 30.5% win rate · slug qwen/qwen3.6-plus-preview:free,qwen-3.6-plus@max,2026-12-17
+gemini-3-flash,Gemini 3 Flash,voxelbench-text,1357,52,https://www.voxelbench.ai/leaderboard,"[1243.32, 1470.68]",6077 votes · 35.6% win rate · slug gemini-3-flash-preview,gemini-3-flash@high,2026-12-17
+gemini-2.5-pro,Gemini 2.5 Pro,voxelbench-text,1356,53,https://www.voxelbench.ai/leaderboard,"[1085.52, 1626.48]",7360 votes · 47.9% win rate · slug gemini-2.5-pro,gemini-2.5-pro@high,2026-12-17
+gpt-5,GPT-5,voxelbench-text,1335,54,https://www.voxelbench.ai/leaderboard,"[1209.56, 1460.44]",7407 votes · 53.2% win rate · slug gpt-5-high,gpt-5@high,2026-12-17
+gpt-5-pro,GPT-5 Pro,voxelbench-text,1279,56,https://www.voxelbench.ai/leaderboard,"[1151.6, 1406.4]",6919 votes · 50.9% win rate · slug gpt-5-pro-chatgpt,gpt-5-pro@high,2026-12-17
+claude-sonnet-4.5,Sonnet 4.5,voxelbench-text,1277,57,https://www.voxelbench.ai/leaderboard,"[1161.36, 1392.64]",8175 votes · 45.6% win rate · slug anthropic/claude-4.5-sonnet,claude-sonnet-4.5@high,2026-12-17

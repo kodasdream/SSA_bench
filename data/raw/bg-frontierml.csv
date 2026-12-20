@@ -1,0 +1,19 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-opus-5.5,Opus 5.5,bg-frontierml,True,58.847531602498634,https://www.frontierml.org/,claude-opus-5.5@default,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-frontierml,True,50.44968447517139,https://www.frontierml.org/,claude-sonnet-5.5@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-frontierml,True,44.532893785941155,https://www.frontierml.org/,gpt-6-astra@default,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-frontierml,True,41.905079104919274,https://www.frontierml.org/,claude-fable-5.1@default,2026-12-16
+gemini-4,Gemini 4 Argon,bg-frontierml,True,39.527784375139724,https://www.frontierml.org/,gemini-4@default,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-frontierml,True,38.66526496531897,https://www.frontierml.org/,gpt-6.1-sol@default,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-frontierml,True,34.933362340076634,https://www.frontierml.org/,claude-haiku-5.5@default,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-frontierml,True,29.597209797121515,https://www.frontierml.org/,kimi-k3.1@default,2026-12-16
+minimax-m3.1,MiniMax M3.1,bg-frontierml,True,23.963289424282312,https://www.frontierml.org/,minimax-m3.1@default,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-frontierml,True,23.465040897453004,https://www.frontierml.org/,deepseek-v4.1-flash@default,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-frontierml,True,21.645858188471877,https://www.frontierml.org/,aa-muse-wonder@default,2026-12-16
+kimi-k3,Kimi K3,bg-frontierml,True,20.33349369444805,https://www.frontierml.org/,kimi-k3@default,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-frontierml,True,19.88237303075928,https://www.frontierml.org/,qwen-3.8-max@default,2026-12-16
+glm-5.3,GLM 5.3,bg-frontierml,True,19.625121205635455,https://www.frontierml.org/,glm-5.3@default,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-frontierml,True,15.961984187615249,https://www.frontierml.org/,muse-spark-1.3@default,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-frontierml,True,13.31945219488538,https://www.frontierml.org/,gpt-6-luna@default,2026-12-16
+grok-4.7,Grok 4.7,bg-frontierml,True,12.245237023656252,https://www.frontierml.org/,grok-4.7@default,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-frontierml,True,9.486450853099504,https://www.frontierml.org/,gemini-3.8-flash@default,2026-12-16

@@ -1,0 +1,13 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gpt-6.2-astra,GPT-6.2 Astra,bg-bigym-2,True,96.5,https://bigym2.github.io/,gpt-6.2-astra@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-bigym-2,True,83.1,https://bigym2.github.io/,gpt-6.2-sol@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-bigym-2,True,71.1,https://bigym2.github.io/,gpt-6-astra@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-bigym-2,False,61,https://bigym2.github.io/,claude-sonnet-5.5@max,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-bigym-2,False,60.6,https://bigym2.github.io/,claude-opus-5.5@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-bigym-2,True,58.8,https://bigym2.github.io/,gpt-6.1-sol@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-bigym-2,True,49.1,https://bigym2.github.io/,gpt-6.1-terra@max,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-bigym-2,True,28.1,https://bigym2.github.io/,gpt-6-sol@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-bigym-2,True,22.9,https://bigym2.github.io/,gpt-5.6-sol@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-bigym-2,True,21.3,https://bigym2.github.io/,kimi-k3.1@max,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-bigym-2,True,13.100000000000001,https://bigym2.github.io/,deepseek-v4.1-flash-1017@max,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-bigym-2,False,8.3,https://bigym2.github.io/,claude-haiku-5.5@max,2026-12-16

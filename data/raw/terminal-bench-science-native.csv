@@ -1,0 +1,2 @@
+modelId,model,benchmarkId,variantId,value,note,observedAt,sourceUrl,harness
+gemini-4-helium,Gemini 4 Helium,terminal-bench-science-native,gemini-4-helium@dec18-helium-9,61.0,Supplied Google DeepMind table · Terminal-Bench Science native,,https://deepmind.google/models/evals-methodology-gemini-helium,Terminal-Bench Science native

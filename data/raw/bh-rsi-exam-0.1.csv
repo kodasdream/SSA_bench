@@ -1,0 +1,15 @@
+modelId,model,benchmarkId,value,sourceUrl,harness,variantId,observedAt
+gpt-6-astra-codex,GPT-6 Astra Codex,bh-rsi-exam-0.1,51.25999999999999,https://rsi-exam.ai/,codex,gpt-6-astra-codex@max,2026-12-16
+claude-fable-5.1,Fable 5.1,bh-rsi-exam-0.1,48.13,https://rsi-exam.ai/,claude code,claude-fable-5.1@max,2026-12-16
+claude-opus-5,Opus 5,bh-rsi-exam-0.1,46.400000000000006,https://rsi-exam.ai/,claude code,claude-opus-5@max,2026-12-16
+gpt-5.6-sol-codex,GPT-5.6 Sol Codex,bh-rsi-exam-0.1,43.309999999999995,https://rsi-exam.ai/,codex,gpt-5.6-sol-codex@max,2026-12-16
+glm-5.3,GLM 5.3,bh-rsi-exam-0.1,40.29,https://rsi-exam.ai/,claude code,glm-5.3@max,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bh-rsi-exam-0.1,39.23,https://rsi-exam.ai/,claude code,qwen-3.8-max@xhigh,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bh-rsi-exam-0.1,39.07,https://rsi-exam.ai/,musecode,muse-spark-1.3@max,2026-12-16
+kimi-k3,Kimi K3,bh-rsi-exam-0.1,38.2,https://rsi-exam.ai/,kimi cli,kimi-k3@max,2026-12-16
+grok-4.6,Grok 4.6,bh-rsi-exam-0.1,36.71,https://rsi-exam.ai/,grok,grok-4.6@xhigh,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bh-rsi-exam-0.1,34.06,https://rsi-exam.ai/,antigravity,gemini-3.8-flash@high,2026-12-16
+gpt-5.5-codex,GPT-5.5 Codex,bh-rsi-exam-0.1,33.12,https://rsi-exam.ai/,codex,gpt-5.5-codex@xhigh,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bh-rsi-exam-0.1,32.25,https://rsi-exam.ai/,claude code,deepseek-v4-pro@max,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bh-rsi-exam-0.1,32.18,https://rsi-exam.ai/,qwen coder,qwen-3.8-max@xhigh,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,bh-rsi-exam-0.1,30.880000000000003,https://rsi-exam.ai/,antigravity,gemini-3.7-flash@high,2026-12-16

@@ -1,0 +1,7 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-fable-5.2,Fable 5.2,bg-epoch-automation-reports,True,81.71875,https://epoch.ai/benchmarks/epoch-automation-reports,claude-fable-5.2@default,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-epoch-automation-reports,True,77.8125,https://epoch.ai/benchmarks/epoch-automation-reports,claude-opus-5.5@default,2026-12-16
+gemini-4,Gemini 4 Argon,bg-epoch-automation-reports,True,67.15625,https://epoch.ai/benchmarks/epoch-automation-reports,gemini-4@default,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-epoch-automation-reports,True,64.875,https://epoch.ai/benchmarks/epoch-automation-reports,gpt-6.2-astra@default,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-epoch-automation-reports,True,64.375,https://epoch.ai/benchmarks/epoch-automation-reports,claude-fable-5.1@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-epoch-automation-reports,True,55.53125,https://epoch.ai/benchmarks/epoch-automation-reports,gpt-6-astra@default,2026-12-16

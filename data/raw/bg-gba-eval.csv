@@ -1,0 +1,29 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-opus-5.5,Opus 5.5,bg-gba-eval,True,90.55509777352331,https://gbaeval.com/results/leaderboard.json,claude-opus-5.5@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-gba-eval,True,87.05341296926582,https://gbaeval.com/results/leaderboard.json,gpt-6-astra@default,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-gba-eval,True,84.8009080021076,https://gbaeval.com/results/leaderboard.json,claude-fable-5.2@default,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-gba-eval,True,81.91067113363776,https://gbaeval.com/results/leaderboard.json,gpt-6.1-sol@default,2026-12-16
+claude-opus-5,Opus 5,bg-gba-eval,True,79.59852171423216,https://gbaeval.com/results/leaderboard.json,claude-opus-5@default,2026-12-16
+gemini-4,Gemini 4 Argon,bg-gba-eval,True,78.68224953778461,https://gbaeval.com/results/leaderboard.json,gemini-4@default,2026-12-16
+claude-fable-5,Fable 5,bg-gba-eval,True,74.47198828312318,https://gbaeval.com/results/leaderboard.json,claude-fable-5@default,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-gba-eval,True,70.90450062635527,https://gbaeval.com/results/leaderboard.json,claude-opus-4.8@default,2026-12-16
+grok-4.5,Grok 4.5,bg-gba-eval,True,65.4126756585321,https://gbaeval.com/results/leaderboard.json,grok-4.5@default,2026-12-16
+claude-sonnet-5,Sonnet 5,bg-gba-eval,True,65.26299757455419,https://gbaeval.com/results/leaderboard.json,claude-sonnet-5@default,2026-12-16
+gpt-5.5,GPT-5.5,bg-gba-eval,True,53.22037178151383,https://gbaeval.com/results/leaderboard.json,gpt-5.5@default,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-gba-eval,True,52.59227864005247,https://gbaeval.com/results/leaderboard.json,gpt-5.6-sol@default,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,bg-gba-eval,True,48.756634832044746,https://gbaeval.com/results/leaderboard.json,claude-sonnet-4.6@default,2026-12-16
+kimi-k3,Kimi K3,bg-gba-eval,True,48.346855379537594,https://gbaeval.com/results/leaderboard.json,kimi-k3@default,2026-12-16
+gpt-5.4,GPT-5.4,bg-gba-eval,True,45.14817826662626,https://gbaeval.com/results/leaderboard.json,gpt-5.4@default,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-gba-eval,True,44.11559216788414,https://gbaeval.com/results/leaderboard.json,claude-opus-4.6@default,2026-12-16
+claude-opus-4.7,Opus 4.7,bg-gba-eval,True,43.8113618760859,https://gbaeval.com/results/leaderboard.json,claude-opus-4.7@default,2026-12-16
+muse-spark-1.1,Muse Spark 1.1,bg-gba-eval,True,7.917257714954119,https://gbaeval.com/results/leaderboard.json,muse-spark-1.1@default,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,bg-gba-eval,True,6.701366402557545,https://gbaeval.com/results/leaderboard.json,gemini-3.5-flash@default,2026-12-16
+grok-build-0.1,Grok Build 0.1,bg-gba-eval,True,2.381253535884411,https://gbaeval.com/results/leaderboard.json,grok-build-0.1@default,2026-12-16
+minimax-m3,MiniMax M3,bg-gba-eval,True,0.9136320401503086,https://gbaeval.com/results/leaderboard.json,minimax-m3@default,2026-12-16
+kimi-k2.6,Kimi K2.6,bg-gba-eval,True,0.8624932115315737,https://gbaeval.com/results/leaderboard.json,kimi-k2.6@default,2026-12-16
+kimi-k2.7,Kimi K2.7,bg-gba-eval,True,0.8526563108968812,https://gbaeval.com/results/leaderboard.json,kimi-k2.7@default,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-gba-eval,True,0.8462790979968672,https://gbaeval.com/results/leaderboard.json,gemini-3.1-pro@default,2026-12-16
+qwen-3.7-max,Qwen 3.7 Max,bg-gba-eval,True,0.40666088933695027,https://gbaeval.com/results/leaderboard.json,qwen-3.7-max@default,2026-12-16
+glm-5.2,GLM 5.2,bg-gba-eval,True,0.017218231881747016,https://gbaeval.com/results/leaderboard.json,glm-5.2@default,2026-12-16
+glm-5.1,GLM 5.1,bg-gba-eval,True,0,https://gbaeval.com/results/leaderboard.json,glm-5.1@default,2026-12-16
+minimax-m2.7,MiniMax M2.7,bg-gba-eval,True,0,https://gbaeval.com/results/leaderboard.json,minimax-m2.7@default,2026-12-16

@@ -1,0 +1,377 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+claude-fable-5,Fable 5,openrouter-uptime,99.8982,https://openrouter.ai/anthropic/claude-fable-5,claude-fable-5@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5.1,Fable 5.1,openrouter-uptime,99.8809,https://openrouter.ai/anthropic/claude-fable-5.1,claude-fable-5.1@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5.2,Fable 5.2,openrouter-uptime,99.7773,https://openrouter.ai/anthropic/claude-fable-5.2,claude-fable-5.2@max,2026-12-16,effort unspecified; attributed to max
+claude-haiku-4.5,Haiku 4.5,openrouter-uptime,99.9656,https://openrouter.ai/anthropic/claude-haiku-4.5,claude-haiku-4.5@xhigh,2026-12-16,effort unspecified; attributed to max
+claude-haiku-5.5,Haiku 5.5,openrouter-uptime,99.9734,https://openrouter.ai/anthropic/claude-haiku-5.5,claude-haiku-5.5@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.1,Opus 4.1,openrouter-uptime,98.1697,https://openrouter.ai/anthropic/claude-opus-4.1,claude-opus-4.1@high,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.5,Opus 4.5,openrouter-uptime,99.9519,https://openrouter.ai/anthropic/claude-opus-4.5,claude-opus-4.5@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.6,Opus 4.6,openrouter-uptime,99.9026,https://openrouter.ai/anthropic/claude-opus-4.6,claude-opus-4.6@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.7,Opus 4.7,openrouter-uptime,99.9346,https://openrouter.ai/anthropic/claude-opus-4.7,claude-opus-4.7@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,openrouter-uptime,99.7769,https://openrouter.ai/anthropic/claude-opus-4.8,claude-opus-4.8@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5,Opus 5,openrouter-uptime,99.8963,https://openrouter.ai/anthropic/claude-opus-5,claude-opus-5@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5.5,Opus 5.5,openrouter-uptime,99.666,https://openrouter.ai/anthropic/claude-opus-5.5,claude-opus-5.5@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4.5,Sonnet 4.5,openrouter-uptime,99.2067,https://openrouter.ai/anthropic/claude-sonnet-4.5,claude-sonnet-4.5@high,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4.6,Sonnet 4.6,openrouter-uptime,99.7295,https://openrouter.ai/anthropic/claude-sonnet-4.6,claude-sonnet-4.6@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-5,Sonnet 5,openrouter-uptime,99.8364,https://openrouter.ai/anthropic/claude-sonnet-5,claude-sonnet-5@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-5.5,Sonnet 5.5,openrouter-uptime,99.9003,https://openrouter.ai/anthropic/claude-sonnet-5.5,claude-sonnet-5.5@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v3,DeepSeek V3,openrouter-uptime,99.0824,https://openrouter.ai/deepseek/deepseek-chat,deepseek-v3@none,2026-12-16,effort unspecified; attributed to max
+deepseek-v3.1,DeepSeek V3.1,openrouter-uptime,98.5789,https://openrouter.ai/deepseek/deepseek-chat-v3.1,deepseek-v3.1@none,2026-12-16,effort unspecified; attributed to max
+deepseek-v3.2,DeepSeek V3.2,openrouter-uptime,98.309,https://openrouter.ai/deepseek/deepseek-v3.2,deepseek-v3.2@high,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-flash-0423,DeepSeek V4 Flash 0423,openrouter-uptime,99.3919,https://openrouter.ai/deepseek/deepseek-v4-flash,deepseek-v4-flash-0423@default,2026-12-16,
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,openrouter-uptime,97.3757,https://openrouter.ai/deepseek/deepseek-v4-flash-0731,deepseek-v4-flash-0731@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-flash-vision,DeepSeek V4 Flash Vision,openrouter-uptime,96.1028,https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp,deepseek-v4-flash-vision@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-pro-0423,DeepSeek V4 Pro 0423,openrouter-uptime,98.4047,https://openrouter.ai/deepseek/deepseek-v4-pro,deepseek-v4-pro-0423@default,2026-12-16,
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,openrouter-uptime,98.3711,https://openrouter.ai/deepseek/deepseek-v4-pro-0813,deepseek-v4-pro-0813@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,openrouter-uptime,99.7403,https://openrouter.ai/deepseek/deepseek-v4.1-flash,deepseek-v4.1-flash@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,openrouter-uptime,99.4008,https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017,deepseek-v4.1-flash-1017@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,openrouter-uptime,98.832,https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214@max,2026-12-16,effort unspecified; attributed to max
+gemini-2.5-flash-lite,Gemini 2.5 Flash-Lite,openrouter-uptime,99.1262,https://openrouter.ai/google/gemini-2.5-flash-lite,gemini-2.5-flash-lite@none,2026-12-16,effort unspecified; attributed to max
+gemini-3-flash,Gemini 3 Flash,openrouter-uptime,99.1212,https://openrouter.ai/google/gemini-3-flash-preview,gemini-3-flash@high,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,openrouter-uptime,98.4311,https://openrouter.ai/google/gemini-3.1-flash-lite,gemini-3.1-flash-lite@high,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-pro,Gemini 3.1 Pro,openrouter-uptime,86.5703,https://openrouter.ai/google/gemini-3.1-pro-preview,gemini-3.1-pro@high,2026-12-16,effort unspecified; attributed to max
+gemini-3.5-flash,Gemini 3.5 Flash,openrouter-uptime,97.2085,https://openrouter.ai/google/gemini-3.5-flash,gemini-3.5-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,openrouter-uptime,99.7122,https://openrouter.ai/google/gemini-3.5-flash-lite,gemini-3.5-flash-lite@xhigh,2026-12-16,effort unspecified; attributed to max
+gemini-3.6-flash,Gemini 3.6 Flash,openrouter-uptime,99.0508,https://openrouter.ai/google/gemini-3.6-flash,gemini-3.6-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+gemini-3.7-flash,Gemini 3.7 Flash,openrouter-uptime,96.6568,https://openrouter.ai/google/gemini-3.7-flash,gemini-3.7-flash@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.8-flash,Gemini 3.8 Flash,openrouter-uptime,97.5297,https://openrouter.ai/google/gemini-3.8-flash,gemini-3.8-flash@max,2026-12-16,effort unspecified; attributed to max
+gemini-4,Gemini 4 Argon,openrouter-uptime,93.2409,https://openrouter.ai/google/gemini-4-argon,gemini-4@max,2026-12-16,effort unspecified; attributed to max
+gemini-4-carbon,Gemini 4 Carbon,openrouter-uptime,95.6954,https://openrouter.ai/google/gemini-4-carbon,gemini-4-carbon@max,2026-12-16,effort unspecified; attributed to max
+gemini-4-hydrogen,Gemini 4 Hydrogen,openrouter-uptime,99.1105,https://openrouter.ai/google/gemini-4-hydrogen,gemini-4-hydrogen@max,2026-12-16,effort unspecified; attributed to max
+gemini-4-neon,Gemini 4 Neon,openrouter-uptime,99.0128,https://openrouter.ai/google/gemini-4-neon,gemini-4-neon@max,2026-12-16,effort unspecified; attributed to max
+gemma-2-27b,Gemma 2 27B,openrouter-uptime,99.9985,https://openrouter.ai/google/gemma-2-27b-it,gemma-2-27b@default,2026-12-16,
+gemma-3-12b,Gemma 3 12B,openrouter-uptime,96.5714,https://openrouter.ai/google/gemma-3-12b-it,gemma-3-12b@none,2026-12-16,effort unspecified; attributed to max
+gemma-3-27b,Gemma 3 27B,openrouter-uptime,99.3969,https://openrouter.ai/google/gemma-3-27b-it,gemma-3-27b@none,2026-12-16,effort unspecified; attributed to max
+gemma-3-4b,Gemma 3 4B,openrouter-uptime,99.1105,https://openrouter.ai/google/gemma-3-4b-it,gemma-3-4b@none,2026-12-16,effort unspecified; attributed to max
+gemma-4-26b,Gemma 4 26B,openrouter-uptime,99.2603,https://openrouter.ai/google/gemma-4-26b-a4b-it,gemma-4-26b@xhigh,2026-12-16,effort unspecified; attributed to max
+gemma-4-31b,Gemma 4 31B,openrouter-uptime,97.5543,https://openrouter.ai/google/gemma-4-31b-it,gemma-4-31b@max,2026-12-16,effort unspecified; attributed to max
+gemini-2.5-flash,Gemini 2.5 Flash,openrouter-uptime,99.9429,https://openrouter.ai/google/gemini-2.5-flash-image,gemini-2.5-flash@medium,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-flash,Gemini 3.1 Flash,openrouter-uptime,99.6221,https://openrouter.ai/google/gemini-3.1-flash-image,gemini-3.1-flash@default,2026-12-16,
+gemini-3-pro,Gemini 3 Pro,openrouter-uptime,79.6025,https://openrouter.ai/google/gemini-3-pro-image,gemini-3-pro@high,2026-12-16,effort unspecified; attributed to max
+llama-3.1-70b,Llama 3.1 70b,openrouter-uptime,99.9953,https://openrouter.ai/meta-llama/llama-3.1-70b-instruct,llama-3.1-70b@none,2026-12-16,effort unspecified; attributed to max
+llama-3.1-8b,Llama 3.1 8b,openrouter-uptime,99.6739,https://openrouter.ai/meta-llama/llama-3.1-8b-instruct,llama-3.1-8b@medium,2026-12-16,effort unspecified; attributed to max
+llama-3.2-3b,Llama 3.2 3b,openrouter-uptime,99.7763,https://openrouter.ai/meta-llama/llama-3.2-3b-instruct,llama-3.2-3b@none,2026-12-16,effort unspecified; attributed to max
+llama-3.3-70b,Llama 3.3 70b,openrouter-uptime,99.3664,https://openrouter.ai/meta-llama/llama-3.3-70b-instruct,llama-3.3-70b@none,2026-12-16,effort unspecified; attributed to max
+llama-4-maverick,Llama 4 Maverick,openrouter-uptime,99.9134,https://openrouter.ai/meta-llama/llama-4-maverick,llama-4-maverick@high,2026-12-16,effort unspecified; attributed to max
+llama-4-scout,Llama 4 Scout,openrouter-uptime,99.1801,https://openrouter.ai/meta-llama/llama-4-scout,llama-4-scout@medium,2026-12-16,effort unspecified; attributed to max
+aa-muse-ember,Muse Ember 1.0,openrouter-uptime,99.5537,https://openrouter.ai/meta/muse-ember,aa-muse-ember@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-glimmer,Muse Glimmer,openrouter-uptime,99.9011,https://openrouter.ai/meta/muse-glimmer-30b,aa-muse-glimmer@xhigh,2026-12-16,effort unspecified; attributed to max
+muse-spark-1.1,Muse Spark 1.1,openrouter-uptime,99.5502,https://openrouter.ai/meta/muse-spark-1.1,muse-spark-1.1@max,2026-12-16,effort unspecified; attributed to max
+muse-spark-1.2,Muse Spark 1.2,openrouter-uptime,99.1232,https://openrouter.ai/meta/muse-spark-1.2,muse-spark-1.2@max,2026-12-16,effort unspecified; attributed to max
+muse-spark-1.3,Muse Spark 1.3,openrouter-uptime,99.3634,https://openrouter.ai/meta/muse-spark-1.3,muse-spark-1.3@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-spark-open,Muse Spark Open,openrouter-uptime,98.9756,https://openrouter.ai/meta/muse-spark-open,aa-muse-spark-open@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-wonder,Muse Wonder,openrouter-uptime,99.645,https://openrouter.ai/meta/muse-wonder,aa-muse-wonder@max,2026-12-16,effort unspecified; attributed to max
+minimax-m2.5,MiniMax M2.5,openrouter-uptime,99.5416,https://openrouter.ai/minimax/minimax-m2.5,minimax-m2.5@high,2026-12-16,effort unspecified; attributed to max
+minimax-m2.7,MiniMax M2.7,openrouter-uptime,98.1422,https://openrouter.ai/minimax/minimax-m2.7,minimax-m2.7@high,2026-12-16,effort unspecified; attributed to max
+minimax-m3,MiniMax M3,openrouter-uptime,98.0227,https://openrouter.ai/minimax/minimax-m3,minimax-m3@max,2026-12-16,effort unspecified; attributed to max
+minimax-m3.1,MiniMax M3.1,openrouter-uptime,98.6782,https://openrouter.ai/minimax/minimax-m3.1-flash,minimax-m3.1@max,2026-12-16,effort unspecified; attributed to max
+minimax-m4,MiniMax M4,openrouter-uptime,99.605,https://openrouter.ai/minimax/minimax-m4,minimax-m4@max,2026-12-16,effort unspecified; attributed to max
+codestral-2508,Codestral 2508,openrouter-uptime,99.9068,https://openrouter.ai/mistralai/codestral-2508,codestral-2508@default,2026-12-16,
+mistral-large-3,Mistral Large 3,openrouter-uptime,98.9594,https://openrouter.ai/mistralai/mistral-large-2512,mistral-large-3@none,2026-12-16,effort unspecified; attributed to max
+mistral-large-4,Mistral Large 4,openrouter-uptime,98.7339,https://openrouter.ai/mistralai/mistral-large-4-0,mistral-large-4@max,2026-12-16,effort unspecified; attributed to max
+mistral-medium-3.5,Mistral Medium 3.5,openrouter-uptime,99.5668,https://openrouter.ai/mistralai/mistral-medium-3-5,mistral-medium-3.5@high,2026-12-16,effort unspecified; attributed to max
+mistral,Mistral,openrouter-uptime,97.5426,https://openrouter.ai/mistralai/mistral-nemo,mistral@none,2026-12-16,effort unspecified; attributed to max
+mistral-small-3,Mistral Small 3,openrouter-uptime,99.8612,https://openrouter.ai/mistralai/mistral-small-24b-instruct-2501,mistral-small-3@none,2026-12-16,effort unspecified; attributed to max
+mistral-small-3.1,Mistral Small 3.1,openrouter-uptime,99.9872,https://openrouter.ai/mistralai/mistral-small-3.1-24b-instruct,mistral-small-3.1@none,2026-12-16,effort unspecified; attributed to max
+mistral-small-3.2,Mistral Small 3.2,openrouter-uptime,97.509,https://openrouter.ai/mistralai/mistral-small-3.2-24b-instruct,mistral-small-3.2@none,2026-12-16,effort unspecified; attributed to max
+mistral-small-4,Mistral Small 4,openrouter-uptime,99.8736,https://openrouter.ai/mistralai/mistral-small-2603,mistral-small-4@high,2026-12-16,effort unspecified; attributed to max
+kimi-k2.5,Kimi K2.5,openrouter-uptime,99.093,https://openrouter.ai/moonshotai/kimi-k2.5,kimi-k2.5@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.6,Kimi K2.6,openrouter-uptime,99.0521,https://openrouter.ai/moonshotai/kimi-k2.6,kimi-k2.6@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.7-code,Kimi K2.7 Code,openrouter-uptime,99.6847,https://openrouter.ai/moonshotai/kimi-k2.7-code,kimi-k2.7-code@max,2026-12-16,effort unspecified; attributed to max
+kimi-k3,Kimi K3,openrouter-uptime,99.2098,https://openrouter.ai/moonshotai/kimi-k3,kimi-k3@max,2026-12-16,effort unspecified; attributed to max
+kimi-k3.1,Kimi K3.1-Pro,openrouter-uptime,98.7376,https://openrouter.ai/moonshotai/kimi-k3.1-pro,kimi-k3.1@max,2026-12-16,effort unspecified; attributed to max
+gpt-4.1,GPT-4.1,openrouter-uptime,99.9162,https://openrouter.ai/openai/gpt-4.1,gpt-4.1@high,2026-12-16,effort unspecified; attributed to max
+gpt-4.1-mini,GPT-4.1 Mini,openrouter-uptime,99.5161,https://openrouter.ai/openai/gpt-4.1-mini,gpt-4.1-mini@high,2026-12-16,effort unspecified; attributed to max
+gpt-4.1-nano,GPT-4.1 Nano,openrouter-uptime,99.7705,https://openrouter.ai/openai/gpt-4.1-nano,gpt-4.1-nano@high,2026-12-16,effort unspecified; attributed to max
+gpt-4o,GPT-4o,openrouter-uptime,99.889,https://openrouter.ai/openai/gpt-4o,gpt-4o@high,2026-12-16,effort unspecified; attributed to max
+gpt-4o-mini,GPT-4o mini,openrouter-uptime,99.9711,https://openrouter.ai/openai/gpt-4o-mini,gpt-4o-mini@high,2026-12-16,effort unspecified; attributed to max
+gpt-5,GPT-5,openrouter-uptime,99.7901,https://openrouter.ai/openai/gpt-5,gpt-5@high,2026-12-16,effort unspecified; attributed to max
+gpt-5-mini,GPT-5 Mini,openrouter-uptime,99.3737,https://openrouter.ai/openai/gpt-5-mini,gpt-5-mini@high,2026-12-16,effort unspecified; attributed to max
+gpt-5-nano,GPT-5 Nano,openrouter-uptime,98.0909,https://openrouter.ai/openai/gpt-5-nano,gpt-5-nano@high,2026-12-16,effort unspecified; attributed to max
+gpt-5.1,GPT-5.1,openrouter-uptime,99.9066,https://openrouter.ai/openai/gpt-5.1,gpt-5.1@high,2026-12-16,effort unspecified; attributed to max
+gpt-5.1-codex,GPT-5.1 Codex,openrouter-uptime,99.7187,https://openrouter.ai/openai/gpt-5.1-codex,gpt-5.1-codex@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.1-codex-mini,GPT-5.1 Codex Mini,openrouter-uptime,99.8385,https://openrouter.ai/openai/gpt-5.1-codex-mini,gpt-5.1-codex-mini@high,2026-12-16,effort unspecified; attributed to max
+gpt-5.2,GPT-5.2,openrouter-uptime,99.8865,https://openrouter.ai/openai/gpt-5.2,gpt-5.2@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.2-pro,GPT-5.2 Pro,openrouter-uptime,99.9658,https://openrouter.ai/openai/gpt-5.2-pro,gpt-5.2-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.2-codex,GPT-5.2 Codex,openrouter-uptime,99.925,https://openrouter.ai/openai/gpt-5.2-codex,gpt-5.2-codex@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.3-codex,GPT-5.3 Codex,openrouter-uptime,99.9233,https://openrouter.ai/openai/gpt-5.3-codex,gpt-5.3-codex@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.4,GPT-5.4,openrouter-uptime,99.8008,https://openrouter.ai/openai/gpt-5.4,gpt-5.4@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.4-mini,GPT-5.4 Mini,openrouter-uptime,99.8976,https://openrouter.ai/openai/gpt-5.4-mini,gpt-5.4-mini@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.4-nano,GPT-5.4 Nano,openrouter-uptime,99.8107,https://openrouter.ai/openai/gpt-5.4-nano,gpt-5.4-nano@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.4-pro,GPT-5.4 Pro,openrouter-uptime,99.8797,https://openrouter.ai/openai/gpt-5.4-pro,gpt-5.4-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.5,GPT-5.5,openrouter-uptime,99.8311,https://openrouter.ai/openai/gpt-5.5,gpt-5.5@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.5-pro,GPT-5.5 Pro,openrouter-uptime,99.9079,https://openrouter.ai/openai/gpt-5.5-pro,gpt-5.5-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-luna,GPT-5.6 Luna,openrouter-uptime,99.3439,https://openrouter.ai/openai/gpt-5.6-luna,gpt-5.6-luna@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-luna-pro,GPT-5.6 Luna Pro,openrouter-uptime,99.3995,https://openrouter.ai/openai/gpt-5.6-luna-pro,gpt-5.6-luna-pro@default,2026-12-16,
+gpt-5.6-sol,GPT-5.6 Sol,openrouter-uptime,99.4935,https://openrouter.ai/openai/gpt-5.6-sol,gpt-5.6-sol@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-sol-pro,GPT-5.6 Sol Pro,openrouter-uptime,99.8773,https://openrouter.ai/openai/gpt-5.6-sol-pro,gpt-5.6-sol-pro@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-terra,GPT-5.6 Terra,openrouter-uptime,99.9055,https://openrouter.ai/openai/gpt-5.6-terra,gpt-5.6-terra@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-terra-pro,GPT-5.6 Terra Pro,openrouter-uptime,99.9127,https://openrouter.ai/openai/gpt-5.6-terra-pro,gpt-5.6-terra-pro@default,2026-12-16,
+gpt-6-astra,GPT-6 Astra,openrouter-uptime,99.5503,https://openrouter.ai/openai/gpt-6-astra,gpt-6-astra@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-astra-pro,GPT-6 Astra Pro,openrouter-uptime,99.8531,https://openrouter.ai/openai/gpt-6-astra-pro,gpt-6-astra-pro@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-luna,GPT-6 Luna,openrouter-uptime,99.6754,https://openrouter.ai/openai/gpt-6-luna,gpt-6-luna@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-luna-pro,GPT-6 Luna Pro,openrouter-uptime,99.3011,https://openrouter.ai/openai/gpt-6-luna-pro,gpt-6-luna-pro@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-sol,GPT-6 Sol,openrouter-uptime,99.082,https://openrouter.ai/openai/gpt-6-sol,gpt-6-sol@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-sol-pro,GPT-6 Sol Pro,openrouter-uptime,99.7869,https://openrouter.ai/openai/gpt-6-sol-pro,gpt-6-sol-pro@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-sol,GPT-6.1 Sol,openrouter-uptime,98.8677,https://openrouter.ai/openai/gpt-6.1-sol,gpt-6.1-sol@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-sol-pro,GPT-6.1 Sol Pro,openrouter-uptime,99.0154,https://openrouter.ai/openai/gpt-6.1-sol-pro,gpt-6.1-sol-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-terra,GPT-6.1 Terra,openrouter-uptime,99.7353,https://openrouter.ai/openai/gpt-6.1-terra,gpt-6.1-terra@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-terra-pro,GPT-6.1 Terra Pro,openrouter-uptime,99.9273,https://openrouter.ai/openai/gpt-6.1-terra-pro,gpt-6.1-terra-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-6.2-astra,GPT-6.2 Astra,openrouter-uptime,99.1386,https://openrouter.ai/openai/gpt-6.2-astra,gpt-6.2-astra@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.2-astra-pro,GPT-6.2 Astra Pro,openrouter-uptime,99.2348,https://openrouter.ai/openai/gpt-6.2-astra-pro,gpt-6.2-astra-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-6.2-sol,GPT-6.2 Sol,openrouter-uptime,99.4694,https://openrouter.ai/openai/gpt-6.2-sol,gpt-6.2-sol@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.2-sol-pro,GPT-6.2 Sol Pro,openrouter-uptime,99.2342,https://openrouter.ai/openai/gpt-6.2-sol-pro,gpt-6.2-sol-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-6.3-astra,GPT-6.3 Astra,openrouter-uptime,99.8196,https://openrouter.ai/openai/gpt-6.3-astra,gpt-6.3-astra@max,2026-12-16,effort unspecified; attributed to max
+gpt-oss-120b,gpt-oss-120b,openrouter-uptime,98.1353,https://openrouter.ai/openai/gpt-oss-120b,gpt-oss-120b@high,2026-12-16,effort unspecified; attributed to max
+gpt-oss-20b,gpt-oss-20b,openrouter-uptime,97.6054,https://openrouter.ai/openai/gpt-oss-20b,gpt-oss-20b@high,2026-12-16,effort unspecified; attributed to max
+qwen-2.5-vl-72b,Qwen 2.5 VL 72B,openrouter-uptime,99.8377,https://openrouter.ai/qwen/qwen2.5-vl-72b-instruct,qwen-2.5-vl-72b@default,2026-12-16,
+qwen-3-14b,Qwen 3 14B,openrouter-uptime,99.3494,https://openrouter.ai/qwen/qwen3-14b,qwen-3-14b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-235b-a22b,Qwen 3 235B-A22B,openrouter-uptime,97.5109,https://openrouter.ai/qwen/qwen3-235b-a22b-2507,qwen-3-235b-a22b@xhigh,2026-12-16,effort unspecified; attributed to max
+qwen-3-30b-a3b,Qwen 3 30B-A3B,openrouter-uptime,98.3303,https://openrouter.ai/qwen/qwen3-30b-a3b,qwen-3-30b-a3b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-32b,Qwen 3 32B,openrouter-uptime,97.9716,https://openrouter.ai/qwen/qwen3-32b,qwen-3-32b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-coder,Qwen 3 Coder,openrouter-uptime,98.452,https://openrouter.ai/qwen/qwen3-coder,qwen-3-coder@medium,2026-12-16,effort unspecified; attributed to max
+qwen-3-coder-next,Qwen 3 Coder Next,openrouter-uptime,99.9031,https://openrouter.ai/qwen/qwen3-coder-next,qwen-3-coder-next@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-next-80b-a3b,Qwen 3 Next 80B-A3B,openrouter-uptime,99.0358,https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct,qwen-3-next-80b-a3b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-vl-235b-a22b,Qwen 3 VL 235B-A22B,openrouter-uptime,98.6605,https://openrouter.ai/qwen/qwen3-vl-235b-a22b-instruct,qwen-3-vl-235b-a22b@high,2026-12-16,effort unspecified; attributed to max
+qwen-3-vl-30b-a3b,Qwen 3 VL 30B-A3B,openrouter-uptime,97.1428,https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct,qwen-3-vl-30b-a3b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-vl-8b,Qwen 3 VL 8B,openrouter-uptime,99.7656,https://openrouter.ai/qwen/qwen3-vl-8b-instruct,qwen-3-vl-8b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,openrouter-uptime,97.2474,https://openrouter.ai/qwen/qwen3.5-397b-a17b,qwen-3.5-397b-a17b@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-plus,Qwen 3.5 Plus,openrouter-uptime,99.4749,https://openrouter.ai/qwen/qwen3.5-plus-02-15,qwen-3.5-plus@none,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-122b-a10b,Qwen 3.5 122B-A10B,openrouter-uptime,99.948,https://openrouter.ai/qwen/qwen3.5-122b-a10b,qwen-3.5-122b-a10b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-27b,Qwen 3.5 27B,openrouter-uptime,95.4518,https://openrouter.ai/qwen/qwen3.5-27b,qwen-3.5-27b@high,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-35b-a3b,Qwen 3.5 35B-A3B,openrouter-uptime,97.8119,https://openrouter.ai/qwen/qwen3.5-35b-a3b,qwen-3.5-35b-a3b@low,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-9b,Qwen 3.5 9B,openrouter-uptime,97.9122,https://openrouter.ai/qwen/qwen3.5-9b,qwen-3.5-9b@low,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-flash,Qwen 3.5 Flash,openrouter-uptime,99.8674,https://openrouter.ai/qwen/qwen3.5-flash-02-23,qwen-3.5-flash@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.6-27b,Qwen 3.6 27B,openrouter-uptime,97.9995,https://openrouter.ai/qwen/qwen3.6-27b,qwen-3.6-27b@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.6-35b-a3b,Qwen 3.6 35B-A3B,openrouter-uptime,98.3014,https://openrouter.ai/qwen/qwen3.6-35b-a3b,qwen-3.6-35b-a3b@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.6-flash,Qwen 3.6 Flash,openrouter-uptime,98.3933,https://openrouter.ai/qwen/qwen3.6-flash,qwen-3.6-flash@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.6-plus,Qwen 3.6 Plus,openrouter-uptime,99.8091,https://openrouter.ai/qwen/qwen3.6-plus,qwen-3.6-plus@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.7-flash,Qwen 3.7 Flash,openrouter-uptime,99.852,https://openrouter.ai/qwen/qwen3.7-flash,qwen-3.7-flash@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.7-max,Qwen 3.7 Max,openrouter-uptime,99.8781,https://openrouter.ai/qwen/qwen3.7-max,qwen-3.7-max@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.7-plus,Qwen 3.7 Plus,openrouter-uptime,99.6258,https://openrouter.ai/qwen/qwen3.7-plus,qwen-3.7-plus@high,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-2.4t-a95b,Qwen 3.8 2.4T-A95B,openrouter-uptime,99.3291,https://openrouter.ai/qwen/qwen3.8-2.4t-a95b,qwen-3.8-2.4t-a95b@xhigh,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-27b,Qwen 3.8 27B,openrouter-uptime,99.0119,https://openrouter.ai/qwen/qwen3.8-27b,qwen-3.8-27b@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-flash,Qwen 3.8 Flash,openrouter-uptime,97.9801,https://openrouter.ai/qwen/qwen3.8-flash,qwen-3.8-flash@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-max,Qwen 3.8 Max,openrouter-uptime,98.958,https://openrouter.ai/qwen/qwen3.8-max-0902,qwen-3.8-max@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-omni,Qwen 3.8 Omni,openrouter-uptime,99.8782,https://openrouter.ai/qwen/qwen3.8-omni-flash,qwen-3.8-omni@max,2026-12-16,effort unspecified; attributed to max
+qwen-4-35b-a3b,Qwen 4 35B-A3B,openrouter-uptime,98.6854,https://openrouter.ai/qwen/qwen4-35b-a3b,qwen-4-35b-a3b@max,2026-12-16,effort unspecified; attributed to max
+qwen-4-max,Qwen 4 Max,openrouter-uptime,99.7865,https://openrouter.ai/qwen/qwen4-max,qwen-4-max@max,2026-12-16,effort unspecified; attributed to max
+qwen-2.5-72b,Qwen 2.5 72B,openrouter-uptime,99.6591,https://openrouter.ai/qwen/qwen-2.5-72b-instruct,qwen-2.5-72b@none,2026-12-16,effort unspecified; attributed to max
+qwen-2.5-coder,Qwen 2.5 Coder,openrouter-uptime,99.957,https://openrouter.ai/qwen/qwen-2.5-coder-32b-instruct,qwen-2.5-coder@none,2026-12-16,effort unspecified; attributed to max
+grok-4.20,Grok 4.20,openrouter-uptime,99.9599,https://openrouter.ai/x-ai/grok-4.20,grok-4.20@xhigh,2026-12-16,effort unspecified; attributed to max
+grok-4.20-multi-agent,Grok 4.20 Multi-Agent,openrouter-uptime,92.4595,https://openrouter.ai/x-ai/grok-4.20-multi-agent,grok-4.20-multi-agent@xhigh,2026-12-16,effort unspecified; attributed to max
+grok-4.3,Grok 4.3,openrouter-uptime,99.5868,https://openrouter.ai/x-ai/grok-4.3,grok-4.3@xhigh,2026-12-16,effort unspecified; attributed to max
+grok-4.5,Grok 4.5,openrouter-uptime,99.5986,https://openrouter.ai/x-ai/grok-4.5,grok-4.5@max,2026-12-16,effort unspecified; attributed to max
+grok-4.6,Grok 4.6,openrouter-uptime,99.4493,https://openrouter.ai/x-ai/grok-4.6,grok-4.6@max,2026-12-16,effort unspecified; attributed to max
+grok-4.7,Grok 4.7,openrouter-uptime,98.7796,https://openrouter.ai/x-ai/grok-4.7,grok-4.7@max,2026-12-16,effort unspecified; attributed to max
+hy-4,Hy4,openrouter-uptime,99.6232,https://openrouter.ai/tencent/hy4,hy-4@max,2026-12-16,effort unspecified; attributed to max
+hy-4-flash,Hy4 Flash,openrouter-uptime,99.4601,https://openrouter.ai/tencent/hy4-flash,hy-4-flash@high,2026-12-16,effort unspecified; attributed to max
+inkling,Inkling,openrouter-uptime,84.0594,https://openrouter.ai/thinkingmachines/inkling,inkling@max,2026-12-16,effort unspecified; attributed to max
+inkling-2-mini,Inkling 2 Mini,openrouter-uptime,98.4261,https://openrouter.ai/thinkingmachines/inkling-2-mini,inkling-2-mini@max,2026-12-16,effort unspecified; attributed to max
+inkling-2-small,Inkling 2 Small,openrouter-uptime,98.2689,https://openrouter.ai/thinkingmachines/inkling-2-small,inkling-2-small@max,2026-12-16,effort unspecified; attributed to max
+inkling-small,Inkling Small,openrouter-uptime,99.8977,https://openrouter.ai/thinkingmachines/inkling-small,inkling-small@max,2026-12-16,effort unspecified; attributed to max
+mimo-v2.6-flash,MiMo V2.6 Flash,openrouter-uptime,97.3094,https://openrouter.ai/xiaomi/mimo-v2.6-flash,mimo-v2.6-flash@high,2026-12-16,effort unspecified; attributed to max
+mimo-v2.6-pro,MiMo V2.6 Pro,openrouter-uptime,99.5648,https://openrouter.ai/xiaomi/mimo-v2.6-pro,mimo-v2.6-pro@max,2026-12-16,effort unspecified; attributed to max
+glm-4.5,GLM 4.5,openrouter-uptime,99.5255,https://openrouter.ai/z-ai/glm-4.5,glm-4.5@xhigh,2026-12-16,effort unspecified; attributed to max
+glm-4.5-air,GLM 4.5 Air,openrouter-uptime,99.5317,https://openrouter.ai/z-ai/glm-4.5-air,glm-4.5-air@default,2026-12-16,
+glm-4.5-v,GLM 4.5 V,openrouter-uptime,98.8803,https://openrouter.ai/z-ai/glm-4.5v,glm-4.5-v@none,2026-12-16,effort unspecified; attributed to max
+glm-4.6,GLM 4.6,openrouter-uptime,99.7966,https://openrouter.ai/z-ai/glm-4.6,glm-4.6@none,2026-12-16,effort unspecified; attributed to max
+glm-4.6-v,GLM 4.6 V,openrouter-uptime,98.3854,https://openrouter.ai/z-ai/glm-4.6v,glm-4.6-v@low,2026-12-16,effort unspecified; attributed to max
+glm-4.7,GLM 4.7,openrouter-uptime,99.211,https://openrouter.ai/z-ai/glm-4.7,glm-4.7@none,2026-12-16,effort unspecified; attributed to max
+glm-4.7-flash,GLM 4.7 Flash,openrouter-uptime,98.6616,https://openrouter.ai/z-ai/glm-4.7-flash,glm-4.7-flash@none,2026-12-16,effort unspecified; attributed to max
+glm-5,GLM 5,openrouter-uptime,98.9677,https://openrouter.ai/z-ai/glm-5,glm-5@high,2026-12-16,effort unspecified; attributed to max
+glm-5-turbo,GLM 5 Turbo,openrouter-uptime,99.3025,https://openrouter.ai/z-ai/glm-5-turbo,glm-5-turbo@high,2026-12-16,effort unspecified; attributed to max
+glm-5.1,GLM 5.1,openrouter-uptime,98.9848,https://openrouter.ai/z-ai/glm-5.1,glm-5.1@max,2026-12-16,effort unspecified; attributed to max
+glm-5.2,GLM 5.2,openrouter-uptime,99.1962,https://openrouter.ai/z-ai/glm-5.2,glm-5.2@max,2026-12-16,effort unspecified; attributed to max
+glm-5.3,GLM 5.3,openrouter-uptime,99.5242,https://openrouter.ai/z-ai/glm-5.3,glm-5.3@max,2026-12-16,effort unspecified; attributed to max
+glm-5.3-flash,GLM 5.3 Flash,openrouter-uptime,99.3485,https://openrouter.ai/z-ai/glm-5.3-flash,glm-5.3-flash@max,2026-12-16,effort unspecified; attributed to max
+glm-5.3-flashx,GLM 5.3 FlashX,openrouter-uptime,99.481,https://openrouter.ai/z-ai/glm-5.3-flashx,glm-5.3-flashx@max,2026-12-16,effort unspecified; attributed to max
+glm-5.4,GLM 5.4,openrouter-uptime,99.6769,https://openrouter.ai/z-ai/glm-5.4,glm-5.4@max,2026-12-16,effort unspecified; attributed to max
+glm-5-v,GLM 5 V,openrouter-uptime,99.2048,https://openrouter.ai/z-ai/glm-5v-turbo,glm-5-v@high,2026-12-16,effort unspecified; attributed to max
+claude-fable-5,Fable 5,openrouter-uptime,99.9047,https://openrouter.ai/anthropic/claude-fable-5,claude-fable-5@max,2026-12-17,effort unspecified; attributed to max
+claude-fable-5.1,Fable 5.1,openrouter-uptime,99.8851,https://openrouter.ai/anthropic/claude-fable-5.1,claude-fable-5.1@max,2026-12-17,effort unspecified; attributed to max
+claude-fable-5.2,Fable 5.2,openrouter-uptime,99.7766,https://openrouter.ai/anthropic/claude-fable-5.2,claude-fable-5.2@max,2026-12-17,effort unspecified; attributed to max
+claude-haiku-4.5,Haiku 4.5,openrouter-uptime,99.9666,https://openrouter.ai/anthropic/claude-haiku-4.5,claude-haiku-4.5@xhigh,2026-12-17,effort unspecified; attributed to max
+claude-haiku-5.5,Haiku 5.5,openrouter-uptime,99.9738,https://openrouter.ai/anthropic/claude-haiku-5.5,claude-haiku-5.5@max,2026-12-17,effort unspecified; attributed to max
+claude-opus-4.1,Opus 4.1,openrouter-uptime,98.1165,https://openrouter.ai/anthropic/claude-opus-4.1,claude-opus-4.1@high,2026-12-17,effort unspecified; attributed to max
+claude-opus-4.5,Opus 4.5,openrouter-uptime,99.957,https://openrouter.ai/anthropic/claude-opus-4.5,claude-opus-4.5@max,2026-12-17,effort unspecified; attributed to max
+claude-opus-4.6,Opus 4.6,openrouter-uptime,99.9305,https://openrouter.ai/anthropic/claude-opus-4.6,claude-opus-4.6@max,2026-12-17,effort unspecified; attributed to max
+claude-opus-4.7,Opus 4.7,openrouter-uptime,99.9501,https://openrouter.ai/anthropic/claude-opus-4.7,claude-opus-4.7@max,2026-12-17,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,openrouter-uptime,99.8322,https://openrouter.ai/anthropic/claude-opus-4.8,claude-opus-4.8@max,2026-12-17,effort unspecified; attributed to max
+claude-opus-5,Opus 5,openrouter-uptime,99.9006,https://openrouter.ai/anthropic/claude-opus-5,claude-opus-5@max,2026-12-17,effort unspecified; attributed to max
+claude-opus-5.5,Opus 5.5,openrouter-uptime,99.6555,https://openrouter.ai/anthropic/claude-opus-5.5,claude-opus-5.5@max,2026-12-17,effort unspecified; attributed to max
+claude-sonnet-4.5,Sonnet 4.5,openrouter-uptime,99.2082,https://openrouter.ai/anthropic/claude-sonnet-4.5,claude-sonnet-4.5@high,2026-12-17,effort unspecified; attributed to max
+claude-sonnet-4.6,Sonnet 4.6,openrouter-uptime,99.7338,https://openrouter.ai/anthropic/claude-sonnet-4.6,claude-sonnet-4.6@max,2026-12-17,effort unspecified; attributed to max
+claude-sonnet-5,Sonnet 5,openrouter-uptime,99.8462,https://openrouter.ai/anthropic/claude-sonnet-5,claude-sonnet-5@max,2026-12-17,effort unspecified; attributed to max
+claude-sonnet-5.5,Sonnet 5.5,openrouter-uptime,99.9033,https://openrouter.ai/anthropic/claude-sonnet-5.5,claude-sonnet-5.5@max,2026-12-17,effort unspecified; attributed to max
+deepseek-v3,DeepSeek V3,openrouter-uptime,99.0859,https://openrouter.ai/deepseek/deepseek-chat,deepseek-v3@none,2026-12-17,effort unspecified; attributed to max
+deepseek-v3.1,DeepSeek V3.1,openrouter-uptime,98.7856,https://openrouter.ai/deepseek/deepseek-chat-v3.1,deepseek-v3.1@none,2026-12-17,effort unspecified; attributed to max
+deepseek-v3.2,DeepSeek V3.2,openrouter-uptime,98.4442,https://openrouter.ai/deepseek/deepseek-v3.2,deepseek-v3.2@high,2026-12-17,effort unspecified; attributed to max
+deepseek-v4-flash-0423,DeepSeek V4 Flash 0423,openrouter-uptime,99.4018,https://openrouter.ai/deepseek/deepseek-v4-flash,deepseek-v4-flash-0423@default,2026-12-17,
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,openrouter-uptime,97.4062,https://openrouter.ai/deepseek/deepseek-v4-flash-0731,deepseek-v4-flash-0731@max,2026-12-17,effort unspecified; attributed to max
+deepseek-v4-flash-vision,DeepSeek V4 Flash Vision,openrouter-uptime,96.2605,https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp,deepseek-v4-flash-vision@max,2026-12-17,effort unspecified; attributed to max
+deepseek-v4-pro-0423,DeepSeek V4 Pro 0423,openrouter-uptime,98.4612,https://openrouter.ai/deepseek/deepseek-v4-pro,deepseek-v4-pro-0423@default,2026-12-17,
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,openrouter-uptime,98.305,https://openrouter.ai/deepseek/deepseek-v4-pro-0813,deepseek-v4-pro-0813@max,2026-12-17,effort unspecified; attributed to max
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,openrouter-uptime,99.74,https://openrouter.ai/deepseek/deepseek-v4.1-flash,deepseek-v4.1-flash@max,2026-12-17,effort unspecified; attributed to max
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,openrouter-uptime,99.4244,https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017,deepseek-v4.1-flash-1017@max,2026-12-17,effort unspecified; attributed to max
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,openrouter-uptime,98.3341,https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214@max,2026-12-17,effort unspecified; attributed to max
+gemini-2.5-flash-lite,Gemini 2.5 Flash-Lite,openrouter-uptime,99.2168,https://openrouter.ai/google/gemini-2.5-flash-lite,gemini-2.5-flash-lite@none,2026-12-17,effort unspecified; attributed to max
+gemini-3-flash,Gemini 3 Flash,openrouter-uptime,99.1,https://openrouter.ai/google/gemini-3-flash-preview,gemini-3-flash@high,2026-12-17,effort unspecified; attributed to max
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,openrouter-uptime,98.4188,https://openrouter.ai/google/gemini-3.1-flash-lite,gemini-3.1-flash-lite@high,2026-12-17,effort unspecified; attributed to max
+gemini-3.1-pro,Gemini 3.1 Pro,openrouter-uptime,86.3141,https://openrouter.ai/google/gemini-3.1-pro-preview,gemini-3.1-pro@high,2026-12-17,effort unspecified; attributed to max
+gemini-3.5-flash,Gemini 3.5 Flash,openrouter-uptime,97.287,https://openrouter.ai/google/gemini-3.5-flash,gemini-3.5-flash@xhigh,2026-12-17,effort unspecified; attributed to max
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,openrouter-uptime,99.7084,https://openrouter.ai/google/gemini-3.5-flash-lite,gemini-3.5-flash-lite@xhigh,2026-12-17,effort unspecified; attributed to max
+gemini-3.6-flash,Gemini 3.6 Flash,openrouter-uptime,98.9703,https://openrouter.ai/google/gemini-3.6-flash,gemini-3.6-flash@xhigh,2026-12-17,effort unspecified; attributed to max
+gemini-3.7-flash,Gemini 3.7 Flash,openrouter-uptime,96.5354,https://openrouter.ai/google/gemini-3.7-flash,gemini-3.7-flash@max,2026-12-17,effort unspecified; attributed to max
+gemini-3.8-flash,Gemini 3.8 Flash,openrouter-uptime,97.5086,https://openrouter.ai/google/gemini-3.8-flash,gemini-3.8-flash@max,2026-12-17,effort unspecified; attributed to max
+gemini-4,Gemini 4 Argon,openrouter-uptime,92.9248,https://openrouter.ai/google/gemini-4-argon,gemini-4@max,2026-12-17,effort unspecified; attributed to max
+gemini-4-carbon,Gemini 4 Carbon,openrouter-uptime,95.771,https://openrouter.ai/google/gemini-4-carbon,gemini-4-carbon@max,2026-12-17,effort unspecified; attributed to max
+gemini-4-hydrogen,Gemini 4 Hydrogen,openrouter-uptime,99.0687,https://openrouter.ai/google/gemini-4-hydrogen,gemini-4-hydrogen@max,2026-12-17,effort unspecified; attributed to max
+gemini-4-neon,Gemini 4 Neon,openrouter-uptime,99.0301,https://openrouter.ai/google/gemini-4-neon,gemini-4-neon@max,2026-12-17,effort unspecified; attributed to max
+gemma-3-12b,Gemma 3 12B,openrouter-uptime,97.079,https://openrouter.ai/google/gemma-3-12b-it,gemma-3-12b@none,2026-12-17,effort unspecified; attributed to max
+gemma-3-27b,Gemma 3 27B,openrouter-uptime,99.4632,https://openrouter.ai/google/gemma-3-27b-it,gemma-3-27b@none,2026-12-17,effort unspecified; attributed to max
+gemma-3-4b,Gemma 3 4B,openrouter-uptime,99.2045,https://openrouter.ai/google/gemma-3-4b-it,gemma-3-4b@none,2026-12-17,effort unspecified; attributed to max
+gemma-4-26b,Gemma 4 26B,openrouter-uptime,99.2617,https://openrouter.ai/google/gemma-4-26b-a4b-it,gemma-4-26b@xhigh,2026-12-17,effort unspecified; attributed to max
+gemma-4-31b,Gemma 4 31B,openrouter-uptime,97.5919,https://openrouter.ai/google/gemma-4-31b-it,gemma-4-31b@max,2026-12-17,effort unspecified; attributed to max
+gemini-2.5-flash,Gemini 2.5 Flash,openrouter-uptime,99.9427,https://openrouter.ai/google/gemini-2.5-flash-image,gemini-2.5-flash@medium,2026-12-17,effort unspecified; attributed to max
+gemini-3.1-flash,Gemini 3.1 Flash,openrouter-uptime,99.6186,https://openrouter.ai/google/gemini-3.1-flash-image,gemini-3.1-flash@default,2026-12-17,
+gemini-3-pro,Gemini 3 Pro,openrouter-uptime,79.5187,https://openrouter.ai/google/gemini-3-pro-image,gemini-3-pro@high,2026-12-17,effort unspecified; attributed to max
+llama-3.1-70b,Llama 3.1 70b,openrouter-uptime,99.9975,https://openrouter.ai/meta-llama/llama-3.1-70b-instruct,llama-3.1-70b@none,2026-12-17,effort unspecified; attributed to max
+llama-3.1-8b,Llama 3.1 8b,openrouter-uptime,99.6665,https://openrouter.ai/meta-llama/llama-3.1-8b-instruct,llama-3.1-8b@medium,2026-12-17,effort unspecified; attributed to max
+llama-3.2-3b,Llama 3.2 3b,openrouter-uptime,99.7766,https://openrouter.ai/meta-llama/llama-3.2-3b-instruct,llama-3.2-3b@none,2026-12-17,effort unspecified; attributed to max
+llama-3.3-70b,Llama 3.3 70b,openrouter-uptime,99.385,https://openrouter.ai/meta-llama/llama-3.3-70b-instruct,llama-3.3-70b@none,2026-12-17,effort unspecified; attributed to max
+llama-4-maverick,Llama 4 Maverick,openrouter-uptime,99.9139,https://openrouter.ai/meta-llama/llama-4-maverick,llama-4-maverick@high,2026-12-17,effort unspecified; attributed to max
+llama-4-scout,Llama 4 Scout,openrouter-uptime,99.3903,https://openrouter.ai/meta-llama/llama-4-scout,llama-4-scout@medium,2026-12-17,effort unspecified; attributed to max
+aa-muse-ember,Muse Ember 1.0,openrouter-uptime,99.5542,https://openrouter.ai/meta/muse-ember,aa-muse-ember@max,2026-12-17,effort unspecified; attributed to max
+muse-ember-1.1,Muse Ember 1.1,openrouter-uptime,99.6595,https://openrouter.ai/meta/muse-ember-1.1,muse-ember-1.1@max,2026-12-17,effort unspecified; attributed to max
+aa-muse-glimmer,Muse Glimmer,openrouter-uptime,99.9016,https://openrouter.ai/meta/muse-glimmer-30b,aa-muse-glimmer@xhigh,2026-12-17,effort unspecified; attributed to max
+muse-spark-1.1,Muse Spark 1.1,openrouter-uptime,99.5524,https://openrouter.ai/meta/muse-spark-1.1,muse-spark-1.1@max,2026-12-17,effort unspecified; attributed to max
+muse-spark-1.2,Muse Spark 1.2,openrouter-uptime,99.1377,https://openrouter.ai/meta/muse-spark-1.2,muse-spark-1.2@max,2026-12-17,effort unspecified; attributed to max
+muse-spark-1.3,Muse Spark 1.3,openrouter-uptime,99.3715,https://openrouter.ai/meta/muse-spark-1.3,muse-spark-1.3@max,2026-12-17,effort unspecified; attributed to max
+aa-muse-spark-open,Muse Spark Open,openrouter-uptime,98.9848,https://openrouter.ai/meta/muse-spark-open,aa-muse-spark-open@max,2026-12-17,effort unspecified; attributed to max
+aa-muse-wonder,Muse Wonder,openrouter-uptime,99.6475,https://openrouter.ai/meta/muse-wonder,aa-muse-wonder@max,2026-12-17,effort unspecified; attributed to max
+minimax-m2.5,MiniMax M2.5,openrouter-uptime,99.5376,https://openrouter.ai/minimax/minimax-m2.5,minimax-m2.5@high,2026-12-17,effort unspecified; attributed to max
+minimax-m2.7,MiniMax M2.7,openrouter-uptime,98.1946,https://openrouter.ai/minimax/minimax-m2.7,minimax-m2.7@high,2026-12-17,effort unspecified; attributed to max
+minimax-m3,MiniMax M3,openrouter-uptime,98.0917,https://openrouter.ai/minimax/minimax-m3,minimax-m3@max,2026-12-17,effort unspecified; attributed to max
+minimax-m3.1,MiniMax M3.1,openrouter-uptime,98.5389,https://openrouter.ai/minimax/minimax-m3.1-flash,minimax-m3.1@max,2026-12-17,effort unspecified; attributed to max
+minimax-m4,MiniMax M4,openrouter-uptime,99.6061,https://openrouter.ai/minimax/minimax-m4,minimax-m4@max,2026-12-17,effort unspecified; attributed to max
+codestral-2508,Codestral 2508,openrouter-uptime,99.9131,https://openrouter.ai/mistralai/codestral-2508,codestral-2508@default,2026-12-17,
+mistral-large-3,Mistral Large 3,openrouter-uptime,98.9834,https://openrouter.ai/mistralai/mistral-large-2512,mistral-large-3@none,2026-12-17,effort unspecified; attributed to max
+mistral-large-4,Mistral Large 4,openrouter-uptime,98.8007,https://openrouter.ai/mistralai/mistral-large-4-0,mistral-large-4@max,2026-12-17,effort unspecified; attributed to max
+mistral-medium-3.5,Mistral Medium 3.5,openrouter-uptime,99.5719,https://openrouter.ai/mistralai/mistral-medium-3-5,mistral-medium-3.5@high,2026-12-17,effort unspecified; attributed to max
+mistral,Mistral,openrouter-uptime,97.6388,https://openrouter.ai/mistralai/mistral-nemo,mistral@none,2026-12-17,effort unspecified; attributed to max
+mistral-small-3,Mistral Small 3,openrouter-uptime,99.8596,https://openrouter.ai/mistralai/mistral-small-24b-instruct-2501,mistral-small-3@none,2026-12-17,effort unspecified; attributed to max
+mistral-small-3.1,Mistral Small 3.1,openrouter-uptime,99.9879,https://openrouter.ai/mistralai/mistral-small-3.1-24b-instruct,mistral-small-3.1@none,2026-12-17,effort unspecified; attributed to max
+mistral-small-3.2,Mistral Small 3.2,openrouter-uptime,97.9095,https://openrouter.ai/mistralai/mistral-small-3.2-24b-instruct,mistral-small-3.2@none,2026-12-17,effort unspecified; attributed to max
+mistral-small-4,Mistral Small 4,openrouter-uptime,99.8991,https://openrouter.ai/mistralai/mistral-small-2603,mistral-small-4@high,2026-12-17,effort unspecified; attributed to max
+kimi-k2.5,Kimi K2.5,openrouter-uptime,99.0949,https://openrouter.ai/moonshotai/kimi-k2.5,kimi-k2.5@max,2026-12-17,effort unspecified; attributed to max
+kimi-k2.6,Kimi K2.6,openrouter-uptime,99.0603,https://openrouter.ai/moonshotai/kimi-k2.6,kimi-k2.6@max,2026-12-17,effort unspecified; attributed to max
+kimi-k2.7-code,Kimi K2.7 Code,openrouter-uptime,99.6943,https://openrouter.ai/moonshotai/kimi-k2.7-code,kimi-k2.7-code@max,2026-12-17,effort unspecified; attributed to max
+kimi-k3,Kimi K3,openrouter-uptime,99.2352,https://openrouter.ai/moonshotai/kimi-k3,kimi-k3@max,2026-12-17,effort unspecified; attributed to max
+kimi-k3.1,Kimi K3.1-Pro,openrouter-uptime,98.674,https://openrouter.ai/moonshotai/kimi-k3.1-pro,kimi-k3.1@max,2026-12-17,effort unspecified; attributed to max
+gpt-4.1,GPT-4.1,openrouter-uptime,99.9165,https://openrouter.ai/openai/gpt-4.1,gpt-4.1@high,2026-12-17,effort unspecified; attributed to max
+gpt-4.1-mini,GPT-4.1 Mini,openrouter-uptime,99.4178,https://openrouter.ai/openai/gpt-4.1-mini,gpt-4.1-mini@high,2026-12-17,effort unspecified; attributed to max
+gpt-4.1-nano,GPT-4.1 Nano,openrouter-uptime,99.7713,https://openrouter.ai/openai/gpt-4.1-nano,gpt-4.1-nano@high,2026-12-17,effort unspecified; attributed to max
+gpt-4o,GPT-4o,openrouter-uptime,99.8864,https://openrouter.ai/openai/gpt-4o,gpt-4o@high,2026-12-17,effort unspecified; attributed to max
+gpt-4o-mini,GPT-4o mini,openrouter-uptime,99.9687,https://openrouter.ai/openai/gpt-4o-mini,gpt-4o-mini@high,2026-12-17,effort unspecified; attributed to max
+gpt-5,GPT-5,openrouter-uptime,99.7899,https://openrouter.ai/openai/gpt-5,gpt-5@high,2026-12-17,effort unspecified; attributed to max
+gpt-5-mini,GPT-5 Mini,openrouter-uptime,99.374,https://openrouter.ai/openai/gpt-5-mini,gpt-5-mini@high,2026-12-17,effort unspecified; attributed to max
+gpt-5-nano,GPT-5 Nano,openrouter-uptime,98.0908,https://openrouter.ai/openai/gpt-5-nano,gpt-5-nano@high,2026-12-17,effort unspecified; attributed to max
+gpt-5.1,GPT-5.1,openrouter-uptime,99.9054,https://openrouter.ai/openai/gpt-5.1,gpt-5.1@high,2026-12-17,effort unspecified; attributed to max
+gpt-5.1-codex,GPT-5.1 Codex,openrouter-uptime,99.729,https://openrouter.ai/openai/gpt-5.1-codex,gpt-5.1-codex@max,2026-12-17,effort unspecified; attributed to max
+gpt-5.1-codex-mini,GPT-5.1 Codex Mini,openrouter-uptime,99.8394,https://openrouter.ai/openai/gpt-5.1-codex-mini,gpt-5.1-codex-mini@high,2026-12-17,effort unspecified; attributed to max
+gpt-5.2,GPT-5.2,openrouter-uptime,99.868,https://openrouter.ai/openai/gpt-5.2,gpt-5.2@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.2-pro,GPT-5.2 Pro,openrouter-uptime,99.9306,https://openrouter.ai/openai/gpt-5.2-pro,gpt-5.2-pro@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.4,GPT-5.4,openrouter-uptime,99.8004,https://openrouter.ai/openai/gpt-5.4,gpt-5.4@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.4-mini,GPT-5.4 Mini,openrouter-uptime,99.8907,https://openrouter.ai/openai/gpt-5.4-mini,gpt-5.4-mini@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.4-nano,GPT-5.4 Nano,openrouter-uptime,99.8079,https://openrouter.ai/openai/gpt-5.4-nano,gpt-5.4-nano@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.4-pro,GPT-5.4 Pro,openrouter-uptime,99.8767,https://openrouter.ai/openai/gpt-5.4-pro,gpt-5.4-pro@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.5,GPT-5.5,openrouter-uptime,99.8325,https://openrouter.ai/openai/gpt-5.5,gpt-5.5@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.5-pro,GPT-5.5 Pro,openrouter-uptime,99.9177,https://openrouter.ai/openai/gpt-5.5-pro,gpt-5.5-pro@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.6-luna,GPT-5.6 Luna,openrouter-uptime,99.5048,https://openrouter.ai/openai/gpt-5.6-luna,gpt-5.6-luna@max,2026-12-17,effort unspecified; attributed to max
+gpt-5.6-luna-pro,GPT-5.6 Luna Pro,openrouter-uptime,99.4972,https://openrouter.ai/openai/gpt-5.6-luna-pro,gpt-5.6-luna-pro@default,2026-12-17,
+gpt-5.6-sol,GPT-5.6 Sol,openrouter-uptime,99.2195,https://openrouter.ai/openai/gpt-5.6-sol,gpt-5.6-sol@max,2026-12-17,effort unspecified; attributed to max
+gpt-5.6-sol-pro,GPT-5.6 Sol Pro,openrouter-uptime,99.8826,https://openrouter.ai/openai/gpt-5.6-sol-pro,gpt-5.6-sol-pro@max,2026-12-17,effort unspecified; attributed to max
+gpt-5.6-terra,GPT-5.6 Terra,openrouter-uptime,99.9075,https://openrouter.ai/openai/gpt-5.6-terra,gpt-5.6-terra@max,2026-12-17,effort unspecified; attributed to max
+gpt-5.6-terra-pro,GPT-5.6 Terra Pro,openrouter-uptime,99.9119,https://openrouter.ai/openai/gpt-5.6-terra-pro,gpt-5.6-terra-pro@default,2026-12-17,
+gpt-6-astra,GPT-6 Astra,openrouter-uptime,99.5513,https://openrouter.ai/openai/gpt-6-astra,gpt-6-astra@max,2026-12-17,effort unspecified; attributed to max
+gpt-6-astra-pro,GPT-6 Astra Pro,openrouter-uptime,99.8566,https://openrouter.ai/openai/gpt-6-astra-pro,gpt-6-astra-pro@max,2026-12-17,effort unspecified; attributed to max
+gpt-6-luna,GPT-6 Luna,openrouter-uptime,99.6748,https://openrouter.ai/openai/gpt-6-luna,gpt-6-luna@max,2026-12-17,effort unspecified; attributed to max
+gpt-6-luna-pro,GPT-6 Luna Pro,openrouter-uptime,99.3021,https://openrouter.ai/openai/gpt-6-luna-pro,gpt-6-luna-pro@max,2026-12-17,effort unspecified; attributed to max
+gpt-6-sol,GPT-6 Sol,openrouter-uptime,99.0844,https://openrouter.ai/openai/gpt-6-sol,gpt-6-sol@max,2026-12-17,effort unspecified; attributed to max
+gpt-6-sol-pro,GPT-6 Sol Pro,openrouter-uptime,99.7522,https://openrouter.ai/openai/gpt-6-sol-pro,gpt-6-sol-pro@max,2026-12-17,effort unspecified; attributed to max
+gpt-6.1-sol,GPT-6.1 Sol,openrouter-uptime,98.9957,https://openrouter.ai/openai/gpt-6.1-sol,gpt-6.1-sol@max,2026-12-17,effort unspecified; attributed to max
+gpt-6.1-sol-pro,GPT-6.1 Sol Pro,openrouter-uptime,99.3411,https://openrouter.ai/openai/gpt-6.1-sol-pro,gpt-6.1-sol-pro@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-6.1-terra,GPT-6.1 Terra,openrouter-uptime,99.7343,https://openrouter.ai/openai/gpt-6.1-terra,gpt-6.1-terra@max,2026-12-17,effort unspecified; attributed to max
+gpt-6.1-terra-pro,GPT-6.1 Terra Pro,openrouter-uptime,99.9159,https://openrouter.ai/openai/gpt-6.1-terra-pro,gpt-6.1-terra-pro@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-6.2-astra,GPT-6.2 Astra,openrouter-uptime,99.1492,https://openrouter.ai/openai/gpt-6.2-astra,gpt-6.2-astra@max,2026-12-17,effort unspecified; attributed to max
+gpt-6.2-astra-pro,GPT-6.2 Astra Pro,openrouter-uptime,99.2593,https://openrouter.ai/openai/gpt-6.2-astra-pro,gpt-6.2-astra-pro@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-6.2-sol,GPT-6.2 Sol,openrouter-uptime,99.481,https://openrouter.ai/openai/gpt-6.2-sol,gpt-6.2-sol@max,2026-12-17,effort unspecified; attributed to max
+gpt-6.2-sol-pro,GPT-6.2 Sol Pro,openrouter-uptime,99.2471,https://openrouter.ai/openai/gpt-6.2-sol-pro,gpt-6.2-sol-pro@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-6.3-astra,GPT-6.3 Astra,openrouter-uptime,99.0596,https://openrouter.ai/openai/gpt-6.3-astra,gpt-6.3-astra@max,2026-12-17,effort unspecified; attributed to max
+gpt-oss-120b,gpt-oss-120b,openrouter-uptime,98.1641,https://openrouter.ai/openai/gpt-oss-120b,gpt-oss-120b@high,2026-12-17,effort unspecified; attributed to max
+gpt-oss-20b,gpt-oss-20b,openrouter-uptime,97.7222,https://openrouter.ai/openai/gpt-oss-20b,gpt-oss-20b@high,2026-12-17,effort unspecified; attributed to max
+qwen-2.5-vl-72b,Qwen 2.5 VL 72B,openrouter-uptime,99.8215,https://openrouter.ai/qwen/qwen2.5-vl-72b-instruct,qwen-2.5-vl-72b@default,2026-12-17,
+qwen-3-14b,Qwen 3 14B,openrouter-uptime,99.3504,https://openrouter.ai/qwen/qwen3-14b,qwen-3-14b@none,2026-12-17,effort unspecified; attributed to max
+qwen-3-235b-a22b,Qwen 3 235B-A22B,openrouter-uptime,97.8281,https://openrouter.ai/qwen/qwen3-235b-a22b-2507,qwen-3-235b-a22b@xhigh,2026-12-17,effort unspecified; attributed to max
+qwen-3-30b-a3b,Qwen 3 30B-A3B,openrouter-uptime,98.5153,https://openrouter.ai/qwen/qwen3-30b-a3b,qwen-3-30b-a3b@none,2026-12-17,effort unspecified; attributed to max
+qwen-3-32b,Qwen 3 32B,openrouter-uptime,98.0347,https://openrouter.ai/qwen/qwen3-32b,qwen-3-32b@none,2026-12-17,effort unspecified; attributed to max
+qwen-3-coder,Qwen 3 Coder,openrouter-uptime,98.5425,https://openrouter.ai/qwen/qwen3-coder,qwen-3-coder@medium,2026-12-17,effort unspecified; attributed to max
+qwen-3-coder-next,Qwen 3 Coder Next,openrouter-uptime,99.9195,https://openrouter.ai/qwen/qwen3-coder-next,qwen-3-coder-next@none,2026-12-17,effort unspecified; attributed to max
+qwen-3-next-80b-a3b,Qwen 3 Next 80B-A3B,openrouter-uptime,99.0251,https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct,qwen-3-next-80b-a3b@none,2026-12-17,effort unspecified; attributed to max
+qwen-3-vl-235b-a22b,Qwen 3 VL 235B-A22B,openrouter-uptime,99.2596,https://openrouter.ai/qwen/qwen3-vl-235b-a22b-instruct,qwen-3-vl-235b-a22b@high,2026-12-17,effort unspecified; attributed to max
+qwen-3-vl-30b-a3b,Qwen 3 VL 30B-A3B,openrouter-uptime,97.093,https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct,qwen-3-vl-30b-a3b@none,2026-12-17,effort unspecified; attributed to max
+qwen-3-vl-8b,Qwen 3 VL 8B,openrouter-uptime,99.7981,https://openrouter.ai/qwen/qwen3-vl-8b-instruct,qwen-3-vl-8b@none,2026-12-17,effort unspecified; attributed to max
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,openrouter-uptime,97.5229,https://openrouter.ai/qwen/qwen3.5-397b-a17b,qwen-3.5-397b-a17b@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.5-plus,Qwen 3.5 Plus,openrouter-uptime,99.6297,https://openrouter.ai/qwen/qwen3.5-plus-02-15,qwen-3.5-plus@none,2026-12-17,effort unspecified; attributed to max
+qwen-3.5-122b-a10b,Qwen 3.5 122B-A10B,openrouter-uptime,99.9512,https://openrouter.ai/qwen/qwen3.5-122b-a10b,qwen-3.5-122b-a10b@none,2026-12-17,effort unspecified; attributed to max
+qwen-3.5-27b,Qwen 3.5 27B,openrouter-uptime,95.5607,https://openrouter.ai/qwen/qwen3.5-27b,qwen-3.5-27b@high,2026-12-17,effort unspecified; attributed to max
+qwen-3.5-35b-a3b,Qwen 3.5 35B-A3B,openrouter-uptime,97.8316,https://openrouter.ai/qwen/qwen3.5-35b-a3b,qwen-3.5-35b-a3b@low,2026-12-17,effort unspecified; attributed to max
+qwen-3.5-9b,Qwen 3.5 9B,openrouter-uptime,98.015,https://openrouter.ai/qwen/qwen3.5-9b,qwen-3.5-9b@low,2026-12-17,effort unspecified; attributed to max
+qwen-3.5-flash,Qwen 3.5 Flash,openrouter-uptime,99.8743,https://openrouter.ai/qwen/qwen3.5-flash-02-23,qwen-3.5-flash@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.6-27b,Qwen 3.6 27B,openrouter-uptime,97.9264,https://openrouter.ai/qwen/qwen3.6-27b,qwen-3.6-27b@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.6-35b-a3b,Qwen 3.6 35B-A3B,openrouter-uptime,98.3146,https://openrouter.ai/qwen/qwen3.6-35b-a3b,qwen-3.6-35b-a3b@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.6-flash,Qwen 3.6 Flash,openrouter-uptime,98.8209,https://openrouter.ai/qwen/qwen3.6-flash,qwen-3.6-flash@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.6-plus,Qwen 3.6 Plus,openrouter-uptime,99.8285,https://openrouter.ai/qwen/qwen3.6-plus,qwen-3.6-plus@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.7-flash,Qwen 3.7 Flash,openrouter-uptime,99.878,https://openrouter.ai/qwen/qwen3.7-flash,qwen-3.7-flash@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.7-max,Qwen 3.7 Max,openrouter-uptime,99.9091,https://openrouter.ai/qwen/qwen3.7-max,qwen-3.7-max@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.7-plus,Qwen 3.7 Plus,openrouter-uptime,99.657,https://openrouter.ai/qwen/qwen3.7-plus,qwen-3.7-plus@high,2026-12-17,effort unspecified; attributed to max
+qwen-3.8-2.4t-a95b,Qwen 3.8 2.4T-A95B,openrouter-uptime,99.601,https://openrouter.ai/qwen/qwen3.8-2.4t-a95b,qwen-3.8-2.4t-a95b@xhigh,2026-12-17,effort unspecified; attributed to max
+qwen-3.8-27b,Qwen 3.8 27B,openrouter-uptime,99.0411,https://openrouter.ai/qwen/qwen3.8-27b,qwen-3.8-27b@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.8-flash,Qwen 3.8 Flash,openrouter-uptime,99.6583,https://openrouter.ai/qwen/qwen3.8-flash,qwen-3.8-flash@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.8-max,Qwen 3.8 Max,openrouter-uptime,99.0091,https://openrouter.ai/qwen/qwen3.8-max-0902,qwen-3.8-max@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.8-omni,Qwen 3.8 Omni,openrouter-uptime,99.8978,https://openrouter.ai/qwen/qwen3.8-omni-flash,qwen-3.8-omni@max,2026-12-17,effort unspecified; attributed to max
+qwen-4-35b-a3b,Qwen 4 35B-A3B,openrouter-uptime,98.7556,https://openrouter.ai/qwen/qwen4-35b-a3b,qwen-4-35b-a3b@max,2026-12-17,effort unspecified; attributed to max
+qwen-4-max,Qwen 4 Max,openrouter-uptime,99.8275,https://openrouter.ai/qwen/qwen4-max,qwen-4-max@max,2026-12-17,effort unspecified; attributed to max
+qwen-2.5-72b,Qwen 2.5 72B,openrouter-uptime,99.6582,https://openrouter.ai/qwen/qwen-2.5-72b-instruct,qwen-2.5-72b@none,2026-12-17,effort unspecified; attributed to max
+qwen-2.5-coder,Qwen 2.5 Coder,openrouter-uptime,99.9545,https://openrouter.ai/qwen/qwen-2.5-coder-32b-instruct,qwen-2.5-coder@none,2026-12-17,effort unspecified; attributed to max
+grok-4.20,Grok 4.20,openrouter-uptime,99.961,https://openrouter.ai/x-ai/grok-4.20,grok-4.20@xhigh,2026-12-17,effort unspecified; attributed to max
+grok-4.20-multi-agent,Grok 4.20 Multi-Agent,openrouter-uptime,92.0899,https://openrouter.ai/x-ai/grok-4.20-multi-agent,grok-4.20-multi-agent@xhigh,2026-12-17,effort unspecified; attributed to max
+grok-4.3,Grok 4.3,openrouter-uptime,99.5942,https://openrouter.ai/x-ai/grok-4.3,grok-4.3@xhigh,2026-12-17,effort unspecified; attributed to max
+grok-4.5,Grok 4.5,openrouter-uptime,99.6083,https://openrouter.ai/x-ai/grok-4.5,grok-4.5@max,2026-12-17,effort unspecified; attributed to max
+grok-4.6,Grok 4.6,openrouter-uptime,99.5621,https://openrouter.ai/x-ai/grok-4.6,grok-4.6@max,2026-12-17,effort unspecified; attributed to max
+grok-4.7,Grok 4.7,openrouter-uptime,98.7941,https://openrouter.ai/x-ai/grok-4.7,grok-4.7@max,2026-12-17,effort unspecified; attributed to max
+hy-4,Hy4,openrouter-uptime,99.6226,https://openrouter.ai/tencent/hy4,hy-4@max,2026-12-17,effort unspecified; attributed to max
+hy-4-flash,Hy4 Flash,openrouter-uptime,99.4591,https://openrouter.ai/tencent/hy4-flash,hy-4-flash@high,2026-12-17,effort unspecified; attributed to max
+inkling,Inkling,openrouter-uptime,99.4874,https://openrouter.ai/thinkingmachines/inkling,inkling@max,2026-12-17,effort unspecified; attributed to max
+inkling-2-mini,Inkling 2 Mini,openrouter-uptime,98.1992,https://openrouter.ai/thinkingmachines/inkling-2-mini,inkling-2-mini@max,2026-12-17,effort unspecified; attributed to max
+inkling-2-small,Inkling 2 Small,openrouter-uptime,98.2438,https://openrouter.ai/thinkingmachines/inkling-2-small,inkling-2-small@max,2026-12-17,effort unspecified; attributed to max
+inkling-small,Inkling Small,openrouter-uptime,99.897,https://openrouter.ai/thinkingmachines/inkling-small,inkling-small@max,2026-12-17,effort unspecified; attributed to max
+mimo-v2.6-flash,MiMo V2.6 Flash,openrouter-uptime,97.2158,https://openrouter.ai/xiaomi/mimo-v2.6-flash,mimo-v2.6-flash@high,2026-12-17,effort unspecified; attributed to max
+mimo-v2.6-pro,MiMo V2.6 Pro,openrouter-uptime,99.5598,https://openrouter.ai/xiaomi/mimo-v2.6-pro,mimo-v2.6-pro@max,2026-12-17,effort unspecified; attributed to max
+glm-4.5,GLM 4.5,openrouter-uptime,99.5254,https://openrouter.ai/z-ai/glm-4.5,glm-4.5@xhigh,2026-12-17,effort unspecified; attributed to max
+glm-4.5-air,GLM 4.5 Air,openrouter-uptime,99.5422,https://openrouter.ai/z-ai/glm-4.5-air,glm-4.5-air@default,2026-12-17,
+glm-4.5-v,GLM 4.5 V,openrouter-uptime,98.9475,https://openrouter.ai/z-ai/glm-4.5v,glm-4.5-v@none,2026-12-17,effort unspecified; attributed to max
+glm-4.6,GLM 4.6,openrouter-uptime,99.7967,https://openrouter.ai/z-ai/glm-4.6,glm-4.6@none,2026-12-17,effort unspecified; attributed to max
+glm-4.6-v,GLM 4.6 V,openrouter-uptime,98.4745,https://openrouter.ai/z-ai/glm-4.6v,glm-4.6-v@low,2026-12-17,effort unspecified; attributed to max
+glm-4.7,GLM 4.7,openrouter-uptime,99.2129,https://openrouter.ai/z-ai/glm-4.7,glm-4.7@none,2026-12-17,effort unspecified; attributed to max
+glm-4.7-flash,GLM 4.7 Flash,openrouter-uptime,98.7142,https://openrouter.ai/z-ai/glm-4.7-flash,glm-4.7-flash@none,2026-12-17,effort unspecified; attributed to max
+glm-5,GLM 5,openrouter-uptime,98.9498,https://openrouter.ai/z-ai/glm-5,glm-5@high,2026-12-17,effort unspecified; attributed to max
+glm-5-turbo,GLM 5 Turbo,openrouter-uptime,99.3563,https://openrouter.ai/z-ai/glm-5-turbo,glm-5-turbo@high,2026-12-17,effort unspecified; attributed to max
+glm-5.1,GLM 5.1,openrouter-uptime,99.0143,https://openrouter.ai/z-ai/glm-5.1,glm-5.1@max,2026-12-17,effort unspecified; attributed to max
+glm-5.2,GLM 5.2,openrouter-uptime,99.2181,https://openrouter.ai/z-ai/glm-5.2,glm-5.2@max,2026-12-17,effort unspecified; attributed to max
+glm-5.3,GLM 5.3,openrouter-uptime,99.5233,https://openrouter.ai/z-ai/glm-5.3,glm-5.3@max,2026-12-17,effort unspecified; attributed to max
+glm-5.3-flash,GLM 5.3 Flash,openrouter-uptime,99.3526,https://openrouter.ai/z-ai/glm-5.3-flash,glm-5.3-flash@max,2026-12-17,effort unspecified; attributed to max
+glm-5.3-flashx,GLM 5.3 FlashX,openrouter-uptime,99.4827,https://openrouter.ai/z-ai/glm-5.3-flashx,glm-5.3-flashx@max,2026-12-17,effort unspecified; attributed to max
+glm-5.4,GLM 5.4,openrouter-uptime,99.6339,https://openrouter.ai/z-ai/glm-5.4,glm-5.4@max,2026-12-17,effort unspecified; attributed to max
+glm-5-v,GLM 5 V,openrouter-uptime,99.2142,https://openrouter.ai/z-ai/glm-5v-turbo,glm-5-v@high,2026-12-17,effort unspecified; attributed to max

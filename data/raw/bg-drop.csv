@@ -1,0 +1,24 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+deepseek-v3,DeepSeek V3,bg-drop,True,91.60000000000001,https://llm-stats.com/benchmarks/drop,deepseek-v3@default,2026-12-16
+claude-sonnet-3.5,Sonnet 3.5,bg-drop,True,87.1,https://llm-stats.com/benchmarks/drop,claude-sonnet-3.5@default,2026-12-16
+mimo-v2.5-pro,MiMo V2.5 Pro,bg-drop,True,86.3,https://llm-stats.com/benchmarks/drop,mimo-v2.5-pro@default,2026-12-16
+gpt-4-turbo,GPT-4 Turbo,bg-drop,True,86,https://llm-stats.com/benchmarks/drop,gpt-4-turbo@default,2026-12-16
+aa-nova-pro,Nova Pro,bg-drop,True,85.39999999999999,https://llm-stats.com/benchmarks/drop,aa-nova-pro@default,2026-12-16
+llama-3.1-405b,Llama 3.1 405b,bg-drop,True,84.8,https://llm-stats.com/benchmarks/drop,llama-3.1-405b@default,2026-12-16
+gpt-4o,GPT-4o,bg-drop,True,83.39999999999999,https://llm-stats.com/benchmarks/drop,gpt-4o@default,2026-12-16
+claude-haiku-3.5,Haiku 3.5,bg-drop,True,83.1,https://llm-stats.com/benchmarks/drop,claude-haiku-3.5@default,2026-12-16
+claude-opus-3,Opus 3,bg-drop,True,83.1,https://llm-stats.com/benchmarks/drop,claude-opus-3@default,2026-12-16
+gpt-4,GPT-4,bg-drop,True,80.9,https://llm-stats.com/benchmarks/drop,gpt-4@default,2026-12-16
+aa-nova-lite,Nova Lite,bg-drop,True,80.2,https://llm-stats.com/benchmarks/drop,aa-nova-lite@default,2026-12-16
+gpt-4o-mini,GPT-4o mini,bg-drop,True,79.7,https://llm-stats.com/benchmarks/drop,gpt-4o-mini@default,2026-12-16
+llama-3.1-70b,Llama 3.1 70b,bg-drop,True,79.60000000000001,https://llm-stats.com/benchmarks/drop,llama-3.1-70b@default,2026-12-16
+aa-nova-micro,Nova Micro,bg-drop,True,79.3,https://llm-stats.com/benchmarks/drop,aa-nova-micro@default,2026-12-16
+longcat-flash-chat,LongCat Flash Chat,bg-drop,True,79.06,https://llm-stats.com/benchmarks/drop,longcat-flash-chat@default,2026-12-16
+claude-sonnet-3,Sonnet 3,bg-drop,True,78.9,https://llm-stats.com/benchmarks/drop,claude-sonnet-3@default,2026-12-16
+claude-haiku-3,Haiku 3,bg-drop,True,78.4,https://llm-stats.com/benchmarks/drop,claude-haiku-3@default,2026-12-16
+aa-phi-4,Phi-4,bg-drop,True,75.5,https://llm-stats.com/benchmarks/drop,aa-phi-4@default,2026-12-16
+gemini-1.5-pro,Gemini 1.5 Pro,bg-drop,True,74.9,https://llm-stats.com/benchmarks/drop,gemini-1.5-pro@default,2026-12-16
+gpt-3.5,GPT-3.5,bg-drop,True,70.19999999999999,https://llm-stats.com/benchmarks/drop,gpt-3.5@default,2026-12-16
+aa-gemma-3n-e4b,Gemma 3n E4B Instruct,bg-drop,True,60.8,https://llm-stats.com/benchmarks/drop,aa-gemma-3n-e4b@default,2026-12-16
+llama-3.1-8b,Llama 3.1 8b,bg-drop,True,59.5,https://llm-stats.com/benchmarks/drop,llama-3.1-8b@default,2026-12-16
+aa-gemma-3n-e2b,Gemma 3n E2B Instruct,bg-drop,True,53.900000000000006,https://llm-stats.com/benchmarks/drop,aa-gemma-3n-e2b@default,2026-12-16

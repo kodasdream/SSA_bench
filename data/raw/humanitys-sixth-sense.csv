@@ -1,0 +1,39 @@
+modelId,model,benchmarkId,value,ci,rank,sourceUrl,note,variantId,observedAt
+gemini-4-neon,Gemini 4 Neon,humanitys-sixth-sense,75.86,"[72.46, 79.26]",1,https://labs.scale.com/leaderboard/hss,Gemini 4 Neon xhigh,gemini-4-neon@xhigh,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,humanitys-sixth-sense,71.1,"[67.5, 74.69999999999999]",2,https://labs.scale.com/leaderboard/hss,Gemini 4 Carbon high,gemini-4-carbon@high,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,humanitys-sixth-sense,63.35,"[59.65, 67.05]",3,https://labs.scale.com/leaderboard/hss,Gemini 4 Hydrogen xhigh,gemini-4-hydrogen@xhigh,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,humanitys-sixth-sense,63.22,"[59.32, 67.12]",4,https://labs.scale.com/leaderboard/hss,GPT 6.2 Astra xhigh,gpt-6.2-astra@xhigh,2026-12-16
+claude-fable-5.2,Fable 5.2,humanitys-sixth-sense,59.5,"[55.7, 63.3]",5,https://labs.scale.com/leaderboard/hss,Claude Fable 5.2 max,claude-fable-5.2@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,humanitys-sixth-sense,56.83,"[52.93, 60.73]",6,https://labs.scale.com/leaderboard/hss,GPT 6.2 Sol xhigh,gpt-6.2-sol@xhigh,2026-12-16
+gemini-4,Gemini 4 Argon,humanitys-sixth-sense,55.4,"[51.199999999999996, 59.6]",7,https://labs.scale.com/leaderboard/hss,Gemini 4 Argon high,gemini-4@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,humanitys-sixth-sense,53.6,"[49.5, 57.7]",8,https://labs.scale.com/leaderboard/hss,GPT 6 Astra max,gpt-6-astra@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,humanitys-sixth-sense,46.6,"[42.800000000000004, 50.4]",9,https://labs.scale.com/leaderboard/hss,GPT 6.1 Sol max,gpt-6.1-sol@max,2026-12-16
+claude-opus-5.5,Opus 5.5,humanitys-sixth-sense,44.6,"[40.800000000000004, 48.4]",10,https://labs.scale.com/leaderboard/hss,Claude Opus 5.5 xhigh,claude-opus-5.5@xhigh,2026-12-16
+aa-muse-wonder,Muse Wonder,humanitys-sixth-sense,43.7,"[39.5, 47.900000000000006]",11,https://labs.scale.com/leaderboard/hss,Muse Wonder 1.0 max,aa-muse-wonder@max,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,humanitys-sixth-sense,41.6,"[37.9, 45.300000000000004]",12,https://labs.scale.com/leaderboard/hss,Gemini 3.8 Flash high,gemini-3.8-flash@high,2026-12-16
+claude-fable-5.1,Fable 5.1,humanitys-sixth-sense,40.8,"[37.199999999999996, 44.4]",13,https://labs.scale.com/leaderboard/hss,Claude Fable 5.1 xhigh,claude-fable-5.1@xhigh,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,humanitys-sixth-sense,39.8,"[36.099999999999994, 43.5]",14,https://labs.scale.com/leaderboard/hss,Gemini 3.7 Flash high,gemini-3.7-flash@high,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,humanitys-sixth-sense,37.4,"[33.9, 40.9]",15,https://labs.scale.com/leaderboard/hss,Muse Spark 1.3 max,muse-spark-1.3@max,2026-12-16
+claude-fable-5,Fable 5,humanitys-sixth-sense,34.5,"[30.8, 38.2]",16,https://labs.scale.com/leaderboard/hss,Claude Fable 5 max,claude-fable-5@max,2026-12-16
+inkling-2-small,Inkling 2 Small,humanitys-sixth-sense,33.3,"[29.099999999999998, 37.5]",17,https://labs.scale.com/leaderboard/hss,Inkling 2 Small xhigh,inkling-2-small@xhigh,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,humanitys-sixth-sense,33.2,"[29.800000000000004, 36.6]",18,https://labs.scale.com/leaderboard/hss,Kimi K3.1 Pro max,kimi-k3.1@max,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,humanitys-sixth-sense,33,"[29.4, 36.6]",19,https://labs.scale.com/leaderboard/hss,Qwen 3.8 Max max,qwen-3.8-max@max,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,humanitys-sixth-sense,32.6,"[29.200000000000003, 36]",20,https://labs.scale.com/leaderboard/hss,Gemini 3.5 Flash high,gemini-3.5-flash@high,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,humanitys-sixth-sense,31.9,"[28.5, 35.3]",21,https://labs.scale.com/leaderboard/hss,Gemini 3.6 Flash high,gemini-3.6-flash@high,2026-12-16
+gpt-6-sol,GPT-6 Sol,humanitys-sixth-sense,31.2,"[27.8, 34.6]",22,https://labs.scale.com/leaderboard/hss,GPT 6 Sol max,gpt-6-sol@max,2026-12-16
+qwen-3.8-flash,Qwen 3.8 Flash,humanitys-sixth-sense,30.9,"[27.599999999999998, 34.199999999999996]",23,https://labs.scale.com/leaderboard/hss,Qwen 3.8 Flash max,qwen-3.8-flash@max,2026-12-16
+claude-opus-5,Opus 5,humanitys-sixth-sense,30.5,"[27, 34]",24,https://labs.scale.com/leaderboard/hss,Claude Opus 5 max,claude-opus-5@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,humanitys-sixth-sense,30.1,"[26.8, 33.4]",25,https://labs.scale.com/leaderboard/hss,DeepSeek V4.1 Flash max,deepseek-v4.1-flash@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,humanitys-sixth-sense,30,"[26.7, 33.3]",26,https://labs.scale.com/leaderboard/hss,GPT 5.6 Sol max,gpt-5.6-sol@max,2026-12-16
+aa-muse-spark-open,Muse Spark Open,humanitys-sixth-sense,29.6,"[26.3, 32.9]",27,https://labs.scale.com/leaderboard/hss,Muse Spark Open max,aa-muse-spark-open@max,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,humanitys-sixth-sense,26.8,"[23.8, 29.8]",28,https://labs.scale.com/leaderboard/hss,GLM 5.3 Flash max,glm-5.3-flash@max,2026-12-16
+kimi-k3,Kimi K3,humanitys-sixth-sense,25.5,"[22.4, 28.6]",29,https://labs.scale.com/leaderboard/hss,Kimi K3 max,kimi-k3@max,2026-12-16
+mimo-v2.6-flash,MiMo V2.6 Flash,humanitys-sixth-sense,25.4,"[22.5, 28.299999999999997]",30,https://labs.scale.com/leaderboard/hss,MiMo-v2.6-Flash high,mimo-v2.6-flash@high,2026-12-16
+mimo-v2.6-pro,MiMo V2.6 Pro,humanitys-sixth-sense,25.2,"[22.3, 28.099999999999998]",31,https://labs.scale.com/leaderboard/hss,MiMo-v2.6-Pro high,mimo-v2.6-pro@high,2026-12-16
+claude-sonnet-5,Sonnet 5,humanitys-sixth-sense,24.8,"[21.6, 28]",32,https://labs.scale.com/leaderboard/hss,Claude Sonnet 5 max,claude-sonnet-5@max,2026-12-16
+aa-nemotron-3-5-super-vl,Nemotron 3.5 Super VL,humanitys-sixth-sense,24.7,"[21, 28.4]",33,https://labs.scale.com/leaderboard/hss,Nemotron 3.5 Super VL max,aa-nemotron-3-5-super-vl@max,2026-12-16
+muse-spark-1.2,Muse Spark 1.2,humanitys-sixth-sense,24.5,"[21.4, 27.6]",34,https://labs.scale.com/leaderboard/hss,Muse Spark 1.2 xhigh,muse-spark-1.2@xhigh,2026-12-16
+claude-opus-4.8,Opus 4.8,humanitys-sixth-sense,23.5,"[20.3, 26.7]",35,https://labs.scale.com/leaderboard/hss,Claude Opus 4.8 max,claude-opus-4.8@max,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,humanitys-sixth-sense,22.7,"[19.5, 25.9]",36,https://labs.scale.com/leaderboard/hss,GPT 5.6 Terra max,gpt-5.6-terra@max,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,humanitys-sixth-sense,21.6,"[18.400000000000002, 24.8]",37,https://labs.scale.com/leaderboard/hss,GPT 5.6 Luna max,gpt-5.6-luna@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,humanitys-sixth-sense,21,"[18, 24]",38,https://labs.scale.com/leaderboard/hss,GPT 6 Luna max,gpt-6-luna@max,2026-12-16

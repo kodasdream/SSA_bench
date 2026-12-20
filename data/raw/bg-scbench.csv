@@ -1,0 +1,26 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gpt-5.6-sol,GPT-5.6 Sol,bg-scbench,True,32.14,https://www.scbench.ai/leaderboard,gpt-5.6-sol@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-scbench,True,31.629999999999995,https://www.scbench.ai/leaderboard,gpt-6-astra@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-scbench,False,29.59,https://www.scbench.ai/leaderboard,claude-opus-5.5@medium,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-scbench,True,29.080000000000002,https://www.scbench.ai/leaderboard,gpt-6-astra@medium,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-scbench,True,29.080000000000002,https://www.scbench.ai/leaderboard,gpt-6.1-sol@medium,2026-12-16
+gpt-5.5,GPT-5.5,bg-scbench,True,28.059999999999995,https://www.scbench.ai/leaderboard,gpt-5.5@default,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-scbench,True,28.059999999999995,https://www.scbench.ai/leaderboard,gpt-6-sol@xhigh,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-scbench,False,27.55,https://www.scbench.ai/leaderboard,claude-fable-5.1@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-scbench,False,27.55,https://www.scbench.ai/leaderboard,claude-opus-5.5@xhigh,2026-12-16
+gpt-5.3-codex,GPT-5.3 Codex,bg-scbench,True,26.02,https://www.scbench.ai/leaderboard,gpt-5.3-codex@default,2026-12-16
+gpt-5.4,GPT-5.4,bg-scbench,True,25.509999999999998,https://www.scbench.ai/leaderboard,gpt-5.4@default,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-scbench,True,25.509999999999998,https://www.scbench.ai/leaderboard,gpt-6-sol@medium,2026-12-16
+glm-5.3,GLM 5.3,bg-scbench,True,23.98,https://www.scbench.ai/leaderboard,glm-5.3@xhigh,2026-12-16
+gpt-5.2-codex,GPT-5.2 Codex,bg-scbench,True,21.94,https://www.scbench.ai/leaderboard,gpt-5.2-codex@default,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-scbench,True,20.92,https://www.scbench.ai/leaderboard,claude-opus-4.6@default,2026-12-16
+claude-opus-4.7,Opus 4.7,bg-scbench,True,20.92,https://www.scbench.ai/leaderboard,claude-opus-4.7@default,2026-12-16
+kimi-k2.6,Kimi K2.6,bg-scbench,True,18.88,https://www.scbench.ai/leaderboard,kimi-k2.6@default,2026-12-16
+claude-opus-4.5,Opus 4.5,bg-scbench,True,17.35,https://www.scbench.ai/leaderboard,claude-opus-4.5@default,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,bg-scbench,True,16.84,https://www.scbench.ai/leaderboard,claude-sonnet-4.6@default,2026-12-16
+composer-2,Composer 2,bg-scbench,True,16.33,https://www.scbench.ai/leaderboard,composer-2@default,2026-12-16
+glm-5.1,GLM 5.1,bg-scbench,True,13.780000000000001,https://www.scbench.ai/leaderboard,glm-5.1@default,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,bg-scbench,True,13.780000000000001,https://www.scbench.ai/leaderboard,gpt-5.4-mini@default,2026-12-16
+kimi-k2.5,Kimi K2.5,bg-scbench,True,9.69,https://www.scbench.ai/leaderboard,kimi-k2.5@default,2026-12-16
+gpt-5.3-codex-spark,GPT-5.3 Codex Spark,bg-scbench,True,8.16,https://www.scbench.ai/leaderboard,gpt-5.3-codex-spark@default,2026-12-16
+minimax-m2.7,MiniMax M2.7,bg-scbench,True,4.08,https://www.scbench.ai/leaderboard,minimax-m2.7@default,2026-12-16

@@ -1,0 +1,15 @@
+modelId,model,benchmarkId,value,sourceUrl,harness,variantId,observedAt,note
+claude-fable-5.1,Fable 5.1,bh-mls-bench-lite-30-tasks,50.3,https://mls-bench.com/leaderboard,Claude Code (max effort),claude-fable-5.1@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-max,Qwen 3.8 Max,bh-mls-bench-lite-30-tasks,50.1,https://mls-bench.com/leaderboard,Claude Code,qwen-3.8-max@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5,Fable 5,bh-mls-bench-lite-30-tasks,49.9,https://mls-bench.com/leaderboard,"Claude Code (max effort, with fallback)",claude-fable-5@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5,Opus 5,bh-mls-bench-lite-30-tasks,49.8,https://mls-bench.com/leaderboard,Claude Code (max effort),claude-opus-5@max,2026-12-16,effort unspecified; attributed to max
+kimi-k3,Kimi K3,bh-mls-bench-lite-30-tasks,48.3,https://mls-bench.com/leaderboard,Kimi-Code (max),kimi-k3@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-sol,GPT-5.6 Sol,bh-mls-bench-lite-30-tasks,46.2,https://mls-bench.com/leaderboard,Codex (max),gpt-5.6-sol@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,bh-mls-bench-lite-30-tasks,42.8,https://mls-bench.com/leaderboard,Claude Code (max effort),claude-opus-4.8@max,2026-12-16,effort unspecified; attributed to max
+glm-5.2,GLM 5.2,bh-mls-bench-lite-30-tasks,40.4,https://mls-bench.com/leaderboard,Claude Code (max effort),glm-5.2@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.5,GPT-5.5,bh-mls-bench-lite-30-tasks,35.5,https://mls-bench.com/leaderboard,Codex (xhigh),gpt-5.5@xhigh,2026-12-16,effort unspecified; attributed to max
+kimi-k2.7-code,Kimi K2.7 Code,bh-mls-bench-lite-30-tasks,35.1,https://mls-bench.com/leaderboard,Kimi-Code,kimi-k2.7-code@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.7-max,Qwen 3.7 Max,bh-mls-bench-lite-30-tasks,31.7,https://mls-bench.com/leaderboard,Claude Code,qwen-3.7-max@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-5,Sonnet 5,bh-mls-bench-lite-30-tasks,31.4,https://mls-bench.com/leaderboard,Claude Code (max effort),claude-sonnet-5@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.6,Kimi K2.6,bh-mls-bench-lite-30-tasks,26.7,https://mls-bench.com/leaderboard,Kimi-Code,kimi-k2.6@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-pro,DeepSeek V4 Pro,bh-mls-bench-lite-30-tasks,24.4,https://mls-bench.com/leaderboard,Claude Code,deepseek-v4-pro@max,2026-12-16,effort unspecified; attributed to max

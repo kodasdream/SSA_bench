@@ -1,0 +1,38 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+gpt-6.2-astra,GPT-6.2 Astra,blueprintbench-2,61.4,https://andonlabs.com/evals/blueprint-bench-2,gpt-6.2-astra@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.3-astra,GPT-6.3 Astra,blueprintbench-2,61.199999999999996,https://andonlabs.com/evals/blueprint-bench-2,gpt-6.3-astra@max,2026-12-16,effort unspecified; attributed to max
+gemini-4-carbon,Gemini 4 Carbon,blueprintbench-2,58.599999999999994,https://andonlabs.com/evals/blueprint-bench-2,gemini-4-carbon@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.2-sol,GPT-6.2 Sol,blueprintbench-2,56.99999999999999,https://andonlabs.com/evals/blueprint-bench-2,gpt-6.2-sol@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5.2,Fable 5.2,blueprintbench-2,56.599999999999994,https://andonlabs.com/evals/blueprint-bench-2,claude-fable-5.2@max,2026-12-16,effort unspecified; attributed to max
+gemini-4,Gemini 4 Argon,blueprintbench-2,54.400000000000006,https://andonlabs.com/evals/blueprint-bench-2,gemini-4@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5.5,Opus 5.5,blueprintbench-2,51.2,https://andonlabs.com/evals/blueprint-bench-2,claude-opus-5.5@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-astra,GPT-6 Astra,blueprintbench-2,49.7,https://andonlabs.com/evals/blueprint-bench-2,gpt-6-astra@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-sol,GPT-6.1 Sol,blueprintbench-2,43.2,https://andonlabs.com/evals/blueprint-bench-2,gpt-6.1-sol@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-terra,GPT-6.1 Terra,blueprintbench-2,42.1,https://andonlabs.com/evals/blueprint-bench-2,gpt-6.1-terra@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5.1,Fable 5.1,blueprintbench-2,41.9,https://andonlabs.com/evals/blueprint-bench-2,claude-fable-5.1@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-5.5,Sonnet 5.5,blueprintbench-2,39.300000000000004,https://andonlabs.com/evals/blueprint-bench-2,claude-sonnet-5.5@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5,Fable 5,blueprintbench-2,38.6,https://andonlabs.com/evals/blueprint-bench-2,claude-fable-5@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.8-flash,Gemini 3.8 Flash,blueprintbench-2,38.6,https://andonlabs.com/evals/blueprint-bench-2,gemini-3.8-flash@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-sol,GPT-6 Sol,blueprintbench-2,36.9,https://andonlabs.com/evals/blueprint-bench-2,gpt-6-sol@max,2026-12-16,effort unspecified; attributed to max
+glm-5.4,GLM 5.4,blueprintbench-2,36.9,https://andonlabs.com/evals/blueprint-bench-2,glm-5.4@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.5,GPT-5.5,blueprintbench-2,36.199999999999996,https://andonlabs.com/evals/blueprint-bench-2,gpt-5.5@xhigh,2026-12-16,effort unspecified; attributed to max
+gemini-3.5-flash,Gemini 3.5 Flash,blueprintbench-2,33.6,https://andonlabs.com/evals/blueprint-bench-2,gemini-3.5-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-sol,GPT-5.6 Sol,blueprintbench-2,33.6,https://andonlabs.com/evals/blueprint-bench-2,gpt-5.6-sol@max,2026-12-16,effort unspecified; attributed to max
+grok-4.6,Grok 4.6,blueprintbench-2,33.2,https://andonlabs.com/evals/blueprint-bench-2,grok-4.6@max,2026-12-16,effort unspecified; attributed to max
+claude-haiku-5.5,Haiku 5.5,blueprintbench-2,33,https://andonlabs.com/evals/blueprint-bench-2,claude-haiku-5.5@max,2026-12-16,effort unspecified; attributed to max
+grok-4.7,Grok 4.7,blueprintbench-2,32.5,https://andonlabs.com/evals/blueprint-bench-2,grok-4.7@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-wonder,Muse Wonder,blueprintbench-2,31.7,https://andonlabs.com/evals/blueprint-bench-2,aa-muse-wonder@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.6-flash,Gemini 3.6 Flash,blueprintbench-2,31.2,https://andonlabs.com/evals/blueprint-bench-2,gemini-3.6-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-6-luna,GPT-6 Luna,blueprintbench-2,31.2,https://andonlabs.com/evals/blueprint-bench-2,gpt-6-luna@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-terra,GPT-5.6 Terra,blueprintbench-2,30.8,https://andonlabs.com/evals/blueprint-bench-2,gpt-5.6-terra@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5,Opus 5,blueprintbench-2,30.4,https://andonlabs.com/evals/blueprint-bench-2,claude-opus-5@max,2026-12-16,effort unspecified; attributed to max
+kimi-k3,Kimi K3,blueprintbench-2,29.5,https://andonlabs.com/evals/blueprint-bench-2,kimi-k3@max,2026-12-16,effort unspecified; attributed to max
+grok-4.5,Grok 4.5,blueprintbench-2,27.3,https://andonlabs.com/evals/blueprint-bench-2,grok-4.5@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.4,GPT-5.4,blueprintbench-2,27.1,https://andonlabs.com/evals/blueprint-bench-2,gpt-5.4@xhigh,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-pro,Gemini 3.1 Pro,blueprintbench-2,26.5,https://andonlabs.com/evals/blueprint-bench-2,gemini-3.1-pro@high,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-5,Sonnet 5,blueprintbench-2,24.9,https://andonlabs.com/evals/blueprint-bench-2,claude-sonnet-5@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.7,Opus 4.7,blueprintbench-2,24.5,https://andonlabs.com/evals/blueprint-bench-2,claude-opus-4.7@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-luna,GPT-5.6 Luna,blueprintbench-2,22.6,https://andonlabs.com/evals/blueprint-bench-2,gpt-5.6-luna@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,blueprintbench-2,14.499999999999998,https://andonlabs.com/evals/blueprint-bench-2,claude-opus-4.8@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4.6,Sonnet 4.6,blueprintbench-2,6.7,https://andonlabs.com/evals/blueprint-bench-2,claude-sonnet-4.6@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.6,Kimi K2.6,blueprintbench-2,3.9,https://andonlabs.com/evals/blueprint-bench-2,kimi-k2.6@max,2026-12-16,effort unspecified; attributed to max

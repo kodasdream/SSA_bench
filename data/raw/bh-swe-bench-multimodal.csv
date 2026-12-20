@@ -1,0 +1,19 @@
+modelId,model,benchmarkId,value,sourceUrl,harness,note,variantId,observedAt
+o3,o3,bh-swe-bench-multimodal,35.98,https://www.swebench.com/,GUIRepair,self-reported by the model's vendor,o3@high,2026-12-16
+claude-sonnet-4,Sonnet 4,bh-swe-bench-multimodal,34.43,https://www.swebench.com/,OpenHands-Versa,self-reported by the model's vendor,claude-sonnet-4@high,2026-12-16
+o4-mini,o4 mini,bh-swe-bench-multimodal,33.85,https://www.swebench.com/,GUIRepair,self-reported by the model's vendor,o4-mini@high,2026-12-16
+claude-sonnet-3.7,Sonnet 3.7,bh-swe-bench-multimodal,31.33,https://www.swebench.com/,OpenHands-Versa,self-reported by the model's vendor,claude-sonnet-3.7@medium,2026-12-16
+gpt-4.1,GPT-4.1,bh-swe-bench-multimodal,31.14,https://www.swebench.com/,GUIRepair,self-reported by the model's vendor,gpt-4.1@high,2026-12-16
+gpt-4o,GPT-4o,bh-swe-bench-multimodal,30.37,https://www.swebench.com/,GUIRepair,self-reported by the model's vendor,gpt-4o@high,2026-12-16
+gpt-4o,GPT-4o,bh-swe-bench-multimodal,12.19,https://www.swebench.com/,SWE-agent Multimodal,self-reported by the model's vendor,gpt-4o@high,2026-12-16
+claude-sonnet-3.5,Sonnet 3.5,bh-swe-bench-multimodal,12.19,https://www.swebench.com/,SWE-agent,self-reported by the model's vendor,claude-sonnet-3.5@medium,2026-12-16
+claude-sonnet-3.5,Sonnet 3.5,bh-swe-bench-multimodal,11.99,https://www.swebench.com/,SWE-agent JavaScript,self-reported by the model's vendor,claude-sonnet-3.5@medium,2026-12-16
+gpt-4o,GPT-4o,bh-swe-bench-multimodal,11.99,https://www.swebench.com/,SWE-agent,self-reported by the model's vendor,gpt-4o@high,2026-12-16
+gpt-4o,GPT-4o,bh-swe-bench-multimodal,9.28,https://www.swebench.com/,SWE-agent JavaScript,self-reported by the model's vendor,gpt-4o@high,2026-12-16
+gpt-4o,GPT-4o,bh-swe-bench-multimodal,6,https://www.swebench.com/,RAG,self-reported by the model's vendor,gpt-4o@high,2026-12-16
+gpt-4o,GPT-4o,bh-swe-bench-multimodal,3.09,https://www.swebench.com/,Agentless,self-reported by the model's vendor,gpt-4o@high,2026-12-16
+claude-opus-5,Opus 5,bh-swe-bench-multimodal,59.4,https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf,,self-reported by the model's vendor,claude-opus-5@max,2026-12-16
+claude-opus-4.8,Opus 4.8,bh-swe-bench-multimodal,38.4,https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf,,self-reported by the model's vendor,claude-opus-4.8@max,2026-12-16
+claude-fable-5,Fable 5,bh-swe-bench-multimodal,54.1,https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf,,self-reported by the model's vendor,claude-fable-5@max,2026-12-16
+claude-opus-4.7,Opus 4.7,bh-swe-bench-multimodal,34.5,https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf,,self-reported by the model's vendor,claude-opus-4.7@max,2026-12-16
+claude-fable-5.1,Fable 5.1,bh-swe-bench-multimodal,54.7,https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf,,self-reported by the model's vendor,claude-fable-5.1@max,2026-12-16

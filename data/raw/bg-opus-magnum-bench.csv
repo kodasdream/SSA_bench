@@ -1,0 +1,24 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gpt-5.6-sol,GPT-5.6 Sol,bg-opus-magnum-bench,True,70.85805555555555,https://opusmagnumbench.com/data.js,gpt-5.6-sol@xhigh,2026-12-16
+claude-fable-5,Fable 5,bg-opus-magnum-bench,False,60.150277777777774,https://opusmagnumbench.com/data.js,claude-fable-5@high,2026-12-16
+gpt-5.5,GPT-5.5,bg-opus-magnum-bench,True,53.86277777777777,https://opusmagnumbench.com/data.js,gpt-5.5@xhigh,2026-12-16
+claude-fable-5,Fable 5,bg-opus-magnum-bench,False,49.27916666666667,https://opusmagnumbench.com/data.js,claude-fable-5@low,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-opus-magnum-bench,True,47.72333333333333,https://opusmagnumbench.com/data.js,gpt-5.6-terra@xhigh,2026-12-16
+gpt-5.5,GPT-5.5,bg-opus-magnum-bench,True,37.86361111111111,https://opusmagnumbench.com/data.js,gpt-5.5@medium,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-opus-magnum-bench,False,31.11305555555555,https://opusmagnumbench.com/data.js,gemini-3.1-pro@high,2026-12-16
+claude-sonnet-5,Sonnet 5,bg-opus-magnum-bench,False,26.547777777777775,https://opusmagnumbench.com/data.js,claude-sonnet-5@high,2026-12-16
+glm-5.2,GLM 5.2,bg-opus-magnum-bench,True,25.394166666666667,https://opusmagnumbench.com/data.js,glm-5.2@high,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,bg-opus-magnum-bench,True,24.486944444444447,https://opusmagnumbench.com/data.js,gemini-3.5-flash@high,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-opus-magnum-bench,False,22.81111111111111,https://opusmagnumbench.com/data.js,claude-opus-4.8@high,2026-12-16
+grok-4.5,Grok 4.5,bg-opus-magnum-bench,True,18.188055555555554,https://opusmagnumbench.com/data.js,grok-4.5@high,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bg-opus-magnum-bench,True,17.79861111111111,https://opusmagnumbench.com/data.js,gpt-5.6-luna@xhigh,2026-12-16
+gemini-3-flash,Gemini 3 Flash,bg-opus-magnum-bench,False,15.39,https://opusmagnumbench.com/data.js,gemini-3-flash@high,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bg-opus-magnum-bench,True,13.391666666666666,https://opusmagnumbench.com/data.js,deepseek-v4-pro@default,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-opus-magnum-bench,True,12.659722222222221,https://opusmagnumbench.com/data.js,claude-opus-4.8@default,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,bg-opus-magnum-bench,False,12.371388888888887,https://opusmagnumbench.com/data.js,claude-sonnet-4.6@medium,2026-12-16
+kimi-k2.7-code,Kimi K2.7 Code,bg-opus-magnum-bench,True,10.91111111111111,https://opusmagnumbench.com/data.js,kimi-k2.7-code@default,2026-12-16
+glm-5.1,GLM 5.1,bg-opus-magnum-bench,True,10.766388888888889,https://opusmagnumbench.com/data.js,glm-5.1@max,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,bg-opus-magnum-bench,True,9.2175,https://opusmagnumbench.com/data.js,gpt-5.4-mini@xhigh,2026-12-16
+gpt-5.4-nano,GPT-5.4 Nano,bg-opus-magnum-bench,True,6.52888888888889,https://opusmagnumbench.com/data.js,gpt-5.4-nano@xhigh,2026-12-16
+kimi-k2.6,Kimi K2.6,bg-opus-magnum-bench,True,5.490833333333334,https://opusmagnumbench.com/data.js,kimi-k2.6@default,2026-12-16
+grok-4.3,Grok 4.3,bg-opus-magnum-bench,True,0,https://opusmagnumbench.com/data.js,grok-4.3@high,2026-12-16

@@ -1,0 +1,6 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-fable-5.2,Fable 5.2,bg-frontier-ee-bench,True,36.7,https://evidentmachines.com/frontier-ee-bench/,claude-fable-5.2@default,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-frontier-ee-bench,True,30,https://evidentmachines.com/frontier-ee-bench/,claude-opus-5.5@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-frontier-ee-bench,True,30,https://evidentmachines.com/frontier-ee-bench/,gpt-6-astra@high,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-frontier-ee-bench,True,26.700000000000003,https://evidentmachines.com/frontier-ee-bench/,gemini-4-carbon@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-frontier-ee-bench,True,23.3,https://evidentmachines.com/frontier-ee-bench/,gpt-6.1-sol@high,2026-12-16

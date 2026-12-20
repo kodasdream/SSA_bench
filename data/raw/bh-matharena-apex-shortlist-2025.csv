@@ -1,0 +1,38 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+gpt-5.5,GPT-5.5,bh-matharena-apex-shortlist-2025,98.4,https://matharena.ai/competition_tables/apex--shortlist_2025,gpt-5.5@xhigh,2026-12-16,
+gemini-3.1-pro,Gemini 3.1 Pro,bh-matharena-apex-shortlist-2025,92.02,https://matharena.ai/competition_tables/apex--shortlist_2025,gemini-3.1-pro@high,2026-12-16,effort unspecified; attributed to max
+kimi-k3,Kimi K3,bh-matharena-apex-shortlist-2025,92.02,https://matharena.ai/competition_tables/apex--shortlist_2025,kimi-k3@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,bh-matharena-apex-shortlist-2025,90.43,https://matharena.ai/competition_tables/apex--shortlist_2025,claude-opus-4.8@max,2026-12-16,
+deepseek-v4-flash,DeepSeek V4 Flash,bh-matharena-apex-shortlist-2025,89.36,https://matharena.ai/competition_tables/apex--shortlist_2025,deepseek-v4-flash@max,2026-12-16,
+deepseek-v4-pro,DeepSeek V4 Pro,bh-matharena-apex-shortlist-2025,87.77,https://matharena.ai/competition_tables/apex--shortlist_2025,deepseek-v4-pro@max,2026-12-16,
+claude-opus-4.6,Opus 4.6,bh-matharena-apex-shortlist-2025,86.7,https://matharena.ai/competition_tables/apex--shortlist_2025,claude-opus-4.6@high,2026-12-16,
+gemini-3.5-flash,Gemini 3.5 Flash,bh-matharena-apex-shortlist-2025,82.45,https://matharena.ai/competition_tables/apex--shortlist_2025,gemini-3.5-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.4,GPT-5.4,bh-matharena-apex-shortlist-2025,81.38,https://matharena.ai/competition_tables/apex--shortlist_2025,gpt-5.4@xhigh,2026-12-16,
+gpt-5.2,GPT-5.2,bh-matharena-apex-shortlist-2025,79.26,https://matharena.ai/competition_tables/apex--shortlist_2025,gpt-5.2@high,2026-12-16,
+kimi-k2.6,Kimi K2.6,bh-matharena-apex-shortlist-2025,77.13,https://matharena.ai/competition_tables/apex--shortlist_2025,kimi-k2.6@max,2026-12-16,effort unspecified; attributed to max
+aa-step-3-7-flash,Step 3.7 Flash,bh-matharena-apex-shortlist-2025,76.6,https://matharena.ai/competition_tables/apex--shortlist_2025,aa-step-3-7-flash@high,2026-12-16,effort unspecified; attributed to max
+glm-5.1,GLM 5.1,bh-matharena-apex-shortlist-2025,71.81,https://matharena.ai/competition_tables/apex--shortlist_2025,glm-5.1@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.6-flash,Gemini 3.6 Flash,bh-matharena-apex-shortlist-2025,71.28,https://matharena.ai/competition_tables/apex--shortlist_2025,gemini-3.6-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+aa-step-3-5-flash-0202,Step 3.5 Flash,bh-matharena-apex-shortlist-2025,70.74,https://matharena.ai/competition_tables/apex--shortlist_2025,aa-step-3-5-flash-0202@xhigh,2026-12-16,effort unspecified; attributed to max
+deepseek-v3.2,DeepSeek V3.2,bh-matharena-apex-shortlist-2025,69.68,https://matharena.ai/competition_tables/apex--shortlist_2025,deepseek-v3.2@high,2026-12-16,effort unspecified; attributed to max
+gemini-3-flash,Gemini 3 Flash,bh-matharena-apex-shortlist-2025,68.62,https://matharena.ai/competition_tables/apex--shortlist_2025,gemini-3-flash@high,2026-12-16,effort unspecified; attributed to max
+glm-5,GLM 5,bh-matharena-apex-shortlist-2025,68.62,https://matharena.ai/competition_tables/apex--shortlist_2025,glm-5@high,2026-12-16,effort unspecified; attributed to max
+glm-5.2,GLM 5.2,bh-matharena-apex-shortlist-2025,68.09,https://matharena.ai/competition_tables/apex--shortlist_2025,glm-5.2@max,2026-12-16,effort unspecified; attributed to max
+gemini-3-pro,Gemini 3 Pro,bh-matharena-apex-shortlist-2025,66.49,https://matharena.ai/competition_tables/apex--shortlist_2025,gemini-3-pro@high,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.7,Opus 4.7,bh-matharena-apex-shortlist-2025,63.83,https://matharena.ai/competition_tables/apex--shortlist_2025,claude-opus-4.7@xhigh,2026-12-16,
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,bh-matharena-apex-shortlist-2025,60.11,https://matharena.ai/competition_tables/apex--shortlist_2025,qwen-3.5-397b-a17b@max,2026-12-16,effort unspecified; attributed to max
+grok-4.1-fast,Grok 4.1 Fast,bh-matharena-apex-shortlist-2025,57.91,https://matharena.ai/competition_tables/apex--shortlist_2025,grok-4.1-fast@high,2026-12-16,effort unspecified; attributed to max
+aa-nvidia-nemotron-3-super-120b-a12b,Nemotron 3 Super 120B A12B (Reasoning),bh-matharena-apex-shortlist-2025,57.45,https://matharena.ai/competition_tables/apex--shortlist_2025,aa-nvidia-nemotron-3-super-120b-a12b@xhigh,2026-12-16,effort unspecified; attributed to max
+kimi-k2.5,Kimi K2.5,bh-matharena-apex-shortlist-2025,57.45,https://matharena.ai/competition_tables/apex--shortlist_2025,kimi-k2.5@max,2026-12-16,effort unspecified; attributed to max
+grok-4,Grok 4,bh-matharena-apex-shortlist-2025,57.45,https://matharena.ai/competition_tables/apex--shortlist_2025,grok-4@high,2026-12-16,effort unspecified; attributed to max
+gpt-5.1,GPT-5.1,bh-matharena-apex-shortlist-2025,55.85,https://matharena.ai/competition_tables/apex--shortlist_2025,gpt-5.1@high,2026-12-16,
+grok-4-fast,Grok 4 Fast,bh-matharena-apex-shortlist-2025,55.32,https://matharena.ai/competition_tables/apex--shortlist_2025,grok-4-fast@none,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-27b,Qwen 3.5 27B,bh-matharena-apex-shortlist-2025,52.13,https://matharena.ai/competition_tables/apex--shortlist_2025,qwen-3.5-27b@high,2026-12-16,effort unspecified; attributed to max
+kimi-k2-thinking,Kimi K2 Thinking,bh-matharena-apex-shortlist-2025,47.34,https://matharena.ai/competition_tables/apex--shortlist_2025,kimi-k2-thinking@default,2026-12-16,
+gpt-oss-120b,gpt-oss-120b,bh-matharena-apex-shortlist-2025,45.21,https://matharena.ai/competition_tables/apex--shortlist_2025,gpt-oss-120b@high,2026-12-16,
+qwen-3.5-35b-a3b,Qwen 3.5 35B-A3B,bh-matharena-apex-shortlist-2025,44.68,https://matharena.ai/competition_tables/apex--shortlist_2025,qwen-3.5-35b-a3b@low,2026-12-16,effort unspecified; attributed to max
+gpt-5-mini,GPT-5 Mini,bh-matharena-apex-shortlist-2025,39.89,https://matharena.ai/competition_tables/apex--shortlist_2025,gpt-5-mini@high,2026-12-16,
+qwen-3.5-9b,Qwen 3.5 9B,bh-matharena-apex-shortlist-2025,29.79,https://matharena.ai/competition_tables/apex--shortlist_2025,qwen-3.5-9b@low,2026-12-16,effort unspecified; attributed to max
+qwen-3-30b-a3b,Qwen 3 30B-A3B,bh-matharena-apex-shortlist-2025,23.4,https://matharena.ai/competition_tables/apex--shortlist_2025,qwen-3-30b-a3b@none,2026-12-16,effort unspecified; attributed to max
+qed-nano,QED-Nano,bh-matharena-apex-shortlist-2025,22.34,https://matharena.ai/competition_tables/apex--shortlist_2025,qed-nano@default,2026-12-16,
+qwen-3-4b,Qwen 3 4B,bh-matharena-apex-shortlist-2025,16.49,https://matharena.ai/competition_tables/apex--shortlist_2025,qwen-3-4b@none,2026-12-16,effort unspecified; attributed to max

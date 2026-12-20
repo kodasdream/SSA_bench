@@ -1,0 +1,76 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+aa-motif-3,Motif 3,bh-slop-index,16.6,https://theslopindex.com/bench.json,aa-motif-3@default,2026-12-16,
+inkling-2-mini,Inkling 2 Mini,bh-slop-index,16.9,https://theslopindex.com/bench.json,inkling-2-mini@max,2026-12-16,effort unspecified; attributed to max
+aa-nemotron-3-5-lightning,Nemotron 3.5 Lightning,bh-slop-index,18.2,https://theslopindex.com/bench.json,aa-nemotron-3-5-lightning@default,2026-12-16,
+mistral-large-4,Mistral Large 4,bh-slop-index,18.8,https://theslopindex.com/bench.json,mistral-large-4@max,2026-12-16,effort unspecified; attributed to max
+aa-reflection-beam,Beam 1.0,bh-slop-index,19.2,https://theslopindex.com/bench.json,aa-reflection-beam@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4,DeepSeek V4,bh-slop-index,19.4,https://theslopindex.com/bench.json,deepseek-v4@max,2026-12-16,effort unspecified; attributed to max
+inkling-small,Inkling Small,bh-slop-index,19.4,https://theslopindex.com/bench.json,inkling-small@max,2026-12-16,effort unspecified; attributed to max
+ling-3.2-flash,Ling 3.2 Flash,bh-slop-index,19.7,https://theslopindex.com/bench.json,ling-3.2-flash@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.6,Kimi K2.6,bh-slop-index,21.1,https://theslopindex.com/bench.json,kimi-k2.6@max,2026-12-16,effort unspecified; attributed to max
+mercury-2.5,Mercury 2.5,bh-slop-index,21.1,https://theslopindex.com/bench.json,mercury-2.5@high,2026-12-16,effort unspecified; attributed to max
+mercury-3,Mercury 3,bh-slop-index,21.6,https://theslopindex.com/bench.json,mercury-3@high,2026-12-16,effort unspecified; attributed to max
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bh-slop-index,22.3,https://theslopindex.com/bench.json,deepseek-v4.1-flash@max,2026-12-16,effort unspecified; attributed to max
+inkling,Inkling,bh-slop-index,22.4,https://theslopindex.com/bench.json,inkling@max,2026-12-16,effort unspecified; attributed to max
+minimax-m3,MiniMax M3,bh-slop-index,23.1,https://theslopindex.com/bench.json,minimax-m3@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-ember,Muse Ember 1.0,bh-slop-index,23.1,https://theslopindex.com/bench.json,aa-muse-ember@max,2026-12-16,effort unspecified; attributed to max
+muse-spark-1.1,Muse Spark 1.1,bh-slop-index,23.1,https://theslopindex.com/bench.json,muse-spark-1.1@max,2026-12-16,effort unspecified; attributed to max
+grok-4.6,Grok 4.6,bh-slop-index,23.2,https://theslopindex.com/bench.json,grok-4.6@max,2026-12-16,effort unspecified; attributed to max
+glm-5.3,GLM 5.3,bh-slop-index,23.4,https://theslopindex.com/bench.json,glm-5.3@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bh-slop-index,23.6,https://theslopindex.com/bench.json,deepseek-v4.1-flash-1017@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.7-flash,Qwen 3.7 Flash,bh-slop-index,23.7,https://theslopindex.com/bench.json,qwen-3.7-flash@max,2026-12-16,effort unspecified; attributed to max
+aa-solar-pro4,Solar Pro 4,bh-slop-index,23.8,https://theslopindex.com/bench.json,aa-solar-pro4@max,2026-12-16,effort unspecified; attributed to max
+grok-4.5,Grok 4.5,bh-slop-index,24.1,https://theslopindex.com/bench.json,grok-4.5@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-pro,Gemini 3.1 Pro,bh-slop-index,24.3,https://theslopindex.com/bench.json,gemini-3.1-pro@high,2026-12-16,effort unspecified; attributed to max
+claude-haiku-4.5,Haiku 4.5,bh-slop-index,24.9,https://theslopindex.com/bench.json,claude-haiku-4.5@xhigh,2026-12-16,effort unspecified; attributed to max
+muse-spark-1.3,Muse Spark 1.3,bh-slop-index,24.9,https://theslopindex.com/bench.json,muse-spark-1.3@max,2026-12-16,effort unspecified; attributed to max
+gemini-4-hydrogen,Gemini 4 Hydrogen,bh-slop-index,25.1,https://theslopindex.com/bench.json,gemini-4-hydrogen@max,2026-12-16,effort unspecified; attributed to max
+inkling-2-small,Inkling 2 Small,bh-slop-index,25.4,https://theslopindex.com/bench.json,inkling-2-small@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-luna,GPT-6 Luna,bh-slop-index,25.5,https://theslopindex.com/bench.json,gpt-6-luna@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.2-astra-pro,GPT-6.2 Astra Pro,bh-slop-index,25.5,https://theslopindex.com/bench.json,gpt-6.2-astra-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-6.2-astra,GPT-6.2 Astra,bh-slop-index,25.6,https://theslopindex.com/bench.json,gpt-6.2-astra@max,2026-12-16,effort unspecified; attributed to max
+hy-4-flash,Hy4 Flash,bh-slop-index,26,https://theslopindex.com/bench.json,hy-4-flash@high,2026-12-16,effort unspecified; attributed to max
+gemini-3.6-flash,Gemini 3.6 Flash,bh-slop-index,26.2,https://theslopindex.com/bench.json,gemini-3.6-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+grok-4.7,Grok 4.7,bh-slop-index,26.2,https://theslopindex.com/bench.json,grok-4.7@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-wonder,Muse Wonder,bh-slop-index,26.2,https://theslopindex.com/bench.json,aa-muse-wonder@max,2026-12-16,effort unspecified; attributed to max
+kimi-k3,Kimi K3,bh-slop-index,26.6,https://theslopindex.com/bench.json,kimi-k3@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.4-mini,GPT-5.4 Mini,bh-slop-index,26.8,https://theslopindex.com/bench.json,gpt-5.4-mini@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-6-luna-pro,GPT-6 Luna Pro,bh-slop-index,27,https://theslopindex.com/bench.json,gpt-6-luna-pro@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-terra-pro,GPT-6.1 Terra Pro,bh-slop-index,27.4,https://theslopindex.com/bench.json,gpt-6.1-terra-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+kimi-k3.1,Kimi K3.1-Pro,bh-slop-index,27.4,https://theslopindex.com/bench.json,kimi-k3.1@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-spark-open,Muse Spark Open,bh-slop-index,27.4,https://theslopindex.com/bench.json,aa-muse-spark-open@max,2026-12-16,effort unspecified; attributed to max
+claude-haiku-5.5,Haiku 5.5,bh-slop-index,27.5,https://theslopindex.com/bench.json,claude-haiku-5.5@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.5-flash,Gemini 3.5 Flash,bh-slop-index,27.8,https://theslopindex.com/bench.json,gemini-3.5-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-6-sol,GPT-6 Sol,bh-slop-index,28.1,https://theslopindex.com/bench.json,gpt-6-sol@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-max,Qwen 3.8 Max,bh-slop-index,28.1,https://theslopindex.com/bench.json,qwen-3.8-max@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.7-flash,Gemini 3.7 Flash,bh-slop-index,28.2,https://theslopindex.com/bench.json,gemini-3.7-flash@max,2026-12-16,effort unspecified; attributed to max
+gemini-4-neon,Gemini 4 Neon,bh-slop-index,28.3,https://theslopindex.com/bench.json,gemini-4-neon@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-sol-pro,GPT-6 Sol Pro,bh-slop-index,28.3,https://theslopindex.com/bench.json,gpt-6-sol-pro@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-terra,GPT-6.1 Terra,bh-slop-index,28.6,https://theslopindex.com/bench.json,gpt-6.1-terra@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.7-max,Qwen 3.7 Max,bh-slop-index,28.7,https://theslopindex.com/bench.json,qwen-3.7-max@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.8-flash,Gemini 3.8 Flash,bh-slop-index,28.8,https://theslopindex.com/bench.json,gemini-3.8-flash@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5.2,Fable 5.2,bh-slop-index,29.3,https://theslopindex.com/bench.json,claude-fable-5.2@max,2026-12-16,effort unspecified; attributed to max
+gemini-4-carbon,Gemini 4 Carbon,bh-slop-index,29.8,https://theslopindex.com/bench.json,gemini-4-carbon@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.2-sol,GPT-6.2 Sol,bh-slop-index,29.8,https://theslopindex.com/bench.json,gpt-6.2-sol@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-5,Sonnet 5,bh-slop-index,30.5,https://theslopindex.com/bench.json,claude-sonnet-5@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.2-sol-pro,GPT-6.2 Sol Pro,bh-slop-index,30.7,https://theslopindex.com/bench.json,gpt-6.2-sol-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+glm-5.2,GLM 5.2,bh-slop-index,31.2,https://theslopindex.com/bench.json,glm-5.2@max,2026-12-16,effort unspecified; attributed to max
+minimax-m3.1,MiniMax M3.1,bh-slop-index,31.3,https://theslopindex.com/bench.json,minimax-m3.1@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-flash,Qwen 3.8 Flash,bh-slop-index,31.3,https://theslopindex.com/bench.json,qwen-3.8-flash@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-astra-pro,GPT-6 Astra Pro,bh-slop-index,31.5,https://theslopindex.com/bench.json,gpt-6-astra-pro@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-sol-pro,GPT-6.1 Sol Pro,bh-slop-index,31.5,https://theslopindex.com/bench.json,gpt-6.1-sol-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-luna,GPT-5.6 Luna,bh-slop-index,31.7,https://theslopindex.com/bench.json,gpt-5.6-luna@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-sol,GPT-5.6 Sol,bh-slop-index,31.7,https://theslopindex.com/bench.json,gpt-5.6-sol@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,bh-slop-index,31.8,https://theslopindex.com/bench.json,claude-opus-4.8@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-sol,GPT-6.1 Sol,bh-slop-index,32.6,https://theslopindex.com/bench.json,gpt-6.1-sol@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-terra,GPT-5.6 Terra,bh-slop-index,32.8,https://theslopindex.com/bench.json,gpt-5.6-terra@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-astra,GPT-6 Astra,bh-slop-index,32.9,https://theslopindex.com/bench.json,gpt-6-astra@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5.1,Fable 5.1,bh-slop-index,33.4,https://theslopindex.com/bench.json,claude-fable-5.1@max,2026-12-16,effort unspecified; attributed to max
+gemini-4,Gemini 4 Argon,bh-slop-index,34.6,https://theslopindex.com/bench.json,gemini-4@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5,Fable 5,bh-slop-index,35.6,https://theslopindex.com/bench.json,claude-fable-5@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5,Opus 5,bh-slop-index,36.5,https://theslopindex.com/bench.json,claude-opus-5@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5.5,Opus 5.5,bh-slop-index,36.7,https://theslopindex.com/bench.json,claude-opus-5.5@max,2026-12-16,effort unspecified; attributed to max
+qwen-4-max,Qwen 4 Max,bh-slop-index,37.1,https://theslopindex.com/bench.json,qwen-4-max@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-5.5,Sonnet 5.5,bh-slop-index,37.3,https://theslopindex.com/bench.json,claude-sonnet-5.5@max,2026-12-16,effort unspecified; attributed to max
+mimo-v2.6-flash,MiMo V2.6 Flash,bh-slop-index,39.8,https://theslopindex.com/bench.json,mimo-v2.6-flash@high,2026-12-16,effort unspecified; attributed to max
+mistral-large,Mistral Large,bh-slop-index,40.6,https://theslopindex.com/bench.json,mistral-large@none,2026-12-16,effort unspecified; attributed to max

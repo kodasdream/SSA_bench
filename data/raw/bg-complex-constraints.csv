@@ -1,0 +1,27 @@
+modelId,model,benchmarkId,effortUnstated,value,rank,sourceUrl,variantId,observedAt
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-complex-constraints,True,73.7,1,https://surgehq.ai/benchmarks/complex-constraints,gemini-4-hydrogen@xhigh,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-complex-constraints,True,72.9,1,https://surgehq.ai/benchmarks/complex-constraints,gemini-4-neon@high,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-complex-constraints,True,70.9,1,https://surgehq.ai/benchmarks/complex-constraints,gemini-4-carbon@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-complex-constraints,True,70.8,1,https://surgehq.ai/benchmarks/complex-constraints,gpt-6-astra@max,2026-12-16
+gemini-4,Gemini 4 Argon,bg-complex-constraints,True,70.3,1,https://surgehq.ai/benchmarks/complex-constraints,gemini-4@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-complex-constraints,True,70.1,1,https://surgehq.ai/benchmarks/complex-constraints,gpt-6.1-sol@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-complex-constraints,True,69.6,1,https://surgehq.ai/benchmarks/complex-constraints,gpt-6.2-astra@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-complex-constraints,True,69.5,1,https://surgehq.ai/benchmarks/complex-constraints,gpt-6.2-sol@max,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-complex-constraints,True,67.9,1,https://surgehq.ai/benchmarks/complex-constraints,aa-muse-wonder@default,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-complex-constraints,True,67.2,1,https://surgehq.ai/benchmarks/complex-constraints,claude-sonnet-5.5@default,2026-12-16
+hy-4,Hy4,bg-complex-constraints,True,66.8,1,https://surgehq.ai/benchmarks/complex-constraints,hy-4@high,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-complex-constraints,True,64.8,1,https://surgehq.ai/benchmarks/complex-constraints,muse-spark-1.3@default,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-complex-constraints,True,64.5,1,https://surgehq.ai/benchmarks/complex-constraints,claude-fable-5.2@default,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-complex-constraints,True,64.4,1,https://surgehq.ai/benchmarks/complex-constraints,claude-opus-5.5@default,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-complex-constraints,True,63.2,1,https://surgehq.ai/benchmarks/complex-constraints,gemini-3.8-flash@high,2026-12-16
+grok-4.7,Grok 4.7,bg-complex-constraints,True,60.8,1,https://surgehq.ai/benchmarks/complex-constraints,grok-4.7@xhigh,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-complex-constraints,True,60.4,1,https://surgehq.ai/benchmarks/complex-constraints,claude-fable-5.1@default,2026-12-16
+qwen-4-max,Qwen 4 Max,bg-complex-constraints,True,59.099999999999994,1,https://surgehq.ai/benchmarks/complex-constraints,qwen-4-max@default,2026-12-16
+aa-muse-ember,Muse Ember 1.0,bg-complex-constraints,True,58.8,1,https://surgehq.ai/benchmarks/complex-constraints,aa-muse-ember@max,2026-12-16
+glm-5.3,GLM 5.3,bg-complex-constraints,True,54.400000000000006,1,https://surgehq.ai/benchmarks/complex-constraints,glm-5.3@max,2026-12-16
+kimi-k3,Kimi K3,bg-complex-constraints,True,51.1,1,https://surgehq.ai/benchmarks/complex-constraints,kimi-k3@max,2026-12-16
+hy-4-preview,Hy4 preview,bg-complex-constraints,True,49.2,1,https://surgehq.ai/benchmarks/complex-constraints,hy-4-preview@high,2026-12-16
+inkling-2-small,Inkling 2 Small,bg-complex-constraints,True,47.2,1,https://surgehq.ai/benchmarks/complex-constraints,inkling-2-small@xhigh,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-complex-constraints,True,46.3,1,https://surgehq.ai/benchmarks/complex-constraints,qwen-3.8-max@default,2026-12-16
+mistral-large-4,Mistral Large 4,bg-complex-constraints,True,42.4,1,https://surgehq.ai/benchmarks/complex-constraints,mistral-large-4@high,2026-12-16
+minimax-m3.1,MiniMax M3.1,bg-complex-constraints,True,30.9,1,https://surgehq.ai/benchmarks/complex-constraints,minimax-m3.1@max,2026-12-16

@@ -1,0 +1,16 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gpt-6.2-astra-codex,GPT-6.2 Astra Codex,bg-robocurve,True,97.3,https://robocurve.org/#trends,gpt-6.2-astra-codex@high,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-robocurve,False,89.7,https://robocurve.org/#trends,gemini-4-neon@high,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-robocurve,True,89,https://robocurve.org/#trends,claude-fable-5.2@high,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-robocurve,True,65.7,https://robocurve.org/#trends,gpt-6.2-astra@high,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-robocurve,True,57.49999999999999,https://robocurve.org/#trends,claude-fable-5.2@default,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-robocurve,False,54.50000000000001,https://robocurve.org/#trends,gemini-4-carbon@high,2026-12-16
+gemini-4,Gemini 4 Argon,bg-robocurve,True,48.2,https://robocurve.org/#trends,gemini-4@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-robocurve,True,42.5,https://robocurve.org/#trends,gpt-6-astra@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-robocurve,True,41.7,https://robocurve.org/#trends,gpt-6.1-sol@high,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-robocurve,True,38.2,https://robocurve.org/#trends,claude-opus-5.5@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-robocurve,False,36.7,https://robocurve.org/#trends,gpt-6-astra@medium,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-robocurve,False,36.2,https://robocurve.org/#trends,gemini-3.8-flash@high,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-robocurve,False,36,https://robocurve.org/#trends,claude-opus-5.5@medium,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-robocurve,True,22,https://robocurve.org/#trends,gpt-6-sol@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-robocurve,True,14.899999999999999,https://robocurve.org/#trends,gpt-5.6-sol@high,2026-12-16

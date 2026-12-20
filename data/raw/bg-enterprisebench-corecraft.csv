@@ -1,0 +1,61 @@
+modelId,model,benchmarkId,effortUnstated,value,rank,sourceUrl,variantId,observedAt
+gemini-4-carbon,Gemini 4 Carbon,bg-enterprisebench-corecraft,True,80.5,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gemini-4-carbon@high,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-enterprisebench-corecraft,True,77.4,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,claude-fable-5.1@default,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-enterprisebench-corecraft,True,77.4,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gemini-4-neon@high,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-enterprisebench-corecraft,True,74.4,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,claude-opus-5.5@default,2026-12-16
+inkling-2-small,Inkling 2 Small,bg-enterprisebench-corecraft,True,71.8,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,inkling-2-small@xhigh,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-enterprisebench-corecraft,True,70.8,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,claude-sonnet-5.5@default,2026-12-16
+claude-fable-5,Fable 5,bg-enterprisebench-corecraft,True,70.3,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,claude-fable-5@default,2026-12-16
+claude-opus-5,Opus 5,bg-enterprisebench-corecraft,True,68.7,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,claude-opus-5@default,2026-12-16
+qwen-4-max,Qwen 4 Max,bg-enterprisebench-corecraft,True,68.7,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,qwen-4-max@default,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-enterprisebench-corecraft,True,68.2,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,claude-fable-5.2@default,2026-12-16
+grok-4.7,Grok 4.7,bg-enterprisebench-corecraft,True,68.2,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,grok-4.7@xhigh,2026-12-16
+hy-4,Hy4,bg-enterprisebench-corecraft,True,68.2,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,hy-4@high,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-enterprisebench-corecraft,True,66.1,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,kimi-k3.1@max,2026-12-16
+grok-4.6,Grok 4.6,bg-enterprisebench-corecraft,True,65.6,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,grok-4.6@xhigh,2026-12-16
+hy-4-preview,Hy4 preview,bg-enterprisebench-corecraft,True,64.6,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,hy-4-preview@high,2026-12-16
+aa-muse-ember,Muse Ember 1.0,bg-enterprisebench-corecraft,True,62.1,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,aa-muse-ember@max,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-enterprisebench-corecraft,True,61.9,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,muse-spark-1.3@default,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-enterprisebench-corecraft,True,61.5,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,aa-muse-wonder@default,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-enterprisebench-corecraft,True,58.5,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,deepseek-v4.1-flash-1017@max,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-enterprisebench-corecraft,True,58.5,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gemini-3.8-flash@high,2026-12-16
+qwen-3.8-flash,Qwen 3.8 Flash,bg-enterprisebench-corecraft,True,57.4,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,qwen-3.8-flash@default,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,bg-enterprisebench-corecraft,True,55.89999999999999,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gemini-3.7-flash@high,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bg-enterprisebench-corecraft,True,53.29999999999999,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,deepseek-v4-pro@max,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-enterprisebench-corecraft,True,52.300000000000004,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,claude-opus-4.8@default,2026-12-16
+glm-5.3,GLM 5.3,bg-enterprisebench-corecraft,True,51.800000000000004,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,glm-5.3@max,2026-12-16
+aa-muse-glimmer,Muse Glimmer,bg-enterprisebench-corecraft,True,51.800000000000004,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,aa-muse-glimmer@default,2026-12-16
+claude-sonnet-5,Sonnet 5,bg-enterprisebench-corecraft,True,51.300000000000004,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,claude-sonnet-5@default,2026-12-16
+gpt-5.5,GPT-5.5,bg-enterprisebench-corecraft,True,51.300000000000004,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gpt-5.5@xhigh,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,bg-enterprisebench-corecraft,True,50.8,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gemini-3.5-flash@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-enterprisebench-corecraft,True,50.3,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gpt-6.1-sol@max,2026-12-16
+mistral-large-4,Mistral Large 4,bg-enterprisebench-corecraft,True,47.7,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,mistral-large-4@high,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,bg-enterprisebench-corecraft,True,46.7,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,glm-5.3-flash@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-enterprisebench-corecraft,True,46.2,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gpt-5.6-sol@max,2026-12-16
+deepseek-v4-flash-vision,DeepSeek V4 Flash Vision,bg-enterprisebench-corecraft,True,45.6,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,deepseek-v4-flash-vision@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-enterprisebench-corecraft,True,43.6,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gpt-6.2-astra@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-enterprisebench-corecraft,True,43.1,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gpt-6-luna@max,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-enterprisebench-corecraft,True,43.1,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gpt-6-sol@max,2026-12-16
+kimi-k3,Kimi K3,bg-enterprisebench-corecraft,True,43.1,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,kimi-k3@max,2026-12-16
+gpt-5.2,GPT-5.2,bg-enterprisebench-corecraft,True,42.6,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gpt-5.2@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-enterprisebench-corecraft,True,42.6,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gpt-6-astra@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-enterprisebench-corecraft,True,41.5,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,deepseek-v4.1-flash@max,2026-12-16
+hy-3,Hy3,bg-enterprisebench-corecraft,True,41,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,hy-3@high,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,bg-enterprisebench-corecraft,True,39.5,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gemini-3.6-flash@high,2026-12-16
+gpt-5.4,GPT-5.4,bg-enterprisebench-corecraft,True,36.4,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gpt-5.4@xhigh,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-enterprisebench-corecraft,True,36.4,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gpt-6.2-sol@max,2026-12-16
+claude-opus-4.7,Opus 4.7,bg-enterprisebench-corecraft,True,35.9,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,claude-opus-4.7@default,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-enterprisebench-corecraft,True,30.8,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,claude-opus-4.6@default,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-enterprisebench-corecraft,True,27.200000000000003,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gemini-3.1-pro@default,2026-12-16
+qwen-3.7-max,Qwen 3.7 Max,bg-enterprisebench-corecraft,True,26.200000000000003,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,qwen-3.7-max@default,2026-12-16
+kimi-k2.6,Kimi K2.6,bg-enterprisebench-corecraft,True,24.6,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,kimi-k2.6@default,2026-12-16
+deepseek-v3.2,DeepSeek V3.2,bg-enterprisebench-corecraft,True,24.1,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,deepseek-v3.2@high,2026-12-16
+grok-4.1-fast,Grok 4.1 Fast,bg-enterprisebench-corecraft,True,20.5,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,grok-4.1-fast@default,2026-12-16
+gpt-5.2-codex,GPT-5.2 Codex,bg-enterprisebench-corecraft,True,20.1,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gpt-5.2-codex@xhigh,2026-12-16
+gemini-3-flash,Gemini 3 Flash,bg-enterprisebench-corecraft,True,20,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gemini-3-flash@default,2026-12-16
+glm-5,GLM 5,bg-enterprisebench-corecraft,True,17.4,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,glm-5@default,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bg-enterprisebench-corecraft,True,14.400000000000002,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,gemini-3-pro@default,2026-12-16
+qwen-3.5-plus,Qwen 3.5 Plus,bg-enterprisebench-corecraft,True,11.3,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,qwen-3.5-plus@default,2026-12-16
+kimi-k2.5,Kimi K2.5,bg-enterprisebench-corecraft,True,8.7,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,kimi-k2.5@default,2026-12-16
+mistral-large-3,Mistral Large 3,bg-enterprisebench-corecraft,True,3.6000000000000005,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,mistral-large-3@default,2026-12-16
+qwen-3-max,Qwen 3 Max,bg-enterprisebench-corecraft,True,3.6000000000000005,1,https://surgehq.ai/benchmarks/enterprisebench-corecraft,qwen-3-max@default,2026-12-16

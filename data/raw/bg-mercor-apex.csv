@@ -1,0 +1,74 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gemini-4-carbon,Gemini 4 Carbon,bg-mercor-apex,True,84.2,https://www.mercor.com/apex/apex-agents-leaderboard/,gemini-4-carbon@default,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-mercor-apex,True,82.9,https://www.mercor.com/apex/apex-agents-leaderboard/,gemini-4-neon@default,2026-12-16
+gemini-4,Gemini 4 Argon,bg-mercor-apex,True,82.4,https://www.mercor.com/apex/apex-agents-leaderboard/,gemini-4@default,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-mercor-apex,True,80.1,https://www.mercor.com/apex/apex-agents-leaderboard/,claude-fable-5.2@default,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-mercor-apex,True,78,https://www.mercor.com/apex/apex-agents-leaderboard/,gemini-4-hydrogen@default,2026-12-16
+hy-4,Hy4,bg-mercor-apex,True,77.6,https://www.mercor.com/apex/apex-agents-leaderboard/,hy-4@default,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-mercor-apex,True,75.5,https://www.mercor.com/apex/apex-agents-leaderboard/,claude-sonnet-5.5@default,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-mercor-apex,True,73.5,https://www.mercor.com/apex/apex-agents-leaderboard/,claude-opus-5.5@default,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-mercor-apex,True,72.2,https://www.mercor.com/apex/apex-agents-leaderboard/,gpt-6.2-astra@default,2026-12-16
+grok-4.7,Grok 4.7,bg-mercor-apex,True,70,https://www.mercor.com/apex/apex-agents-leaderboard/,grok-4.7@default,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-mercor-apex,True,69.8,https://www.mercor.com/apex/apex-agents-leaderboard/,deepseek-v4.1-flash-1017@default,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-mercor-apex,True,68.6,https://www.mercor.com/apex/apex-agents-leaderboard/,claude-fable-5.1@default,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-mercor-apex,True,68.3,https://www.mercor.com/apex/apex-agents-leaderboard/,gpt-6.1-terra@default,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,bg-mercor-apex,True,67.8,https://www.mercor.com/apex/apex-agents-leaderboard/,gemini-3.7-flash@default,2026-12-16
+qwen-4-max,Qwen 4 Max,bg-mercor-apex,True,67.4,https://www.mercor.com/apex/apex-agents-leaderboard/,qwen-4-max@default,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-mercor-apex,True,66.6,https://www.mercor.com/apex/apex-agents-leaderboard/,gpt-6.2-sol@default,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-mercor-apex,True,66.1,https://www.mercor.com/apex/apex-agents-leaderboard/,aa-muse-wonder@default,2026-12-16
+claude-opus-5,Opus 5,bg-mercor-apex,True,65.8,https://www.mercor.com/apex/apex-agents-leaderboard/,claude-opus-5@default,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-mercor-apex,True,65.5,https://www.mercor.com/apex/apex-agents-leaderboard/,kimi-k3.1@default,2026-12-16
+grok-4.6,Grok 4.6,bg-mercor-apex,True,65.3,https://www.mercor.com/apex/apex-agents-leaderboard/,grok-4.6@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-mercor-apex,True,64.7,https://www.mercor.com/apex/apex-agents-leaderboard/,gpt-6-astra@default,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-mercor-apex,True,64.3,https://www.mercor.com/apex/apex-agents-leaderboard/,gemini-3.8-flash@default,2026-12-16
+aa-muse-ember,Muse Ember 1.0,bg-mercor-apex,True,64.3,https://www.mercor.com/apex/apex-agents-leaderboard/,aa-muse-ember@default,2026-12-16
+claude-fable-5,Fable 5,bg-mercor-apex,True,63.6,https://www.mercor.com/apex/apex-agents-leaderboard/,claude-fable-5@default,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-mercor-apex,True,63.3,https://www.mercor.com/apex/apex-agents-leaderboard/,qwen-3.8-max@default,2026-12-16
+hy-4-flash,Hy4 Flash,bg-mercor-apex,True,62.4,https://www.mercor.com/apex/apex-agents-leaderboard/,hy-4-flash@default,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-mercor-apex,True,60,https://www.mercor.com/apex/apex-agents-leaderboard/,gpt-6.1-sol@default,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-mercor-apex,True,58.599999999999994,https://www.mercor.com/apex/apex-agents-leaderboard/,muse-spark-1.3@default,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-mercor-apex,True,58.20000000000001,https://www.mercor.com/apex/apex-agents-leaderboard/,gpt-5.6-terra@default,2026-12-16
+mimo-v2.6-flash,MiMo V2.6 Flash,bg-mercor-apex,True,57.4,https://www.mercor.com/apex/apex-agents-leaderboard/,mimo-v2.6-flash@default,2026-12-16
+glm-5.3,GLM 5.3,bg-mercor-apex,True,56.60000000000001,https://www.mercor.com/apex/apex-agents-leaderboard/,glm-5.3@default,2026-12-16
+grok-4.5,Grok 4.5,bg-mercor-apex,True,56.2,https://www.mercor.com/apex/apex-agents-leaderboard/,grok-4.5@default,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-mercor-apex,True,56.10000000000001,https://www.mercor.com/apex/apex-agents-leaderboard/,claude-haiku-5.5@default,2026-12-16
+deepseek-v4-flash,DeepSeek V4 Flash,bg-mercor-apex,True,55.3,https://www.mercor.com/apex/apex-agents-leaderboard/,deepseek-v4-flash@default,2026-12-16
+gpt-5.5,GPT-5.5,bg-mercor-apex,True,55.1,https://www.mercor.com/apex/apex-agents-leaderboard/,gpt-5.5@default,2026-12-16
+claude-sonnet-5,Sonnet 5,bg-mercor-apex,True,54.50000000000001,https://www.mercor.com/apex/apex-agents-leaderboard/,claude-sonnet-5@default,2026-12-16
+mimo-v2.6-pro,MiMo V2.6 Pro,bg-mercor-apex,True,54.400000000000006,https://www.mercor.com/apex/apex-agents-leaderboard/,mimo-v2.6-pro@default,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-mercor-apex,True,54.29999999999999,https://www.mercor.com/apex/apex-agents-leaderboard/,gpt-6-sol@default,2026-12-16
+minimax-m3.1,MiniMax M3.1,bg-mercor-apex,True,53.900000000000006,https://www.mercor.com/apex/apex-agents-leaderboard/,minimax-m3.1@default,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,bg-mercor-apex,True,52.800000000000004,https://www.mercor.com/apex/apex-agents-leaderboard/,glm-5.3-flash@default,2026-12-16
+gpt-5.4,GPT-5.4,bg-mercor-apex,True,52.400000000000006,https://www.mercor.com/apex/apex-agents-leaderboard/,gpt-5.4@default,2026-12-16
+mistral-large-4,Mistral Large 4,bg-mercor-apex,True,51.6,https://www.mercor.com/apex/apex-agents-leaderboard/,mistral-large-4@default,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-mercor-apex,True,51.5,https://www.mercor.com/apex/apex-agents-leaderboard/,gpt-5.6-sol@default,2026-12-16
+inkling-2-mini,Inkling 2 Mini,bg-mercor-apex,True,50.9,https://www.mercor.com/apex/apex-agents-leaderboard/,inkling-2-mini@default,2026-12-16
+mercury-3,Mercury 3,bg-mercor-apex,True,50.2,https://www.mercor.com/apex/apex-agents-leaderboard/,mercury-3@default,2026-12-16
+claude-opus-4.7,Opus 4.7,bg-mercor-apex,True,49.2,https://www.mercor.com/apex/apex-agents-leaderboard/,claude-opus-4.7@default,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-mercor-apex,True,48.9,https://www.mercor.com/apex/apex-agents-leaderboard/,claude-opus-4.8@default,2026-12-16
+kimi-k3,Kimi K3,bg-mercor-apex,True,47.8,https://www.mercor.com/apex/apex-agents-leaderboard/,kimi-k3@default,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,bg-mercor-apex,True,47.5,https://www.mercor.com/apex/apex-agents-leaderboard/,qwen-3.8-27b@default,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,bg-mercor-apex,True,47.3,https://www.mercor.com/apex/apex-agents-leaderboard/,deepseek-v4-pro-0813@default,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,bg-mercor-apex,True,46.9,https://www.mercor.com/apex/apex-agents-leaderboard/,gemini-3.6-flash@default,2026-12-16
+inkling-2-small,Inkling 2 Small,bg-mercor-apex,True,46.8,https://www.mercor.com/apex/apex-agents-leaderboard/,inkling-2-small@default,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-mercor-apex,True,46.3,https://www.mercor.com/apex/apex-agents-leaderboard/,claude-opus-4.6@default,2026-12-16
+muse-spark-1.2,Muse Spark 1.2,bg-mercor-apex,True,45.4,https://www.mercor.com/apex/apex-agents-leaderboard/,muse-spark-1.2@default,2026-12-16
+glm-5.2,GLM 5.2,bg-mercor-apex,True,45.2,https://www.mercor.com/apex/apex-agents-leaderboard/,glm-5.2@default,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-mercor-apex,True,44.3,https://www.mercor.com/apex/apex-agents-leaderboard/,gpt-6-luna@default,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,bg-mercor-apex,True,43,https://www.mercor.com/apex/apex-agents-leaderboard/,claude-sonnet-4.6@default,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bg-mercor-apex,True,43,https://www.mercor.com/apex/apex-agents-leaderboard/,gpt-5.6-luna@default,2026-12-16
+glm-5.1,GLM 5.1,bg-mercor-apex,True,40.9,https://www.mercor.com/apex/apex-agents-leaderboard/,glm-5.1@default,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-mercor-apex,True,39.5,https://www.mercor.com/apex/apex-agents-leaderboard/,deepseek-v4.1-flash@default,2026-12-16
+minimax-m3,MiniMax M3,bg-mercor-apex,True,37.7,https://www.mercor.com/apex/apex-agents-leaderboard/,minimax-m3@default,2026-12-16
+kimi-k2.7-code,Kimi K2.7 Code,bg-mercor-apex,True,37.6,https://www.mercor.com/apex/apex-agents-leaderboard/,kimi-k2.7-code@default,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-mercor-apex,True,35.1,https://www.mercor.com/apex/apex-agents-leaderboard/,gemini-3.1-pro@default,2026-12-16
+inkling,Inkling,bg-mercor-apex,True,33.8,https://www.mercor.com/apex/apex-agents-leaderboard/,inkling@default,2026-12-16
+aa-muse-spark-open,Muse Spark Open,bg-mercor-apex,True,33.4,https://www.mercor.com/apex/apex-agents-leaderboard/,aa-muse-spark-open@default,2026-12-16
+muse-spark-1.1,Muse Spark 1.1,bg-mercor-apex,True,31.8,https://www.mercor.com/apex/apex-agents-leaderboard/,muse-spark-1.1@default,2026-12-16
+aa-nemotron-3-5-super-vl,Nemotron 3.5 Super VL,bg-mercor-apex,True,29.5,https://www.mercor.com/apex/apex-agents-leaderboard/,aa-nemotron-3-5-super-vl@default,2026-12-16
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,bg-mercor-apex,True,29.299999999999997,https://www.mercor.com/apex/apex-agents-leaderboard/,gemini-3.5-flash-lite@default,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,bg-mercor-apex,True,27.500000000000004,https://www.mercor.com/apex/apex-agents-leaderboard/,gemini-3.5-flash@default,2026-12-16
+qwen-3.5,Qwen 3.5,bg-mercor-apex,True,24.9,https://www.mercor.com/apex/apex-agents-leaderboard/,qwen-3.5@default,2026-12-16
+aa-nvidia-nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra 550B A55B,bg-mercor-apex,True,22.7,https://www.mercor.com/apex/apex-agents-leaderboard/,aa-nvidia-nemotron-3-ultra-550b-a55b@max,2026-12-16
+deepseek-v3.2,DeepSeek V3.2,bg-mercor-apex,True,21.3,https://www.mercor.com/apex/apex-agents-leaderboard/,deepseek-v3.2@default,2026-12-16
+gpt-oss-120b,gpt-oss-120b,bg-mercor-apex,True,4.4,https://www.mercor.com/apex/apex-agents-leaderboard/,gpt-oss-120b@default,2026-12-16

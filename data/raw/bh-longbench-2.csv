@@ -1,0 +1,30 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+gemini-2.5-pro,Gemini 2.5 Pro,bh-longbench-2,63.3,https://longbench2.github.io/,gemini-2.5-pro@high,2026-12-16,effort unspecified; attributed to max
+gemini-2.5-flash,Gemini 2.5 Flash,bh-longbench-2,62.1,https://longbench2.github.io/,gemini-2.5-flash@medium,2026-12-16,effort unspecified; attributed to max
+qwen-3-235b-a22b,Qwen 3 235B-A22B,bh-longbench-2,60.6,https://longbench2.github.io/,qwen-3-235b-a22b@xhigh,2026-12-16,effort unspecified; attributed to max
+deepseek-r1,DeepSeek R1,bh-longbench-2,58.3,https://longbench2.github.io/,deepseek-r1@xhigh,2026-12-16,effort unspecified; attributed to max
+o1-preview,o1-preview,bh-longbench-2,57.7,https://longbench2.github.io/,o1-preview@high,2026-12-16,effort unspecified; attributed to max
+deepseek-r1-0528,DeepSeek R1 0528,bh-longbench-2,56.7,https://longbench2.github.io/,deepseek-r1-0528@default,2026-12-16,
+gemini-2.0-flash,Gemini 2.0 Flash,bh-longbench-2,56,https://longbench2.github.io/,gemini-2.0-flash@medium,2026-12-16,effort unspecified; attributed to max
+gemini-1206,Gemini 1206,bh-longbench-2,49.3,https://longbench2.github.io/,gemini-1206@default,2026-12-16,
+gpt-4o,GPT-4o,bh-longbench-2,46,https://longbench2.github.io/,gpt-4o@high,2026-12-16,effort unspecified; attributed to max
+glm-4.5,GLM 4.5,bh-longbench-2,50.3,https://longbench2.github.io/,glm-4.5@xhigh,2026-12-16,effort unspecified; attributed to max
+qwen-3-30b-a3b,Qwen 3 30B-A3B,bh-longbench-2,50.1,https://longbench2.github.io/,qwen-3-30b-a3b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-32b,Qwen 3 32B,bh-longbench-2,38.8,https://longbench2.github.io/,qwen-3-32b@none,2026-12-16,effort unspecified; attributed to max
+glm-4.5-air,GLM 4.5 Air,bh-longbench-2,48.6,https://longbench2.github.io/,glm-4.5-air@default,2026-12-16,
+glm-4-plus,GLM 4 Plus,bh-longbench-2,44.3,https://longbench2.github.io/,glm-4-plus@default,2026-12-16,
+kimi-k2,Kimi K2,bh-longbench-2,44.9,https://longbench2.github.io/,kimi-k2@medium,2026-12-16,effort unspecified; attributed to max
+qwen-2.5-72b,Qwen 2.5 72B,bh-longbench-2,42.1,https://longbench2.github.io/,qwen-2.5-72b@none,2026-12-16,effort unspecified; attributed to max
+mistral-large-2411,Mistral Large 2411,bh-longbench-2,34.4,https://longbench2.github.io/,mistral-large-2411@default,2026-12-16,
+o1-mini,o1 mini,bh-longbench-2,37.8,https://longbench2.github.io/,o1-mini@high,2026-12-16,effort unspecified; attributed to max
+llama-3.1-70b,Llama 3.1 70b,bh-longbench-2,31.6,https://longbench2.github.io/,llama-3.1-70b@none,2026-12-16,effort unspecified; attributed to max
+llama-3.3-70b,Llama 3.3 70b,bh-longbench-2,29.8,https://longbench2.github.io/,llama-3.3-70b@none,2026-12-16,effort unspecified; attributed to max
+qwen-2.5-7b,Qwen 2.5 7B,bh-longbench-2,30,https://longbench2.github.io/,qwen-2.5-7b@default,2026-12-16,
+mistral-large-2,Mistral Large 2,bh-longbench-2,26.6,https://longbench2.github.io/,mistral-large-2@none,2026-12-16,effort unspecified; attributed to max
+gpt-4o-mini,GPT-4o mini,bh-longbench-2,29.3,https://longbench2.github.io/,gpt-4o-mini@high,2026-12-16,effort unspecified; attributed to max
+glm-4,GLM 4,bh-longbench-2,30.2,https://longbench2.github.io/,glm-4@default,2026-12-16,
+llama-3.1-8b,Llama 3.1 8b,bh-longbench-2,30,https://longbench2.github.io/,llama-3.1-8b@medium,2026-12-16,effort unspecified; attributed to max
+deepseek-v3,DeepSeek V3,bh-longbench-2,48.7,https://arxiv.org/pdf/2412.19437v2,deepseek-v3@none,2026-12-16,self-reported by the model's vendor
+qwen-3.7-max,Qwen 3.7 Max,bh-longbench-2,65.3,https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/raw/main/README.md,qwen-3.7-max@max,2026-12-16,self-reported by the model's vendor
+qwen-3.8-max,Qwen 3.8 Max,bh-longbench-2,66.3,https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/raw/main/README.md,qwen-3.8-max@max,2026-12-16,self-reported by the model's vendor
+mimo-v2-flash,MiMo V2 Flash,bh-longbench-2,60.6,https://raw.githubusercontent.com/XiaomiMiMo/MiMo-V2-Flash/main/README.md,mimo-v2-flash@high,2026-12-16,self-reported by the model's vendor

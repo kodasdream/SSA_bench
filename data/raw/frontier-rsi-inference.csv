@@ -1,0 +1,18 @@
+modelId,model,harness,sourceUrl,benchmarkId,value,note,variantId,observedAt
+gpt-6.2-sol,GPT-6.2 Sol,Codex,https://frontier-rsi.org/,frontier-rsi-inference,25.25,avg@4 over 5 Inference and serving tasks,gpt-6.2-sol@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,Antigravity CLI,https://frontier-rsi.org/,frontier-rsi-inference,28.66,avg@4 over 5 Inference and serving tasks,gemini-4-neon@xhigh,2026-12-16
+claude-fable-5.2,Fable 5.2,Claude Code,https://frontier-rsi.org/,frontier-rsi-inference,43.07,avg@4 over 5 Inference and serving tasks,claude-fable-5.2@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,Codex,https://frontier-rsi.org/,frontier-rsi-inference,27.62,avg@4 over 5 Inference and serving tasks,gpt-6.1-sol@max,2026-12-16
+glm-5.4,GLM 5.4,Claude Code,https://frontier-rsi.org/,frontier-rsi-inference,27.21,avg@4 over 5 Inference and serving tasks,glm-5.4@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,Codex,https://frontier-rsi.org/,frontier-rsi-inference,13.48,avg@4 over 5 Inference and serving tasks,gpt-6-astra@max,2026-12-16
+claude-opus-5.5,Opus 5.5,Claude Code,https://frontier-rsi.org/,frontier-rsi-inference,22.32,avg@4 over 5 Inference and serving tasks,claude-opus-5.5@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,Antigravity CLI,https://frontier-rsi.org/,frontier-rsi-inference,11.32,avg@4 over 5 Inference and serving tasks,gemini-4-carbon@high,2026-12-16
+gemini-4,Gemini 4 Argon,Antigravity CLI,https://frontier-rsi.org/,frontier-rsi-inference,15.54,avg@4 over 5 Inference and serving tasks,gemini-4@high,2026-12-16
+grok-4.7,Grok 4.7,Grok Build,https://frontier-rsi.org/,frontier-rsi-inference,9.22,avg@4 over 5 Inference and serving tasks,grok-4.7@xhigh,2026-12-16
+minimax-m4,MiniMax M4,Claude Code,https://frontier-rsi.org/,frontier-rsi-inference,13.74,avg@4 over 5 Inference and serving tasks,minimax-m4@max,2026-12-16
+aa-muse-wonder,Muse Wonder,Muse Code,https://frontier-rsi.org/,frontier-rsi-inference,25.38,avg@4 over 5 Inference and serving tasks,aa-muse-wonder@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,Claude Code,https://frontier-rsi.org/,frontier-rsi-inference,15.4,avg@4 over 5 Inference and serving tasks,kimi-k3.1@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,Codex,https://frontier-rsi.org/,frontier-rsi-inference,44.61,avg@4 over 5 Inference and serving tasks,gpt-6.2-astra@max,2026-12-16
+inkling-2-small,Inkling 2 Small,mini-swe-agent,https://frontier-rsi.org/,frontier-rsi-inference,0.49,avg@4 over 5 Inference and serving tasks,inkling-2-small@max,2026-12-16
+glm-5.3,GLM 5.3,Claude Code,https://frontier-rsi.org/,frontier-rsi-inference,13.25,avg@4 over 5 Inference and serving tasks,glm-5.3@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,Claude Code,https://frontier-rsi.org/,frontier-rsi-inference,13.93,avg@4 over 5 Inference and serving tasks,deepseek-v4.1-flash@max,2026-12-16

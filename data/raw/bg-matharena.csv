@@ -1,0 +1,118 @@
+modelId,model,benchmarkId,effortUnstated,value,costUsd,sourceUrl,note,variantId,observedAt
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,bg-matharena,False,41.49,0.32258201549999993,https://matharena.ai/,DeepSeek-V4.1-Flash-1214 (max),deepseek-v4.1-flash-1214@max,2026-12-16
+gpt-6.3-astra,GPT-6.3 Astra,bg-matharena,False,97.74,9.29276545217391,https://matharena.ai/,GPT-6.3 Astra (max),gpt-6.3-astra@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-matharena,False,84.83,14.187788407336958,https://matharena.ai/,Gemini 4 Neon (high),gemini-4-neon@high,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-matharena,False,83.42,1.5594317907608697,https://matharena.ai/,GPT-6.2 Sol (max),gpt-6.2-sol@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-matharena,False,86.41,5.444199354891304,https://matharena.ai/,GPT-6.2 Astra (max),gpt-6.2-astra@max,2026-12-16
+qwen-4-max,Qwen 4 Max,bg-matharena,True,44.06,3.147261278493548,https://matharena.ai/,Qwen4 Max,qwen-4-max@default,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-matharena,False,80.37,17.57450589199609,https://matharena.ai/,Gemini 4 Carbon (high),gemini-4-carbon@high,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-matharena,False,74.07,31.331957858214942,https://matharena.ai/,Claude-Fable-5.2 (max),claude-fable-5.2@max,2026-12-16
+inkling-2-small,Inkling 2 Small,bg-matharena,True,37.51,0.6272610846152892,https://matharena.ai/,Inkling 2 Small (0.99),inkling-2-small@default,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-matharena,False,47.51,2.762412783152173,https://matharena.ai/,Kimi K3.1 Pro (max),kimi-k3.1@max,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-matharena,True,36.58,0.2420955092699333,https://matharena.ai/,"DeepSeek-V4.1-Flash-1017 (max, DSH)",deepseek-v4.1-flash-1017@default,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-matharena,False,41.11,0.9269227499005667,https://matharena.ai/,DeepSeek-V4.1-Flash-1017 (max),deepseek-v4.1-flash-1017@max,2026-12-16
+aa-muse-spark-open,Muse Spark Open,bg-matharena,False,25.72,1.5334583047623411,https://matharena.ai/,Muse Spark Open (xhigh),aa-muse-spark-open@xhigh,2026-12-16
+gemini-4,Gemini 4 Argon,bg-matharena,False,57.3,10.993097538910742,https://matharena.ai/,Gemini 4 Argon (high),gemini-4@high,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-matharena,False,45.65,13.517396680619042,https://matharena.ai/,Muse Wonder (max),aa-muse-wonder@max,2026-12-16
+mistral-large-4,Mistral Large 4,bg-matharena,False,23.88,3.0252191278069374,https://matharena.ai/,Mistral Large 4 (high),mistral-large-4@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-matharena,False,75.18,1.799747833358607,https://matharena.ai/,GPT-6.1 Sol (max),gpt-6.1-sol@max,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-matharena,False,68.73,3.550488613491968,https://matharena.ai/,Claude-Opus-5.5 (high),claude-opus-5.5@high,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-matharena,False,53.37,3.801396676492349,https://matharena.ai/,Claude-Opus-5.5 (max),claude-opus-5.5@max,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-matharena,False,70.47,4.920088955972034,https://matharena.ai/,GPT-6 Sol (max),gpt-6-sol@max,2026-12-16
+grok-4.7,Grok 4.7,bg-matharena,False,33.29,11.36708152094849,https://matharena.ai/,Grok 4.7 (xhigh),grok-4.7@xhigh,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-matharena,False,35.05,0.8105403719072765,https://matharena.ai/,DeepSeek-V4.1-Flash (max),deepseek-v4.1-flash@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-matharena,False,74.69,7.640715785266984,https://matharena.ai/,GPT-6 Astra (max),gpt-6-astra@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-matharena,False,69.13,1.313039485974144,https://matharena.ai/,GPT-6 Astra (low),gpt-6-astra@low,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-matharena,False,29.99,1.939216919626226,https://matharena.ai/,Gemini 3.8 Flash (high),gemini-3.8-flash@high,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-matharena,False,38.27,5.635322702164198,https://matharena.ai/,Muse Spark 1.3 (max),muse-spark-1.3@max,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-matharena,False,54.72,7.40537335078962,https://matharena.ai/,Claude-Fable-5.1 (low),claude-fable-5.1@low,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-matharena,False,67.41,28.15957145994046,https://matharena.ai/,Claude-Fable-5.1 (high),claude-fable-5.1@high,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-matharena,False,67.53,96.77422019343399,https://matharena.ai/,Claude-Fable-5.1 (max),claude-fable-5.1@max,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,bg-matharena,False,24.02,1.3709849141864643,https://matharena.ai/,Gemini 3.7 Flash (high),gemini-3.7-flash@high,2026-12-16
+qwen-3.8,Qwen 3.8,bg-matharena,False,30.61,4.065805825290445,https://matharena.ai/,Qwen3.8-2.4T-A95B (max),qwen-3.8@max,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-matharena,False,39.74,6.786063363600546,https://matharena.ai/,Qwen3.8-Max (max),qwen-3.8-max@max,2026-12-16
+claude-opus-5,Opus 5,bg-matharena,False,57.94,27.516511667377614,https://matharena.ai/,Claude-Opus-5 (max),claude-opus-5@max,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,bg-matharena,True,22.37,2.8801059490304795,https://matharena.ai/,Gemini 3.6 Flash,gemini-3.6-flash@default,2026-12-16
+kimi-k3,Kimi K3,bg-matharena,False,39.75,8.291142681263915,https://matharena.ai/,Kimi K3 (max),kimi-k3@max,2026-12-16
+muse-spark-1.1,Muse Spark 1.1,bg-matharena,True,36.2,2.4163308132716486,https://matharena.ai/,Muse Spark 1.1,muse-spark-1.1@default,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-matharena,False,50.71,,https://matharena.ai/,GPT-5.6-Sol (max),gpt-5.6-sol@max,2026-12-16
+grok-4.5,Grok 4.5,bg-matharena,False,29.63,4.502960045393849,https://matharena.ai/,Grok 4.5 (high),grok-4.5@high,2026-12-16
+glm-5.2,GLM 5.2,bg-matharena,False,22.11,3.103087023802964,https://matharena.ai/,GLM 5.2 (max),glm-5.2@max,2026-12-16
+claude-fable-5,Fable 5,bg-matharena,False,42.11,72.08116993624962,https://matharena.ai/,Claude-Fable-5 (max),claude-fable-5@max,2026-12-16
+aa-step-3-7-flash,Step 3.7 Flash,bg-matharena,False,19.69,0.6421338774801904,https://matharena.ai/,Step 3.7 Flash (high),aa-step-3-7-flash@high,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-matharena,False,33.35,49.37600130660689,https://matharena.ai/,Claude-Opus-4.8 (max),claude-opus-4.8@max,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,bg-matharena,False,23.95,4.402483311823142,https://matharena.ai/,Gemini 3.5 Flash (high),gemini-3.5-flash@high,2026-12-16
+gpt-5.5,GPT-5.5,bg-matharena,False,49.4,11.63341619272394,https://matharena.ai/,GPT-5.5 (xhigh),gpt-5.5@xhigh,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bg-matharena,False,24.53,6.015424959744314,https://matharena.ai/,DeepSeek-v4-Pro (max),deepseek-v4-pro@max,2026-12-16
+deepseek-v4-flash,DeepSeek V4 Flash,bg-matharena,False,24.73,0.5813824912098207,https://matharena.ai/,DeepSeek-v4-Flash (max),deepseek-v4-flash@max,2026-12-16
+kimi-k2.6,Kimi K2.6,bg-matharena,False,23.23,4.0636704745204,https://matharena.ai/,Kimi K2.6 (high),kimi-k2.6@high,2026-12-16
+claude-opus-4.7,Opus 4.7,bg-matharena,False,20.15,22.433512618987454,https://matharena.ai/,Claude-Opus-4.7 (xhigh),claude-opus-4.7@xhigh,2026-12-16
+glm-5.1,GLM 5.1,bg-matharena,True,19.88,3.093411276166631,https://matharena.ai/,GLM 5.1,glm-5.1@default,2026-12-16
+aa-nvidia-nemotron-3-super-120b-a12b,Nemotron 3 Super 120B A12B (Reasoning),bg-matharena,True,17.27,,https://matharena.ai/,NVIDIA-Nemotron-3-Super,aa-nvidia-nemotron-3-super-120b-a12b@default,2026-12-16
+gpt-5.4,GPT-5.4,bg-matharena,False,32.56,8.005870157434805,https://matharena.ai/,GPT-5.4 (xhigh),gpt-5.4@xhigh,2026-12-16
+gpt-5.4-pro,GPT-5.4 Pro,bg-matharena,False,43.62,108.5046122620456,https://matharena.ai/,GPT-5.4-Pro (xhigh),gpt-5.4-pro@xhigh,2026-12-16
+qwen-3.6-35b,Qwen 3.6 35B,bg-matharena,True,15.14,,https://matharena.ai/,Qwen3.6-35B,qwen-3.6-35b@default,2026-12-16
+qwen-3.5-2b,Qwen 3.5 2B,bg-matharena,True,6.67,,https://matharena.ai/,Qwen3.5-2B,qwen-3.5-2b@default,2026-12-16
+qwen-3.5-27b,Qwen 3.5 27B,bg-matharena,True,16.6,1.6638195419834638,https://matharena.ai/,Qwen3.5-27B,qwen-3.5-27b@default,2026-12-16
+qwen-3.5-9b,Qwen 3.5 9B,bg-matharena,True,14.29,0.1499435389643031,https://matharena.ai/,Qwen3.5-9B,qwen-3.5-9b@default,2026-12-16
+qwen-3.5-4b,Qwen 3.5 4B,bg-matharena,True,13.41,,https://matharena.ai/,Qwen3.5-4B,qwen-3.5-4b@default,2026-12-16
+qwen-3.5-35b-a3b,Qwen 3.5 35B-A3B,bg-matharena,True,15.76,1.3925636878585865,https://matharena.ai/,Qwen3.5-35B-A3B,qwen-3.5-35b-a3b@default,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-matharena,False,27.39,6.060690278938911,https://matharena.ai/,Gemini 3.1 Pro Preview (high),gemini-3.1-pro@high,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-matharena,False,18.5,0.5047447333315946,https://matharena.ai/,Gemini 3.1 Pro Preview (low),gemini-3.1-pro@low,2026-12-16
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,bg-matharena,True,19.26,2.5893307538922294,https://matharena.ai/,Qwen3.5-397b-a17b,qwen-3.5-397b-a17b@default,2026-12-16
+qed-nano,QED-Nano,bg-matharena,True,12.67,,https://matharena.ai/,QED-Nano,qed-nano@default,2026-12-16
+glm-5,GLM 5,bg-matharena,True,19.71,2.8969520631968924,https://matharena.ai/,GLM 5,glm-5@default,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-matharena,False,22.54,22.466230013563262,https://matharena.ai/,Claude-Opus-4.6 (high),claude-opus-4.6@high,2026-12-16
+aa-step-3-5-flash-0202,Step 3.5 Flash,bg-matharena,True,19.38,0.5148691461047218,https://matharena.ai/,Step 3.5 Flash,aa-step-3-5-flash-0202@default,2026-12-16
+kimi-k2.5,Kimi K2.5,bg-matharena,False,18.31,2.3629191832338425,https://matharena.ai/,Kimi K2.5 (high),kimi-k2.5@high,2026-12-16
+aa-falcon-h1r-7b,Falcon-H1R-7B,bg-matharena,True,14.41,0.1696667055577652,https://matharena.ai/,Falcon-H1R-7B,aa-falcon-h1r-7b@default,2026-12-16
+gemini-3-flash,Gemini 3 Flash,bg-matharena,False,20.1,1.9463994377846447,https://matharena.ai/,Gemini 3 Flash (high),gemini-3-flash@high,2026-12-16
+gpt-5.2,GPT-5.2,bg-matharena,False,30.18,7.399481310399137,https://matharena.ai/,GPT-5.2 (xhigh),gpt-5.2@xhigh,2026-12-16
+gpt-5.2,GPT-5.2,bg-matharena,False,23.46,5.346780624813438,https://matharena.ai/,GPT-5.2 (high),gpt-5.2@high,2026-12-16
+deepseek-v3.2,DeepSeek V3.2,bg-matharena,True,16.78,0.24890341119958484,https://matharena.ai/,DeepSeek-v3.2 (Think),deepseek-v3.2@default,2026-12-16
+grok-4.1-fast,Grok 4.1 Fast,bg-matharena,True,16.16,0.239843568672075,https://matharena.ai/,Grok 4.1 Fast (Reasoning),grok-4.1-fast@default,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bg-matharena,True,20.12,6.316746326094119,https://matharena.ai/,Gemini 3 Pro (preview),gemini-3-pro@default,2026-12-16
+gpt-5.1,GPT-5.1,bg-matharena,False,17.86,5.969195067680899,https://matharena.ai/,GPT-5.1 (high),gpt-5.1@high,2026-12-16
+kimi-k2-thinking,Kimi K2 Thinking,bg-matharena,True,16.72,2.170387614257123,https://matharena.ai/,Kimi K2 Thinking,kimi-k2-thinking@default,2026-12-16
+glm-4.6,GLM 4.6,bg-matharena,True,17.12,1.3045673072612578,https://matharena.ai/,GLM 4.6,glm-4.6@default,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,bg-matharena,True,13.96,7.597360948935517,https://matharena.ai/,Claude-Sonnet-4.5 (Think),claude-sonnet-4.5@default,2026-12-16
+qwen-3-vl-235b,Qwen 3 VL 235B,bg-matharena,True,14.43,0.739274379029176,https://matharena.ai/,Qwen3-VL-235B Instruct,qwen-3-vl-235b@default,2026-12-16
+grok-4-fast,Grok 4 Fast,bg-matharena,True,15.73,0.20765498486067752,https://matharena.ai/,Grok 4 Fast R,grok-4-fast@default,2026-12-16
+k2-think,K2-Think,bg-matharena,True,12.83,,https://matharena.ai/,K2-Think,k2-think@default,2026-12-16
+deepseek-v3.1,DeepSeek V3.1,bg-matharena,True,15.38,1.2415135947472664,https://matharena.ai/,DeepSeek-v3.1 (Think),deepseek-v3.1@default,2026-12-16
+gpt-5,GPT-5,bg-matharena,False,17.69,5.300218506853975,https://matharena.ai/,GPT-5 (high),gpt-5@high,2026-12-16
+gpt-5-mini,GPT-5 Mini,bg-matharena,False,15.88,0.9369203452452747,https://matharena.ai/,GPT-5-mini (high),gpt-5-mini@high,2026-12-16
+gpt-5-nano,GPT-5 Nano,bg-matharena,False,14.13,0.44504771946044486,https://matharena.ai/,GPT-5-nano (high),gpt-5-nano@high,2026-12-16
+gpt-oss-20b,gpt-oss-20b,bg-matharena,False,14.13,0.3045574196336579,https://matharena.ai/,GPT OSS 20B (high),gpt-oss-20b@high,2026-12-16
+gpt-oss-120b,gpt-oss-120b,bg-matharena,False,16.07,0.4398421298894279,https://matharena.ai/,GPT OSS 120B (high),gpt-oss-120b@high,2026-12-16
+glm-4.5-v,GLM 4.5 V,bg-matharena,True,12.04,0.38939483826987226,https://matharena.ai/,GLM 4.5V,glm-4.5-v@default,2026-12-16
+glm-4.5-air,GLM 4.5 Air,bg-matharena,True,13.36,0.9743149252627726,https://matharena.ai/,GLM 4.5 Air,glm-4.5-air@default,2026-12-16
+glm-4.5,GLM 4.5,bg-matharena,True,14.52,1.67117823065021,https://matharena.ai/,GLM 4.5,glm-4.5@default,2026-12-16
+qwen-3-30b-a3b,Qwen 3 30B-A3B,bg-matharena,True,12.8,0.15968378192674165,https://matharena.ai/,Qwen3-30B-A3B-2507-Think,qwen-3-30b-a3b@default,2026-12-16
+qwen-3-4b,Qwen 3 4B,bg-matharena,True,10.17,0.15057396464530007,https://matharena.ai/,Qwen3-4B-2507-Think,qwen-3-4b@default,2026-12-16
+grok-4,Grok 4,bg-matharena,True,16.14,9.654481271185986,https://matharena.ai/,Grok 4,grok-4@default,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,bg-matharena,True,14.02,7.125146811561291,https://matharena.ai/,Gemini 2.5 Pro,gemini-2.5-pro@default,2026-12-16
+deepseek-r1-0528,DeepSeek R1 0528,bg-matharena,True,14.26,1.5264920998238412,https://matharena.ai/,DeepSeek-R1-0528,deepseek-r1-0528@default,2026-12-16
+claude-opus-4.0,Opus 4.0,bg-matharena,True,11.79,41.64697409609587,https://matharena.ai/,Claude-Opus-4.0 (Think),claude-opus-4.0@default,2026-12-16
+qwen-3-235b-a22b,Qwen 3 235B-A22B,bg-matharena,True,12.53,0.31361094344707097,https://matharena.ai/,Qwen3-235B-A22B,qwen-3-235b-a22b@default,2026-12-16
+gemini-2.5-flash,Gemini 2.5 Flash,bg-matharena,True,12.11,2.9186876654127296,https://matharena.ai/,Gemini 2.5 Flash (Thinking),gemini-2.5-flash@default,2026-12-16
+o3,o3,bg-matharena,False,15.34,3.510234472352151,https://matharena.ai/,o3 (high),o3@high,2026-12-16
+o4-mini,o4 mini,bg-matharena,False,12.96,0.9446003808681841,https://matharena.ai/,o4-mini (medium),o4-mini@medium,2026-12-16
+o4-mini,o4 mini,bg-matharena,False,15.84,2.100984229221905,https://matharena.ai/,o4-mini (high),o4-mini@high,2026-12-16
+o4-mini,o4 mini,bg-matharena,False,10.63,0.37630568715422763,https://matharena.ai/,o4-mini (low),o4-mini@low,2026-12-16
+grok-3-mini,Grok 3 Mini,bg-matharena,False,10.14,0.11308768453281672,https://matharena.ai/,Grok 3 Mini (low),grok-3-mini@low,2026-12-16
+grok-3-mini,Grok 3 Mini,bg-matharena,False,13.12,0.35500292665399685,https://matharena.ai/,Grok 3 Mini (high),grok-3-mini@high,2026-12-16
+deepseek-v3.03,DeepSeek V3.03,bg-matharena,True,8.78,0.14536597148896563,https://matharena.ai/,DeepSeek-V3-03-24,deepseek-v3.03@default,2026-12-16
+aa-qwq-32b,QwQ 32B,bg-matharena,True,10.7,0.6403087876805807,https://matharena.ai/,QwQ-32B,aa-qwq-32b@default,2026-12-16
+claude-sonnet-3.7,Sonnet 3.7,bg-matharena,True,9.12,13.335544065218814,https://matharena.ai/,Claude-3.7-Sonnet (Think),claude-sonnet-3.7@default,2026-12-16
+gemini-2.0-pro,Gemini 2.0 Pro,bg-matharena,True,6.3,0.45559806715803125,https://matharena.ai/,gemini-2.0-pro,gemini-2.0-pro@default,2026-12-16
+gemini-2.0-flash,Gemini 2.0 Flash,bg-matharena,True,6.55,0.042177974492919414,https://matharena.ai/,gemini-2.0-flash,gemini-2.0-flash@default,2026-12-16
+o3-mini,o3 mini,bg-matharena,False,8.73,0.3850870074078527,https://matharena.ai/,o3-mini (low),o3-mini@low,2026-12-16
+o3-mini,o3 mini,bg-matharena,False,11.57,1.0418415126352243,https://matharena.ai/,o3-mini (medium),o3-mini@medium,2026-12-16
+o3-mini,o3 mini,bg-matharena,False,13.07,1.9277197443017433,https://matharena.ai/,o3-mini (high),o3-mini@high,2026-12-16
+deepseek-r1,DeepSeek R1,bg-matharena,True,8.88,0.10238770451594015,https://matharena.ai/,DeepSeek-R1-Distill-14B,deepseek-r1@default,2026-12-16
+deepseek-v3,DeepSeek V3,bg-matharena,True,6.35,0.11274206091420318,https://matharena.ai/,DeepSeek-V3,deepseek-v3@default,2026-12-16
+aa-qwq-32b-preview,QwQ 32B-Preview,bg-matharena,True,7.32,0.3695578949363463,https://matharena.ai/,QwQ-32B-Preview,aa-qwq-32b-preview@default,2026-12-16
+claude-sonnet-3.5,Sonnet 3.5,bg-matharena,True,4.5,0.2984138263112387,https://matharena.ai/,Claude-3.5-Sonnet,claude-sonnet-3.5@default,2026-12-16
+o1,o1,bg-matharena,False,11.71,27.351132636314382,https://matharena.ai/,o1 (medium),o1@medium,2026-12-16
+gpt-4o,GPT-4o,bg-matharena,True,5.22,0.2937289715800648,https://matharena.ai/,gpt-4o,gpt-4o@default,2026-12-16

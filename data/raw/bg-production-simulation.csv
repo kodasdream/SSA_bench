@@ -1,0 +1,7 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-fable-5,Fable 5,bg-production-simulation,True,28.1,https://www.haladir.com/blog/production-simulation,claude-fable-5@default,2026-12-16
+gpt-5.5,GPT-5.5,bg-production-simulation,True,27.700000000000003,https://www.haladir.com/blog/production-simulation,gpt-5.5@default,2026-12-16
+gpt-5.4,GPT-5.4,bg-production-simulation,True,22,https://www.haladir.com/blog/production-simulation,gpt-5.4@default,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-production-simulation,True,14.399999999999999,https://www.haladir.com/blog/production-simulation,claude-opus-4.6@default,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-production-simulation,True,6.7,https://www.haladir.com/blog/production-simulation,claude-opus-4.8@default,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-production-simulation,True,4.3999999999999995,https://www.haladir.com/blog/production-simulation,gemini-3.1-pro@default,2026-12-16

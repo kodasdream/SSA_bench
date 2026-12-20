@@ -1,0 +1,31 @@
+modelId,model,harness,sourceUrl,benchmarkId,value,variantId,observedAt,note
+gpt-6.2-astra,GPT-6.2 Astra,Codex,https://gdpx.semianalysis.com,gdpx-materials-science,41.26,gpt-6.2-astra@max,2026-12-16,
+claude-fable-5.2,Fable 5.2,Claude Code,https://gdpx.semianalysis.com,gdpx-materials-science,21.83,claude-fable-5.2@max,2026-12-16,
+claude-opus-5.5,Opus 5.5,Claude Code,https://gdpx.semianalysis.com,gdpx-materials-science,15.09,claude-opus-5.5@max,2026-12-16,
+gpt-6.2-sol,GPT-6.2 Sol,Codex,https://gdpx.semianalysis.com,gdpx-materials-science,25.83,gpt-6.2-sol@max,2026-12-16,
+gemini-4-carbon,Gemini 4 Carbon,Antigravity,https://gdpx.semianalysis.com,gdpx-materials-science,20.62,gemini-4-carbon@high,2026-12-16,
+gemini-4-neon,Gemini 4 Neon,Antigravity,https://gdpx.semianalysis.com,gdpx-materials-science,27.64,gemini-4-neon@xhigh,2026-12-16,
+gpt-6-astra,GPT-6 Astra,Codex,https://gdpx.semianalysis.com,gdpx-materials-science,21.48,gpt-6-astra@max,2026-12-16,
+aa-muse-wonder-full,Muse Wonder Full,Muse Code,https://gdpx.semianalysis.com,gdpx-materials-science,10.95,aa-muse-wonder-full@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5.1,Fable 5.1,Claude Code,https://gdpx.semianalysis.com,gdpx-materials-science,9.68,claude-fable-5.1@max,2026-12-16,
+gpt-6.1-terra,GPT-6.1 Terra,Codex,https://gdpx.semianalysis.com,gdpx-materials-science,18.25,gpt-6.1-terra@max,2026-12-16,
+gpt-6.1-sol,GPT-6.1 Sol,Codex,https://gdpx.semianalysis.com,gdpx-materials-science,19.41,gpt-6.1-sol@max,2026-12-16,
+claude-sonnet-5.5,Sonnet 5.5,Claude Code,https://gdpx.semianalysis.com,gdpx-materials-science,16.7,claude-sonnet-5.5@max,2026-12-16,
+qwen-4-max,Qwen 4 Max,Claude Code,https://gdpx.semianalysis.com,gdpx-materials-science,7.26,qwen-4-max@xhigh,2026-12-16,
+gemini-4,Gemini 4 Argon,Antigravity,https://gdpx.semianalysis.com,gdpx-materials-science,10.18,gemini-4@high,2026-12-16,
+aa-muse-wonder,Muse Wonder,Muse Code,https://gdpx.semianalysis.com,gdpx-materials-science,5.74,aa-muse-wonder@max,2026-12-16,effort unspecified; attributed to max
+kimi-k3.1,Kimi K3.1-Pro,Kimi Code,https://gdpx.semianalysis.com,gdpx-materials-science,6.74,kimi-k3.1@max,2026-12-16,
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,DeepSeek Harness,https://gdpx.semianalysis.com,gdpx-materials-science,2.75,deepseek-v4.1-flash-1017@max,2026-12-16,effort unspecified; attributed to max
+minimax-m4,MiniMax M4,Claude Code,https://gdpx.semianalysis.com,gdpx-materials-science,3.62,minimax-m4@max,2026-12-16,
+gpt-6-luna,GPT-6 Luna,Codex,https://gdpx.semianalysis.com,gdpx-materials-science,5.23,gpt-6-luna@max,2026-12-16,
+claude-haiku-5.5,Haiku 5.5,Claude Code,https://gdpx.semianalysis.com,gdpx-materials-science,7.24,claude-haiku-5.5@max,2026-12-16,
+minimax-m3.1,MiniMax M3.1,MCode,https://gdpx.semianalysis.com,gdpx-materials-science,2.29,minimax-m3.1@max,2026-12-16,effort unspecified; attributed to max
+grok-4.7,Grok 4.7,Grok Build,https://gdpx.semianalysis.com,gdpx-materials-science,4.42,grok-4.7@xhigh,2026-12-16,
+kimi-k3,Kimi K3,Kimi Code,https://gdpx.semianalysis.com,gdpx-materials-science,5.71,kimi-k3@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-max,Qwen 3.8 Max,OpenCode,https://gdpx.semianalysis.com,gdpx-materials-science,3.05,qwen-3.8-max@max,2026-12-16,effort unspecified; attributed to max
+glm-5.3,GLM 5.3,ZCode,https://gdpx.semianalysis.com,gdpx-materials-science,3.74,glm-5.3@max,2026-12-16,
+inkling,Inkling,OpenCode,https://gdpx.semianalysis.com,gdpx-materials-science,0.33,inkling@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-spark-open,Muse Spark Open,Muse Code,https://gdpx.semianalysis.com,gdpx-materials-science,1.99,aa-muse-spark-open@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.3-astra,GPT-6.3 Astra,Codex,https://gdpx.semianalysis.com,gdpx-materials-science,60.58,gpt-6.3-astra@persistent,2026-12-16,
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,Claude Code,https://gdpx.semianalysis.com,gdpx-materials-science,10.54,deepseek-v4.1-flash-1214@max,2026-12-19,
+aa-amazon-ergo,Amazon Ergo,Claude Code,https://gdpx.semianalysis.com,gdpx-materials-science,5.85,aa-amazon-ergo@max,2026-12-19,

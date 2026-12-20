@@ -1,0 +1,24 @@
+modelId,model,benchmarkId,value,ci,harness,sourceUrl,note,variantId,observedAt
+claude-opus-5,Opus 5,swe-atlas-qna,63.17,"[58.160000000000004, 68.18]",Claude Code,https://labs.scale.com/leaderboard/sweatlas-qna,Opus 5 (Claude Code) xHigh,claude-opus-5@xhigh,2026-12-16
+claude-fable-5.1,Fable 5.1,swe-atlas-qna,59.95,"[55.1, 64.8]",Claude Code,https://labs.scale.com/leaderboard/sweatlas-qna,Fable-5.1 (Claude Code) xHigh,claude-fable-5.1@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,swe-atlas-qna,59.14,"[54.26, 64.02]",Codex,https://labs.scale.com/leaderboard/sweatlas-qna,GPT 6 Astra (Codex) xHigh,gpt-6-astra@xhigh,2026-12-16
+claude-opus-4.8,Opus 4.8,swe-atlas-qna,57.26,"[52.33, 62.19]",Claude Code,https://labs.scale.com/leaderboard/sweatlas-qna,Opus 4.8 (Claude Code) xhigh,claude-opus-4.8@xhigh,2026-12-16
+glm-5.2,GLM 5.2,swe-atlas-qna,48.12,"[43.05, 53.19]",Mini-SWE-Agent,https://labs.scale.com/leaderboard/sweatlas-qna,GLM 5.2 (Mini-SWE-Agent),glm-5.2@max,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,swe-atlas-qna,47.04,"[41.96, 52.12]",Mini-SWE-Agent,https://labs.scale.com/leaderboard/sweatlas-qna,Gemini 3.8 Flash (Mini-SWE-Agent),gemini-3.8-flash@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,swe-atlas-qna,46,"[41, 51]",Codex,https://labs.scale.com/leaderboard/sweatlas-qna,GPT-5.6-Sol (Codex) xHigh,gpt-5.6-sol@xhigh,2026-12-16
+gpt-5.5,GPT-5.5,swe-atlas-qna,45.43,"[40.35, 50.51]",Codex,https://labs.scale.com/leaderboard/sweatlas-qna,GPT 5.5 (Codex) xHigh,gpt-5.5@xhigh,2026-12-16
+muse-spark-1.1,Muse Spark 1.1,swe-atlas-qna,42.2,"[37.120000000000005, 47.28]",Mini-SWE-Agent,https://labs.scale.com/leaderboard/sweatlas-qna,Muse Spark 1.1 (Mini-SWE-Agent) xHigh,muse-spark-1.1@xhigh,2026-12-16
+gpt-5.4,GPT-5.4,swe-atlas-qna,40.8,"[35.699999999999996, 45.9]",Codex,https://labs.scale.com/leaderboard/sweatlas-qna,GPT 5.4 (Codex) xHigh,gpt-5.4@xhigh,2026-12-16
+claude-opus-4.7,Opus 4.7,swe-atlas-qna,40.32,"[35.26, 45.38]",Claude Code,https://labs.scale.com/leaderboard/sweatlas-qna,Opus 4.7 (Claude Code),claude-opus-4.7@max,2026-12-16
+claude-fable-5,Fable 5,swe-atlas-qna,39,"[34, 44]",Claude Code,https://labs.scale.com/leaderboard/sweatlas-qna,Fable-5 (Claude Code) xHigh,claude-fable-5@xhigh,2026-12-16
+gpt-5.4,GPT-5.4,swe-atlas-qna,36.3,"[31.4, 41.199999999999996]",Mini-SWE-Agent,https://labs.scale.com/leaderboard/sweatlas-qna,Gpt 5.4 xHigh (Mini-SWE-Agent),gpt-5.4@xhigh,2026-12-16
+claude-opus-4.6,Opus 4.6,swe-atlas-qna,33.3,"[28.299999999999997, 38.3]",Claude Code,https://labs.scale.com/leaderboard/sweatlas-qna,Opus 4.6 (Claude Code),claude-opus-4.6@max,2026-12-16
+gpt-5.3,GPT-5.3,swe-atlas-qna,32.6,"[27.700000000000003, 37.5]",Codex,https://labs.scale.com/leaderboard/sweatlas-qna,GPT 5.3 (Codex) xHigh,gpt-5.3@xhigh,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,swe-atlas-qna,31.2,"[26.2, 36.2]",Claude Code,https://labs.scale.com/leaderboard/sweatlas-qna,Sonnet 4.6 (Claude Code),claude-sonnet-4.6@max,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,swe-atlas-qna,27.15,"[22.409999999999997, 31.89]",Mini-SWE-Agent,https://labs.scale.com/leaderboard/sweatlas-qna,DeepSeek V4 Pro (Mini-SWE-Agent),deepseek-v4-pro@max,2026-12-16
+aa-muse-spark,Muse Spark,swe-atlas-qna,24.2,"[19.6, 28.799999999999997]",,https://labs.scale.com/leaderboard/sweatlas-qna,Muse Spark,aa-muse-spark@default,2026-12-16
+glm-5,GLM 5,swe-atlas-qna,20.5,"[16, 25]",Mini-SWE-Agent,https://labs.scale.com/leaderboard/sweatlas-qna,Glm 5 (Mini-SWE-Agent),glm-5@high,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,swe-atlas-qna,13.5,"[9.6, 17.4]",Mini-SWE-Agent,https://labs.scale.com/leaderboard/sweatlas-qna,Gemini 3.1 Pro (Mini-SWE-Agent),gemini-3.1-pro@high,2026-12-16
+kimi-k2.5,Kimi K2.5,swe-atlas-qna,13.1,"[9, 17.2]",Mini-SWE-Agent,https://labs.scale.com/leaderboard/sweatlas-qna,Kimi K2.5 (Mini-SWE-Agent),kimi-k2.5@max,2026-12-16
+minimax-m2.5,MiniMax M2.5,swe-atlas-qna,10.3,"[6.800000000000001, 13.8]",Mini-SWE-Agent,https://labs.scale.com/leaderboard/sweatlas-qna,Minimax M2.5 (Mini-SWE-Agent),minimax-m2.5@high,2026-12-16
+gemini-3-flash,Gemini 3 Flash,swe-atlas-qna,8.2,"[4.8999999999999995, 11.5]",Mini-SWE-Agent,https://labs.scale.com/leaderboard/sweatlas-qna,Gemini 3 Flash (Mini-SWE-Agent),gemini-3-flash@high,2026-12-16

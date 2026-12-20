@@ -1,0 +1,10 @@
+modelId,model,benchmarkId,value,sourceUrl,note,variantId,observedAt
+qwen-3.8-max,Qwen 3.8 Max,babyvision-tools,91.3,https://unipat.ai/benchmarks/BabyVision,Qwen3.8-Max (with tools),qwen-3.8-max@max,2026-12-16
+claude-fable-5,Fable 5,babyvision-tools,90.5,https://unipat.ai/benchmarks/BabyVision,Fable 5 (max) (with tools),claude-fable-5@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,babyvision-tools,88.9,https://unipat.ai/benchmarks/BabyVision,GPT-5.6 Sol (max) (with tools),gpt-5.6-sol@max,2026-12-16
+kimi-k3,Kimi K3,babyvision-tools,85.7,https://unipat.ai/benchmarks/BabyVision,Kimi K3 (with Python tools),kimi-k3@max,2026-12-16
+gpt-5.5,GPT-5.5,babyvision-tools,83.6,https://unipat.ai/benchmarks/BabyVision,GPT-5.5 (xhigh) (with tools),gpt-5.5@xhigh,2026-12-16
+claude-opus-4.8,Opus 4.8,babyvision-tools,81.2,https://unipat.ai/benchmarks/BabyVision,Claude-Opus-4.8 (max) (with tools),claude-opus-4.8@max,2026-12-16
+muse-spark-1.1,Muse Spark 1.1,babyvision-tools,76.3,https://unipat.ai/benchmarks/BabyVision,Muse Spark 1.1 (with tools),muse-spark-1.1@max,2026-12-16
+qwen-3.7-plus,Qwen 3.7 Plus,babyvision-tools,70.4,https://unipat.ai/benchmarks/BabyVision,Qwen3.7-Plus (with tools),qwen-3.7-plus@high,2026-12-16
+kimi-k2.6,Kimi K2.6,babyvision-tools,68.5,https://unipat.ai/benchmarks/BabyVision,Kimi-K2.6 (with tools),kimi-k2.6@max,2026-12-16

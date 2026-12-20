@@ -1,0 +1,18 @@
+modelId,model,benchmarkId,value,sourceUrl,note,variantId,observedAt
+qwen-3.8-max,Qwen 3.8 Max,babyvision,82,https://unipat.ai/benchmarks/BabyVision,Qwen3.8-Max,qwen-3.8-max@max,2026-12-16
+seed-2.1-pro,Seed 2.1 Pro,babyvision,73.7,https://unipat.ai/benchmarks/BabyVision,Seed-2.1-Pro,seed-2.1-pro@high,2026-12-16
+seed-2.0-pro,Seed 2.0 Pro,babyvision,60.6,https://unipat.ai/benchmarks/BabyVision,Seed-2.0-Pro (high),seed-2.0-pro@high,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,babyvision,51.6,https://unipat.ai/benchmarks/BabyVision,Gemini-3.1-Pro,gemini-3.1-pro@high,2026-12-16
+gemini-3.0-pro,Gemini 3.0 Pro,babyvision,49.7,https://unipat.ai/benchmarks/BabyVision,Gemini-3.0-Pro,gemini-3.0-pro@default,2026-12-16
+gpt-5.4,GPT-5.4,babyvision,49.7,https://unipat.ai/benchmarks/BabyVision,GPT-5.4 (xhigh),gpt-5.4@xhigh,2026-12-16
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,babyvision,43.3,https://unipat.ai/benchmarks/BabyVision,Qwen3.5-397B-A17B,qwen-3.5-397b-a17b@max,2026-12-16
+kimi-k2.5,Kimi K2.5,babyvision,36.5,https://unipat.ai/benchmarks/BabyVision,Kimi-K2.5,kimi-k2.5@max,2026-12-16
+gpt-5.2,GPT-5.2,babyvision,34.4,https://unipat.ai/benchmarks/BabyVision,GPT-5.2,gpt-5.2@xhigh,2026-12-16
+seed-1.8,Seed 1.8,babyvision,30.2,https://unipat.ai/benchmarks/BabyVision,Seed-1.8,seed-1.8@high,2026-12-16
+internvl-3.5-241b,InternVL3.5 241B,babyvision,19.2,https://unipat.ai/benchmarks/BabyVision,InternVL3.5-241B,internvl-3.5-241b@default,2026-12-16
+qwen-3-vl,Qwen 3 VL,babyvision,19.2,https://unipat.ai/benchmarks/BabyVision,Qwen3-VL-Plus,qwen-3-vl@default,2026-12-16
+glm-4.6-v,GLM 4.6 V,babyvision,17.6,https://unipat.ai/benchmarks/BabyVision,GLM4.6V,glm-4.6-v@low,2026-12-16
+grok-4,Grok 4,babyvision,16.2,https://unipat.ai/benchmarks/BabyVision,Grok-4,grok-4@high,2026-12-16
+claude-opus-4.6,Opus 4.6,babyvision,14.8,https://unipat.ai/benchmarks/BabyVision,Claude-Opus-4.6,claude-opus-4.6@max,2026-12-16
+step-3,Step 3,babyvision,14.7,https://unipat.ai/benchmarks/BabyVision,Step3,step-3@default,2026-12-16
+claude-opus-4.5,Opus 4.5,babyvision,14.2,https://unipat.ai/benchmarks/BabyVision,Claude-4.5-Opus,claude-opus-4.5@max,2026-12-16

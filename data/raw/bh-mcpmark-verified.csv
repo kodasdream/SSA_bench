@@ -1,0 +1,9 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+kimi-k3,Kimi K3,bh-mcpmark-verified,96.06,https://mcpmark.ai/leaderboard/verified,kimi-k3@max,2026-12-16,
+gpt-5.5,GPT-5.5,bh-mcpmark-verified,92.91,https://mcpmark.ai/leaderboard/verified,gpt-5.5@xhigh,2026-12-16,
+gpt-5.6-sol,GPT-5.6 Sol,bh-mcpmark-verified,92.91,https://mcpmark.ai/leaderboard/verified,gpt-5.6-sol@max,2026-12-16,
+claude-fable-5,Fable 5,bh-mcpmark-verified,86.61,https://mcpmark.ai/leaderboard/verified,claude-fable-5@max,2026-12-16,
+kimi-k2.7-code,Kimi K2.7 Code,bh-mcpmark-verified,81.89,https://mcpmark.ai/leaderboard/verified,kimi-k2.7-code@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,bh-mcpmark-verified,76.38000000000001,https://mcpmark.ai/leaderboard/verified,claude-opus-4.8@max,2026-12-16,
+kimi-k2.6,Kimi K2.6,bh-mcpmark-verified,72.83,https://mcpmark.ai/leaderboard/verified,kimi-k2.6@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-pro,DeepSeek V4 Pro,bh-mcpmark-verified,71.65,https://mcpmark.ai/leaderboard/verified,deepseek-v4-pro@max,2026-12-16,

@@ -1,0 +1,24 @@
+modelId,model,benchmarkId,effortUnstated,value,rank,sourceUrl,variantId,observedAt
+claude-opus-5.5,Opus 5.5,bg-senior-swe-bench,False,39.3,1,https://senior-swe-bench.snorkel.ai/agents,claude-opus-5.5@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-senior-swe-bench,False,36.8,2,https://senior-swe-bench.snorkel.ai/agents,gpt-6-astra@high,2026-12-16
+claude-fable-5,Fable 5,bg-senior-swe-bench,False,34.7,4,https://senior-swe-bench.snorkel.ai/agents,claude-fable-5@high,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-senior-swe-bench,False,34.7,3,https://senior-swe-bench.snorkel.ai/agents,claude-fable-5.1@medium,2026-12-16
+claude-opus-5,Opus 5,bg-senior-swe-bench,False,34.7,5,https://senior-swe-bench.snorkel.ai/agents,claude-opus-5@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-senior-swe-bench,False,34.7,6,https://senior-swe-bench.snorkel.ai/agents,gpt-5.6-sol@xhigh,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-senior-swe-bench,False,30.5,7,https://senior-swe-bench.snorkel.ai/agents,claude-opus-4.8@max,2026-12-16
+gpt-5.5,GPT-5.5,bg-senior-swe-bench,False,29.5,8,https://senior-swe-bench.snorkel.ai/agents,gpt-5.5@xhigh,2026-12-16
+claude-sonnet-5,Sonnet 5,bg-senior-swe-bench,False,28.000000000000004,9,https://senior-swe-bench.snorkel.ai/agents,claude-sonnet-5@max,2026-12-16
+gemini-4,Gemini 4 Argon,bg-senior-swe-bench,False,27.699999999999996,10,https://senior-swe-bench.snorkel.ai/agents,gemini-4@medium,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-senior-swe-bench,False,27.399999999999995,12,https://senior-swe-bench.snorkel.ai/agents,gpt-5.6-terra@high,2026-12-16
+grok-4.7,Grok 4.7,bg-senior-swe-bench,False,27.399999999999995,11,https://senior-swe-bench.snorkel.ai/agents,grok-4.7@xhigh,2026-12-16
+grok-4.6,Grok 4.6,bg-senior-swe-bench,False,26.3,13,https://senior-swe-bench.snorkel.ai/agents,grok-4.6@high,2026-12-16
+grok-4.5,Grok 4.5,bg-senior-swe-bench,False,23.2,14,https://senior-swe-bench.snorkel.ai/agents,grok-4.5@medium,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-senior-swe-bench,False,22.7,15,https://senior-swe-bench.snorkel.ai/agents,deepseek-v4.1-flash@high,2026-12-16
+minimax-m3,MiniMax M3,bg-senior-swe-bench,True,21.1,16,https://senior-swe-bench.snorkel.ai/agents,minimax-m3@default,2026-12-16
+kimi-k3,Kimi K3,bg-senior-swe-bench,False,20.2,17,https://senior-swe-bench.snorkel.ai/agents,kimi-k3@max,2026-12-16
+claude-opus-4.7,Opus 4.7,bg-senior-swe-bench,False,18.1,18,https://senior-swe-bench.snorkel.ai/agents,claude-opus-4.7@max,2026-12-16
+glm-5.2,GLM 5.2,bg-senior-swe-bench,False,17.9,19,https://senior-swe-bench.snorkel.ai/agents,glm-5.2@max,2026-12-16
+gpt-5.4,GPT-5.4,bg-senior-swe-bench,False,16.8,20,https://senior-swe-bench.snorkel.ai/agents,gpt-5.4@xhigh,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,bg-senior-swe-bench,False,14.7,21,https://senior-swe-bench.snorkel.ai/agents,gemini-3.7-flash@high,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,bg-senior-swe-bench,False,6.3,22,https://senior-swe-bench.snorkel.ai/agents,gemini-3.5-flash@high,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-senior-swe-bench,False,2.1,23,https://senior-swe-bench.snorkel.ai/agents,gemini-3.1-pro@high,2026-12-16

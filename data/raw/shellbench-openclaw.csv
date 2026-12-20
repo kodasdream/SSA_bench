@@ -1,0 +1,20 @@
+modelId,model,benchmarkId,value,harness,sourceUrl,costUsd,note,variantId,observedAt
+gpt-6-astra,GPT-6 Astra,shellbench-openclaw,62.4,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,1.94,"in OpenClaw, three reasoning efforts averaged",gpt-6-astra@max,2026-12-16
+claude-fable-5.2,Fable 5.2,shellbench-openclaw,60,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,0.93,"in OpenClaw, three reasoning efforts averaged",claude-fable-5.2@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,shellbench-openclaw,63,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,0.33,"in OpenClaw, three reasoning efforts averaged",gpt-6.1-sol@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,shellbench-openclaw,59.6,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,,"in OpenClaw, three reasoning efforts averaged",gpt-6.2-astra@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,shellbench-openclaw,60,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,0.36,"in OpenClaw, three reasoning efforts averaged",gemini-4-carbon@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,shellbench-openclaw,53.6,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,,"in OpenClaw, three reasoning efforts averaged",gpt-6.2-sol@max,2026-12-16
+hy-4,Hy4,shellbench-openclaw,47.4,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,,"in OpenClaw, three reasoning efforts averaged",hy-4@max,2026-12-16
+aa-muse-wonder-full,Muse Wonder Full,shellbench-openclaw,48.7,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,0.63,"in OpenClaw, three reasoning efforts averaged",aa-muse-wonder-full@max,2026-12-16
+claude-opus-5.5,Opus 5.5,shellbench-openclaw,49.3,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,0.35,"in OpenClaw, three reasoning efforts averaged",claude-opus-5.5@max,2026-12-16
+aa-muse-wonder,Muse Wonder,shellbench-openclaw,37.4,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,0.54,"in OpenClaw, three reasoning efforts averaged",aa-muse-wonder@max,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,shellbench-openclaw,39.6,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,0.028,"in OpenClaw, three reasoning efforts averaged",deepseek-v4.1-flash-1017@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,shellbench-openclaw,37.4,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,0.15,"in OpenClaw, three reasoning efforts averaged",claude-sonnet-5.5@max,2026-12-16
+qwen-3.8-flash,Qwen 3.8 Flash,shellbench-openclaw,31.2,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,,"in OpenClaw, three reasoning efforts averaged",qwen-3.8-flash@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,shellbench-openclaw,36.6,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,0.34,"in OpenClaw, three reasoning efforts averaged",kimi-k3.1@max,2026-12-16
+inkling-2-small,Inkling 2 Small,shellbench-openclaw,31,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,,"in OpenClaw, three reasoning efforts averaged",inkling-2-small@max,2026-12-16
+mimo-v2.6-pro,MiMo V2.6 Pro,shellbench-openclaw,33.3,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,,"in OpenClaw, three reasoning efforts averaged",mimo-v2.6-pro@max,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,shellbench-openclaw,22.3,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,0.069,"in OpenClaw, three reasoning efforts averaged",deepseek-v4-pro-0813@max,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,shellbench-openclaw,19.6,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,,"in OpenClaw, three reasoning efforts averaged",glm-5.3-flash@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,shellbench-openclaw,20.3,OpenClaw,https://openclaw.ai/blog/shellbench-december-update,0.019,"in OpenClaw, three reasoning efforts averaged",gpt-6-luna@max,2026-12-16

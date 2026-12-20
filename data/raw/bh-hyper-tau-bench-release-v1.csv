@@ -1,0 +1,7 @@
+modelId,model,benchmarkId,value,sourceUrl,harness,variantId,observedAt
+gpt-5.6-sol,GPT-5.6 Sol,bh-hyper-tau-bench-release-v1,22,https://raw.githubusercontent.com/sierra-research/hyper-tau-bench/main/web/leaderboard/public/hyper-submissions/codex_gpt-5.6-sol/submission.json,Codex,gpt-5.6-sol@xhigh,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bh-hyper-tau-bench-release-v1,18,https://raw.githubusercontent.com/sierra-research/hyper-tau-bench/main/web/leaderboard/public/hyper-submissions/codex_gpt-5.6-terra/submission.json,Codex,gpt-5.6-terra@xhigh,2026-12-16
+claude-opus-5,Opus 5,bh-hyper-tau-bench-release-v1,23.9,https://raw.githubusercontent.com/sierra-research/hyper-tau-bench/main/web/leaderboard/public/hyper-submissions/claude-code_claude-opus-5/submission.json,Claude Code,claude-opus-5@max,2026-12-16
+claude-sonnet-5,Sonnet 5,bh-hyper-tau-bench-release-v1,14.9,https://raw.githubusercontent.com/sierra-research/hyper-tau-bench/main/web/leaderboard/public/hyper-submissions/claude-code_claude-sonnet-5/submission.json,Claude Code,claude-sonnet-5@max,2026-12-16
+kimi-k3,Kimi K3,bh-hyper-tau-bench-release-v1,16.1,https://raw.githubusercontent.com/sierra-research/hyper-tau-bench/main/web/leaderboard/public/hyper-submissions/kimi-code_kimi-k3/submission.json,Kimi Code,kimi-k3@max,2026-12-16
+kimi-k3,Kimi K3,bh-hyper-tau-bench-release-v1,17.9,https://raw.githubusercontent.com/sierra-research/hyper-tau-bench/main/web/leaderboard/public/hyper-submissions/opencode_kimi-k3/submission.json,OpenCode,kimi-k3@max,2026-12-16

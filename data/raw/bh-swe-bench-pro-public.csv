@@ -1,0 +1,25 @@
+modelId,model,benchmarkId,value,sourceUrl,note,variantId,observedAt
+muse-spark-1.1,Muse Spark 1.1,bh-swe-bench-pro-public,61.5,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,muse-spark-1.1@max,2026-12-16
+gpt-5.4,GPT-5.4,bh-swe-bench-pro-public,59.1,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,gpt-5.4@xhigh,2026-12-16
+aa-muse-spark,Muse Spark,bh-swe-bench-pro-public,55,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,aa-muse-spark@default,2026-12-16
+claude-opus-4.6,Opus 4.6,bh-swe-bench-pro-public,51.9,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,claude-opus-4.6@max,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bh-swe-bench-pro-public,46.1,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,gemini-3.1-pro@high,2026-12-16
+claude-opus-4.5,Opus 4.5,bh-swe-bench-pro-public,45.89,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,claude-opus-4.5@max,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,bh-swe-bench-pro-public,43.6,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,claude-sonnet-4.5@high,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bh-swe-bench-pro-public,43.3,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,gemini-3-pro@high,2026-12-16
+claude-sonnet-4,Sonnet 4,bh-swe-bench-pro-public,42.7,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,claude-sonnet-4@high,2026-12-16
+gpt-5,GPT-5,bh-swe-bench-pro-public,41.78,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,gpt-5@high,2026-12-16
+gpt-5.2-codex,GPT-5.2 Codex,bh-swe-bench-pro-public,41.04,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,gpt-5.2-codex@xhigh,2026-12-16
+claude-haiku-4.5,Haiku 4.5,bh-swe-bench-pro-public,39.45,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,claude-haiku-4.5@xhigh,2026-12-16
+qwen-3-coder,Qwen 3 Coder,bh-swe-bench-pro-public,38.7,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,qwen-3-coder@medium,2026-12-16
+gemini-3-flash,Gemini 3 Flash,bh-swe-bench-pro-public,34.63,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,gemini-3-flash@high,2026-12-16
+gpt-5.2,GPT-5.2,bh-swe-bench-pro-public,29.94,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,gpt-5.2@xhigh,2026-12-16
+kimi-k2,Kimi K2,bh-swe-bench-pro-public,27.67,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,kimi-k2@medium,2026-12-16
+qwen-3-235b-a22b,Qwen 3 235B-A22B,bh-swe-bench-pro-public,21.41,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,qwen-3-235b-a22b@xhigh,2026-12-16
+gpt-oss-120b,gpt-oss-120b,bh-swe-bench-pro-public,16.2,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,gpt-oss-120b@high,2026-12-16
+deepseek-v3.2,DeepSeek V3.2,bh-swe-bench-pro-public,15.56,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,deepseek-v3.2@high,2026-12-16
+gemma-3-27b-it,Gemma 3 27B IT,bh-swe-bench-pro-public,11.38,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,gemma-3-27b-it@medium,2026-12-16
+llama-3.1-405b,Llama 3.1 405b,bh-swe-bench-pro-public,11.18,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,llama-3.1-405b@none,2026-12-16
+glm-4.6,GLM 4.6,bh-swe-bench-pro-public,9.67,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,glm-4.6@none,2026-12-16
+llama-4-maverick,Llama 4 Maverick,bh-swe-bench-pro-public,5.24,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,llama-4-maverick@high,2026-12-16
+codestral-2405,Codestral 2405,bh-swe-bench-pro-public,1.51,https://labs.scale.com/leaderboard/swe_bench_pro_public,self-reported by the model's vendor,codestral-2405@default,2026-12-16

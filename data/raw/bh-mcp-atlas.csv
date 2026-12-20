@@ -1,0 +1,35 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+muse-spark-1.1,Muse Spark 1.1,bh-mcp-atlas,88.1,https://labs.scale.com/leaderboard/mcp_atlas,muse-spark-1.1@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5.1,Fable 5.1,bh-mcp-atlas,87.2,https://labs.scale.com/leaderboard/mcp_atlas,claude-fable-5.1@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5,Opus 5,bh-mcp-atlas,85.8,https://labs.scale.com/leaderboard/mcp_atlas,claude-opus-5@xhigh,2026-12-16,
+qwen-3.8,Qwen 3.8,bh-mcp-atlas,84.5,https://labs.scale.com/leaderboard/mcp_atlas,qwen-3.8@xhigh,2026-12-16,
+glm-5.3,GLM 5.3,bh-mcp-atlas,84.2,https://labs.scale.com/leaderboard/mcp_atlas,glm-5.3@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.5-flash,Gemini 3.5 Flash,bh-mcp-atlas,83.6,https://labs.scale.com/leaderboard/mcp_atlas,gemini-3.5-flash@high,2026-12-16,
+claude-fable-5,Fable 5,bh-mcp-atlas,83.3,https://labs.scale.com/leaderboard/mcp_atlas,claude-fable-5@max,2026-12-16,effort unspecified; attributed to max
+kimi-k3,Kimi K3,bh-mcp-atlas,82.3,https://labs.scale.com/leaderboard/mcp_atlas,kimi-k3@max,2026-12-16,
+aa-muse-spark,Muse Spark,bh-mcp-atlas,82.2,https://labs.scale.com/leaderboard/mcp_atlas,aa-muse-spark@default,2026-12-16,
+claude-opus-4.8,Opus 4.8,bh-mcp-atlas,82.2,https://labs.scale.com/leaderboard/mcp_atlas,claude-opus-4.8@max,2026-12-16,
+gpt-5.6-sol,GPT-5.6 Sol,bh-mcp-atlas,81.8,https://labs.scale.com/leaderboard/mcp_atlas,gpt-5.6-sol@max,2026-12-16,effort unspecified; attributed to max
+inkling-small,Inkling Small,bh-mcp-atlas,79.2,https://labs.scale.com/leaderboard/mcp_atlas,inkling-small@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.7,Opus 4.7,bh-mcp-atlas,79.1,https://labs.scale.com/leaderboard/mcp_atlas,claude-opus-4.7@max,2026-12-16,
+gemini-3.1-pro,Gemini 3.1 Pro,bh-mcp-atlas,78.2,https://labs.scale.com/leaderboard/mcp_atlas,gemini-3.1-pro@high,2026-12-16,
+glm-5.2,GLM 5.2,bh-mcp-atlas,77.8,https://labs.scale.com/leaderboard/mcp_atlas,glm-5.2@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.6,Opus 4.6,bh-mcp-atlas,76.8,https://labs.scale.com/leaderboard/mcp_atlas,claude-opus-4.6@max,2026-12-16,
+inkling,Inkling,bh-mcp-atlas,76,https://labs.scale.com/leaderboard/mcp_atlas,inkling@xhigh,2026-12-16,
+glm-5.1,GLM 5.1,bh-mcp-atlas,75.6,https://labs.scale.com/leaderboard/mcp_atlas,glm-5.1@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.5,GPT-5.5,bh-mcp-atlas,75.3,https://labs.scale.com/leaderboard/mcp_atlas,gpt-5.5@xhigh,2026-12-16,
+gpt-5.4,GPT-5.4,bh-mcp-atlas,70.6,https://labs.scale.com/leaderboard/mcp_atlas,gpt-5.4@xhigh,2026-12-16,
+gemini-3-pro,Gemini 3 Pro,bh-mcp-atlas,70.3,https://labs.scale.com/leaderboard/mcp_atlas,gemini-3-pro@high,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.5,Opus 4.5,bh-mcp-atlas,69.8,https://labs.scale.com/leaderboard/mcp_atlas,claude-opus-4.5@high,2026-12-16,
+claude-sonnet-4.6,Sonnet 4.6,bh-mcp-atlas,69.5,https://labs.scale.com/leaderboard/mcp_atlas,claude-sonnet-4.6@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.2,GPT-5.2,bh-mcp-atlas,67.6,https://labs.scale.com/leaderboard/mcp_atlas,gpt-5.2@xhigh,2026-12-16,
+kimi-k2.5,Kimi K2.5,bh-mcp-atlas,64.4,https://labs.scale.com/leaderboard/mcp_atlas,kimi-k2.5@max,2026-12-16,effort unspecified; attributed to max
+nemotron-3-ultra,Nemotron 3 Ultra,bh-mcp-atlas,63.1,https://labs.scale.com/leaderboard/mcp_atlas,nemotron-3-ultra@max,2026-12-16,effort unspecified; attributed to max
+gemini-3-flash,Gemini 3 Flash,bh-mcp-atlas,62,https://labs.scale.com/leaderboard/mcp_atlas,gemini-3-flash@high,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4.5,Sonnet 4.5,bh-mcp-atlas,59.5,https://labs.scale.com/leaderboard/mcp_atlas,claude-sonnet-4.5@high,2026-12-16,effort unspecified; attributed to max
+glm-4.7,GLM 4.7,bh-mcp-atlas,58.1,https://labs.scale.com/leaderboard/mcp_atlas,glm-4.7@none,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,bh-mcp-atlas,57.1,https://labs.scale.com/leaderboard/mcp_atlas,gemini-3.1-flash-lite@high,2026-12-16,
+gpt-5.4-mini,GPT-5.4 Mini,bh-mcp-atlas,56.7,https://labs.scale.com/leaderboard/mcp_atlas,gpt-5.4-mini@xhigh,2026-12-16,
+gpt-5.1,GPT-5.1,bh-mcp-atlas,50.1,https://labs.scale.com/leaderboard/mcp_atlas,gpt-5.1@high,2026-12-16,
+o3-pro,o3 pro,bh-mcp-atlas,44.5,https://labs.scale.com/leaderboard/mcp_atlas,o3-pro@high,2026-12-16,effort unspecified; attributed to max
+claude-haiku-4.5,Haiku 4.5,bh-mcp-atlas,40.2,https://labs.scale.com/leaderboard/mcp_atlas,claude-haiku-4.5@xhigh,2026-12-16,effort unspecified; attributed to max

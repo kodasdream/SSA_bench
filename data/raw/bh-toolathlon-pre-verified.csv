@@ -1,0 +1,36 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+gemini-3.5-flash,Gemini 3.5 Flash,bh-toolathlon-pre-verified,56.5,https://toolathlon.xyz/docs/leaderboard,gemini-3.5-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-pro,DeepSeek V4 Pro,bh-toolathlon-pre-verified,52.8,https://toolathlon.xyz/docs/leaderboard,deepseek-v4-pro@max,2026-12-16,
+claude-opus-4.7,Opus 4.7,bh-toolathlon-pre-verified,52.8,https://toolathlon.xyz/docs/leaderboard,claude-opus-4.7@max,2026-12-16,effort unspecified; attributed to max
+gemini-3-flash,Gemini 3 Flash,bh-toolathlon-pre-verified,49.4,https://toolathlon.xyz/docs/leaderboard,gemini-3-flash@high,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-pro,Gemini 3.1 Pro,bh-toolathlon-pre-verified,48.8,https://toolathlon.xyz/docs/leaderboard,gemini-3.1-pro@high,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-flash,DeepSeek V4 Flash,bh-toolathlon-pre-verified,48.2,https://toolathlon.xyz/docs/leaderboard,deepseek-v4-flash@max,2026-12-16,
+claude-sonnet-4.6,Sonnet 4.6,bh-toolathlon-pre-verified,44.8,https://toolathlon.xyz/docs/leaderboard,claude-sonnet-4.6@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.2,GPT-5.2,bh-toolathlon-pre-verified,43.8,https://toolathlon.xyz/docs/leaderboard,gpt-5.2@xhigh,2026-12-16,
+claude-opus-4.5,Opus 4.5,bh-toolathlon-pre-verified,43.5,https://toolathlon.xyz/docs/leaderboard,claude-opus-4.5@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.2,GPT-5.2,bh-toolathlon-pre-verified,41.7,https://toolathlon.xyz/docs/leaderboard,gpt-5.2@high,2026-12-16,
+minimax-m2.1,MiniMax M2.1,bh-toolathlon-pre-verified,40.7,https://toolathlon.xyz/docs/leaderboard,minimax-m2.1@default,2026-12-16,
+glm-5,GLM 5,bh-toolathlon-pre-verified,39.2,https://toolathlon.xyz/docs/leaderboard,glm-5@high,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4.5,Sonnet 4.5,bh-toolathlon-pre-verified,38.9,https://toolathlon.xyz/docs/leaderboard,claude-sonnet-4.5@high,2026-12-16,effort unspecified; attributed to max
+gpt-5,GPT-5,bh-toolathlon-pre-verified,37.7,https://toolathlon.xyz/docs/leaderboard,gpt-5@high,2026-12-16,
+qwen-3.5-plus,Qwen 3.5 Plus,bh-toolathlon-pre-verified,37.7,https://toolathlon.xyz/docs/leaderboard,qwen-3.5-plus@none,2026-12-16,effort unspecified; attributed to max
+gpt-5.1,GPT-5.1,bh-toolathlon-pre-verified,37,https://toolathlon.xyz/docs/leaderboard,gpt-5.1@high,2026-12-16,
+gemini-3-pro,Gemini 3 Pro,bh-toolathlon-pre-verified,36.4,https://toolathlon.xyz/docs/leaderboard,gemini-3-pro@high,2026-12-16,effort unspecified; attributed to max
+deepseek-v3.2,DeepSeek V3.2,bh-toolathlon-pre-verified,35.2,https://toolathlon.xyz/docs/leaderboard,deepseek-v3.2@high,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4,Sonnet 4,bh-toolathlon-pre-verified,29.9,https://toolathlon.xyz/docs/leaderboard,claude-sonnet-4@high,2026-12-16,effort unspecified; attributed to max
+kimi-k2.5,Kimi K2.5,bh-toolathlon-pre-verified,27.8,https://toolathlon.xyz/docs/leaderboard,kimi-k2.5@max,2026-12-16,effort unspecified; attributed to max
+grok-4,Grok 4,bh-toolathlon-pre-verified,27.5,https://toolathlon.xyz/docs/leaderboard,grok-4@high,2026-12-16,effort unspecified; attributed to max
+claude-haiku-4.5,Haiku 4.5,bh-toolathlon-pre-verified,26.2,https://toolathlon.xyz/docs/leaderboard,claude-haiku-4.5@xhigh,2026-12-16,effort unspecified; attributed to max
+glm-4.7,GLM 4.7,bh-toolathlon-pre-verified,23.8,https://toolathlon.xyz/docs/leaderboard,glm-4.7@none,2026-12-16,effort unspecified; attributed to max
+glm-4.6,GLM 4.6,bh-toolathlon-pre-verified,18.8,https://toolathlon.xyz/docs/leaderboard,glm-4.6@none,2026-12-16,effort unspecified; attributed to max
+aa-grok-code-fast-1,Grok Code Fast 1,bh-toolathlon-pre-verified,18.5,https://toolathlon.xyz/docs/leaderboard,aa-grok-code-fast-1@default,2026-12-16,
+grok-4-fast,Grok 4 Fast,bh-toolathlon-pre-verified,18.5,https://toolathlon.xyz/docs/leaderboard,grok-4-fast@none,2026-12-16,effort unspecified; attributed to max
+kimi-k2-thinking,Kimi K2 Thinking,bh-toolathlon-pre-verified,17.6,https://toolathlon.xyz/docs/leaderboard,kimi-k2-thinking@default,2026-12-16,
+o3,o3,bh-toolathlon-pre-verified,17,https://toolathlon.xyz/docs/leaderboard,o3@high,2026-12-16,effort unspecified; attributed to max
+o4-mini,o4 mini,bh-toolathlon-pre-verified,14.8,https://toolathlon.xyz/docs/leaderboard,o4-mini@high,2026-12-16,effort unspecified; attributed to max
+gpt-5-mini,GPT-5 Mini,bh-toolathlon-pre-verified,14.5,https://toolathlon.xyz/docs/leaderboard,gpt-5-mini@high,2026-12-16,effort unspecified; attributed to max
+qwen-3-coder,Qwen 3 Coder,bh-toolathlon-pre-verified,14.5,https://toolathlon.xyz/docs/leaderboard,qwen-3-coder@medium,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,bh-toolathlon-pre-verified,14.2,https://toolathlon.xyz/docs/leaderboard,gemini-3.1-flash-lite@high,2026-12-16,effort unspecified; attributed to max
+kimi-k2-0905,Kimi K2 0905,bh-toolathlon-pre-verified,13,https://toolathlon.xyz/docs/leaderboard,kimi-k2-0905@default,2026-12-16,
+gemini-2.5-pro,Gemini 2.5 Pro,bh-toolathlon-pre-verified,10.5,https://toolathlon.xyz/docs/leaderboard,gemini-2.5-pro@high,2026-12-16,effort unspecified; attributed to max
+gemini-2.5-flash,Gemini 2.5 Flash,bh-toolathlon-pre-verified,3.7,https://toolathlon.xyz/docs/leaderboard,gemini-2.5-flash@medium,2026-12-16,effort unspecified; attributed to max

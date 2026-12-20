@@ -1,0 +1,18 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gpt-6.2-astra,GPT-6.2 Astra,bg-openworldengineer,False,67.02393543956045,https://openworldengineer.mercor.com/,gpt-6.2-astra@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-openworldengineer,False,55.174759615384616,https://openworldengineer.mercor.com/,gpt-6.2-sol@max,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-openworldengineer,False,54.567355769230765,https://openworldengineer.mercor.com/,claude-fable-5.2@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-openworldengineer,False,44.20485576923077,https://openworldengineer.mercor.com/,gpt-6-astra@max,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-openworldengineer,False,41.59129807692308,https://openworldengineer.mercor.com/,claude-opus-5.5@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-openworldengineer,False,41.15798076923077,https://openworldengineer.mercor.com/,gpt-6.1-sol@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-openworldengineer,False,38.99533653846154,https://openworldengineer.mercor.com/,claude-sonnet-5.5@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-openworldengineer,False,38.13955128205128,https://openworldengineer.mercor.com/,gemini-4-neon@xhigh,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-openworldengineer,False,32.75735576923077,https://openworldengineer.mercor.com/,gemini-4-carbon@high,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-openworldengineer,False,29.118028846153848,https://openworldengineer.mercor.com/,claude-fable-5.1@max,2026-12-16
+gemini-4,Gemini 4 Argon,bg-openworldengineer,False,24.071971153846153,https://openworldengineer.mercor.com/,gemini-4@high,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-openworldengineer,False,13.56889423076923,https://openworldengineer.mercor.com/,kimi-k3.1@max,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-openworldengineer,False,12.737644230769229,https://openworldengineer.mercor.com/,aa-muse-wonder@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-openworldengineer,False,12.37,https://openworldengineer.mercor.com/,deepseek-v4.1-flash@max,2026-12-16
+glm-5.3,GLM 5.3,bg-openworldengineer,False,11.84221153846154,https://openworldengineer.mercor.com/,glm-5.3@max,2026-12-16
+grok-4.7,Grok 4.7,bg-openworldengineer,False,7.026346153846154,https://openworldengineer.mercor.com/,grok-4.7@xhigh,2026-12-16
+inkling,Inkling,bg-openworldengineer,False,1.1229326923076923,https://openworldengineer.mercor.com/,inkling@max,2026-12-16

@@ -1,0 +1,52 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+minicpm-sala,MiniCPM-SALA,bg-humaneval,True,95.12,https://llm-stats.com/benchmarks/humaneval,minicpm-sala@default,2026-12-16
+kimi-k2,Kimi K2,bg-humaneval,True,94.5,https://llm-stats.com/benchmarks/humaneval,kimi-k2@default,2026-12-16
+claude-sonnet-3.5,Sonnet 3.5,bg-humaneval,True,93.7,https://llm-stats.com/benchmarks/humaneval,claude-sonnet-3.5@default,2026-12-16
+gpt-5,GPT-5,bg-humaneval,True,93.4,https://llm-stats.com/benchmarks/humaneval,gpt-5@default,2026-12-16
+qwen-2.5-coder,Qwen 2.5 Coder,bg-humaneval,True,92.7,https://llm-stats.com/benchmarks/humaneval,qwen-2.5-coder@default,2026-12-16
+o1-mini,o1 mini,bg-humaneval,True,92.4,https://llm-stats.com/benchmarks/humaneval,o1-mini@default,2026-12-16
+aa-sarvam-30b,Sarvam 30B (High),bg-humaneval,True,92.10000000000001,https://llm-stats.com/benchmarks/humaneval,aa-sarvam-30b@default,2026-12-16
+mistral-large-2,Mistral Large 2,bg-humaneval,True,92,https://llm-stats.com/benchmarks/humaneval,mistral-large-2@default,2026-12-16
+qwen-2.5-vl-32b,Qwen 2.5 VL 32B,bg-humaneval,True,91.5,https://llm-stats.com/benchmarks/humaneval,qwen-2.5-vl-32b@default,2026-12-16
+gpt-4o,GPT-4o,bg-humaneval,True,90.2,https://llm-stats.com/benchmarks/humaneval,gpt-4o@default,2026-12-16
+deepseek-v2.5,DeepSeek V2.5,bg-humaneval,True,89,https://llm-stats.com/benchmarks/humaneval,deepseek-v2.5@default,2026-12-16
+llama-3.1-405b,Llama 3.1 405b,bg-humaneval,True,89,https://llm-stats.com/benchmarks/humaneval,llama-3.1-405b@default,2026-12-16
+aa-nova-pro,Nova Pro,bg-humaneval,True,89,https://llm-stats.com/benchmarks/humaneval,aa-nova-pro@default,2026-12-16
+longcat-flash-chat,LongCat Flash Chat,bg-humaneval,True,88.41,https://llm-stats.com/benchmarks/humaneval,longcat-flash-chat@default,2026-12-16
+mistral-small-3.1,Mistral Small 3.1,bg-humaneval,True,88.41,https://llm-stats.com/benchmarks/humaneval,mistral-small-3.1@default,2026-12-16
+grok-2,Grok 2,bg-humaneval,True,88.4,https://llm-stats.com/benchmarks/humaneval,grok-2@default,2026-12-16
+llama-3.3-70b,Llama 3.3 70b,bg-humaneval,True,88.4,https://llm-stats.com/benchmarks/humaneval,llama-3.3-70b@default,2026-12-16
+qwen-2.5-32b,Qwen 2.5 32B,bg-humaneval,True,88.4,https://llm-stats.com/benchmarks/humaneval,qwen-2.5-32b@default,2026-12-16
+claude-haiku-3.5,Haiku 3.5,bg-humaneval,True,88.1,https://llm-stats.com/benchmarks/humaneval,claude-haiku-3.5@default,2026-12-16
+o1,o1,bg-humaneval,True,88.1,https://llm-stats.com/benchmarks/humaneval,o1@default,2026-12-16
+gpt-4.5,GPT-4.5,bg-humaneval,True,88,https://llm-stats.com/benchmarks/humaneval,gpt-4.5@default,2026-12-16
+gemma-3-27b,Gemma 3 27B,bg-humaneval,True,87.8,https://llm-stats.com/benchmarks/humaneval,gemma-3-27b@default,2026-12-16
+gpt-4o-mini,GPT-4o mini,bg-humaneval,True,87.2,https://llm-stats.com/benchmarks/humaneval,gpt-4o-mini@default,2026-12-16
+gpt-4-turbo,GPT-4 Turbo,bg-humaneval,True,87.1,https://llm-stats.com/benchmarks/humaneval,gpt-4-turbo@default,2026-12-16
+qwen-2.5-72b,Qwen 2.5 72B,bg-humaneval,True,86.6,https://llm-stats.com/benchmarks/humaneval,qwen-2.5-72b@default,2026-12-16
+qwen-2-72b,Qwen 2 72B,bg-humaneval,True,86,https://llm-stats.com/benchmarks/humaneval,qwen-2-72b@default,2026-12-16
+grok-2-mini,Grok 2 Mini,bg-humaneval,True,85.7,https://llm-stats.com/benchmarks/humaneval,grok-2-mini@default,2026-12-16
+gemma-3-12b,Gemma 3 12B,bg-humaneval,True,85.39999999999999,https://llm-stats.com/benchmarks/humaneval,gemma-3-12b@default,2026-12-16
+aa-nova-lite,Nova Lite,bg-humaneval,True,85.39999999999999,https://llm-stats.com/benchmarks/humaneval,aa-nova-lite@default,2026-12-16
+claude-opus-3,Opus 3,bg-humaneval,True,84.89999999999999,https://llm-stats.com/benchmarks/humaneval,claude-opus-3@default,2026-12-16
+mistral-small-3,Mistral Small 3,bg-humaneval,True,84.8,https://llm-stats.com/benchmarks/humaneval,mistral-small-3@default,2026-12-16
+qwen-2.5-7b,Qwen 2.5 7B,bg-humaneval,True,84.8,https://llm-stats.com/benchmarks/humaneval,qwen-2.5-7b@default,2026-12-16
+gemini-1.5-pro,Gemini 1.5 Pro,bg-humaneval,True,84.1,https://llm-stats.com/benchmarks/humaneval,gemini-1.5-pro@default,2026-12-16
+qwen-2.5-14b,Qwen 2.5 14B,bg-humaneval,True,83.5,https://llm-stats.com/benchmarks/humaneval,qwen-2.5-14b@default,2026-12-16
+aa-phi-4,Phi-4,bg-humaneval,True,82.6,https://llm-stats.com/benchmarks/humaneval,aa-phi-4@default,2026-12-16
+codestral,Codestral,bg-humaneval,True,81.10000000000001,https://llm-stats.com/benchmarks/humaneval,codestral@default,2026-12-16
+aa-nova-micro,Nova Micro,bg-humaneval,True,81.10000000000001,https://llm-stats.com/benchmarks/humaneval,aa-nova-micro@default,2026-12-16
+llama-3.1-70b,Llama 3.1 70b,bg-humaneval,True,80.5,https://llm-stats.com/benchmarks/humaneval,llama-3.1-70b@default,2026-12-16
+qwen-2-7b,Qwen 2 7B,bg-humaneval,True,79.9,https://llm-stats.com/benchmarks/humaneval,qwen-2-7b@default,2026-12-16
+qwen-2.5-omni-7b,Qwen 2.5 Omni 7B,bg-humaneval,True,78.7,https://llm-stats.com/benchmarks/humaneval,qwen-2.5-omni-7b@default,2026-12-16
+claude-haiku-3,Haiku 3,bg-humaneval,True,75.9,https://llm-stats.com/benchmarks/humaneval,claude-haiku-3@default,2026-12-16
+gemini-1.5-flash,Gemini 1.5 Flash,bg-humaneval,True,74.3,https://llm-stats.com/benchmarks/humaneval,gemini-1.5-flash@default,2026-12-16
+grok-1.5,Grok 1.5,bg-humaneval,True,74.1,https://llm-stats.com/benchmarks/humaneval,grok-1.5@default,2026-12-16
+claude-sonnet-3,Sonnet 3,bg-humaneval,True,73,https://llm-stats.com/benchmarks/humaneval,claude-sonnet-3@default,2026-12-16
+llama-3.1-8b,Llama 3.1 8b,bg-humaneval,True,72.6,https://llm-stats.com/benchmarks/humaneval,llama-3.1-8b@default,2026-12-16
+gemma-3-4b,Gemma 3 4B,bg-humaneval,True,71.3,https://llm-stats.com/benchmarks/humaneval,gemma-3-4b@default,2026-12-16
+gpt-3.5,GPT-3.5,bg-humaneval,True,68,https://llm-stats.com/benchmarks/humaneval,gpt-3.5@default,2026-12-16
+gpt-4,GPT-4,bg-humaneval,True,67,https://llm-stats.com/benchmarks/humaneval,gpt-4@default,2026-12-16
+gemma-2-27b,Gemma 2 27B,bg-humaneval,True,51.800000000000004,https://llm-stats.com/benchmarks/humaneval,gemma-2-27b@default,2026-12-16
+gemma-3-1b,Gemma 3 1B,bg-humaneval,True,41.5,https://llm-stats.com/benchmarks/humaneval,gemma-3-1b@default,2026-12-16
+gemma-2-9b,Gemma 2 9B,bg-humaneval,True,40.2,https://llm-stats.com/benchmarks/humaneval,gemma-2-9b@default,2026-12-16

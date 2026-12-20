@@ -1,0 +1,26 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+gpt-5.3-codex,GPT-5.3 Codex,bh-slopbench,1.9,https://uncommon-sandpiper-321.convex.cloud/api/query,gpt-5.3-codex@xhigh,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,bh-slopbench,3.8,https://uncommon-sandpiper-321.convex.cloud/api/query,claude-opus-4.8@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.4,GPT-5.4,bh-slopbench,4.3,https://uncommon-sandpiper-321.convex.cloud/api/query,gpt-5.4@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.3,GPT-5.3,bh-slopbench,5.7,https://uncommon-sandpiper-321.convex.cloud/api/query,gpt-5.3@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.4-mini,GPT-5.4 Mini,bh-slopbench,5.7,https://uncommon-sandpiper-321.convex.cloud/api/query,gpt-5.4-mini@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.5,GPT-5.5,bh-slopbench,5.7,https://uncommon-sandpiper-321.convex.cloud/api/query,gpt-5.5@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.4-nano,GPT-5.4 Nano,bh-slopbench,7.5,https://uncommon-sandpiper-321.convex.cloud/api/query,gpt-5.4-nano@xhigh,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4.6,Sonnet 4.6,bh-slopbench,9.8,https://uncommon-sandpiper-321.convex.cloud/api/query,claude-sonnet-4.6@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.7,Opus 4.7,bh-slopbench,11.3,https://uncommon-sandpiper-321.convex.cloud/api/query,claude-opus-4.7@max,2026-12-16,effort unspecified; attributed to max
+grok-4.20,Grok 4.20,bh-slopbench,13.2,https://uncommon-sandpiper-321.convex.cloud/api/query,grok-4.20@xhigh,2026-12-16,effort unspecified; attributed to max
+gemini-3-flash,Gemini 3 Flash,bh-slopbench,15.1,https://uncommon-sandpiper-321.convex.cloud/api/query,gemini-3-flash@high,2026-12-16,effort unspecified; attributed to max
+claude-haiku-4.5,Haiku 4.5,bh-slopbench,15.1,https://uncommon-sandpiper-321.convex.cloud/api/query,claude-haiku-4.5@xhigh,2026-12-16,effort unspecified; attributed to max
+claude-fable-5,Fable 5,bh-slopbench,15.1,https://uncommon-sandpiper-321.convex.cloud/api/query,claude-fable-5@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.4-pro,GPT-5.4 Pro,bh-slopbench,17,https://uncommon-sandpiper-321.convex.cloud/api/query,gpt-5.4-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+grok-build-0.1,Grok Build 0.1,bh-slopbench,18.9,https://uncommon-sandpiper-321.convex.cloud/api/query,grok-build-0.1@default,2026-12-16,
+glm-5,GLM 5,bh-slopbench,19.2,https://uncommon-sandpiper-321.convex.cloud/api/query,glm-5@high,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,bh-slopbench,23.5,https://uncommon-sandpiper-321.convex.cloud/api/query,qwen-3.5-397b-a17b@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2-thinking,Kimi K2 Thinking,bh-slopbench,24.5,https://uncommon-sandpiper-321.convex.cloud/api/query,kimi-k2-thinking@default,2026-12-16,
+claude-opus-4.6,Opus 4.6,bh-slopbench,24.5,https://uncommon-sandpiper-321.convex.cloud/api/query,claude-opus-4.6@max,2026-12-16,effort unspecified; attributed to max
+grok-4.1-fast,Grok 4.1 Fast,bh-slopbench,26.4,https://uncommon-sandpiper-321.convex.cloud/api/query,grok-4.1-fast@high,2026-12-16,effort unspecified; attributed to max
+minimax-m2.5,MiniMax M2.5,bh-slopbench,26.4,https://uncommon-sandpiper-321.convex.cloud/api/query,minimax-m2.5@high,2026-12-16,effort unspecified; attributed to max
+kimi-k2.5,Kimi K2.5,bh-slopbench,26.4,https://uncommon-sandpiper-321.convex.cloud/api/query,kimi-k2.5@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-pro,Gemini 3.1 Pro,bh-slopbench,28.3,https://uncommon-sandpiper-321.convex.cloud/api/query,gemini-3.1-pro@high,2026-12-16,effort unspecified; attributed to max
+qwen-3-max,Qwen 3 Max,bh-slopbench,32.7,https://uncommon-sandpiper-321.convex.cloud/api/query,qwen-3-max@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v3.2,DeepSeek V3.2,bh-slopbench,44.2,https://uncommon-sandpiper-321.convex.cloud/api/query,deepseek-v3.2@high,2026-12-16,effort unspecified; attributed to max

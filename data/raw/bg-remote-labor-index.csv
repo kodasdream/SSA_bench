@@ -1,0 +1,18 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-fable-5.2,Fable 5.2,bg-remote-labor-index,True,41.25,https://dashboard.safe.ai/api/rli,claude-fable-5.2@default,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-remote-labor-index,True,21.25,https://dashboard.safe.ai/api/rli,claude-opus-5.5@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-remote-labor-index,True,20.83,https://dashboard.safe.ai/api/rli,gpt-6-astra@default,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-remote-labor-index,True,17.92,https://dashboard.safe.ai/api/rli,claude-fable-5.1@default,2026-12-16
+claude-fable-5,Fable 5,bg-remote-labor-index,True,15.83,https://dashboard.safe.ai/api/rli,claude-fable-5@default,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-remote-labor-index,True,8.33,https://dashboard.safe.ai/api/rli,claude-opus-4.8@default,2026-12-16
+gpt-5.5,GPT-5.5,bg-remote-labor-index,True,6.25,https://dashboard.safe.ai/api/rli,gpt-5.5@default,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-remote-labor-index,True,5.83,https://dashboard.safe.ai/api/rli,gemini-3.8-flash@default,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,bg-remote-labor-index,True,5,https://dashboard.safe.ai/api/rli,gemini-3.7-flash@default,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-remote-labor-index,True,4.17,https://dashboard.safe.ai/api/rli,claude-opus-4.6@default,2026-12-16
+claude-opus-4.5,Opus 4.5,bg-remote-labor-index,True,3.75,https://dashboard.safe.ai/api/rli,claude-opus-4.5@default,2026-12-16
+gpt-5.2,GPT-5.2,bg-remote-labor-index,True,2.5,https://dashboard.safe.ai/api/rli,gpt-5.2@default,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,bg-remote-labor-index,True,2.08,https://dashboard.safe.ai/api/rli,claude-sonnet-4.5@default,2026-12-16
+grok-4,Grok 4,bg-remote-labor-index,True,2.08,https://dashboard.safe.ai/api/rli,grok-4@default,2026-12-16
+gpt-5,GPT-5,bg-remote-labor-index,True,1.67,https://dashboard.safe.ai/api/rli,gpt-5@default,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bg-remote-labor-index,True,1.25,https://dashboard.safe.ai/api/rli,gemini-3-pro@default,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,bg-remote-labor-index,True,0.83,https://dashboard.safe.ai/api/rli,gemini-2.5-pro@default,2026-12-16

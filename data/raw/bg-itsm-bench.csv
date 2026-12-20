@@ -1,0 +1,22 @@
+modelId,model,benchmarkId,effortUnstated,value,rank,sourceUrl,variantId,observedAt
+claude-opus-5.5,Opus 5.5,bg-itsm-bench,False,56.75675675675676,1,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,claude-opus-5.5@high,2026-12-16
+claude-opus-5,Opus 5,bg-itsm-bench,False,50.56179775280899,2,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,claude-opus-5@high,2026-12-16
+claude-opus-5,Opus 5,bg-itsm-bench,False,50.56179775280899,3,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,claude-opus-5@medium,2026-12-16
+grok-4.5,Grok 4.5,bg-itsm-bench,False,45.39325842696629,4,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,grok-4.5@high,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-itsm-bench,False,44.24778761061947,5,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,claude-opus-5.5@medium,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-itsm-bench,False,43.82022471910113,6,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,gpt-5.6-sol@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-itsm-bench,False,41.284403669724774,7,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,claude-opus-5.5@low,2026-12-16
+claude-opus-5,Opus 5,bg-itsm-bench,False,41.01123595505618,8,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,claude-opus-5@low,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-itsm-bench,False,40.89887640449438,9,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,gpt-5.6-sol@high,2026-12-16
+grok-4.5,Grok 4.5,bg-itsm-bench,False,40,10,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,grok-4.5@medium,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-itsm-bench,False,31.235955056179776,11,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,gpt-5.6-sol@medium,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-itsm-bench,False,30.112359550561795,12,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,gpt-5.6-terra@xhigh,2026-12-16
+grok-4.5,Grok 4.5,bg-itsm-bench,False,29.662921348314608,13,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,grok-4.5@low,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-itsm-bench,False,28.98876404494382,14,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,gpt-5.6-terra@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-itsm-bench,False,24.044943820224717,15,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,gpt-5.6-sol@low,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-itsm-bench,False,20.224719101123593,16,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,gpt-5.6-terra@low,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-itsm-bench,False,20,17,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,gpt-5.6-terra@medium,2026-12-16
+glm-5.2,GLM 5.2,bg-itsm-bench,False,19.775280898876403,18,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,glm-5.2@high,2026-12-16
+glm-5.2,GLM 5.2,bg-itsm-bench,False,19.101123595505616,19,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,glm-5.2@xhigh,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-itsm-bench,True,17.303370786516854,20,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,gpt-5.6-sol@none,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-itsm-bench,True,11.235955056179774,21,https://simulation.ressl.ai/benchmarks/atomicwork/itbench,gpt-5.6-terra@none,2026-12-16

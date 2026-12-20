@@ -1,0 +1,20 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+claude-sonnet-4.5,Sonnet 4.5,bh-eqbench-slop-score,19.488948709359388,https://eqbench.com/data/leaderboard_results.json,claude-sonnet-4.5@high,2026-12-16,effort unspecified; attributed to max
+kimi-k2-0905,Kimi K2 0905,bh-eqbench-slop-score,18.340870142250065,https://eqbench.com/data/leaderboard_results.json,kimi-k2-0905@default,2026-12-16,
+kimi-k2,Kimi K2,bh-eqbench-slop-score,23.68230974891229,https://eqbench.com/data/leaderboard_results.json,kimi-k2@medium,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4,Sonnet 4,bh-eqbench-slop-score,27.30265116186882,https://eqbench.com/data/leaderboard_results.json,claude-sonnet-4@high,2026-12-16,effort unspecified; attributed to max
+gpt-5-mini,GPT-5 Mini,bh-eqbench-slop-score,26.284106110014537,https://eqbench.com/data/leaderboard_results.json,gpt-5-mini@high,2026-12-16,effort unspecified; attributed to max
+gpt-5-nano,GPT-5 Nano,bh-eqbench-slop-score,34.09789443279408,https://eqbench.com/data/leaderboard_results.json,gpt-5-nano@high,2026-12-16,effort unspecified; attributed to max
+o3,o3,bh-eqbench-slop-score,31.760460271125762,https://eqbench.com/data/leaderboard_results.json,o3@high,2026-12-16,effort unspecified; attributed to max
+aa-ling-1t,Ling-1T,bh-eqbench-slop-score,56.21783718521448,https://eqbench.com/data/leaderboard_results.json,aa-ling-1t@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-4b,Qwen 3 4B,bh-eqbench-slop-score,62.17367308446612,https://eqbench.com/data/leaderboard_results.json,qwen-3-4b@none,2026-12-16,effort unspecified; attributed to max
+llama-4-maverick,Llama 4 Maverick,bh-eqbench-slop-score,49.17981324278487,https://eqbench.com/data/leaderboard_results.json,llama-4-maverick@high,2026-12-16,effort unspecified; attributed to max
+deepseek-v3.2,DeepSeek V3.2,bh-eqbench-slop-score,54.218303717025776,https://eqbench.com/data/leaderboard_results.json,deepseek-v3.2@high,2026-12-16,effort unspecified; attributed to max
+mistral-small-3.2,Mistral Small 3.2,bh-eqbench-slop-score,52.687891411934004,https://eqbench.com/data/leaderboard_results.json,mistral-small-3.2@none,2026-12-16,effort unspecified; attributed to max
+mistral,Mistral,bh-eqbench-slop-score,54.371114036596545,https://eqbench.com/data/leaderboard_results.json,mistral@none,2026-12-16,effort unspecified; attributed to max
+glm-4.5,GLM 4.5,bh-eqbench-slop-score,59.93007991040196,https://eqbench.com/data/leaderboard_results.json,glm-4.5@xhigh,2026-12-16,effort unspecified; attributed to max
+gemma-3-27b-it,Gemma 3 27B IT,bh-eqbench-slop-score,69.48152692002945,https://eqbench.com/data/leaderboard_results.json,gemma-3-27b-it@medium,2026-12-16,effort unspecified; attributed to max
+gemma-3-12b-it,Gemma 3 12B IT,bh-eqbench-slop-score,70.60667139108084,https://eqbench.com/data/leaderboard_results.json,gemma-3-12b-it@default,2026-12-16,
+gemini-2.5-flash,Gemini 2.5 Flash,bh-eqbench-slop-score,77.64730489855025,https://eqbench.com/data/leaderboard_results.json,gemini-2.5-flash@medium,2026-12-16,effort unspecified; attributed to max
+deepseek-r1,DeepSeek R1,bh-eqbench-slop-score,67.87064135308208,https://eqbench.com/data/leaderboard_results.json,deepseek-r1@xhigh,2026-12-16,effort unspecified; attributed to max
+gemma-3-4b-it,Gemma 3 4B IT,bh-eqbench-slop-score,85.23387975443494,https://eqbench.com/data/leaderboard_results.json,gemma-3-4b-it@default,2026-12-16,

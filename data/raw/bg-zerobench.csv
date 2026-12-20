@@ -1,0 +1,63 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gpt-6-astra,GPT-6 Astra,bg-zerobench,True,52,https://zerobench.github.io/,gpt-6-astra@max,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-zerobench,False,43,https://zerobench.github.io/,claude-opus-5.5@max,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-zerobench,True,41,https://zerobench.github.io/,gpt-6-sol@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-zerobench,True,30,https://zerobench.github.io/,gpt-5.6-sol@max,2026-12-16
+claude-opus-5,Opus 5,bg-zerobench,False,26,https://zerobench.github.io/,claude-opus-5@max,2026-12-16
+claude-fable-5,Fable 5,bg-zerobench,False,24,https://zerobench.github.io/,claude-fable-5@max,2026-12-16
+gpt-5.4,GPT-5.4,bg-zerobench,True,23,https://zerobench.github.io/,gpt-5.4@xhigh,2026-12-16
+gpt-5.5,GPT-5.5,bg-zerobench,True,23,https://zerobench.github.io/,gpt-5.5@xhigh,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,bg-zerobench,True,22,https://zerobench.github.io/,gemini-3.5-flash@default,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bg-zerobench,True,21,https://zerobench.github.io/,gpt-5.6-luna@max,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bg-zerobench,True,20,https://zerobench.github.io/,gemini-3-pro@default,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-zerobench,True,20,https://zerobench.github.io/,gpt-6-luna@max,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-zerobench,True,19,https://zerobench.github.io/,gemini-3.1-pro@default,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-zerobench,True,19,https://zerobench.github.io/,gpt-5.6-terra@max,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-zerobench,True,18,https://zerobench.github.io/,claude-opus-4.8@default,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,bg-zerobench,True,18,https://zerobench.github.io/,gemini-3.6-flash@high,2026-12-16
+gpt-5.2,GPT-5.2,bg-zerobench,True,18,https://zerobench.github.io/,gpt-5.2@medium,2026-12-16
+grok-4.6,Grok 4.6,bg-zerobench,True,17,https://zerobench.github.io/,grok-4.6@xhigh,2026-12-16
+claude-opus-4.7,Opus 4.7,bg-zerobench,False,15,https://zerobench.github.io/,claude-opus-4.7@xhigh,2026-12-16
+gemini-3-flash,Gemini 3 Flash,bg-zerobench,True,15,https://zerobench.github.io/,gemini-3-flash@default,2026-12-16
+grok-4.5,Grok 4.5,bg-zerobench,True,15,https://zerobench.github.io/,grok-4.5@high,2026-12-16
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,bg-zerobench,True,14.000000000000002,https://zerobench.github.io/,gemini-3.5-flash-lite@high,2026-12-16
+claude-sonnet-5,Sonnet 5,bg-zerobench,False,13,https://zerobench.github.io/,claude-sonnet-5@max,2026-12-16
+grok-4.3,Grok 4.3,bg-zerobench,True,13,https://zerobench.github.io/,grok-4.3@high,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-zerobench,True,12,https://zerobench.github.io/,claude-opus-4.6@default,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,bg-zerobench,True,12,https://zerobench.github.io/,claude-sonnet-4.6@default,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,bg-zerobench,True,11,https://zerobench.github.io/,gpt-5.4-mini@default,2026-12-16
+o4-mini,o4 mini,bg-zerobench,True,11,https://zerobench.github.io/,o4-mini@default,2026-12-16
+grok-4.20,Grok 4.20,bg-zerobench,True,10,https://zerobench.github.io/,grok-4.20@default,2026-12-16
+claude-opus-4.5,Opus 4.5,bg-zerobench,True,9,https://zerobench.github.io/,claude-opus-4.5@default,2026-12-16
+gpt-5-mini,GPT-5 Mini,bg-zerobench,True,9,https://zerobench.github.io/,gpt-5-mini@high,2026-12-16
+claude-opus-4.1,Opus 4.1,bg-zerobench,True,8,https://zerobench.github.io/,claude-opus-4.1@default,2026-12-16
+gpt-5,GPT-5,bg-zerobench,True,7.000000000000001,https://zerobench.github.io/,gpt-5@medium,2026-12-16
+claude-opus-4,Opus 4,bg-zerobench,True,6,https://zerobench.github.io/,claude-opus-4@default,2026-12-16
+claude-sonnet-3.7,Sonnet 3.7,bg-zerobench,True,6,https://zerobench.github.io/,claude-sonnet-3.7@default,2026-12-16
+claude-sonnet-4,Sonnet 4,bg-zerobench,True,6,https://zerobench.github.io/,claude-sonnet-4@default,2026-12-16
+gpt-4.5,GPT-4.5,bg-zerobench,True,6,https://zerobench.github.io/,gpt-4.5@default,2026-12-16
+gpt-5.1,GPT-5.1,bg-zerobench,True,6,https://zerobench.github.io/,gpt-5.1@medium,2026-12-16
+grok-4,Grok 4,bg-zerobench,True,6,https://zerobench.github.io/,grok-4@default,2026-12-16
+o3,o3,bg-zerobench,True,6,https://zerobench.github.io/,o3@default,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,bg-zerobench,True,5,https://zerobench.github.io/,claude-sonnet-4.5@default,2026-12-16
+gemini-2-flash,Gemini 2 Flash,bg-zerobench,True,5,https://zerobench.github.io/,gemini-2-flash@default,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,bg-zerobench,True,5,https://zerobench.github.io/,gemini-2.5-pro@default,2026-12-16
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,bg-zerobench,True,5,https://zerobench.github.io/,gemini-3.1-flash-lite@default,2026-12-16
+claude-sonnet-3.5,Sonnet 3.5,bg-zerobench,True,3,https://zerobench.github.io/,claude-sonnet-3.5@default,2026-12-16
+gemini-2.5-flash,Gemini 2.5 Flash,bg-zerobench,True,3,https://zerobench.github.io/,gemini-2.5-flash@default,2026-12-16
+gpt-4.1,GPT-4.1,bg-zerobench,True,3,https://zerobench.github.io/,gpt-4.1@default,2026-12-16
+gpt-5-nano,GPT-5 Nano,bg-zerobench,True,3,https://zerobench.github.io/,gpt-5-nano@high,2026-12-16
+llama-4-scout,Llama 4 Scout,bg-zerobench,True,3,https://zerobench.github.io/,llama-4-scout@default,2026-12-16
+aa-pixtral-large-2411,Pixtral Large,bg-zerobench,True,3,https://zerobench.github.io/,aa-pixtral-large-2411@default,2026-12-16
+gemini-1-pro,Gemini 1 Pro,bg-zerobench,True,2,https://zerobench.github.io/,gemini-1-pro@default,2026-12-16
+gemini-1.5-flash,Gemini 1.5 Flash,bg-zerobench,True,2,https://zerobench.github.io/,gemini-1.5-flash@default,2026-12-16
+gemini-1.5-pro,Gemini 1.5 Pro,bg-zerobench,True,2,https://zerobench.github.io/,gemini-1.5-pro@default,2026-12-16
+gpt-4o-mini,GPT-4o mini,bg-zerobench,True,2,https://zerobench.github.io/,gpt-4o-mini@default,2026-12-16
+llama-4-maverick,Llama 4 Maverick,bg-zerobench,True,2,https://zerobench.github.io/,llama-4-maverick@default,2026-12-16
+claude-sonnet-3,Sonnet 3,bg-zerobench,True,1,https://zerobench.github.io/,claude-sonnet-3@default,2026-12-16
+qwen-2-vl-72b,Qwen 2 VL 72B,bg-zerobench,True,1,https://zerobench.github.io/,qwen-2-vl-72b@default,2026-12-16
+claude-haiku-3,Haiku 3,bg-zerobench,True,0,https://zerobench.github.io/,claude-haiku-3@default,2026-12-16
+claude-opus-3,Opus 3,bg-zerobench,True,0,https://zerobench.github.io/,claude-opus-3@default,2026-12-16
+gpt-4o,GPT-4o,bg-zerobench,True,0,https://zerobench.github.io/,gpt-4o@default,2026-12-16
+llama-3.2-90b,Llama 3.2 90b,bg-zerobench,True,0,https://zerobench.github.io/,llama-3.2-90b@default,2026-12-16
+o1,o1,bg-zerobench,True,0,https://zerobench.github.io/,o1@default,2026-12-16

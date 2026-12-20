@@ -1,0 +1,14 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-fable-5.2,Fable 5.2,bg-storebench,True,83.5,https://www.afterquery.com/blog/storebench,claude-fable-5.2@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-storebench,True,77.2,https://www.afterquery.com/blog/storebench,gpt-6-astra@default,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-storebench,True,76.2,https://www.afterquery.com/blog/storebench,claude-opus-5.5@default,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-storebench,True,72.5,https://www.afterquery.com/blog/storebench,claude-fable-5.1@default,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-storebench,True,72.5,https://www.afterquery.com/blog/storebench,gpt-6.1-sol@default,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bg-storebench,True,70,https://www.afterquery.com/blog/storebench,deepseek-v4-pro@default,2026-12-16
+gemini-4,Gemini 4 Argon,bg-storebench,True,67.7,https://www.afterquery.com/blog/storebench,gemini-4@default,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-storebench,True,66.8,https://www.afterquery.com/blog/storebench,claude-opus-4.8@default,2026-12-16
+claude-fable-5,Fable 5,bg-storebench,True,62.9,https://www.afterquery.com/blog/storebench,claude-fable-5@default,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-storebench,True,58.699999999999996,https://www.afterquery.com/blog/storebench,qwen-3.8-max@default,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-storebench,True,55.2,https://www.afterquery.com/blog/storebench,gemini-3.8-flash@default,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-storebench,True,53.800000000000004,https://www.afterquery.com/blog/storebench,gpt-5.6-sol@default,2026-12-16
+muse-spark-1.2,Muse Spark 1.2,bg-storebench,True,38.7,https://www.afterquery.com/blog/storebench,muse-spark-1.2@default,2026-12-16

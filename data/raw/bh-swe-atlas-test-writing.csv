@@ -1,0 +1,24 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+claude-fable-5.1,Fable 5.1,bh-swe-atlas-test-writing,67.04,https://labs.scale.com/leaderboard/sweatlas-tw,claude-fable-5.1@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5,Opus 5,bh-swe-atlas-test-writing,62.22,https://labs.scale.com/leaderboard/sweatlas-tw,claude-opus-5@xhigh,2026-12-16,
+claude-fable-5,Fable 5,bh-swe-atlas-test-writing,55.6,https://labs.scale.com/leaderboard/sweatlas-tw,claude-fable-5@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.8-flash,Gemini 3.8 Flash,bh-swe-atlas-test-writing,53.7,https://labs.scale.com/leaderboard/sweatlas-tw,gemini-3.8-flash@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-astra-codex,GPT-6 Astra Codex,bh-swe-atlas-test-writing,50.74,https://labs.scale.com/leaderboard/sweatlas-tw,gpt-6-astra-codex@xhigh,2026-12-16,
+claude-opus-4.8,Opus 4.8,bh-swe-atlas-test-writing,49.63,https://labs.scale.com/leaderboard/sweatlas-tw,claude-opus-4.8@xhigh,2026-12-16,
+gpt-5.6-sol-codex,GPT-5.6 Sol Codex,bh-swe-atlas-test-writing,45.9,https://labs.scale.com/leaderboard/sweatlas-tw,gpt-5.6-sol-codex@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.4-codex,GPT-5.4 Codex,bh-swe-atlas-test-writing,44.36,https://labs.scale.com/leaderboard/sweatlas-tw,gpt-5.4-codex@xhigh,2026-12-16,
+gpt-5.5-codex,GPT-5.5 Codex,bh-swe-atlas-test-writing,42.59,https://labs.scale.com/leaderboard/sweatlas-tw,gpt-5.5-codex@xhigh,2026-12-16,
+glm-5.2,GLM 5.2,bh-swe-atlas-test-writing,41.48,https://labs.scale.com/leaderboard/sweatlas-tw,glm-5.2@max,2026-12-16,effort unspecified; attributed to max
+muse-spark-1.1,Muse Spark 1.1,bh-swe-atlas-test-writing,41.48,https://labs.scale.com/leaderboard/sweatlas-tw,muse-spark-1.1@xhigh,2026-12-16,
+gpt-5.4-mini,GPT-5.4 Mini,bh-swe-atlas-test-writing,40,https://labs.scale.com/leaderboard/sweatlas-tw,gpt-5.4-mini@xhigh,2026-12-16,
+gpt-5.3-codex,GPT-5.3 Codex,bh-swe-atlas-test-writing,38.98,https://labs.scale.com/leaderboard/sweatlas-tw,gpt-5.3-codex@xhigh,2026-12-16,
+claude-opus-4.7,Opus 4.7,bh-swe-atlas-test-writing,38.52,https://labs.scale.com/leaderboard/sweatlas-tw,claude-opus-4.7@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.6,Opus 4.6,bh-swe-atlas-test-writing,36.67,https://labs.scale.com/leaderboard/sweatlas-tw,claude-opus-4.6@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4.6,Sonnet 4.6,bh-swe-atlas-test-writing,31.76,https://labs.scale.com/leaderboard/sweatlas-tw,claude-sonnet-4.6@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-spark,Muse Spark,bh-swe-atlas-test-writing,31.11,https://labs.scale.com/leaderboard/sweatlas-tw,aa-muse-spark@default,2026-12-16,
+gemini-3-flash,Gemini 3 Flash,bh-swe-atlas-test-writing,30.3,https://labs.scale.com/leaderboard/sweatlas-tw,gemini-3-flash@high,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-pro,Gemini 3.1 Pro,bh-swe-atlas-test-writing,29.84,https://labs.scale.com/leaderboard/sweatlas-tw,gemini-3.1-pro@high,2026-12-16,effort unspecified; attributed to max
+glm-5,GLM 5,bh-swe-atlas-test-writing,28.74,https://labs.scale.com/leaderboard/sweatlas-tw,glm-5@high,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-pro,DeepSeek V4 Pro,bh-swe-atlas-test-writing,27.05,https://labs.scale.com/leaderboard/sweatlas-tw,deepseek-v4-pro@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.5,Kimi K2.5,bh-swe-atlas-test-writing,25.77,https://labs.scale.com/leaderboard/sweatlas-tw,kimi-k2.5@max,2026-12-16,effort unspecified; attributed to max
+minimax-m2.5,MiniMax M2.5,bh-swe-atlas-test-writing,18.6,https://labs.scale.com/leaderboard/sweatlas-tw,minimax-m2.5@high,2026-12-16,effort unspecified; attributed to max

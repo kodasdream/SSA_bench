@@ -1,0 +1,7 @@
+modelId,model,benchmarkId,variantId,value,observedAt,note,details
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,asi-bench,deepseek-v4.1-flash-1017@low,46.2,,Supplied DeepSeek-V4.1-Flash: 1017 vs. 1214 comparison,"{""effort"": ""low"", ""revision"": ""1017""}"
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,asi-bench,deepseek-v4.1-flash-1214@low,54.4,,Supplied DeepSeek-V4.1-Flash: 1017 vs. 1214 comparison,"{""effort"": ""low"", ""revision"": ""1214""}"
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,asi-bench,deepseek-v4.1-flash-1017@high,47.5,,Supplied DeepSeek-V4.1-Flash: 1017 vs. 1214 comparison,"{""effort"": ""high"", ""revision"": ""1017""}"
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,asi-bench,deepseek-v4.1-flash-1214@high,60.7,,Supplied DeepSeek-V4.1-Flash: 1017 vs. 1214 comparison,"{""effort"": ""high"", ""revision"": ""1214""}"
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,asi-bench,deepseek-v4.1-flash-1017@max,50.2,,Supplied DeepSeek-V4.1-Flash: 1017 vs. 1214 comparison,"{""effort"": ""max"", ""revision"": ""1017""}"
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,asi-bench,deepseek-v4.1-flash-1214@max,58.5,,Supplied DeepSeek-V4.1-Flash: 1017 vs. 1214 comparison,"{""effort"": ""max"", ""revision"": ""1214""}"

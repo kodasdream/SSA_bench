@@ -1,0 +1,24 @@
+modelId,model,benchmarkId,value,rank,sourceUrl,ci,note,variantId,observedAt
+gpt-6.1-sol,GPT-6.1 Sol,voxelbench-image,2165,1,https://www.voxelbench.ai/leaderboard,"[2041.52, 2288.48]",3580 votes · 96.9% win rate · slug gpt-6.1-sol,gpt-6.1-sol@max,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,voxelbench-image,1533,2,https://www.voxelbench.ai/leaderboard,"[1431.08, 1634.92]",3263 votes · 74.5% win rate · slug gemini-3.1-pro-preview,gemini-3.1-pro@high,2026-12-16
+gpt-5.5,GPT-5.5,voxelbench-image,1527,3,https://www.voxelbench.ai/leaderboard,"[1254.56, 1799.44]",13 votes · 84.6% win rate · slug gpt-5.5,gpt-5.5@xhigh,2026-12-16
+gemini-3-pro,Gemini 3 Pro,voxelbench-image,1452,4,https://www.voxelbench.ai/leaderboard,"[1371.64, 1532.36]",7038 votes · 61.8% win rate · slug gemini-3-pro-preview-vertex,gemini-3-pro@high,2026-12-16
+claude-opus-4.6,Opus 4.6,voxelbench-image,1445,5,https://www.voxelbench.ai/leaderboard,"[1364.64, 1525.36]",6134 votes · 60.2% win rate · slug claude-opus-4-6,claude-opus-4.6@max,2026-12-16
+gpt-5.4,GPT-5.4,voxelbench-image,1361,6,https://www.voxelbench.ai/leaderboard,"[1270.84, 1451.16]",4376 votes · 58.4% win rate · slug gpt-5.4,gpt-5.4@xhigh,2026-12-16
+gpt-5.2,GPT-5.2,voxelbench-image,1358,7,https://www.voxelbench.ai/leaderboard,"[1279.6, 1436.4]",6982 votes · 58.3% win rate · slug gpt-5.2-xhigh,gpt-5.2@xhigh,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,voxelbench-image,1271,8,https://www.voxelbench.ai/leaderboard,"[1184.76, 1357.24]",5383 votes · 40.3% win rate · slug gemini-2.5-pro,gemini-2.5-pro@high,2026-12-16
+claude-opus-4.7,Opus 4.7,voxelbench-image,1270,9,https://www.voxelbench.ai/leaderboard,"[1191.6, 1348.4]",6459 votes · 44.5% win rate · slug claude-opus-4-7,claude-opus-4.7@max,2026-12-16
+claude-opus-4.5,Opus 4.5,voxelbench-image,1264,10,https://www.voxelbench.ai/leaderboard,"[1185.6, 1342.4]",6978 votes · 50.3% win rate · slug claude-opus-4-5,claude-opus-4.5@high,2026-12-16
+gpt-5,GPT-5,voxelbench-image,1241,11,https://www.voxelbench.ai/leaderboard,"[1158.68, 1323.32]",5575 votes · 41.7% win rate · slug gpt-5-high,gpt-5@high,2026-12-16
+gemini-2.5-deep-think,Gemini 2.5 Deep Think,voxelbench-image,1000,12,https://www.voxelbench.ai/leaderboard,"[314, 1686]",0 votes · 0.0% win rate · slug gemini-2.5-deep-think,gemini-2.5-deep-think@default,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,voxelbench-image,1000,13,https://www.voxelbench.ai/leaderboard,"[314, 1686]",0 votes · 0.0% win rate · slug gemini-3.5-flash,gemini-3.5-flash@xhigh,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,voxelbench-image,2178,1,https://www.voxelbench.ai/leaderboard,"[2054.52, 2301.48]",3618 votes · 96.9% win rate · slug gpt-6.1-sol,gpt-6.1-sol@max,2026-12-17
+gemini-3.1-pro,Gemini 3.1 Pro,voxelbench-image,1548,2,https://www.voxelbench.ai/leaderboard,"[1446.08, 1649.92]",3272 votes · 74.5% win rate · slug gemini-3.1-pro-preview,gemini-3.1-pro@high,2026-12-17
+gemini-3-pro,Gemini 3 Pro,voxelbench-image,1447,4,https://www.voxelbench.ai/leaderboard,"[1368.6, 1525.4]",7062 votes · 61.8% win rate · slug gemini-3-pro-preview-vertex,gemini-3-pro@high,2026-12-17
+claude-opus-4.6,Opus 4.6,voxelbench-image,1446,5,https://www.voxelbench.ai/leaderboard,"[1365.64, 1526.36]",6148 votes · 60.2% win rate · slug claude-opus-4-6,claude-opus-4.6@max,2026-12-17
+gpt-5.2,GPT-5.2,voxelbench-image,1371,6,https://www.voxelbench.ai/leaderboard,"[1290.64, 1451.36]",7001 votes · 58.3% win rate · slug gpt-5.2-xhigh,gpt-5.2@xhigh,2026-12-17
+gpt-5.4,GPT-5.4,voxelbench-image,1344,7,https://www.voxelbench.ai/leaderboard,"[1253.84, 1434.16]",4389 votes · 58.4% win rate · slug gpt-5.4,gpt-5.4@xhigh,2026-12-17
+gemini-2.5-pro,Gemini 2.5 Pro,voxelbench-image,1277,8,https://www.voxelbench.ai/leaderboard,"[1190.76, 1363.24]",5398 votes · 40.3% win rate · slug gemini-2.5-pro,gemini-2.5-pro@high,2026-12-17
+claude-opus-4.7,Opus 4.7,voxelbench-image,1266,9,https://www.voxelbench.ai/leaderboard,"[1187.6, 1344.4]",6474 votes · 44.4% win rate · slug claude-opus-4-7,claude-opus-4.7@max,2026-12-17
+claude-opus-4.5,Opus 4.5,voxelbench-image,1263,10,https://www.voxelbench.ai/leaderboard,"[1184.6, 1341.4]",7000 votes · 50.2% win rate · slug claude-opus-4-5,claude-opus-4.5@high,2026-12-17
+gpt-5,GPT-5,voxelbench-image,1230,11,https://www.voxelbench.ai/leaderboard,"[1145.72, 1314.28]",5590 votes · 41.6% win rate · slug gpt-5-high,gpt-5@high,2026-12-17

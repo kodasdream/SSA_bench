@@ -1,0 +1,16 @@
+modelId,model,benchmarkId,effortUnstated,value,rank,sourceUrl,variantId,observedAt
+gpt-6.2-astra,GPT-6.2 Astra,bg-cadbench,False,73.59,1,https://www.seldon.global/blog/cadbench,gpt-6.2-astra@xhigh,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-cadbench,False,71.18,2,https://www.seldon.global/blog/cadbench,claude-fable-5.2@xhigh,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-cadbench,False,59.86,3,https://www.seldon.global/blog/cadbench,gemini-4-carbon@xhigh,2026-12-16
+claude-fable-5,Fable 5,bg-cadbench,False,57.86,4,https://www.seldon.global/blog/cadbench,claude-fable-5@xhigh,2026-12-16
+claude-opus-5,Opus 5,bg-cadbench,False,56.95,5,https://www.seldon.global/blog/cadbench,claude-opus-5@xhigh,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-cadbench,False,54.71,6,https://www.seldon.global/blog/cadbench,gemini-3.8-flash@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-cadbench,False,51.22,7,https://www.seldon.global/blog/cadbench,gpt-5.6-sol@xhigh,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,bg-cadbench,False,50.14999999999999,8,https://www.seldon.global/blog/cadbench,gemini-3.7-flash@xhigh,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-cadbench,False,25.840000000000003,9,https://www.seldon.global/blog/cadbench,gpt-5.6-terra@xhigh,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-cadbench,False,20.66,10,https://www.seldon.global/blog/cadbench,muse-spark-1.3@high,2026-12-16
+kimi-k3,Kimi K3,bg-cadbench,False,17.17,11,https://www.seldon.global/blog/cadbench,kimi-k3@medium,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-cadbench,False,17.04,12,https://www.seldon.global/blog/cadbench,qwen-3.8-max@medium,2026-12-16
+grok-4.6,Grok 4.6,bg-cadbench,False,16.73,13,https://www.seldon.global/blog/cadbench,grok-4.6@xhigh,2026-12-16
+muse-spark-1.2,Muse Spark 1.2,bg-cadbench,False,13.44,14,https://www.seldon.global/blog/cadbench,muse-spark-1.2@xhigh,2026-12-16
+inkling,Inkling,bg-cadbench,False,6.75,15,https://www.seldon.global/blog/cadbench,inkling@medium,2026-12-16

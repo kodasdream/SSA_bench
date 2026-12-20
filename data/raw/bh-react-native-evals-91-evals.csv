@@ -1,0 +1,24 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+claude-opus-5,Opus 5,bh-react-native-evals-91-evals,90.80917874396135,https://rn-evals.vercel.app/,claude-opus-5@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5,Fable 5,bh-react-native-evals-91-evals,90.22727272727273,https://rn-evals.vercel.app/,claude-fable-5@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-sol,GPT-5.6 Sol,bh-react-native-evals-91-evals,89.82323232323232,https://rn-evals.vercel.app/,gpt-5.6-sol@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.5,GPT-5.5,bh-react-native-evals-91-evals,89.31818181818181,https://rn-evals.vercel.app/,gpt-5.5@xhigh,2026-12-16,effort unspecified; attributed to max
+grok-4.5,Grok 4.5,bh-react-native-evals-91-evals,88.7878787878788,https://rn-evals.vercel.app/,grok-4.5@max,2026-12-16,effort unspecified; attributed to max
+grok-4.6,Grok 4.6,bh-react-native-evals-91-evals,88.59625668449198,https://rn-evals.vercel.app/,grok-4.6@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,bh-react-native-evals-91-evals,88.53535353535354,https://rn-evals.vercel.app/,claude-opus-4.8@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-terra,GPT-5.6 Terra,bh-react-native-evals-91-evals,87.77777777777779,https://rn-evals.vercel.app/,gpt-5.6-terra@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-5,Sonnet 5,bh-react-native-evals-91-evals,87.44949494949495,https://rn-evals.vercel.app/,claude-sonnet-5@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-luna,GPT-5.6 Luna,bh-react-native-evals-91-evals,87.37373737373737,https://rn-evals.vercel.app/,gpt-5.6-luna@max,2026-12-16,effort unspecified; attributed to max
+muse-spark-1.1,Muse Spark 1.1,bh-react-native-evals-91-evals,86.64141414141415,https://rn-evals.vercel.app/,muse-spark-1.1@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-pro,Gemini 3.1 Pro,bh-react-native-evals-91-evals,84.26767676767678,https://rn-evals.vercel.app/,gemini-3.1-pro@high,2026-12-16,effort unspecified; attributed to max
+glm-5.2,GLM 5.2,bh-react-native-evals-91-evals,83.9918705325682,https://rn-evals.vercel.app/,glm-5.2@max,2026-12-16,effort unspecified; attributed to max
+minimax-m3,MiniMax M3,bh-react-native-evals-91-evals,83.45959595959596,https://rn-evals.vercel.app/,minimax-m3@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.6,Kimi K2.6,bh-react-native-evals-91-evals,82.92929292929291,https://rn-evals.vercel.app/,kimi-k2.6@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.5-flash,Gemini 3.5 Flash,bh-react-native-evals-91-evals,82.30095068330363,https://rn-evals.vercel.app/,gemini-3.5-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+gemma-4-31b-it,Gemma 4 31B IT,bh-react-native-evals-91-evals,80.58080808080807,https://rn-evals.vercel.app/,gemma-4-31b-it@high,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-flash,DeepSeek V4 Flash,bh-react-native-evals-91-evals,80.42929292929293,https://rn-evals.vercel.app/,deepseek-v4-flash@max,2026-12-16,effort unspecified; attributed to max
+mimo-v2.5-pro,MiMo V2.5 Pro,bh-react-native-evals-91-evals,80.37878787878788,https://rn-evals.vercel.app/,mimo-v2.5-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-oss-120b,gpt-oss-120b,bh-react-native-evals-91-evals,75.52105566591705,https://rn-evals.vercel.app/,gpt-oss-120b@high,2026-12-16,effort unspecified; attributed to max
+gpt-oss-20b,gpt-oss-20b,bh-react-native-evals-91-evals,73.87768669463215,https://rn-evals.vercel.app/,gpt-oss-20b@high,2026-12-16,effort unspecified; attributed to max
+mistral-large-3,Mistral Large 3,bh-react-native-evals-91-evals,72.77777777777777,https://rn-evals.vercel.app/,mistral-large-3@none,2026-12-16,effort unspecified; attributed to max
+nemotron-3-ultra,Nemotron 3 Ultra,bh-react-native-evals-91-evals,67.57575757575758,https://rn-evals.vercel.app/,nemotron-3-ultra@max,2026-12-16,effort unspecified; attributed to max

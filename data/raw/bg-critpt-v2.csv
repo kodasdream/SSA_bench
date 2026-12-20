@@ -1,0 +1,151 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-fable-5.2,Fable 5.2,bg-critpt-v2,False,86.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,claude-fable-5.2@max,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-critpt-v2,False,84.8571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,claude-fable-5.2@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-critpt-v2,True,84,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6-astra@medium,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-critpt-v2,False,83.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,claude-fable-5.2@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-critpt-v2,True,83.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6-astra@high,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-critpt-v2,True,83.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.2-astra@high,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-critpt-v2,True,83.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.2-astra@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-critpt-v2,True,83.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6-astra@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-critpt-v2,True,83.1428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6-astra@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-critpt-v2,True,83.1428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.2-astra@xhigh,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-critpt-v2,True,82.5714285714286,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.1-sol@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-critpt-v2,True,82.5714285714286,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.1-sol@xhigh,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-critpt-v2,True,82.28571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-4-carbon@high,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-critpt-v2,True,82.28571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-4-carbon@medium,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-critpt-v2,True,82,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.1-sol@high,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-critpt-v2,False,81.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,claude-opus-5.5@max,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-critpt-v2,False,81.42857142857139,https://artificialanalysis.ai/evaluations/critpt-v2,claude-opus-5.5@xhigh,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-critpt-v2,True,81.42857142857139,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.1-terra@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-critpt-v2,True,81.42857142857139,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.2-astra@medium,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-critpt-v2,True,80.8571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6-sol@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-critpt-v2,True,80.8571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.1-sol@medium,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-critpt-v2,True,80.57142857142861,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-4-hydrogen@xhigh,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-critpt-v2,True,79.71428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-4-carbon@low,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-critpt-v2,True,78.8571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6-astra@low,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-critpt-v2,True,78.5714285714286,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.1-sol@low,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-critpt-v2,True,78.5714285714286,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.2-sol@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-critpt-v2,True,78.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.2-sol@medium,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-critpt-v2,True,78.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.2-sol@xhigh,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-critpt-v2,True,78,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-4-hydrogen@high,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-critpt-v2,True,78,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-4-neon@low,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-critpt-v2,True,78,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-4-neon@medium,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-critpt-v2,False,77.71428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,claude-fable-5.1@high,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-critpt-v2,False,77.71428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,claude-fable-5.2@medium,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-critpt-v2,True,77.71428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-4-hydrogen@medium,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-critpt-v2,True,77.71428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.2-sol@high,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-critpt-v2,True,77.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-4-neon@xhigh,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-critpt-v2,True,77.1428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-5.6-sol@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-critpt-v2,True,77.1428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.1-terra@xhigh,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-critpt-v2,True,77.1428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.2-astra@low,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-critpt-v2,True,76.8571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.1-terra@high,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-critpt-v2,False,76.5714285714286,https://artificialanalysis.ai/evaluations/critpt-v2,claude-fable-5.1@xhigh,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-critpt-v2,True,76.5714285714286,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-4-neon@high,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-critpt-v2,False,76.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,claude-fable-5.2@low,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-critpt-v2,False,76,https://artificialanalysis.ai/evaluations/critpt-v2,claude-opus-5.5@high,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-critpt-v2,False,75.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,claude-sonnet-5.5@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-critpt-v2,False,75.1428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,claude-sonnet-5.5@xhigh,2026-12-16
+aa-muse-wonder-full,Muse Wonder Full,bg-critpt-v2,False,75.1428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,aa-muse-wonder-full@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-critpt-v2,True,74.5714285714286,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.1-terra@medium,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-critpt-v2,False,73.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,claude-fable-5.1@medium,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-critpt-v2,False,72.8571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,claude-fable-5.1@max,2026-12-16
+gemini-4,Gemini 4 Argon,bg-critpt-v2,True,72.8571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-4@high,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-critpt-v2,False,72.28571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,claude-opus-5.5@medium,2026-12-16
+gemini-4,Gemini 4 Argon,bg-critpt-v2,True,71.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-4@medium,2026-12-16
+claude-opus-5,Opus 5,bg-critpt-v2,False,71.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,claude-opus-5@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-critpt-v2,True,71.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.2-sol@low,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-critpt-v2,False,71.1428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,aa-muse-wonder@max,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-critpt-v2,False,70.85714285714289,https://artificialanalysis.ai/evaluations/critpt-v2,aa-muse-wonder@high,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-critpt-v2,True,70.5714285714286,https://artificialanalysis.ai/evaluations/critpt-v2,kimi-k3.1@default,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-critpt-v2,False,70,https://artificialanalysis.ai/evaluations/critpt-v2,claude-sonnet-5.5@high,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-critpt-v2,True,69.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-5.6-terra@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-critpt-v2,True,68.57142857142861,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.1-terra@low,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-critpt-v2,False,68,https://artificialanalysis.ai/evaluations/critpt-v2,muse-spark-1.3@max,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-critpt-v2,False,67.14285714285711,https://artificialanalysis.ai/evaluations/critpt-v2,claude-fable-5.1@low,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-critpt-v2,False,66.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,claude-haiku-5.5@xhigh,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-critpt-v2,True,66,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-4-hydrogen@low,2026-12-16
+qwen-4-max,Qwen 4 Max,bg-critpt-v2,True,66,https://artificialanalysis.ai/evaluations/critpt-v2,qwen-4-max@default,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-critpt-v2,True,65.1428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-3.8-flash@high,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-critpt-v2,True,65.1428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6-luna@max,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-critpt-v2,True,64.5714285714286,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-3.8-flash@medium,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-critpt-v2,False,64,https://artificialanalysis.ai/evaluations/critpt-v2,claude-haiku-5.5@max,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-critpt-v2,False,62.5714285714286,https://artificialanalysis.ai/evaluations/critpt-v2,claude-haiku-5.5@high,2026-12-16
+grok-4.6,Grok 4.6,bg-critpt-v2,True,62.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,grok-4.6@xhigh,2026-12-16
+grok-4.7,Grok 4.7,bg-critpt-v2,True,62.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,grok-4.7@low,2026-12-16
+aa-muse-ember,Muse Ember 1.0,bg-critpt-v2,True,62.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,aa-muse-ember@max,2026-12-16
+kimi-k3,Kimi K3,bg-critpt-v2,True,62,https://artificialanalysis.ai/evaluations/critpt-v2,kimi-k3@max,2026-12-16
+aa-muse-ember,Muse Ember 1.0,bg-critpt-v2,True,62,https://artificialanalysis.ai/evaluations/critpt-v2,aa-muse-ember@xhigh,2026-12-16
+hy-4,Hy4,bg-critpt-v2,True,59.714285714285694,https://artificialanalysis.ai/evaluations/critpt-v2,hy-4@default,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-critpt-v2,True,59.142857142857096,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6-luna@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-critpt-v2,False,58.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,claude-opus-5.5@low,2026-12-16
+ernie-5.5-flash,ERNIE 5.5 Flash Preview,bg-critpt-v2,True,57.714285714285694,https://artificialanalysis.ai/evaluations/critpt-v2,ernie-5.5-flash@default,2026-12-16
+ling-3.1-flash,Ling 3.1 Flash,bg-critpt-v2,True,57.714285714285694,https://artificialanalysis.ai/evaluations/critpt-v2,ling-3.1-flash@default,2026-12-16
+glm-5.3,GLM 5.3,bg-critpt-v2,True,57.428571428571395,https://artificialanalysis.ai/evaluations/critpt-v2,glm-5.3@max,2026-12-16
+mimo-v2.6-pro,MiMo V2.6 Pro,bg-critpt-v2,True,56.8571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,mimo-v2.6-pro@default,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bg-critpt-v2,True,56.28571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-5.6-luna@max,2026-12-16
+grok-4.7,Grok 4.7,bg-critpt-v2,True,55.71428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,grok-4.7@high,2026-12-16
+inkling-2-small,Inkling 2 Small,bg-critpt-v2,True,55.71428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,inkling-2-small@default,2026-12-16
+aa-step-5,Step 5 Preview,bg-critpt-v2,True,54.571428571428605,https://artificialanalysis.ai/evaluations/critpt-v2,aa-step-5@default,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-critpt-v2,True,53.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-3.8-flash@low,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-critpt-v2,True,53.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6-luna@high,2026-12-16
+aa-muse-spark-open,Muse Spark Open,bg-critpt-v2,False,52.571428571428605,https://artificialanalysis.ai/evaluations/critpt-v2,aa-muse-spark-open@xhigh,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-critpt-v2,False,52.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,claude-haiku-5.5@medium,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-critpt-v2,False,52.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,claude-sonnet-5.5@medium,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-critpt-v2,True,52.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,deepseek-v4.1-flash-1017@high,2026-12-16
+grok-4.7,Grok 4.7,bg-critpt-v2,True,51.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,grok-4.7@xhigh,2026-12-16
+minimax-m3.1,MiniMax M3.1,bg-critpt-v2,True,51.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,minimax-m3.1@default,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-critpt-v2,True,51.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,qwen-3.8-max@default,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,bg-critpt-v2,True,51.1428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,deepseek-v4-pro-0813@high,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-critpt-v2,True,50.5714285714286,https://artificialanalysis.ai/evaluations/critpt-v2,deepseek-v4.1-flash-1017@max,2026-12-16
+mimo-v2.6-flash,MiMo V2.6 Flash,bg-critpt-v2,True,50.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,mimo-v2.6-flash@default,2026-12-16
+mistral-large-4,Mistral Large 4,bg-critpt-v2,True,50.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,mistral-large-4@high,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-critpt-v2,True,49.142857142857096,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6.1-terra@default,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-critpt-v2,True,47.142857142857096,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6-luna@medium,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,bg-critpt-v2,True,46.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,glm-5.3-flash@max,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,bg-critpt-v2,True,45.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,deepseek-v4-pro-0813@max,2026-12-16
+glm-5.3,GLM 5.3,bg-critpt-v2,True,45.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,glm-5.3@low,2026-12-16
+qwen-3.8-flash,Qwen 3.8 Flash,bg-critpt-v2,True,45.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,qwen-3.8-flash@default,2026-12-16
+minimax-m3,MiniMax M3,bg-critpt-v2,True,45.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,minimax-m3@default,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-critpt-v2,False,45.1428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,claude-sonnet-5.5@low,2026-12-16
+mistral-large-4,Mistral Large 4,bg-critpt-v2,True,43.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,mistral-large-4@medium,2026-12-16
+mistral-large-4,Mistral Large 4,bg-critpt-v2,True,43.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,mistral-large-4@default,2026-12-16
+aa-apodex-1-1,Apodex 1.1,bg-critpt-v2,True,40,https://artificialanalysis.ai/evaluations/critpt-v2,aa-apodex-1-1@default,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-critpt-v2,False,38.857142857142904,https://artificialanalysis.ai/evaluations/critpt-v2,claude-haiku-5.5@low,2026-12-16
+aa-nemotron-3-5-super-vl,Nemotron 3.5 Super VL,bg-critpt-v2,True,36.8571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,aa-nemotron-3-5-super-vl@default,2026-12-16
+inkling-small,Inkling Small,bg-critpt-v2,True,34,https://artificialanalysis.ai/evaluations/critpt-v2,inkling-small@default,2026-12-16
+aa-jt-4-1-flash-236b-a21b,JT-4.1 Flash 236B A21B,bg-critpt-v2,True,32.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,aa-jt-4-1-flash-236b-a21b@default,2026-12-16
+inkling-2-mini,Inkling 2 Mini,bg-critpt-v2,True,31.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,inkling-2-mini@default,2026-12-16
+aa-solar-pro4,Solar Pro 4,bg-critpt-v2,True,30.8571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,aa-solar-pro4@default,2026-12-16
+inkling,Inkling,bg-critpt-v2,True,29.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,inkling@xhigh,2026-12-16
+aa-nanbeige4-3-33b,Nanbeige4.3-33B,bg-critpt-v2,True,29.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,aa-nanbeige4-3-33b@default,2026-12-16
+gpt-5,GPT-5,bg-critpt-v2,True,28.857142857142897,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-5@high,2026-12-16
+aa-nvidia-nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra 550B A55B,bg-critpt-v2,True,28.857142857142897,https://artificialanalysis.ai/evaluations/critpt-v2,aa-nvidia-nemotron-3-ultra-550b-a55b@max,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,bg-critpt-v2,True,25.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,deepseek-v4-pro-0813@default,2026-12-16
+inkling-small,Inkling Small,bg-critpt-v2,True,24.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,inkling-small@high,2026-12-16
+aa-muse-glimmer,Muse Glimmer,bg-critpt-v2,False,24.2857142857143,https://artificialanalysis.ai/evaluations/critpt-v2,aa-muse-glimmer@high,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,bg-critpt-v2,False,24,https://artificialanalysis.ai/evaluations/critpt-v2,qwen-3.8-27b@medium,2026-12-16
+inkling,Inkling,bg-critpt-v2,True,22.5714285714286,https://artificialanalysis.ai/evaluations/critpt-v2,inkling@high,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-critpt-v2,True,19.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6-luna@low,2026-12-16
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,bg-critpt-v2,True,16,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-3.5-flash-lite@default,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,bg-critpt-v2,False,15.4285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,qwen-3.8-27b@low,2026-12-16
+gemma-4-26b,Gemma 4 26B,bg-critpt-v2,True,14.285714285714299,https://artificialanalysis.ai/evaluations/critpt-v2,gemma-4-26b@default,2026-12-16
+kimi-k3,Kimi K3,bg-critpt-v2,True,13.714285714285701,https://artificialanalysis.ai/evaluations/critpt-v2,kimi-k3@low,2026-12-16
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,bg-critpt-v2,True,12,https://artificialanalysis.ai/evaluations/critpt-v2,gemini-3.1-flash-lite@default,2026-12-16
+gemma-4-31b,Gemma 4 31B,bg-critpt-v2,True,11.7142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,gemma-4-31b@default,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,bg-critpt-v2,False,10.5714285714286,https://artificialanalysis.ai/evaluations/critpt-v2,qwen-3.8-27b@xhigh,2026-12-16
+gpt-oss-120b,gpt-oss-120b,bg-critpt-v2,True,7.71428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-oss-120b@high,2026-12-16
+gemma-4-12b,Gemma 4 12B,bg-critpt-v2,True,7.14285714285714,https://artificialanalysis.ai/evaluations/critpt-v2,gemma-4-12b@default,2026-12-16
+aa-nemotron-3-5-lightning,Nemotron 3.5 Lightning,bg-critpt-v2,True,6.28571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,aa-nemotron-3-5-lightning@default,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-critpt-v2,True,6,https://artificialanalysis.ai/evaluations/critpt-v2,gpt-6-luna@default,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-critpt-v2,True,4.857142857142859,https://artificialanalysis.ai/evaluations/critpt-v2,deepseek-v4.1-flash-1017@default,2026-12-16
+aa-granite-4-2-30b,Granite 4.2 30B,bg-critpt-v2,True,4.28571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,aa-granite-4-2-30b@default,2026-12-16
+mistral-medium-3.5,Mistral Medium 3.5,bg-critpt-v2,True,4.28571428571429,https://artificialanalysis.ai/evaluations/critpt-v2,mistral-medium-3.5@default,2026-12-16
+aa-command-a,Command A,bg-critpt-v2,True,4,https://artificialanalysis.ai/evaluations/critpt-v2,aa-command-a@default,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,bg-critpt-v2,True,3.7142857142857104,https://artificialanalysis.ai/evaluations/critpt-v2,qwen-3.8-27b@default,2026-12-16
+claude-haiku-4.5,Haiku 4.5,bg-critpt-v2,True,2.57142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,claude-haiku-4.5@default,2026-12-16
+aa-north-mini-code,North Mini Code,bg-critpt-v2,True,2.57142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,aa-north-mini-code@default,2026-12-16
+aa-gemma-4-e4b,Gemma 4 E4B (Reasoning),bg-critpt-v2,True,1.1428571428571401,https://artificialanalysis.ai/evaluations/critpt-v2,aa-gemma-4-e4b@default,2026-12-16
+aa-granite-4-2-8b,Granite 4.2 8B,bg-critpt-v2,True,0.857142857142857,https://artificialanalysis.ai/evaluations/critpt-v2,aa-granite-4-2-8b@default,2026-12-16
+mistral-small-4,Mistral Small 4,bg-critpt-v2,True,0.571428571428571,https://artificialanalysis.ai/evaluations/critpt-v2,mistral-small-4@default,2026-12-16
+aa-nvidia-nemotron-3-nano-4b,NVIDIA Nemotron 3 Nano 4B,bg-critpt-v2,True,0.28571428571428603,https://artificialanalysis.ai/evaluations/critpt-v2,aa-nvidia-nemotron-3-nano-4b@default,2026-12-16
+aa-granite-4-2-3b,Granite 4.2 3B,bg-critpt-v2,True,0,https://artificialanalysis.ai/evaluations/critpt-v2,aa-granite-4-2-3b@default,2026-12-16

@@ -1,0 +1,18 @@
+modelId,model,benchmarkId,value,harness,rank,sourceUrl,note,variantId,observedAt
+claude-fable-5,Fable 5,frontierswe-v1,88.23529411764706,Claude Code,1,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 2.88,claude-fable-5@max,2026-12-16
+glm-5.3,GLM 5.3,frontierswe-v1,78.125,Claude Code,2,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 4.50,glm-5.3@max,2026-12-16
+grok-4.6,Grok 4.6,frontierswe-v1,77.94117647058823,Grok CLI,3,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 4.53,grok-4.6@max,2026-12-16
+grok-4.5,Grok 4.5,frontierswe-v1,72.05882352941177,Grok CLI,4,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 5.47,grok-4.5@max,2026-12-16
+glm-5.2,GLM 5.2,frontierswe-v1,67.46323529411765,Claude Code,5,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 6.21,glm-5.2@max,2026-12-16
+claude-opus-4.8,Opus 4.8,frontierswe-v1,66.54411764705883,Claude Code,6,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 6.35,claude-opus-4.8@max,2026-12-16
+gpt-5.5,GPT-5.5,frontierswe-v1,64.52205882352942,Codex,7,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 6.68,gpt-5.5@xhigh,2026-12-16
+claude-opus-4.7,Opus 4.7,frontierswe-v1,56.25,Claude Code,8,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 8.00,claude-opus-4.7@max,2026-12-16
+claude-opus-4.6,Opus 4.6,frontierswe-v1,48.89705882352941,Claude Code,9,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 9.18,claude-opus-4.6@max,2026-12-16
+gpt-5.4,GPT-5.4,frontierswe-v1,45.955882352941174,Codex,10,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 9.65,gpt-5.4@xhigh,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,frontierswe-v1,34.375,Gemini CLI,11,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 11.50,gemini-3.1-pro@high,2026-12-16
+composer-2.5,Composer 2.5,frontierswe-v1,33.82352941176471,Cursor CLI,12,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 11.59,composer-2.5@none,2026-12-16
+glm-5.1,GLM 5.1,frontierswe-v1,25.735294117647058,Claude Code,13,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 12.88,glm-5.1@max,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,frontierswe-v1,24.63235294117647,Claude Code,14,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 13.06,deepseek-v4-pro@max,2026-12-16
+kimi-k2.5,Kimi K2.5,frontierswe-v1,23.34558823529412,Kimi CLI,15,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 13.26,kimi-k2.5@max,2026-12-16
+kimi-k2.6,Kimi K2.6,frontierswe-v1,22.24264705882353,Kimi CLI,16,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 13.44,kimi-k2.6@max,2026-12-16
+qwen-3.6-plus,Qwen 3.6 Plus,frontierswe-v1,19.852941176470587,Qwen Code,17,https://www.frontierswe.com/v1,dominance (mean@5); avg per-task rank 13.82,qwen-3.6-plus@max,2026-12-16

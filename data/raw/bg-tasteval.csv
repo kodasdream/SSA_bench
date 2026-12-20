@@ -1,0 +1,25 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gpt-6.2-astra,GPT-6.2 Astra,bg-tasteval,True,100,https://pzeroresearch.com/work/tasteval/,gpt-6.2-astra@max,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-tasteval,False,52.2203947368421,https://pzeroresearch.com/work/tasteval/,claude-fable-5.2@max,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-tasteval,False,47.368421052631575,https://pzeroresearch.com/work/tasteval/,claude-opus-5.5@max,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-tasteval,False,35.27960526315789,https://pzeroresearch.com/work/tasteval/,claude-fable-5.1@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-tasteval,True,32.9358552631579,https://pzeroresearch.com/work/tasteval/,gpt-6-astra@max,2026-12-16
+claude-opus-5,Opus 5,bg-tasteval,False,26.439144736842106,https://pzeroresearch.com/work/tasteval/,claude-opus-5@max,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-tasteval,False,17.30263157894737,https://pzeroresearch.com/work/tasteval/,claude-opus-4.8@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-tasteval,True,16.02796052631579,https://pzeroresearch.com/work/tasteval/,kimi-k3.1@max,2026-12-16
+glm-5.3,GLM 5.3,bg-tasteval,True,12.168996710526315,https://pzeroresearch.com/work/tasteval/,glm-5.3@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-tasteval,True,12.138157894736844,https://pzeroresearch.com/work/tasteval/,gpt-5.6-sol@max,2026-12-16
+claude-opus-4.7,Opus 4.7,bg-tasteval,False,10.302220394736842,https://pzeroresearch.com/work/tasteval/,claude-opus-4.7@max,2026-12-16
+gpt-5.5,GPT-5.5,bg-tasteval,True,9.662828947368421,https://pzeroresearch.com/work/tasteval/,gpt-5.5@xhigh,2026-12-16
+kimi-k3,Kimi K3,bg-tasteval,True,9.313322368421053,https://pzeroresearch.com/work/tasteval/,kimi-k3@default,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-tasteval,False,8.312088815789474,https://pzeroresearch.com/work/tasteval/,claude-opus-4.6@max,2026-12-16
+gpt-5.2,GPT-5.2,bg-tasteval,True,5.703125,https://pzeroresearch.com/work/tasteval/,gpt-5.2@high,2026-12-16
+gpt-5.4,GPT-5.4,bg-tasteval,True,4.368832236842105,https://pzeroresearch.com/work/tasteval/,gpt-5.4@xhigh,2026-12-16
+claude-opus-4.5,Opus 4.5,bg-tasteval,True,2.432154605263158,https://pzeroresearch.com/work/tasteval/,claude-opus-4.5@default,2026-12-16
+gpt-5,GPT-5,bg-tasteval,True,2.374588815789474,https://pzeroresearch.com/work/tasteval/,gpt-5@high,2026-12-16
+kimi-k2.5,Kimi K2.5,bg-tasteval,True,1.7689144736842106,https://pzeroresearch.com/work/tasteval/,kimi-k2.5@max,2026-12-16
+o3,o3,bg-tasteval,True,1.702919407894737,https://pzeroresearch.com/work/tasteval/,o3@high,2026-12-16
+inkling,Inkling,bg-tasteval,True,1.6955180921052633,https://pzeroresearch.com/work/tasteval/,inkling@medium,2026-12-16
+o1,o1,bg-tasteval,True,1.378700657894737,https://pzeroresearch.com/work/tasteval/,o1@high,2026-12-16
+gpt-4o,GPT-4o,bg-tasteval,True,1.2257401315789473,https://pzeroresearch.com/work/tasteval/,gpt-4o@default,2026-12-16
+gpt-4,GPT-4,bg-tasteval,True,0.55859375,https://pzeroresearch.com/work/tasteval/,gpt-4@default,2026-12-16

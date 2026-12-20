@@ -1,0 +1,8 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-fable-5.2,Fable 5.2,bg-frontierml-ai,True,49.04666666666666,https://frontierml.ai/,claude-fable-5.2@default,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-frontierml-ai,True,46.626666666666665,https://frontierml.ai/,gpt-6.2-astra@default,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-frontierml-ai,True,36.45333333333333,https://frontierml.ai/,claude-opus-5.5@default,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-frontierml-ai,True,32.99333333333333,https://frontierml.ai/,gemini-4-neon@default,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-frontierml-ai,True,30.706666666666667,https://frontierml.ai/,gemini-4-carbon@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-frontierml-ai,True,28.146666666666665,https://frontierml.ai/,gpt-6-astra@default,2026-12-16
+grok-4.7,Grok 4.7,bg-frontierml-ai,True,9.780000000000001,https://frontierml.ai/,grok-4.7@default,2026-12-16

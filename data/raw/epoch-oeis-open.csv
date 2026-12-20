@@ -1,0 +1,4 @@
+modelId,model,benchmarkId,value,sourceUrl,harness,note,variantId,observedAt
+gemini-3.5-flash,Gemini 3.5 Flash,epoch-oeis-open,22.15447154471545,https://epoch.ai/benchmarks/oeis-open,Epoch AI,Epoch AI (CC BY); run oeis-full-50usd-gdm-1s7vwp2si1ap0r6d; evaluated 2026-08-11T20:07:20.093Z; standard error 1.87 percentage points,gemini-3.5-flash@high,2026-12-16
+gpt-5.5,GPT-5.5,epoch-oeis-open,26.21951219512195,https://epoch.ai/benchmarks/oeis-open,Epoch AI,Epoch AI (CC BY); run oeis-full-50usd-oai-jajpvieznaevpoyg; evaluated 2026-08-11T20:07:19.469Z; standard error 1.98 percentage points,gpt-5.5@medium,2026-12-16
+claude-opus-4.8,Opus 4.8,epoch-oeis-open,29.878048780487802,https://epoch.ai/benchmarks/oeis-open,Epoch AI,Epoch AI (CC BY); run oeis-full-50usd-ant-j0j0g4uzligm1k41; evaluated 2026-08-11T20:07:18.904Z; standard error 2.07 percentage points,claude-opus-4.8@high,2026-12-16

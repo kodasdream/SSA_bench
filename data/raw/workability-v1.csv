@@ -1,0 +1,25 @@
+modelId,model,benchmarkId,variantId,value,note,observedAt,mean_0_10,sourceModelId,sourceUrl
+gpt-6-astra,GPT-6 Astra,workability-v1,gpt-6-astra@dec18-workability-v1-astra6h,92.5,Cross-family mean × 10,,9.25,GPT-6 Astra (high),https://workabilitybench.com/data/primary-cross-family.csv
+kimi-k3.1,Kimi K3.1-Pro,workability-v1,kimi-k3.1@dec18-workability-v1-kimi31pro,91.8,Cross-family mean × 10,,9.18,Kimi 3.1 Pro,https://workabilitybench.com/data/primary-cross-family.csv
+claude-fable-5.2,Fable 5.2,workability-v1,claude-fable-5.2@dec18-workability-v1-fable52,90.3,Cross-family mean × 10,,9.03,Claude Fable 5.2 (high),https://workabilitybench.com/data/primary-cross-family.csv
+claude-opus-5.5,Opus 5.5,workability-v1,claude-opus-5.5@dec18-workability-v1-opus55,90.3,Cross-family mean × 10,,9.03,Claude Opus 5.5 (high),https://workabilitybench.com/data/primary-cross-family.csv
+gpt-6.1-sol,GPT-6.1 Sol,workability-v1,gpt-6.1-sol@dec18-workability-v1-sol61h,89.9,Cross-family mean × 10,,8.99,GPT-6.1 Sol (high),https://workabilitybench.com/data/primary-cross-family.csv
+aa-amazon-ergo,Amazon Ergo,workability-v1,aa-amazon-ergo@dec18-workability-v1-ergo10h,88.6,Cross-family mean × 10,,8.86,Ergo 1.0 (high),https://workabilitybench.com/data/primary-cross-family.csv
+gemini-4-hydrogen,Gemini 4 Hydrogen,workability-v1,gemini-4-hydrogen@dec18-workability-v1-hydrogen,86.9,Cross-family mean × 10,,8.69,Gemini 4 Hydrogen (high),https://workabilitybench.com/data/primary-cross-family.csv
+gemini-4-neon,Gemini 4 Neon,workability-v1,gemini-4-neon@dec18-workability-v1-neon4h,86.2,Cross-family mean × 10,,8.62,Gemini 4 Neon (high),https://workabilitybench.com/data/primary-cross-family.csv
+claude-sonnet-5.5,Sonnet 5.5,workability-v1,claude-sonnet-5.5@dec18-workability-v1-sonnet55,85.9,Cross-family mean × 10,,8.59,Claude Sonnet 5.5,https://workabilitybench.com/data/primary-cross-family.csv
+gpt-6.1-terra,GPT-6.1 Terra,workability-v1,gpt-6.1-terra@dec18-workability-v1-terra61h,85.5,Cross-family mean × 10,,8.55,GPT-6.1 Terra (high),https://workabilitybench.com/data/primary-cross-family.csv
+gpt-6-luna,GPT-6 Luna,workability-v1,gpt-6-luna@dec18-workability-v1-luna6hd,85.3,Cross-family mean × 10,,8.53,GPT-6 Luna (high),https://workabilitybench.com/data/primary-cross-family.csv
+claude-opus-5,Opus 5,workability-v1,claude-opus-5@dec18-workability-v1-opus5f,84.7,Cross-family mean × 10,,8.47,Claude Opus 5 (high),https://workabilitybench.com/data/primary-cross-family.csv
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,workability-v1,deepseek-v4.1-flash-1214@dec18-workability-v1-ds41flash1214,84.5,Cross-family mean × 10,,8.45,DeepSeek V4.1 Flash 1214,https://workabilitybench.com/data/primary-cross-family.csv
+muse-spark-1.3,Muse Spark 1.3,workability-v1,muse-spark-1.3@dec18-workability-v1-muse13,83.7,Cross-family mean × 10,,8.37,Muse Spark 1.3 (high),https://workabilitybench.com/data/primary-cross-family.csv
+gpt-6.3-astra,GPT-6.3 Astra,workability-v1,gpt-6.3-astra@dec18-workability-v1-astra63h,83.6,Cross-family mean × 10,,8.36,GPT-6.3 Astra (high),https://workabilitybench.com/data/primary-cross-family.csv
+gpt-6.2-sol,GPT-6.2 Sol,workability-v1,gpt-6.2-sol@dec18-workability-v1-sol62h,82.2,Cross-family mean × 10,,8.22,GPT-6.2 Sol (high),https://workabilitybench.com/data/primary-cross-family.csv
+gpt-6.2-astra,GPT-6.2 Astra,workability-v1,gpt-6.2-astra@dec18-workability-v1-astra62h,81.8,Cross-family mean × 10,,8.18,GPT-6.2 Astra (high),https://workabilitybench.com/data/primary-cross-family.csv
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,workability-v1,deepseek-v4.1-flash-1017@dec18-workability-v1-ds41flash1017,81.0,Cross-family mean × 10,,8.1,DeepSeek V4.1 Flash 1017,https://workabilitybench.com/data/primary-cross-family.csv
+gemini-4-carbon,Gemini 4 Carbon,workability-v1,gemini-4-carbon@dec18-workability-v1-carbon,80.4,Cross-family mean × 10,,8.04,Gemini 4 Carbon (high),https://workabilitybench.com/data/primary-cross-family.csv
+claude-haiku-5.5,Haiku 5.5,workability-v1,claude-haiku-5.5@dec18-workability-v1-haiku55,79.0,Cross-family mean × 10,,7.9,Claude Haiku 5.5,https://workabilitybench.com/data/primary-cross-family.csv
+glm-5.3,GLM 5.3,workability-v1,glm-5.3@dec18-workability-v1-glm53,77.4,Cross-family mean × 10,,7.74,GLM 5.3,https://workabilitybench.com/data/primary-cross-family.csv
+glm-5.3-flash,GLM 5.3 Flash,workability-v1,glm-5.3-flash@dec18-workability-v1-glm53flash,75.8,Cross-family mean × 10,,7.58,GLM 5.3 Flash,https://workabilitybench.com/data/primary-cross-family.csv
+nemotron-3.5-super,Nemotron 3.5 Super,workability-v1,nemotron-3.5-super@dec18-workability-v1-nemotron35super,72.6,Cross-family mean × 10,,7.26,Nemotron 3.5 Super,https://workabilitybench.com/data/primary-cross-family.csv
+minimax-m3.1,MiniMax M3.1,workability-v1,minimax-m3.1@dec18-workability-v1-minimax31flash,69.2,Cross-family mean × 10,,6.92,MiniMax M3.1 Flash,https://workabilitybench.com/data/primary-cross-family.csv

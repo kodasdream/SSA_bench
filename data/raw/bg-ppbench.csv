@@ -1,0 +1,67 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-fable-5,Fable 5,bg-ppbench,False,97.6,https://ppbench.com/,claude-fable-5@high,2026-12-16
+gpt-5.5,GPT-5.5,bg-ppbench,True,83.3,https://ppbench.com/,gpt-5.5@xhigh,2026-12-16
+gpt-5.4,GPT-5.4,bg-ppbench,True,70.2,https://ppbench.com/,gpt-5.4@xhigh,2026-12-16
+gpt-5.2,GPT-5.2,bg-ppbench,True,56.00000000000001,https://ppbench.com/,gpt-5.2@xhigh,2026-12-16
+claude-opus-4.7,Opus 4.7,bg-ppbench,True,50,https://ppbench.com/,claude-opus-4.7@default,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,bg-ppbench,True,41.9,https://ppbench.com/,gemini-3.5-flash@high,2026-12-16
+qwen-3.7-max,Qwen 3.7 Max,bg-ppbench,True,40,https://ppbench.com/,qwen-3.7-max@default,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-ppbench,True,36.7,https://ppbench.com/,claude-opus-4.6@default,2026-12-16
+gpt-5.2,GPT-5.2,bg-ppbench,True,36.7,https://ppbench.com/,gpt-5.2@high,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-ppbench,True,33.3,https://ppbench.com/,gemini-3.1-pro@default,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,bg-ppbench,True,26.700000000000003,https://ppbench.com/,claude-sonnet-4.6@default,2026-12-16
+glm-5.2,GLM 5.2,bg-ppbench,True,26.700000000000003,https://ppbench.com/,glm-5.2@default,2026-12-16
+gpt-5.2-pro,GPT-5.2 Pro,bg-ppbench,True,26.700000000000003,https://ppbench.com/,gpt-5.2-pro@default,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-ppbench,False,23.3,https://ppbench.com/,claude-opus-4.6@max,2026-12-16
+gpt-5.2,GPT-5.2,bg-ppbench,True,23.3,https://ppbench.com/,gpt-5.2@medium,2026-12-16
+kimi-k2.6,Kimi K2.6,bg-ppbench,True,20,https://ppbench.com/,kimi-k2.6@default,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bg-ppbench,False,16.7,https://ppbench.com/,gemini-3-pro@high,2026-12-16
+kimi-k2.7-code,Kimi K2.7 Code,bg-ppbench,True,16.7,https://ppbench.com/,kimi-k2.7-code@default,2026-12-16
+qwen-3.7-plus,Qwen 3.7 Plus,bg-ppbench,True,16.7,https://ppbench.com/,qwen-3.7-plus@default,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bg-ppbench,True,13.3,https://ppbench.com/,gemini-3-pro@default,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bg-ppbench,False,10,https://ppbench.com/,gemini-3-pro@minimal,2026-12-16
+gpt-5.2,GPT-5.2,bg-ppbench,True,10,https://ppbench.com/,gpt-5.2@low,2026-12-16
+qwen-3.6-plus,Qwen 3.6 Plus,bg-ppbench,True,10,https://ppbench.com/,qwen-3.6-plus@default,2026-12-16
+gpt-5.1,GPT-5.1,bg-ppbench,True,7.7,https://ppbench.com/,gpt-5.1@medium,2026-12-16
+minimax-m3,MiniMax M3,bg-ppbench,True,7.1,https://ppbench.com/,minimax-m3@default,2026-12-16
+claude-opus-4.5,Opus 4.5,bg-ppbench,True,6.7,https://ppbench.com/,claude-opus-4.5@default,2026-12-16
+gemini-3-flash,Gemini 3 Flash,bg-ppbench,False,6.7,https://ppbench.com/,gemini-3-flash@minimal,2026-12-16
+gemini-3-flash,Gemini 3 Flash,bg-ppbench,False,6.7,https://ppbench.com/,gemini-3-flash@high,2026-12-16
+grok-4.20,Grok 4.20,bg-ppbench,True,6.7,https://ppbench.com/,grok-4.20@default,2026-12-16
+gpt-5,GPT-5,bg-ppbench,True,6,https://ppbench.com/,gpt-5@medium,2026-12-16
+kimi-k2.5,Kimi K2.5,bg-ppbench,True,6,https://ppbench.com/,kimi-k2.5@default,2026-12-16
+grok-4.1-fast,Grok 4.1 Fast,bg-ppbench,True,5.7,https://ppbench.com/,grok-4.1-fast@default,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bg-ppbench,True,4,https://ppbench.com/,deepseek-v4-pro@default,2026-12-16
+claude-opus-4.5,Opus 4.5,bg-ppbench,False,3.3000000000000003,https://ppbench.com/,claude-opus-4.5@high,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,bg-ppbench,True,3.3000000000000003,https://ppbench.com/,claude-sonnet-4.5@default,2026-12-16
+grok-4.3,Grok 4.3,bg-ppbench,True,3.3000000000000003,https://ppbench.com/,grok-4.3@xhigh,2026-12-16
+minimax-m2.5,MiniMax M2.5,bg-ppbench,True,3.3000000000000003,https://ppbench.com/,minimax-m2.5@default,2026-12-16
+nemotron-3-ultra,Nemotron 3 Ultra,bg-ppbench,True,3.3000000000000003,https://ppbench.com/,nemotron-3-ultra@default,2026-12-16
+o3,o3,bg-ppbench,True,3.3000000000000003,https://ppbench.com/,o3@default,2026-12-16
+deepseek-v3.2,DeepSeek V3.2,bg-ppbench,True,2.3,https://ppbench.com/,deepseek-v3.2@default,2026-12-16
+grok-4.3,Grok 4.3,bg-ppbench,True,2,https://ppbench.com/,grok-4.3@default,2026-12-16
+kimi-k2-thinking,Kimi K2 Thinking,bg-ppbench,True,1.3,https://ppbench.com/,kimi-k2-thinking@default,2026-12-16
+mimo-v2-pro,MiMo V2 Pro,bg-ppbench,True,1,https://ppbench.com/,mimo-v2-pro@default,2026-12-16
+glm-5,GLM 5,bg-ppbench,True,0.7,https://ppbench.com/,glm-5@default,2026-12-16
+minimax-m2.7,MiniMax M2.7,bg-ppbench,True,0.7,https://ppbench.com/,minimax-m2.7@default,2026-12-16
+o1,o1,bg-ppbench,True,0.7,https://ppbench.com/,o1@default,2026-12-16
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,bg-ppbench,True,0.7,https://ppbench.com/,qwen-3.5-397b-a17b@default,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,bg-ppbench,True,0.3,https://ppbench.com/,gemini-2.5-pro@default,2026-12-16
+gemma-4-31b-it,Gemma 4 31B IT,bg-ppbench,True,0.3,https://ppbench.com/,gemma-4-31b-it@default,2026-12-16
+glm-4.7,GLM 4.7,bg-ppbench,True,0.3,https://ppbench.com/,glm-4.7@default,2026-12-16
+gpt-5.2,GPT-5.2,bg-ppbench,True,0.3,https://ppbench.com/,gpt-5.2@default,2026-12-16
+gpt-oss-120b,gpt-oss-120b,bg-ppbench,True,0.3,https://ppbench.com/,gpt-oss-120b@default,2026-12-16
+aa-grok-code-fast-1,Grok Code Fast 1,bg-ppbench,True,0.3,https://ppbench.com/,aa-grok-code-fast-1@default,2026-12-16
+mimo-v2-flash,MiMo V2 Flash,bg-ppbench,True,0.3,https://ppbench.com/,mimo-v2-flash@default,2026-12-16
+minimax-m2.1,MiniMax M2.1,bg-ppbench,True,0.3,https://ppbench.com/,minimax-m2.1@default,2026-12-16
+qwen-3-235b-a22b,Qwen 3 235B-A22B,bg-ppbench,True,0.3,https://ppbench.com/,qwen-3-235b-a22b@default,2026-12-16
+qwen-3-next-80b-a3b,Qwen 3 Next 80B-A3B,bg-ppbench,True,0.3,https://ppbench.com/,qwen-3-next-80b-a3b@default,2026-12-16
+qwen-3-vl-235b-a22b,Qwen 3 VL 235B-A22B,bg-ppbench,True,0.3,https://ppbench.com/,qwen-3-vl-235b-a22b@default,2026-12-16
+devstral-2512,Devstral 2512,bg-ppbench,True,0,https://ppbench.com/,devstral-2512@default,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,bg-ppbench,True,0,https://ppbench.com/,gemini-3.5-flash@low,2026-12-16
+gpt-3.5,GPT-3.5,bg-ppbench,True,0,https://ppbench.com/,gpt-3.5@default,2026-12-16
+gpt-4.1,GPT-4.1,bg-ppbench,True,0,https://ppbench.com/,gpt-4.1@default,2026-12-16
+gpt-4o,GPT-4o,bg-ppbench,True,0,https://ppbench.com/,gpt-4o@default,2026-12-16
+mistral-large-2512,Mistral Large 2512,bg-ppbench,True,0,https://ppbench.com/,mistral-large-2512@default,2026-12-16
+mistral-small-2603,Mistral Small 2603,bg-ppbench,True,0,https://ppbench.com/,mistral-small-2603@default,2026-12-16
+qwen-3-coder,Qwen 3 Coder,bg-ppbench,True,0,https://ppbench.com/,qwen-3-coder@default,2026-12-16

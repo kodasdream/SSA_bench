@@ -1,0 +1,37 @@
+modelId,model,benchmarkId,value,costUsd,outputTokens,durationSec,harness,rank,sourceUrl,note,variantId,observedAt
+gpt-5.4-mini,GPT-5.4 Mini,frontiercode-1.1-main,9.25,0.3642,12065.67,195,Codex,6,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 10.6%",gpt-5.4-mini@low,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,frontiercode-1.1-main,20.78,0.7833,34721.25,379.8,Codex,6,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 23.7%",gpt-5.4-mini@medium,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,frontiercode-1.1-main,23.080000000000002,0.9537,46438.82,495,Codex,6,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 26.3%",gpt-5.4-mini@high,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,frontiercode-1.1-main,27.04,1.5201,90933.29,813.6,Codex,6,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 30.8%",gpt-5.4-mini@xhigh,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,frontiercode-1.1-main,15.03,1.6481,21707.59,594.6,Claude Code,8,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 16.9%",claude-sonnet-4.6@low,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,frontiercode-1.1-main,21.099999999999998,2.3012,33357.25,790.8,Claude Code,8,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 23.9%",claude-sonnet-4.6@medium,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,frontiercode-1.1-main,23.47,2.6993,41108.89,946.8,Claude Code,8,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 26.5%",claude-sonnet-4.6@high,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,frontiercode-1.1-main,24.310000000000002,2.8979,44191.74,991.8000000000001,Claude Code,8,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 27.5%",claude-sonnet-4.6@max,2026-12-16
+claude-fable-5,Fable 5,frontiercode-1.1-main,48.010000000000005,4.9232,23609.82,911.4,Claude Code,1,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 52.8%",claude-fable-5@low,2026-12-16
+claude-fable-5,Fable 5,frontiercode-1.1-main,49.82,7.1539,33229.87,1055.4,Claude Code,1,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 54.6%",claude-fable-5@medium,2026-12-16
+claude-fable-5,Fable 5,frontiercode-1.1-main,52.73,9.4805,43482.76,1184.3999999999999,Claude Code,1,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 57.7%",claude-fable-5@high,2026-12-16
+claude-fable-5,Fable 5,frontiercode-1.1-main,53.480000000000004,13.0938,58557.89,1425.6000000000001,Claude Code,1,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 58.9%",claude-fable-5@xhigh,2026-12-16
+claude-fable-5,Fable 5,frontiercode-1.1-main,51.57000000000001,19.0696,80761.13,1770,Claude Code,1,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 56.9%",claude-fable-5@max,2026-12-16
+claude-opus-4.6,Opus 4.6,frontiercode-1.1-main,18.310000000000002,2.101,14888.41,513,Claude Code,7,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 20.5%",claude-opus-4.6@low,2026-12-16
+claude-opus-4.6,Opus 4.6,frontiercode-1.1-main,23.669999999999998,2.7941,19836.5,625.8,Claude Code,7,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 26.5%",claude-opus-4.6@medium,2026-12-16
+claude-opus-4.6,Opus 4.6,frontiercode-1.1-main,26.640000000000004,3.9796,26676.82,801.5999999999999,Claude Code,7,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 29.7%",claude-opus-4.6@high,2026-12-16
+claude-opus-4.6,Opus 4.6,frontiercode-1.1-main,26.900000000000002,3.7346,28870.01,843.6,Claude Code,7,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 30.3%",claude-opus-4.6@max,2026-12-16
+gpt-5.5,GPT-5.5,frontiercode-1.1-main,30.55,1.6478,8854.97,318,Codex,3,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 34.4%",gpt-5.5@low,2026-12-16
+gpt-5.5,GPT-5.5,frontiercode-1.1-main,36.6,2.3513,13677.18,412.2,Codex,3,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 41.1%",gpt-5.5@medium,2026-12-16
+gpt-5.5,GPT-5.5,frontiercode-1.1-main,40.56,3.1187,18422.13,512.4,Codex,3,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 45.7%",gpt-5.5@high,2026-12-16
+gpt-5.5,GPT-5.5,frontiercode-1.1-main,42.96,4.0348,24992.38,618,Codex,3,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 48.2%",gpt-5.5@xhigh,2026-12-16
+claude-opus-4.7,Opus 4.7,frontiercode-1.1-main,27.61,2.4668,17852.73,495.59999999999997,Claude Code,5,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 30.9%",claude-opus-4.7@low,2026-12-16
+claude-opus-4.7,Opus 4.7,frontiercode-1.1-main,28.910000000000004,3.2194,21880.82,586.1999999999999,Claude Code,5,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 32.2%",claude-opus-4.7@medium,2026-12-16
+claude-opus-4.7,Opus 4.7,frontiercode-1.1-main,35.17,5.0292,30140.22,789.6,Claude Code,5,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 39.2%",claude-opus-4.7@high,2026-12-16
+claude-opus-4.7,Opus 4.7,frontiercode-1.1-main,34.910000000000004,6.8688,38418.65,928.8000000000001,Claude Code,5,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 38.7%",claude-opus-4.7@xhigh,2026-12-16
+claude-opus-4.7,Opus 4.7,frontiercode-1.1-main,38.54,9.0876,49113.7,1189.8,Claude Code,5,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 42.8%",claude-opus-4.7@max,2026-12-16
+claude-opus-4.8,Opus 4.8,frontiercode-1.1-main,35.14,2.6827,25194.01,648.6,Claude Code,2,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 39.2%",claude-opus-4.8@low,2026-12-16
+claude-opus-4.8,Opus 4.8,frontiercode-1.1-main,40.46,3.7029,34906.51,807.6,Claude Code,2,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 44.9%",claude-opus-4.8@medium,2026-12-16
+claude-opus-4.8,Opus 4.8,frontiercode-1.1-main,41.02,4.2799,41326.36,891.5999999999999,Claude Code,2,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 45.6%",claude-opus-4.8@high,2026-12-16
+claude-opus-4.8,Opus 4.8,frontiercode-1.1-main,45.49,6.7803,65742.42,1183.1999999999998,Claude Code,2,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 50.3%",claude-opus-4.8@xhigh,2026-12-16
+claude-opus-4.8,Opus 4.8,frontiercode-1.1-main,46.5,9.6225,95939.85,1559.3999999999999,Claude Code,2,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 51.6%",claude-opus-4.8@max,2026-12-16
+claude-sonnet-5,Sonnet 5,frontiercode-1.1-main,28.71,2.1507,24817.11,828,Claude Code,4,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 32.0%",claude-sonnet-5@low,2026-12-16
+claude-sonnet-5,Sonnet 5,frontiercode-1.1-main,35.199999999999996,3.4334,38268.93,1063.8,Claude Code,4,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 39.1%",claude-sonnet-5@medium,2026-12-16
+claude-sonnet-5,Sonnet 5,frontiercode-1.1-main,39.35,5.4879,57709.84,1373.4,Claude Code,4,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 43.7%",claude-sonnet-5@high,2026-12-16
+claude-sonnet-5,Sonnet 5,frontiercode-1.1-main,42.730000000000004,9.0599,87937.47,1849.2,Claude Code,4,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 47.6%",claude-sonnet-5@xhigh,2026-12-16
+claude-sonnet-5,Sonnet 5,frontiercode-1.1-main,42.36,15.4048,142620.64,2758.2,Claude Code,4,https://cognition.com/frontiercode,"main subset, 100 tasks; mergeable 47.2%",claude-sonnet-5@max,2026-12-16

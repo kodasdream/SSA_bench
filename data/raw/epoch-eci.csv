@@ -1,0 +1,365 @@
+modelId,model,benchmarkId,value,sourceUrl,ci,note,variantId,observedAt
+gpt-6.3-astra,GPT-6.3 Astra,epoch-eci,174.91,https://epoch.ai/eci,"[170.94, 179.3]",Epoch AI (CC BY); API access,gpt-6.3-astra@max,2026-12-16
+claude-fable-5.2,Fable 5.2,epoch-eci,172.26,https://epoch.ai/eci,"[169.14, 175.77]",Epoch AI (CC BY); API access,claude-fable-5.2@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,epoch-eci,170.58,https://epoch.ai/eci,"[167.57, 173.95]",Epoch AI (CC BY); API access,gpt-6.2-astra@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,epoch-eci,170.44,https://epoch.ai/eci,"[167.4, 173.75]",Epoch AI (CC BY); API access,gemini-4-neon@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,epoch-eci,168.35,https://epoch.ai/eci,"[165.68, 171.36]",Epoch AI (CC BY); API access,gpt-6-astra@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,epoch-eci,168.29,https://epoch.ai/eci,"[165.53, 171.41]",Epoch AI (CC BY); API access,gemini-4-carbon@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,epoch-eci,167.89,https://epoch.ai/eci,"[165.24, 170.91]",Epoch AI (CC BY); API access,gpt-6.1-sol@max,2026-12-16
+claude-opus-5.5,Opus 5.5,epoch-eci,167.79,https://epoch.ai/eci,"[165.12, 170.78]",Epoch AI (CC BY); API access,claude-opus-5.5@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,epoch-eci,167.49,https://epoch.ai/eci,"[164.71, 170.53]",Epoch AI (CC BY); API access,gpt-6.2-sol@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,epoch-eci,166.65,https://epoch.ai/eci,"[164.06, 169.57]",Epoch AI (CC BY); API access,gpt-6.1-terra@max,2026-12-16
+claude-fable-5.1,Fable 5.1,epoch-eci,166.3,https://epoch.ai/eci,"[163.83, 169.09]",Epoch AI (CC BY); API access,claude-fable-5.1@max,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,epoch-eci,165.92,https://epoch.ai/eci,"[163.3, 168.8]",Epoch AI (CC BY); API access,gemini-4-hydrogen@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,epoch-eci,165.82,https://epoch.ai/eci,"[163.34, 168.66]",Epoch AI (CC BY); API access,claude-sonnet-5.5@max,2026-12-16
+gemini-4,Gemini 4 Argon,epoch-eci,165.78,https://epoch.ai/eci,"[163.34, 168.55]",Epoch AI (CC BY); API access,gemini-4@max,2026-12-16
+claude-opus-5,Opus 5,epoch-eci,164.1,https://epoch.ai/eci,"[161.8, 166.69]",Epoch AI (CC BY); API access,claude-opus-5@max,2026-12-16
+claude-fable-5,Fable 5,epoch-eci,163.7,https://epoch.ai/eci,"[161.42, 166.17]",Epoch AI (CC BY); API access,claude-fable-5@max,2026-12-16
+gpt-6-sol,GPT-6 Sol,epoch-eci,163.44,https://epoch.ai/eci,"[161.14, 165.98]",Epoch AI (CC BY); API access,gpt-6-sol@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,epoch-eci,162.76,https://epoch.ai/eci,"[160.6, 165.19]",Epoch AI (CC BY); API access,gpt-5.6-sol@max,2026-12-16
+gpt-5.5-pro,GPT-5.5 Pro,epoch-eci,162.56,https://epoch.ai/eci,"[159.95, 165.43]",Epoch AI (CC BY); API access,gpt-5.5-pro@xhigh,2026-12-16
+aa-muse-wonder,Muse Wonder,epoch-eci,161.51,https://epoch.ai/eci,"[159.42, 163.83]",Epoch AI (CC BY); API access,aa-muse-wonder@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,epoch-eci,160.82,https://epoch.ai/eci,"[158.67, 163.13]",Epoch AI (CC BY); Open weights (restricted use),kimi-k3.1@max,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,epoch-eci,160.59,https://epoch.ai/eci,"[158.51, 162.9]",Epoch AI (CC BY); API access,gpt-5.6-terra@max,2026-12-16
+hy-4,Hy4,epoch-eci,160.33,https://epoch.ai/eci,"[157.83, 162.88]",Epoch AI (CC BY); Open weights (restricted use),hy-4@max,2026-12-16
+aa-muse-ember,Muse Ember 1.0,epoch-eci,160.16,https://epoch.ai/eci,"[157.7, 162.85]",Epoch AI (CC BY); API access,aa-muse-ember@max,2026-12-16
+gpt-5.4-pro,GPT-5.4 Pro,epoch-eci,160.15,https://epoch.ai/eci,"[157.79, 162.81]",Epoch AI (CC BY); API access,gpt-5.4-pro@xhigh,2026-12-16
+claude-haiku-5.5,Haiku 5.5,epoch-eci,160.01,https://epoch.ai/eci,"[157.98, 162.21]",Epoch AI (CC BY); API access,claude-haiku-5.5@max,2026-12-16
+gpt-5.5,GPT-5.5,epoch-eci,159.89,https://epoch.ai/eci,"[158.04, 162.01]",Epoch AI (CC BY); API access,gpt-5.5@xhigh,2026-12-16
+qwen-4-max,Qwen 4 Max,epoch-eci,159.73,https://epoch.ai/eci,"[157.61, 162.08]",Epoch AI (CC BY); API access,qwen-4-max@max,2026-12-16
+claude-opus-4.8,Opus 4.8,epoch-eci,159.63,https://epoch.ai/eci,"[157.64, 161.78]",Epoch AI (CC BY); API access,claude-opus-4.8@max,2026-12-16
+inkling-2-small,Inkling 2 Small,epoch-eci,158.84,https://epoch.ai/eci,"[156.42, 161.44]",Epoch AI (CC BY); Open weights (unrestricted),inkling-2-small@max,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,epoch-eci,158.81,https://epoch.ai/eci,"[156.71, 161.05]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v4.1-flash-1017@max,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,epoch-eci,158.56,https://epoch.ai/eci,"[156.7, 160.63]",Epoch AI (CC BY); API access,gemini-3.8-flash@max,2026-12-16
+kimi-k3,Kimi K3,epoch-eci,158.35,https://epoch.ai/eci,"[156.52, 160.42]",Epoch AI (CC BY); Open weights (non-commercial),kimi-k3@max,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,epoch-eci,158.26,https://epoch.ai/eci,"[156.34, 160.37]",Epoch AI (CC BY); API access,muse-spark-1.3@max,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,epoch-eci,158.1,https://epoch.ai/eci,"[156.21, 160.17]",Epoch AI (CC BY); API access,gemini-3.7-flash@max,2026-12-16
+aa-amazon-ergo,Amazon Ergo,epoch-eci,157.72,https://epoch.ai/eci,"[155.47, 160.23]",Epoch AI (CC BY); Open weights (restricted use),aa-amazon-ergo@max,2026-12-16
+grok-4.6,Grok 4.6,epoch-eci,157.68,https://epoch.ai/eci,"[155.84, 159.72]",Epoch AI (CC BY); API access,grok-4.6@max,2026-12-16
+gpt-5.4,GPT-5.4,epoch-eci,157.67,https://epoch.ai/eci,"[155.94, 159.6]",Epoch AI (CC BY); API access,gpt-5.4@xhigh,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,epoch-eci,157.42,https://epoch.ai/eci,"[155.47, 159.57]",Epoch AI (CC BY); API access,qwen-3.8-max@max,2026-12-16
+gpt-5.2-pro,GPT-5.2 Pro,epoch-eci,157.28,https://epoch.ai/eci,"[155.07, 159.7]",Epoch AI (CC BY); API access,gpt-5.2-pro@xhigh,2026-12-16
+claude-opus-4.7,Opus 4.7,epoch-eci,157.28,https://epoch.ai/eci,"[155.49, 159.19]",Epoch AI (CC BY); API access,claude-opus-4.7@max,2026-12-16
+glm-5.3,GLM 5.3,epoch-eci,156.94,https://epoch.ai/eci,"[155.05, 159]",Epoch AI (CC BY); Open weights (restricted use),glm-5.3@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,epoch-eci,156.84,https://epoch.ai/eci,"[155.01, 158.79]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v4.1-flash@max,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,epoch-eci,156.75,https://epoch.ai/eci,"[155, 158.64]",Epoch AI (CC BY); API access,gpt-5.6-luna@max,2026-12-16
+claude-sonnet-5,Sonnet 5,epoch-eci,156.74,https://epoch.ai/eci,"[154.83, 158.78]",Epoch AI (CC BY); API access,claude-sonnet-5@max,2026-12-16
+glm-5.4,GLM 5.4,epoch-eci,156.68,https://epoch.ai/eci,"[154.59, 158.96]",Epoch AI (CC BY); API access,glm-5.4@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,epoch-eci,156.63,https://epoch.ai/eci,"[154.85, 158.5]",Epoch AI (CC BY); API access,gpt-6-luna@max,2026-12-16
+grok-4.7,Grok 4.7,epoch-eci,156.4,https://epoch.ai/eci,"[154.57, 158.31]",Epoch AI (CC BY); API access,grok-4.7@max,2026-12-16
+claude-opus-4.6,Opus 4.6,epoch-eci,156.13,https://epoch.ai/eci,"[154.44, 157.92]",Epoch AI (CC BY); API access,claude-opus-4.6@max,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,epoch-eci,156,https://epoch.ai/eci,"[154.36, 157.8]",Epoch AI (CC BY); API access,gemini-3.1-pro@high,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,epoch-eci,155.83,https://epoch.ai/eci,"[154.06, 157.76]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v4-pro-0813@max,2026-12-16
+aa-muse-spark-open,Muse Spark Open,epoch-eci,155.49,https://epoch.ai/eci,"[153.46, 157.69]",Epoch AI (CC BY); Open weights (restricted use),aa-muse-spark-open@max,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,epoch-eci,155.29,https://epoch.ai/eci,"[153.51, 157.19]",Epoch AI (CC BY); API access,gemini-3.5-flash@xhigh,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,epoch-eci,155.09,https://epoch.ai/eci,"[153.31, 156.98]",Epoch AI (CC BY); API access,gemini-3.6-flash@xhigh,2026-12-16
+mistral-large-4,Mistral Large 4,epoch-eci,154.9,https://epoch.ai/eci,"[152.6, 157.29]",Epoch AI (CC BY); Open weights (restricted use),mistral-large-4@max,2026-12-16
+grok-4.5,Grok 4.5,epoch-eci,154.85,https://epoch.ai/eci,"[153.18, 156.64]",Epoch AI (CC BY); API access,grok-4.5@max,2026-12-16
+muse-spark-1.2,Muse Spark 1.2,epoch-eci,154.79,https://epoch.ai/eci,"[152.48, 157.19]",Epoch AI (CC BY); API access,muse-spark-1.2@max,2026-12-16
+muse-spark-1.1,Muse Spark 1.1,epoch-eci,154.74,https://epoch.ai/eci,"[152.22, 157.36]",Epoch AI (CC BY); API access,muse-spark-1.1@max,2026-12-16
+gpt-5.2,GPT-5.2,epoch-eci,154.48,https://epoch.ai/eci,"[152.94, 156.17]",Epoch AI (CC BY); API access,gpt-5.2@xhigh,2026-12-16
+qwen-3.7-max,Qwen 3.7 Max,epoch-eci,154.4,https://epoch.ai/eci,"[152.55, 156.34]",Epoch AI (CC BY); API access,qwen-3.7-max@max,2026-12-16
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,epoch-eci,154.31,https://epoch.ai/eci,"[152.54, 156.25]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v4-flash-0731@max,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,epoch-eci,153.66,https://epoch.ai/eci,"[152.03, 155.41]",Epoch AI (CC BY); Open weights (unrestricted),glm-5.3-flash@max,2026-12-16
+glm-5.2,GLM 5.2,epoch-eci,153.09,https://epoch.ai/eci,"[151.52, 154.85]",Epoch AI (CC BY); Open weights (unrestricted),glm-5.2@max,2026-12-16
+aa-muse-spark,Muse Spark,epoch-eci,153.06,https://epoch.ai/eci,"[150.99, 155.3]",Epoch AI (CC BY); API access,aa-muse-spark@default,2026-12-16
+gemini-3-pro,Gemini 3 Pro,epoch-eci,152.93,https://epoch.ai/eci,"[151.39, 154.55]",Epoch AI (CC BY); API access,gemini-3-pro@high,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,epoch-eci,152.75,https://epoch.ai/eci,"[151.11, 154.46]",Epoch AI (CC BY); API access,claude-sonnet-4.6@max,2026-12-16
+gemini-3-flash,Gemini 3 Flash,epoch-eci,152.27,https://epoch.ai/eci,"[150.77, 153.85]",Epoch AI (CC BY); API access,gemini-3-flash@high,2026-12-16
+grok-4.20,Grok 4.20,epoch-eci,152.18,https://epoch.ai/eci,"[150.54, 153.92]",Epoch AI (CC BY); API access,grok-4.20@xhigh,2026-12-16
+kimi-k2.6,Kimi K2.6,epoch-eci,151.84,https://epoch.ai/eci,"[150.16, 153.56]",Epoch AI (CC BY); Open weights (unrestricted),kimi-k2.6@max,2026-12-16
+claude-opus-4.5,Opus 4.5,epoch-eci,151.69,https://epoch.ai/eci,"[150.17, 153.31]",Epoch AI (CC BY); API access,claude-opus-4.5@max,2026-12-16
+inkling-2-mini,Inkling 2 Mini,epoch-eci,151.55,https://epoch.ai/eci,"[149.77, 153.38]",Epoch AI (CC BY); Open weights (unrestricted),inkling-2-mini@max,2026-12-16
+gpt-5-pro,GPT-5 Pro,epoch-eci,151.38,https://epoch.ai/eci,"[149.47, 153.4]",Epoch AI (CC BY); API access,gpt-5-pro@high,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,epoch-eci,151.31,https://epoch.ai/eci,"[149.62, 153.12]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3.8-27b@max,2026-12-16
+qwen-4-35b-a3b,Qwen 4 35B-A3B,epoch-eci,151.21,https://epoch.ai/eci,"[149.21, 153.33]",Epoch AI (CC BY); Unknown,qwen-4-35b-a3b@max,2026-12-16
+kimi-k2.7-code,Kimi K2.7 Code,epoch-eci,151.18,https://epoch.ai/eci,"[149.26, 153.19]",Epoch AI (CC BY); Open weights (unrestricted),kimi-k2.7-code@max,2026-12-16
+aa-reflection-beam,Beam 1.0,epoch-eci,151.13,https://epoch.ai/eci,"[149.11, 153.23]",Epoch AI (CC BY); Open weights (unrestricted),aa-reflection-beam@max,2026-12-16
+gpt-5.1,GPT-5.1,epoch-eci,150.92,https://epoch.ai/eci,"[149.39, 152.49]",Epoch AI (CC BY); API access,gpt-5.1@high,2026-12-16
+inkling-small,Inkling Small,epoch-eci,150.75,https://epoch.ai/eci,"[149.12, 152.41]",Epoch AI (CC BY); Open weights (unrestricted),inkling-small@max,2026-12-16
+glm-5.1,GLM 5.1,epoch-eci,150.66,https://epoch.ai/eci,"[148.7, 152.73]",Epoch AI (CC BY); Open weights (unrestricted),glm-5.1@max,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,epoch-eci,150.2,https://epoch.ai/eci,"[148.59, 151.94]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v4-pro@max,2026-12-16
+grok-4.3,Grok 4.3,epoch-eci,150.01,https://epoch.ai/eci,"[148.17, 151.87]",Epoch AI (CC BY); Hosted access (no API),grok-4.3@xhigh,2026-12-16
+gpt-5,GPT-5,epoch-eci,150,https://epoch.ai/eci,,Epoch AI (CC BY); API access,gpt-5@high,2026-12-16
+qwen-3.6-max,Qwen 3.6 Max,epoch-eci,149.76,https://epoch.ai/eci,"[147.8, 151.78]",Epoch AI (CC BY); Unknown,qwen-3.6-max@max,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,epoch-eci,149.44,https://epoch.ai/eci,"[147.83, 151.12]",Epoch AI (CC BY); API access,gpt-5.4-mini@xhigh,2026-12-16
+qwen-3.6-plus,Qwen 3.6 Plus,epoch-eci,148.91,https://epoch.ai/eci,"[146.98, 150.84]",Epoch AI (CC BY); API access,qwen-3.6-plus@max,2026-12-16
+minimax-m3,MiniMax M3,epoch-eci,148.83,https://epoch.ai/eci,"[146.86, 150.79]",Epoch AI (CC BY); Open weights (restricted use),minimax-m3@max,2026-12-16
+kimi-k2.5,Kimi K2.5,epoch-eci,148.79,https://epoch.ai/eci,"[147.25, 150.33]",Epoch AI (CC BY); Open weights (unrestricted),kimi-k2.5@max,2026-12-16
+inkling,Inkling,epoch-eci,148.46,https://epoch.ai/eci,"[146.96, 149.98]",Epoch AI (CC BY); Open weights (unrestricted),inkling@max,2026-12-16
+qwen-3.7-plus,Qwen 3.7 Plus,epoch-eci,148.02,https://epoch.ai/eci,"[146.07, 150.1]",Epoch AI (CC BY); API access,qwen-3.7-plus@high,2026-12-16
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,epoch-eci,147.89,https://epoch.ai/eci,"[145.85, 149.97]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3.5-397b-a17b@max,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,epoch-eci,147.54,https://epoch.ai/eci,"[146.11, 148.95]",Epoch AI (CC BY); API access,claude-sonnet-4.5@high,2026-12-16
+o3-pro,o3 pro,epoch-eci,147.42,https://epoch.ai/eci,"[145.57, 149.33]",Epoch AI (CC BY); API access,o3-pro@high,2026-12-16
+qwen-3.5-plus,Qwen 3.5 Plus,epoch-eci,147.29,https://epoch.ai/eci,"[145.45, 149.19]",Epoch AI (CC BY); Unknown,qwen-3.5-plus@none,2026-12-16
+aa-nvidia-nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra 550B A55B,epoch-eci,147.29,https://epoch.ai/eci,"[145.34, 149.26]",Epoch AI (CC BY); Open weights (unrestricted),aa-nvidia-nemotron-3-ultra-550b-a55b@max,2026-12-16
+o3,o3,epoch-eci,147.05,https://epoch.ai/eci,"[145.62, 148.49]",Epoch AI (CC BY); API access,o3@high,2026-12-16
+grok-4,Grok 4,epoch-eci,146.9,https://epoch.ai/eci,"[145.39, 148.4]",Epoch AI (CC BY); API access,grok-4@high,2026-12-16
+qwen-3.6-27b,Qwen 3.6 27B,epoch-eci,146.86,https://epoch.ai/eci,"[144.88, 148.87]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3.6-27b@max,2026-12-16
+deepseek-v4-flash,DeepSeek V4 Flash,epoch-eci,146.84,https://epoch.ai/eci,"[143.54, 150.2]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v4-flash@max,2026-12-16
+gpt-5.4-nano,GPT-5.4 Nano,epoch-eci,146.55,https://epoch.ai/eci,"[144.98, 148.16]",Epoch AI (CC BY); API access,gpt-5.4-nano@xhigh,2026-12-16
+glm-5,GLM 5,epoch-eci,146.47,https://epoch.ai/eci,"[144.97, 147.99]",Epoch AI (CC BY); Open weights (unrestricted),glm-5@high,2026-12-16
+deepseek-v3.2,DeepSeek V3.2,epoch-eci,146.24,https://epoch.ai/eci,"[144.76, 147.71]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v3.2@high,2026-12-16
+gpt-5-mini,GPT-5 Mini,epoch-eci,146.14,https://epoch.ai/eci,"[144.59, 147.64]",Epoch AI (CC BY); API access,gpt-5-mini@high,2026-12-16
+seed-1.8,Seed 1.8,epoch-eci,145.69,https://epoch.ai/eci,"[142.87, 148.88]",Epoch AI (CC BY); API access,seed-1.8@high,2026-12-16
+kimi-k2-thinking,Kimi K2 Thinking,epoch-eci,145.53,https://epoch.ai/eci,"[143.67, 147.38]",Epoch AI (CC BY); Open weights (restricted use),kimi-k2-thinking@default,2026-12-16
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,epoch-eci,145.5,https://epoch.ai/eci,"[143.93, 147.08]",Epoch AI (CC BY); API access,gemini-3.5-flash-lite@xhigh,2026-12-16
+gemma-4-31b-it,Gemma 4 31B IT,epoch-eci,145.48,https://epoch.ai/eci,"[143.54, 147.41]",Epoch AI (CC BY); Open weights (restricted use),gemma-4-31b-it@high,2026-12-16
+o4-mini,o4 mini,epoch-eci,145.32,https://epoch.ai/eci,"[143.86, 146.81]",Epoch AI (CC BY); API access,o4-mini@high,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,epoch-eci,144.91,https://epoch.ai/eci,"[143.57, 146.29]",Epoch AI (CC BY); API access,gemini-2.5-pro@high,2026-12-16
+claude-opus-4.1,Opus 4.1,epoch-eci,144.66,https://epoch.ai/eci,"[142.88, 146.37]",Epoch AI (CC BY); API access,claude-opus-4.1@high,2026-12-16
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,epoch-eci,144.63,https://epoch.ai/eci,"[142.7, 146.56]",Epoch AI (CC BY); API access,gemini-3.1-flash-lite@high,2026-12-16
+grok-4-fast,Grok 4 Fast,epoch-eci,144.29,https://epoch.ai/eci,"[142.14, 146.33]",Epoch AI (CC BY); API access,grok-4-fast@none,2026-12-16
+qwen-3.6-35b-a3b,Qwen 3.6 35B-A3B,epoch-eci,144.22,https://epoch.ai/eci,"[142.38, 146.02]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3.6-35b-a3b@max,2026-12-16
+qwen-3.5-35b-a3b,Qwen 3.5 35B-A3B,epoch-eci,144.07,https://epoch.ai/eci,"[141.61, 146.58]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3.5-35b-a3b@low,2026-12-16
+qwen-3.5-flash,Qwen 3.5 Flash,epoch-eci,144,https://epoch.ai/eci,"[142.09, 145.84]",Epoch AI (CC BY); Unknown,qwen-3.5-flash@max,2026-12-16
+qwen-3.6-flash,Qwen 3.6 Flash,epoch-eci,143.93,https://epoch.ai/eci,"[142.02, 145.81]",Epoch AI (CC BY); Unknown,qwen-3.6-flash@max,2026-12-16
+glm-4.7,GLM 4.7,epoch-eci,143.39,https://epoch.ai/eci,"[141.54, 145.26]",Epoch AI (CC BY); Open weights (unrestricted),glm-4.7@none,2026-12-16
+qwen-3-235b-a22b,Qwen 3 235B-A22B,epoch-eci,143.31,https://epoch.ai/eci,"[141.5, 145.11]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3-235b-a22b@xhigh,2026-12-16
+claude-opus-4,Opus 4,epoch-eci,142.78,https://epoch.ai/eci,"[141.26, 144.25]",Epoch AI (CC BY); API access,claude-opus-4@medium,2026-12-16
+qwen-3-max,Qwen 3 Max,epoch-eci,142.48,https://epoch.ai/eci,"[140.44, 144.38]",Epoch AI (CC BY); API access,qwen-3-max@max,2026-12-16
+claude-haiku-4.5,Haiku 4.5,epoch-eci,142.04,https://epoch.ai/eci,"[140.38, 143.62]",Epoch AI (CC BY); API access,claude-haiku-4.5@xhigh,2026-12-16
+gemini-2.5-flash,Gemini 2.5 Flash,epoch-eci,141.96,https://epoch.ai/eci,"[139.29, 144.55]",Epoch AI (CC BY); API access,gemini-2.5-flash@medium,2026-12-16
+claude-sonnet-4,Sonnet 4,epoch-eci,141.85,https://epoch.ai/eci,"[140.34, 143.29]",Epoch AI (CC BY); API access,claude-sonnet-4@high,2026-12-16
+gemma-4-26b,Gemma 4 26B,epoch-eci,141.78,https://epoch.ai/eci,"[139.6, 144.06]",Epoch AI (CC BY); Open weights (unrestricted),gemma-4-26b@xhigh,2026-12-16
+kimi-k2,Kimi K2,epoch-eci,141.28,https://epoch.ai/eci,"[138.39, 144.11]",Epoch AI (CC BY); Open weights (restricted use),kimi-k2@medium,2026-12-16
+o1,o1,epoch-eci,141.24,https://epoch.ai/eci,"[139.58, 142.81]",Epoch AI (CC BY); API access,o1@high,2026-12-16
+claude-sonnet-3.7,Sonnet 3.7,epoch-eci,141.04,https://epoch.ai/eci,"[139.47, 142.51]",Epoch AI (CC BY); API access,claude-sonnet-3.7@medium,2026-12-16
+deepseek-v3.1,DeepSeek V3.1,epoch-eci,140.88,https://epoch.ai/eci,"[137.66, 143.97]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v3.1@none,2026-12-16
+o3-mini,o3 mini,epoch-eci,140.78,https://epoch.ai/eci,"[139.16, 142.37]",Epoch AI (CC BY); API access,o3-mini@high,2026-12-16
+deepseek-r1,DeepSeek R1,epoch-eci,140.76,https://epoch.ai/eci,"[139.01, 142.45]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-r1@xhigh,2026-12-16
+gpt-oss-120b,gpt-oss-120b,epoch-eci,140.27,https://epoch.ai/eci,"[138.44, 142.04]",Epoch AI (CC BY); Open weights (unrestricted),gpt-oss-120b@high,2026-12-16
+mistral-medium-3.5,Mistral Medium 3.5,epoch-eci,140.23,https://epoch.ai/eci,"[137.38, 142.91]",Epoch AI (CC BY); Open weights (restricted use),mistral-medium-3.5@high,2026-12-16
+grok-3-mini,Grok 3 Mini,epoch-eci,139.98,https://epoch.ai/eci,"[138.17, 141.7]",Epoch AI (CC BY); API access,grok-3-mini@high,2026-12-16
+qwen-3.5-9b,Qwen 3.5 9B,epoch-eci,139.64,https://epoch.ai/eci,"[137.49, 141.78]",Epoch AI (CC BY); Open weights (restricted use),qwen-3.5-9b@low,2026-12-16
+gpt-5-nano,GPT-5 Nano,epoch-eci,139.33,https://epoch.ai/eci,"[137.48, 141.05]",Epoch AI (CC BY); API access,gpt-5-nano@high,2026-12-16
+qwen-3-30b-a3b,Qwen 3 30B-A3B,epoch-eci,138.51,https://epoch.ai/eci,"[136.1, 140.91]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3-30b-a3b@none,2026-12-16
+grok-3,Grok 3,epoch-eci,137.64,https://epoch.ai/eci,"[135.74, 139.36]",Epoch AI (CC BY); API access,grok-3@none,2026-12-16
+qwen-3-32b,Qwen 3 32B,epoch-eci,137,https://epoch.ai/eci,"[134.59, 139.28]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3-32b@none,2026-12-16
+aa-qwq-32b,QwQ 32B,epoch-eci,136.63,https://epoch.ai/eci,"[134.02, 139.24]",Epoch AI (CC BY); Open weights (unrestricted),aa-qwq-32b@default,2026-12-16
+gpt-4.5,GPT-4.5,epoch-eci,136.5,https://epoch.ai/eci,"[134.47, 138.44]",Epoch AI (CC BY); API access,gpt-4.5@default,2026-12-16
+qwen-3-14b,Qwen 3 14B,epoch-eci,136.29,https://epoch.ai/eci,"[133.63, 138.76]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3-14b@none,2026-12-16
+gpt-4.1,GPT-4.1,epoch-eci,136.21,https://epoch.ai/eci,"[134.34, 138.02]",Epoch AI (CC BY); API access,gpt-4.1@high,2026-12-16
+gemini-2.0-pro,Gemini 2.0 Pro,epoch-eci,135.51,https://epoch.ai/eci,"[132.85, 138.12]",Epoch AI (CC BY); Hosted access (no API),gemini-2.0-pro@none,2026-12-16
+o1-mini,o1 mini,epoch-eci,135.33,https://epoch.ai/eci,"[133.16, 137.34]",Epoch AI (CC BY); API access,o1-mini@high,2026-12-16
+deepseek-v3,DeepSeek V3,epoch-eci,135.32,https://epoch.ai/eci,"[133.2, 137.29]",Epoch AI (CC BY); Open weights (restricted use),deepseek-v3@none,2026-12-16
+gpt-oss-20b,gpt-oss-20b,epoch-eci,135.11,https://epoch.ai/eci,"[132.6, 137.43]",Epoch AI (CC BY); Open weights (unrestricted),gpt-oss-20b@high,2026-12-16
+gpt-4.1-mini,GPT-4.1 Mini,epoch-eci,134.43,https://epoch.ai/eci,"[132.33, 136.31]",Epoch AI (CC BY); API access,gpt-4.1-mini@high,2026-12-16
+gemini-2.0-flash,Gemini 2.0 Flash,epoch-eci,134.09,https://epoch.ai/eci,"[131.95, 136.15]",Epoch AI (CC BY); API access,gemini-2.0-flash@medium,2026-12-16
+o1-preview,o1-preview,epoch-eci,133.55,https://epoch.ai/eci,"[131.13, 135.78]",Epoch AI (CC BY); API access,o1-preview@high,2026-12-16
+claude-sonnet-3.6,Sonnet 3.6,epoch-eci,133.23,https://epoch.ai/eci,"[130.97, 135.38]",Epoch AI (CC BY); API access,claude-sonnet-3.6@default,2026-12-16
+gemini-2.5-flash-lite,Gemini 2.5 Flash-Lite,epoch-eci,133.08,https://epoch.ai/eci,"[129.32, 136.57]",Epoch AI (CC BY); API access,gemini-2.5-flash-lite@none,2026-12-16
+mistral-medium-3,Mistral Medium 3,epoch-eci,132.92,https://epoch.ai/eci,"[130.53, 135.17]",Epoch AI (CC BY); API access,mistral-medium-3@none,2026-12-16
+qwen-3-8b,Qwen 3 8B,epoch-eci,132.37,https://epoch.ai/eci,"[129.44, 135.11]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3-8b@none,2026-12-16
+llama-4-maverick,Llama 4 Maverick,epoch-eci,132.32,https://epoch.ai/eci,"[130.02, 134.43]",Epoch AI (CC BY); Open weights (restricted use),llama-4-maverick@high,2026-12-16
+qwen-2.5-max,Qwen 2.5 Max,epoch-eci,131.23,https://epoch.ai/eci,"[128.52, 133.6]",Epoch AI (CC BY); API access,qwen-2.5-max@none,2026-12-16
+gemini-1.5-pro,Gemini 1.5 Pro,epoch-eci,130.58,https://epoch.ai/eci,"[128, 132.98]",Epoch AI (CC BY); API access,gemini-1.5-pro@none,2026-12-16
+grok-2,Grok 2,epoch-eci,129.84,https://epoch.ai/eci,"[127.07, 132.3]",Epoch AI (CC BY); API access,grok-2@none,2026-12-16
+aa-phi-4,Phi-4,epoch-eci,129.35,https://epoch.ai/eci,"[126.48, 132.06]",Epoch AI (CC BY); Open weights (unrestricted),aa-phi-4@none,2026-12-16
+gpt-4o,GPT-4o,epoch-eci,128.78,https://epoch.ai/eci,"[126.16, 131.22]",Epoch AI (CC BY); API access,gpt-4o@high,2026-12-16
+llama-3.1-405b,Llama 3.1 405b,epoch-eci,127.97,https://epoch.ai/eci,"[125.28, 130.53]",Epoch AI (CC BY); Open weights (restricted use),llama-3.1-405b@none,2026-12-16
+llama-4-scout,Llama 4 Scout,epoch-eci,127.85,https://epoch.ai/eci,"[125.06, 130.45]",Epoch AI (CC BY); Open weights (restricted use),llama-4-scout@medium,2026-12-16
+gemma-3-27b,Gemma 3 27B,epoch-eci,127.76,https://epoch.ai/eci,"[124.87, 130.39]",Epoch AI (CC BY); Open weights (restricted use),gemma-3-27b@none,2026-12-16
+qwen-2.5-72b,Qwen 2.5 72B,epoch-eci,127.34,https://epoch.ai/eci,"[124.61, 129.85]",Epoch AI (CC BY); Open weights (unrestricted),qwen-2.5-72b@none,2026-12-16
+gemini-1.5-flash,Gemini 1.5 Flash,epoch-eci,127.11,https://epoch.ai/eci,"[124.07, 129.83]",Epoch AI (CC BY); API access,gemini-1.5-flash@none,2026-12-16
+gpt-4.1-nano,GPT-4.1 Nano,epoch-eci,127.08,https://epoch.ai/eci,"[124.22, 129.7]",Epoch AI (CC BY); API access,gpt-4.1-nano@high,2026-12-16
+mistral-large-2,Mistral Large 2,epoch-eci,126.53,https://epoch.ai/eci,"[123.45, 129.25]",Epoch AI (CC BY); Open weights (non-commercial),mistral-large-2@none,2026-12-16
+llama-3.3-70b,Llama 3.3 70b,epoch-eci,126.27,https://epoch.ai/eci,"[123.33, 128.9]",Epoch AI (CC BY); Open weights (restricted use),llama-3.3-70b@none,2026-12-16
+gpt-4-turbo,GPT-4 Turbo,epoch-eci,125.95,https://epoch.ai/eci,"[123, 128.66]",Epoch AI (CC BY); API access,gpt-4-turbo@high,2026-12-16
+claude-opus-3,Opus 3,epoch-eci,125.69,https://epoch.ai/eci,"[122.73, 128.39]",Epoch AI (CC BY); API access,claude-opus-3@none,2026-12-16
+claude-haiku-3.5,Haiku 3.5,epoch-eci,124.81,https://epoch.ai/eci,"[121.74, 127.63]",Epoch AI (CC BY); API access,claude-haiku-3.5@medium,2026-12-16
+llama-3.1-70b,Llama 3.1 70b,epoch-eci,124.8,https://epoch.ai/eci,"[121.79, 127.56]",Epoch AI (CC BY); Open weights (restricted use),llama-3.1-70b@none,2026-12-16
+gpt-4o-mini,GPT-4o mini,epoch-eci,124,https://epoch.ai/eci,"[120.91, 126.75]",Epoch AI (CC BY); API access,gpt-4o-mini@high,2026-12-16
+llama-3.2-90b,Llama 3.2 90b,epoch-eci,123.01,https://epoch.ai/eci,"[119.35, 126.25]",Epoch AI (CC BY); Open weights (restricted use),llama-3.2-90b@none,2026-12-16
+qwen-2-72b,Qwen 2 72B,epoch-eci,122.5,https://epoch.ai/eci,"[118.96, 125.65]",Epoch AI (CC BY); Open weights (unrestricted),qwen-2-72b@none,2026-12-16
+gpt-4,GPT-4,epoch-eci,121.62,https://epoch.ai/eci,"[117.95, 125]",Epoch AI (CC BY); API access,gpt-4@none,2026-12-16
+llama-3-70b,Llama 3 70b,epoch-eci,121.55,https://epoch.ai/eci,"[117.95, 124.85]",Epoch AI (CC BY); Open weights (restricted use),llama-3-70b@none,2026-12-16
+deepseek-v2,DeepSeek V2,epoch-eci,120.89,https://epoch.ai/eci,"[114.46, 127.46]",Epoch AI (CC BY); Open weights (restricted use),deepseek-v2@default,2026-12-16
+mistral-large,Mistral Large,epoch-eci,120.09,https://epoch.ai/eci,"[116.04, 123.58]",Epoch AI (CC BY); API access,mistral-large@none,2026-12-16
+claude-sonnet-3,Sonnet 3,epoch-eci,119.89,https://epoch.ai/eci,"[116.07, 123.35]",Epoch AI (CC BY); API access,claude-sonnet-3@none,2026-12-16
+qwen-2.5-coder,Qwen 2.5 Coder,epoch-eci,118.98,https://epoch.ai/eci,"[110.75, 127.24]",Epoch AI (CC BY); Open weights (unrestricted),qwen-2.5-coder@none,2026-12-16
+aa-mistral-8x22b-instruct,Mixtral 8x22B Instruct,epoch-eci,118.87,https://epoch.ai/eci,"[114.72, 122.55]",Epoch AI (CC BY); Open weights (unrestricted),aa-mistral-8x22b-instruct@none,2026-12-16
+gemma-2-27b,Gemma 2 27B,epoch-eci,118.85,https://epoch.ai/eci,"[114.9, 122.46]",Epoch AI (CC BY); Open weights (restricted use),gemma-2-27b@default,2026-12-16
+claude-haiku-3,Haiku 3,epoch-eci,117.99,https://epoch.ai/eci,"[114.1, 121.49]",Epoch AI (CC BY); API access,claude-haiku-3@medium,2026-12-16
+aa-claude-2,Claude 2.0,epoch-eci,117.43,https://epoch.ai/eci,"[113.26, 121.26]",Epoch AI (CC BY); API access,aa-claude-2@none,2026-12-16
+aa-claude-instant,Claude Instant,epoch-eci,114.46,https://epoch.ai/eci,"[108, 120.28]",Epoch AI (CC BY); API access,aa-claude-instant@none,2026-12-16
+mistral,Mistral,epoch-eci,114.05,https://epoch.ai/eci,"[109.29, 118.3]",Epoch AI (CC BY); Open weights (unrestricted),mistral@none,2026-12-16
+aa-mixtral-8x7b-instruct,Mixtral 8x7B Instruct,epoch-eci,113.44,https://epoch.ai/eci,"[108.8, 117.62]",Epoch AI (CC BY); Open weights (unrestricted),aa-mixtral-8x7b-instruct@none,2026-12-16
+gpt-3.5,GPT-3.5,epoch-eci,113.06,https://epoch.ai/eci,"[108.25, 117.32]",Epoch AI (CC BY); API access,gpt-3.5@high,2026-12-16
+gemma-2-9b,Gemma 2 9B,epoch-eci,112.57,https://epoch.ai/eci,"[107.16, 117.34]",Epoch AI (CC BY); Open weights (restricted use),gemma-2-9b@default,2026-12-16
+llama-3.1-8b,Llama 3.1 8b,epoch-eci,111.06,https://epoch.ai/eci,"[105.7, 115.77]",Epoch AI (CC BY); Open weights (restricted use),llama-3.1-8b@medium,2026-12-16
+llama-3-8b,Llama 3 8b,epoch-eci,109.42,https://epoch.ai/eci,"[104.24, 114.1]",Epoch AI (CC BY); Open weights (restricted use),llama-3-8b@none,2026-12-16
+llama-2-70b,Llama 2 70b,epoch-eci,106.19,https://epoch.ai/eci,"[100.57, 111.25]",Epoch AI (CC BY); Open weights (restricted use),llama-2-70b@none,2026-12-16
+llama-6-5b,Llama 6 5b,epoch-eci,102.15,https://epoch.ai/eci,"[94.3, 109.16]",Epoch AI (CC BY); Open weights (non-commercial),llama-6-5b@default,2026-12-16
+llama-3-3b,Llama 3 3b,epoch-eci,97.41,https://epoch.ai/eci,"[88.7, 104.95]",Epoch AI (CC BY); Open weights (non-commercial),llama-3-3b@default,2026-12-16
+llama-2-13b,Llama 2 13b,epoch-eci,97.32,https://epoch.ai/eci,"[88.91, 104.65]",Epoch AI (CC BY); Open weights (restricted use),llama-2-13b@none,2026-12-16
+llama-2-34b,Llama 2 34b,epoch-eci,94.92,https://epoch.ai/eci,"[85.71, 102.89]",Epoch AI (CC BY); Unreleased,llama-2-34b@default,2026-12-16
+llama-1-3b,Llama 1 3b,epoch-eci,86.52,https://epoch.ai/eci,"[76, 95.83]",Epoch AI (CC BY); Open weights (non-commercial),llama-1-3b@default,2026-12-16
+llama-2-7b,Llama 2 7b,epoch-eci,84.61,https://epoch.ai/eci,"[73.26, 94.35]",Epoch AI (CC BY); Open weights (restricted use),llama-2-7b@none,2026-12-16
+qwen-1,Qwen 1,epoch-eci,61.86,https://epoch.ai/eci,"[44.23, 76.58]",Epoch AI (CC BY); Unknown,qwen-1@default,2026-12-16
+gpt-6.3-astra,GPT-6.3 Astra,epoch-eci,175.08,https://epoch.ai/eci,"[171.1, 179.63]",Epoch AI (CC BY); API access,gpt-6.3-astra@max,2026-12-17
+claude-fable-5.2,Fable 5.2,epoch-eci,172.06,https://epoch.ai/eci,"[168.99, 175.57]",Epoch AI (CC BY); API access,claude-fable-5.2@max,2026-12-17
+gpt-6.2-astra,GPT-6.2 Astra,epoch-eci,170.54,https://epoch.ai/eci,"[167.53, 173.9]",Epoch AI (CC BY); API access,gpt-6.2-astra@max,2026-12-17
+gemini-4-neon,Gemini 4 Neon,epoch-eci,170.48,https://epoch.ai/eci,"[167.4, 173.95]",Epoch AI (CC BY); API access,gemini-4-neon@max,2026-12-17
+gpt-6-astra,GPT-6 Astra,epoch-eci,168.71,https://epoch.ai/eci,"[166.02, 171.79]",Epoch AI (CC BY); API access,gpt-6-astra@max,2026-12-17
+gemini-4-carbon,Gemini 4 Carbon,epoch-eci,168.64,https://epoch.ai/eci,"[165.82, 171.76]",Epoch AI (CC BY); API access,gemini-4-carbon@max,2026-12-17
+gpt-6.2-sol,GPT-6.2 Sol,epoch-eci,168.18,https://epoch.ai/eci,"[165.32, 171.38]",Epoch AI (CC BY); API access,gpt-6.2-sol@max,2026-12-17
+gpt-6.1-sol,GPT-6.1 Sol,epoch-eci,167.9,https://epoch.ai/eci,"[165.25, 170.86]",Epoch AI (CC BY); API access,gpt-6.1-sol@max,2026-12-17
+gpt-6.1-terra,GPT-6.1 Terra,epoch-eci,166.77,https://epoch.ai/eci,"[164.15, 169.73]",Epoch AI (CC BY); API access,gpt-6.1-terra@max,2026-12-17
+gemini-4,Gemini 4 Argon,epoch-eci,166.1,https://epoch.ai/eci,"[163.58, 168.87]",Epoch AI (CC BY); API access,gemini-4@max,2026-12-17
+claude-fable-5.1,Fable 5.1,epoch-eci,166.05,https://epoch.ai/eci,"[163.65, 168.8]",Epoch AI (CC BY); API access,claude-fable-5.1@max,2026-12-17
+claude-sonnet-5.5,Sonnet 5.5,epoch-eci,165.74,https://epoch.ai/eci,"[163.24, 168.59]",Epoch AI (CC BY); API access,claude-sonnet-5.5@max,2026-12-17
+gemini-4-hydrogen,Gemini 4 Hydrogen,epoch-eci,165.58,https://epoch.ai/eci,"[163.06, 168.43]",Epoch AI (CC BY); API access,gemini-4-hydrogen@max,2026-12-17
+claude-opus-5,Opus 5,epoch-eci,164.11,https://epoch.ai/eci,"[161.76, 166.76]",Epoch AI (CC BY); API access,claude-opus-5@max,2026-12-17
+claude-fable-5,Fable 5,epoch-eci,163.68,https://epoch.ai/eci,"[161.44, 166.21]",Epoch AI (CC BY); API access,claude-fable-5@max,2026-12-17
+gpt-6-sol,GPT-6 Sol,epoch-eci,163.32,https://epoch.ai/eci,"[161.15, 165.83]",Epoch AI (CC BY); API access,gpt-6-sol@max,2026-12-17
+gpt-5.6-sol,GPT-5.6 Sol,epoch-eci,162.77,https://epoch.ai/eci,"[160.62, 165.15]",Epoch AI (CC BY); API access,gpt-5.6-sol@max,2026-12-17
+gpt-5.5-pro,GPT-5.5 Pro,epoch-eci,162.59,https://epoch.ai/eci,"[160, 165.41]",Epoch AI (CC BY); API access,gpt-5.5-pro@xhigh,2026-12-17
+aa-muse-wonder,Muse Wonder,epoch-eci,161.26,https://epoch.ai/eci,"[159.17, 163.58]",Epoch AI (CC BY); API access,aa-muse-wonder@max,2026-12-17
+kimi-k3.1,Kimi K3.1-Pro,epoch-eci,160.9,https://epoch.ai/eci,"[158.82, 163.23]",Epoch AI (CC BY); Open weights (restricted use),kimi-k3.1@max,2026-12-17
+gpt-5.6-terra,GPT-5.6 Terra,epoch-eci,160.64,https://epoch.ai/eci,"[158.53, 162.97]",Epoch AI (CC BY); API access,gpt-5.6-terra@max,2026-12-17
+hy-4,Hy4,epoch-eci,160.57,https://epoch.ai/eci,"[158.22, 163.12]",Epoch AI (CC BY); Open weights (restricted use),hy-4@max,2026-12-17
+muse-ember-1.1,Muse Ember 1.1,epoch-eci,160.25,https://epoch.ai/eci,"[157.81, 162.96]",Epoch AI (CC BY); API access,muse-ember-1.1@max,2026-12-17
+claude-haiku-5.5,Haiku 5.5,epoch-eci,160.1,https://epoch.ai/eci,"[158.03, 162.38]",Epoch AI (CC BY); API access,claude-haiku-5.5@max,2026-12-17
+gpt-5.5,GPT-5.5,epoch-eci,159.94,https://epoch.ai/eci,"[158.04, 162.13]",Epoch AI (CC BY); API access,gpt-5.5@xhigh,2026-12-17
+qwen-4-max,Qwen 4 Max,epoch-eci,159.75,https://epoch.ai/eci,"[157.61, 162.08]",Epoch AI (CC BY); API access,qwen-4-max@max,2026-12-17
+claude-opus-4.8,Opus 4.8,epoch-eci,159.64,https://epoch.ai/eci,"[157.74, 161.69]",Epoch AI (CC BY); API access,claude-opus-4.8@max,2026-12-17
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,epoch-eci,158.89,https://epoch.ai/eci,"[156.81, 161.13]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v4.1-flash-1017@max,2026-12-17
+inkling-2-small,Inkling 2 Small,epoch-eci,158.87,https://epoch.ai/eci,"[156.43, 161.53]",Epoch AI (CC BY); Open weights (unrestricted),inkling-2-small@max,2026-12-17
+gemini-3.8-flash,Gemini 3.8 Flash,epoch-eci,158.55,https://epoch.ai/eci,"[156.68, 160.53]",Epoch AI (CC BY); API access,gemini-3.8-flash@max,2026-12-17
+kimi-k3,Kimi K3,epoch-eci,158.38,https://epoch.ai/eci,"[156.59, 160.4]",Epoch AI (CC BY); Open weights (non-commercial),kimi-k3@max,2026-12-17
+muse-spark-1.3,Muse Spark 1.3,epoch-eci,158.2,https://epoch.ai/eci,"[156.26, 160.32]",Epoch AI (CC BY); API access,muse-spark-1.3@max,2026-12-17
+aa-muse-ember,Muse Ember 1.0,epoch-eci,158.16,https://epoch.ai/eci,"[156.02, 160.45]",Epoch AI (CC BY); API access,aa-muse-ember@max,2026-12-17
+gemini-3.7-flash,Gemini 3.7 Flash,epoch-eci,158.11,https://epoch.ai/eci,"[156.24, 160.22]",Epoch AI (CC BY); API access,gemini-3.7-flash@max,2026-12-17
+aa-amazon-ergo,Amazon Ergo,epoch-eci,157.71,https://epoch.ai/eci,"[155.45, 160.16]",Epoch AI (CC BY); Open weights (restricted use),aa-amazon-ergo@max,2026-12-17
+gpt-5.4,GPT-5.4,epoch-eci,157.71,https://epoch.ai/eci,"[155.96, 159.63]",Epoch AI (CC BY); API access,gpt-5.4@xhigh,2026-12-17
+gpt-5.2-pro,GPT-5.2 Pro,epoch-eci,157.27,https://epoch.ai/eci,"[155.1, 159.6]",Epoch AI (CC BY); API access,gpt-5.2-pro@xhigh,2026-12-17
+glm-5.3,GLM 5.3,epoch-eci,156.97,https://epoch.ai/eci,"[155.08, 159.06]",Epoch AI (CC BY); Open weights (restricted use),glm-5.3@max,2026-12-17
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,epoch-eci,156.82,https://epoch.ai/eci,"[155.03, 158.77]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v4.1-flash@max,2026-12-17
+gpt-5.6-luna,GPT-5.6 Luna,epoch-eci,156.77,https://epoch.ai/eci,"[155.03, 158.68]",Epoch AI (CC BY); API access,gpt-5.6-luna@max,2026-12-17
+glm-5.4,GLM 5.4,epoch-eci,156.66,https://epoch.ai/eci,"[154.61, 158.83]",Epoch AI (CC BY); API access,glm-5.4@max,2026-12-17
+gpt-6-luna,GPT-6 Luna,epoch-eci,156.65,https://epoch.ai/eci,"[154.84, 158.57]",Epoch AI (CC BY); API access,gpt-6-luna@max,2026-12-17
+grok-4.7,Grok 4.7,epoch-eci,156.51,https://epoch.ai/eci,"[154.71, 158.48]",Epoch AI (CC BY); API access,grok-4.7@max,2026-12-17
+gemini-3.1-pro,Gemini 3.1 Pro,epoch-eci,156.02,https://epoch.ai/eci,"[154.37, 157.83]",Epoch AI (CC BY); API access,gemini-3.1-pro@high,2026-12-17
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,epoch-eci,155.84,https://epoch.ai/eci,"[154.08, 157.71]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v4-pro-0813@max,2026-12-17
+aa-muse-spark-open,Muse Spark Open,epoch-eci,155.56,https://epoch.ai/eci,"[153.68, 157.68]",Epoch AI (CC BY); Open weights (restricted use),aa-muse-spark-open@max,2026-12-17
+muse-spark-1.2,Muse Spark 1.2,epoch-eci,154.94,https://epoch.ai/eci,"[152.75, 157.28]",Epoch AI (CC BY); API access,muse-spark-1.2@max,2026-12-17
+mistral-large-4,Mistral Large 4,epoch-eci,154.91,https://epoch.ai/eci,"[152.47, 157.39]",Epoch AI (CC BY); Open weights (restricted use),mistral-large-4@max,2026-12-17
+grok-4.5,Grok 4.5,epoch-eci,154.86,https://epoch.ai/eci,"[153.18, 156.65]",Epoch AI (CC BY); API access,grok-4.5@max,2026-12-17
+muse-spark-1.1,Muse Spark 1.1,epoch-eci,154.75,https://epoch.ai/eci,"[152.28, 157.36]",Epoch AI (CC BY); API access,muse-spark-1.1@max,2026-12-17
+qwen-3.7-max,Qwen 3.7 Max,epoch-eci,154.39,https://epoch.ai/eci,"[152.55, 156.33]",Epoch AI (CC BY); API access,qwen-3.7-max@max,2026-12-17
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,epoch-eci,154.32,https://epoch.ai/eci,"[152.56, 156.22]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v4-flash-0731@max,2026-12-17
+glm-5.3-flash,GLM 5.3 Flash,epoch-eci,153.64,https://epoch.ai/eci,"[151.97, 155.4]",Epoch AI (CC BY); Open weights (unrestricted),glm-5.3-flash@max,2026-12-17
+glm-5.2,GLM 5.2,epoch-eci,153.1,https://epoch.ai/eci,"[151.49, 154.88]",Epoch AI (CC BY); Open weights (unrestricted),glm-5.2@max,2026-12-17
+aa-muse-spark,Muse Spark,epoch-eci,153.1,https://epoch.ai/eci,"[151.07, 155.24]",Epoch AI (CC BY); API access,aa-muse-spark@default,2026-12-17
+gemini-3-pro,Gemini 3 Pro,epoch-eci,152.98,https://epoch.ai/eci,"[151.42, 154.62]",Epoch AI (CC BY); API access,gemini-3-pro@high,2026-12-17
+claude-sonnet-4.6,Sonnet 4.6,epoch-eci,152.77,https://epoch.ai/eci,"[151.16, 154.45]",Epoch AI (CC BY); API access,claude-sonnet-4.6@max,2026-12-17
+gemini-3-flash,Gemini 3 Flash,epoch-eci,152.29,https://epoch.ai/eci,"[150.83, 153.88]",Epoch AI (CC BY); API access,gemini-3-flash@high,2026-12-17
+grok-4.20,Grok 4.20,epoch-eci,152.2,https://epoch.ai/eci,"[150.58, 153.88]",Epoch AI (CC BY); API access,grok-4.20@xhigh,2026-12-17
+kimi-k2.6,Kimi K2.6,epoch-eci,151.85,https://epoch.ai/eci,"[150.19, 153.59]",Epoch AI (CC BY); Open weights (unrestricted),kimi-k2.6@max,2026-12-17
+claude-opus-4.5,Opus 4.5,epoch-eci,151.68,https://epoch.ai/eci,"[150.18, 153.24]",Epoch AI (CC BY); API access,claude-opus-4.5@max,2026-12-17
+qwen-3.8-27b,Qwen 3.8 27B,epoch-eci,151.49,https://epoch.ai/eci,"[149.84, 153.21]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3.8-27b@max,2026-12-17
+aa-reflection-beam,Beam 1.0,epoch-eci,151.15,https://epoch.ai/eci,"[149.01, 153.31]",Epoch AI (CC BY); Open weights (unrestricted),aa-reflection-beam@max,2026-12-17
+gpt-5.1,GPT-5.1,epoch-eci,150.93,https://epoch.ai/eci,"[149.44, 152.48]",Epoch AI (CC BY); API access,gpt-5.1@high,2026-12-17
+inkling-small,Inkling Small,epoch-eci,150.73,https://epoch.ai/eci,"[149.15, 152.38]",Epoch AI (CC BY); Open weights (unrestricted),inkling-small@max,2026-12-17
+glm-5.1,GLM 5.1,epoch-eci,150.67,https://epoch.ai/eci,"[148.76, 152.63]",Epoch AI (CC BY); Open weights (unrestricted),glm-5.1@max,2026-12-17
+qwen-3.6-max,Qwen 3.6 Max,epoch-eci,149.8,https://epoch.ai/eci,"[147.9, 151.85]",Epoch AI (CC BY); Unknown,qwen-3.6-max@max,2026-12-17
+gpt-5.4-mini,GPT-5.4 Mini,epoch-eci,149.45,https://epoch.ai/eci,"[147.87, 151.07]",Epoch AI (CC BY); API access,gpt-5.4-mini@xhigh,2026-12-17
+qwen-3.6-plus,Qwen 3.6 Plus,epoch-eci,148.92,https://epoch.ai/eci,"[147.02, 150.88]",Epoch AI (CC BY); API access,qwen-3.6-plus@max,2026-12-17
+minimax-m3,MiniMax M3,epoch-eci,148.82,https://epoch.ai/eci,"[146.84, 150.81]",Epoch AI (CC BY); Open weights (restricted use),minimax-m3@max,2026-12-17
+kimi-k2.5,Kimi K2.5,epoch-eci,148.8,https://epoch.ai/eci,"[147.36, 150.3]",Epoch AI (CC BY); Open weights (unrestricted),kimi-k2.5@max,2026-12-17
+qwen-3.7-plus,Qwen 3.7 Plus,epoch-eci,148.01,https://epoch.ai/eci,"[146.01, 150.01]",Epoch AI (CC BY); API access,qwen-3.7-plus@high,2026-12-17
+claude-sonnet-4.5,Sonnet 4.5,epoch-eci,147.53,https://epoch.ai/eci,"[146.13, 148.92]",Epoch AI (CC BY); API access,claude-sonnet-4.5@high,2026-12-17
+aa-nvidia-nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra 550B A55B,epoch-eci,147.32,https://epoch.ai/eci,"[145.36, 149.35]",Epoch AI (CC BY); Open weights (unrestricted),aa-nvidia-nemotron-3-ultra-550b-a55b@max,2026-12-17
+qwen-3.5-plus,Qwen 3.5 Plus,epoch-eci,147.32,https://epoch.ai/eci,"[145.5, 149.16]",Epoch AI (CC BY); Unknown,qwen-3.5-plus@none,2026-12-17
+o3,o3,epoch-eci,147.04,https://epoch.ai/eci,"[145.63, 148.48]",Epoch AI (CC BY); API access,o3@high,2026-12-17
+grok-4,Grok 4,epoch-eci,146.93,https://epoch.ai/eci,"[145.49, 148.34]",Epoch AI (CC BY); API access,grok-4@high,2026-12-17
+qwen-3.6-27b,Qwen 3.6 27B,epoch-eci,146.85,https://epoch.ai/eci,"[144.85, 148.9]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3.6-27b@max,2026-12-17
+deepseek-v4-flash,DeepSeek V4 Flash,epoch-eci,146.79,https://epoch.ai/eci,"[143.36, 150.18]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v4-flash@max,2026-12-17
+gpt-5.4-nano,GPT-5.4 Nano,epoch-eci,146.54,https://epoch.ai/eci,"[144.93, 148.21]",Epoch AI (CC BY); API access,gpt-5.4-nano@xhigh,2026-12-17
+glm-5,GLM 5,epoch-eci,146.48,https://epoch.ai/eci,"[144.91, 148.08]",Epoch AI (CC BY); Open weights (unrestricted),glm-5@high,2026-12-17
+gemma-4-31b-it,Gemma 4 31B IT,epoch-eci,146.47,https://epoch.ai/eci,"[144.74, 148.24]",Epoch AI (CC BY); Open weights (restricted use),gemma-4-31b-it@high,2026-12-17
+deepseek-v3.2,DeepSeek V3.2,epoch-eci,146.25,https://epoch.ai/eci,"[144.77, 147.74]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v3.2@high,2026-12-17
+seed-1.8,Seed 1.8,epoch-eci,145.73,https://epoch.ai/eci,"[142.8, 148.87]",Epoch AI (CC BY); API access,seed-1.8@high,2026-12-17
+kimi-k2-thinking,Kimi K2 Thinking,epoch-eci,145.52,https://epoch.ai/eci,"[143.68, 147.31]",Epoch AI (CC BY); Open weights (restricted use),kimi-k2-thinking@default,2026-12-17
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,epoch-eci,145.48,https://epoch.ai/eci,"[143.9, 147.06]",Epoch AI (CC BY); API access,gemini-3.5-flash-lite@xhigh,2026-12-17
+o4-mini,o4 mini,epoch-eci,145.3,https://epoch.ai/eci,"[143.89, 146.72]",Epoch AI (CC BY); API access,o4-mini@high,2026-12-17
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,epoch-eci,144.65,https://epoch.ai/eci,"[142.69, 146.57]",Epoch AI (CC BY); API access,gemini-3.1-flash-lite@high,2026-12-17
+claude-opus-4.1,Opus 4.1,epoch-eci,144.64,https://epoch.ai/eci,"[143, 146.3]",Epoch AI (CC BY); API access,claude-opus-4.1@high,2026-12-17
+grok-4-fast,Grok 4 Fast,epoch-eci,144.28,https://epoch.ai/eci,"[142.17, 146.4]",Epoch AI (CC BY); API access,grok-4-fast@none,2026-12-17
+qwen-3.6-35b-a3b,Qwen 3.6 35B-A3B,epoch-eci,144.23,https://epoch.ai/eci,"[142.42, 146.01]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3.6-35b-a3b@max,2026-12-17
+qwen-3.5-35b-a3b,Qwen 3.5 35B-A3B,epoch-eci,144.06,https://epoch.ai/eci,"[141.58, 146.69]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3.5-35b-a3b@low,2026-12-17
+qwen-3.5-flash,Qwen 3.5 Flash,epoch-eci,143.96,https://epoch.ai/eci,"[142.05, 145.84]",Epoch AI (CC BY); Unknown,qwen-3.5-flash@max,2026-12-17
+qwen-3.6-flash,Qwen 3.6 Flash,epoch-eci,143.96,https://epoch.ai/eci,"[142.06, 145.84]",Epoch AI (CC BY); Unknown,qwen-3.6-flash@max,2026-12-17
+glm-4.7,GLM 4.7,epoch-eci,143.42,https://epoch.ai/eci,"[141.51, 145.31]",Epoch AI (CC BY); Open weights (unrestricted),glm-4.7@none,2026-12-17
+qwen-3-235b-a22b,Qwen 3 235B-A22B,epoch-eci,143.35,https://epoch.ai/eci,"[141.54, 145.14]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3-235b-a22b@xhigh,2026-12-17
+qwen-3-max,Qwen 3 Max,epoch-eci,142.44,https://epoch.ai/eci,"[140.51, 144.34]",Epoch AI (CC BY); API access,qwen-3-max@max,2026-12-17
+claude-haiku-4.5,Haiku 4.5,epoch-eci,142.09,https://epoch.ai/eci,"[140.43, 143.68]",Epoch AI (CC BY); API access,claude-haiku-4.5@xhigh,2026-12-17
+gemini-2.5-flash,Gemini 2.5 Flash,epoch-eci,141.99,https://epoch.ai/eci,"[139.24, 144.59]",Epoch AI (CC BY); API access,gemini-2.5-flash@medium,2026-12-17
+claude-sonnet-4,Sonnet 4,epoch-eci,141.86,https://epoch.ai/eci,"[140.41, 143.31]",Epoch AI (CC BY); API access,claude-sonnet-4@high,2026-12-17
+gemma-4-26b,Gemma 4 26B,epoch-eci,141.77,https://epoch.ai/eci,"[139.53, 144.03]",Epoch AI (CC BY); Open weights (unrestricted),gemma-4-26b@xhigh,2026-12-17
+kimi-k2,Kimi K2,epoch-eci,141.19,https://epoch.ai/eci,"[138.15, 144.12]",Epoch AI (CC BY); Open weights (restricted use),kimi-k2@medium,2026-12-17
+claude-sonnet-3.7,Sonnet 3.7,epoch-eci,141.06,https://epoch.ai/eci,"[139.45, 142.59]",Epoch AI (CC BY); API access,claude-sonnet-3.7@medium,2026-12-17
+deepseek-v3.1,DeepSeek V3.1,epoch-eci,140.9,https://epoch.ai/eci,"[137.67, 144.02]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-v3.1@none,2026-12-17
+o3-mini,o3 mini,epoch-eci,140.81,https://epoch.ai/eci,"[139.11, 142.39]",Epoch AI (CC BY); API access,o3-mini@high,2026-12-17
+deepseek-r1,DeepSeek R1,epoch-eci,140.75,https://epoch.ai/eci,"[138.95, 142.46]",Epoch AI (CC BY); Open weights (unrestricted),deepseek-r1@xhigh,2026-12-17
+gpt-oss-120b,gpt-oss-120b,epoch-eci,140.29,https://epoch.ai/eci,"[138.33, 142.07]",Epoch AI (CC BY); Open weights (unrestricted),gpt-oss-120b@high,2026-12-17
+mistral-medium-3.5,Mistral Medium 3.5,epoch-eci,140.27,https://epoch.ai/eci,"[137.37, 142.98]",Epoch AI (CC BY); Open weights (restricted use),mistral-medium-3.5@high,2026-12-17
+grok-3-mini,Grok 3 Mini,epoch-eci,140,https://epoch.ai/eci,"[138.24, 141.72]",Epoch AI (CC BY); API access,grok-3-mini@high,2026-12-17
+qwen-3.5-9b,Qwen 3.5 9B,epoch-eci,139.63,https://epoch.ai/eci,"[137.47, 141.7]",Epoch AI (CC BY); Open weights (restricted use),qwen-3.5-9b@low,2026-12-17
+gpt-5-nano,GPT-5 Nano,epoch-eci,139.32,https://epoch.ai/eci,"[137.4, 141.11]",Epoch AI (CC BY); API access,gpt-5-nano@high,2026-12-17
+qwen-3-30b-a3b,Qwen 3 30B-A3B,epoch-eci,138.53,https://epoch.ai/eci,"[136.09, 141.01]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3-30b-a3b@none,2026-12-17
+grok-3,Grok 3,epoch-eci,137.68,https://epoch.ai/eci,"[135.84, 139.45]",Epoch AI (CC BY); API access,grok-3@none,2026-12-17
+qwen-3-32b,Qwen 3 32B,epoch-eci,137.02,https://epoch.ai/eci,"[134.74, 139.2]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3-32b@none,2026-12-17
+aa-qwq-32b,QwQ 32B,epoch-eci,136.64,https://epoch.ai/eci,"[134.1, 139.18]",Epoch AI (CC BY); Open weights (unrestricted),aa-qwq-32b@default,2026-12-17
+qwen-3-14b,Qwen 3 14B,epoch-eci,136.28,https://epoch.ai/eci,"[133.73, 138.66]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3-14b@none,2026-12-17
+gemini-2.0-pro,Gemini 2.0 Pro,epoch-eci,135.49,https://epoch.ai/eci,"[132.82, 138.05]",Epoch AI (CC BY); Hosted access (no API),gemini-2.0-pro@none,2026-12-17
+o1-mini,o1 mini,epoch-eci,135.34,https://epoch.ai/eci,"[133.23, 137.33]",Epoch AI (CC BY); API access,o1-mini@high,2026-12-17
+deepseek-v3,DeepSeek V3,epoch-eci,135.34,https://epoch.ai/eci,"[133.21, 137.36]",Epoch AI (CC BY); Open weights (restricted use),deepseek-v3@none,2026-12-17
+gpt-oss-20b,gpt-oss-20b,epoch-eci,135.13,https://epoch.ai/eci,"[132.61, 137.47]",Epoch AI (CC BY); Open weights (unrestricted),gpt-oss-20b@high,2026-12-17
+gpt-4.1-mini,GPT-4.1 Mini,epoch-eci,134.46,https://epoch.ai/eci,"[132.4, 136.39]",Epoch AI (CC BY); API access,gpt-4.1-mini@high,2026-12-17
+o1-preview,o1-preview,epoch-eci,133.56,https://epoch.ai/eci,"[131.1, 135.83]",Epoch AI (CC BY); API access,o1-preview@high,2026-12-17
+claude-sonnet-3.6,Sonnet 3.6,epoch-eci,133.21,https://epoch.ai/eci,"[131.06, 135.3]",Epoch AI (CC BY); API access,claude-sonnet-3.6@default,2026-12-17
+gemini-2.5-flash-lite,Gemini 2.5 Flash-Lite,epoch-eci,133.15,https://epoch.ai/eci,"[129.36, 136.75]",Epoch AI (CC BY); API access,gemini-2.5-flash-lite@none,2026-12-17
+mistral-medium-3,Mistral Medium 3,epoch-eci,132.91,https://epoch.ai/eci,"[130.36, 135.23]",Epoch AI (CC BY); API access,mistral-medium-3@none,2026-12-17
+qwen-3-8b,Qwen 3 8B,epoch-eci,132.38,https://epoch.ai/eci,"[129.49, 134.96]",Epoch AI (CC BY); Open weights (unrestricted),qwen-3-8b@none,2026-12-17
+llama-4-maverick,Llama 4 Maverick,epoch-eci,132.33,https://epoch.ai/eci,"[130.07, 134.45]",Epoch AI (CC BY); Open weights (restricted use),llama-4-maverick@high,2026-12-17
+qwen-2.5-max,Qwen 2.5 Max,epoch-eci,131.25,https://epoch.ai/eci,"[128.65, 133.61]",Epoch AI (CC BY); API access,qwen-2.5-max@none,2026-12-17
+gemini-1.5-pro,Gemini 1.5 Pro,epoch-eci,130.59,https://epoch.ai/eci,"[127.99, 133]",Epoch AI (CC BY); API access,gemini-1.5-pro@none,2026-12-17
+aa-phi-4,Phi-4,epoch-eci,129.36,https://epoch.ai/eci,"[126.39, 132.04]",Epoch AI (CC BY); Open weights (unrestricted),aa-phi-4@none,2026-12-17
+llama-4-scout,Llama 4 Scout,epoch-eci,127.82,https://epoch.ai/eci,"[125.01, 130.26]",Epoch AI (CC BY); Open weights (restricted use),llama-4-scout@medium,2026-12-17
+qwen-2.5-72b,Qwen 2.5 72B,epoch-eci,127.33,https://epoch.ai/eci,"[124.56, 129.92]",Epoch AI (CC BY); Open weights (unrestricted),qwen-2.5-72b@none,2026-12-17
+gemini-1.5-flash,Gemini 1.5 Flash,epoch-eci,127.16,https://epoch.ai/eci,"[124.2, 129.8]",Epoch AI (CC BY); API access,gemini-1.5-flash@none,2026-12-17
+gpt-4.1-nano,GPT-4.1 Nano,epoch-eci,127.07,https://epoch.ai/eci,"[124.26, 129.71]",Epoch AI (CC BY); API access,gpt-4.1-nano@high,2026-12-17
+mistral-large-2,Mistral Large 2,epoch-eci,126.54,https://epoch.ai/eci,"[123.52, 129.38]",Epoch AI (CC BY); Open weights (non-commercial),mistral-large-2@none,2026-12-17
+claude-opus-3,Opus 3,epoch-eci,125.71,https://epoch.ai/eci,"[122.91, 128.34]",Epoch AI (CC BY); API access,claude-opus-3@none,2026-12-17
+llama-3.1-70b,Llama 3.1 70b,epoch-eci,124.81,https://epoch.ai/eci,"[121.81, 127.54]",Epoch AI (CC BY); Open weights (restricted use),llama-3.1-70b@none,2026-12-17
+claude-haiku-3.5,Haiku 3.5,epoch-eci,124.79,https://epoch.ai/eci,"[121.73, 127.55]",Epoch AI (CC BY); API access,claude-haiku-3.5@medium,2026-12-17
+gpt-4o-mini,GPT-4o mini,epoch-eci,123.98,https://epoch.ai/eci,"[120.74, 126.93]",Epoch AI (CC BY); API access,gpt-4o-mini@high,2026-12-17
+llama-3.2-90b,Llama 3.2 90b,epoch-eci,123,https://epoch.ai/eci,"[119.35, 126.32]",Epoch AI (CC BY); Open weights (restricted use),llama-3.2-90b@none,2026-12-17
+qwen-2-72b,Qwen 2 72B,epoch-eci,122.51,https://epoch.ai/eci,"[119.05, 125.68]",Epoch AI (CC BY); Open weights (unrestricted),qwen-2-72b@none,2026-12-17
+gpt-4,GPT-4,epoch-eci,121.6,https://epoch.ai/eci,"[117.97, 124.88]",Epoch AI (CC BY); API access,gpt-4@none,2026-12-17
+llama-3-70b,Llama 3 70b,epoch-eci,121.56,https://epoch.ai/eci,"[117.91, 124.84]",Epoch AI (CC BY); Open weights (restricted use),llama-3-70b@none,2026-12-17
+deepseek-v2,DeepSeek V2,epoch-eci,120.96,https://epoch.ai/eci,"[114.11, 127.81]",Epoch AI (CC BY); Open weights (restricted use),deepseek-v2@default,2026-12-17
+mistral-large,Mistral Large,epoch-eci,120.14,https://epoch.ai/eci,"[116.19, 123.61]",Epoch AI (CC BY); API access,mistral-large@none,2026-12-17
+claude-sonnet-3,Sonnet 3,epoch-eci,119.85,https://epoch.ai/eci,"[115.84, 123.38]",Epoch AI (CC BY); API access,claude-sonnet-3@none,2026-12-17
+qwen-2.5-coder,Qwen 2.5 Coder,epoch-eci,118.99,https://epoch.ai/eci,"[110.32, 127.56]",Epoch AI (CC BY); Open weights (unrestricted),qwen-2.5-coder@none,2026-12-17
+aa-mistral-8x22b-instruct,Mixtral 8x22B Instruct,epoch-eci,118.85,https://epoch.ai/eci,"[114.83, 122.44]",Epoch AI (CC BY); Open weights (unrestricted),aa-mistral-8x22b-instruct@none,2026-12-17
+gemma-2-27b,Gemma 2 27B,epoch-eci,118.84,https://epoch.ai/eci,"[114.74, 122.47]",Epoch AI (CC BY); Open weights (restricted use),gemma-2-27b@default,2026-12-17
+claude-haiku-3,Haiku 3,epoch-eci,117.96,https://epoch.ai/eci,"[113.87, 121.7]",Epoch AI (CC BY); API access,claude-haiku-3@medium,2026-12-17
+aa-claude-2,Claude 2.0,epoch-eci,117.45,https://epoch.ai/eci,"[113.44, 121.3]",Epoch AI (CC BY); API access,aa-claude-2@none,2026-12-17
+aa-claude-instant,Claude Instant,epoch-eci,114.37,https://epoch.ai/eci,"[107.85, 120.35]",Epoch AI (CC BY); API access,aa-claude-instant@none,2026-12-17
+mistral,Mistral,epoch-eci,113.98,https://epoch.ai/eci,"[108.97, 118.37]",Epoch AI (CC BY); Open weights (unrestricted),mistral@none,2026-12-17
+aa-mixtral-8x7b-instruct,Mixtral 8x7B Instruct,epoch-eci,113.41,https://epoch.ai/eci,"[108.85, 117.57]",Epoch AI (CC BY); Open weights (unrestricted),aa-mixtral-8x7b-instruct@none,2026-12-17
+gpt-3.5,GPT-3.5,epoch-eci,113.03,https://epoch.ai/eci,"[108.26, 117.33]",Epoch AI (CC BY); API access,gpt-3.5@high,2026-12-17
+gemma-2-9b,Gemma 2 9B,epoch-eci,112.56,https://epoch.ai/eci,"[107.23, 117.15]",Epoch AI (CC BY); Open weights (restricted use),gemma-2-9b@default,2026-12-17
+llama-3.1-8b,Llama 3.1 8b,epoch-eci,111.07,https://epoch.ai/eci,"[105.65, 115.73]",Epoch AI (CC BY); Open weights (restricted use),llama-3.1-8b@medium,2026-12-17
+llama-3-8b,Llama 3 8b,epoch-eci,109.33,https://epoch.ai/eci,"[104.18, 113.94]",Epoch AI (CC BY); Open weights (restricted use),llama-3-8b@none,2026-12-17
+llama-2-70b,Llama 2 70b,epoch-eci,106.07,https://epoch.ai/eci,"[100.18, 111.32]",Epoch AI (CC BY); Open weights (restricted use),llama-2-70b@none,2026-12-17
+llama-6-5b,Llama 6 5b,epoch-eci,101.98,https://epoch.ai/eci,"[94.08, 109.13]",Epoch AI (CC BY); Open weights (non-commercial),llama-6-5b@default,2026-12-17
+llama-3-3b,Llama 3 3b,epoch-eci,97.07,https://epoch.ai/eci,"[87.78, 105]",Epoch AI (CC BY); Open weights (non-commercial),llama-3-3b@default,2026-12-17
+llama-2-13b,Llama 2 13b,epoch-eci,97.02,https://epoch.ai/eci,"[88.18, 104.81]",Epoch AI (CC BY); Open weights (restricted use),llama-2-13b@none,2026-12-17
+llama-2-34b,Llama 2 34b,epoch-eci,94.63,https://epoch.ai/eci,"[85.1, 102.95]",Epoch AI (CC BY); Unreleased,llama-2-34b@default,2026-12-17
+llama-1-3b,Llama 1 3b,epoch-eci,86.12,https://epoch.ai/eci,"[74.86, 95.98]",Epoch AI (CC BY); Open weights (non-commercial),llama-1-3b@default,2026-12-17
+llama-2-7b,Llama 2 7b,epoch-eci,84.13,https://epoch.ai/eci,"[72.37, 94.52]",Epoch AI (CC BY); Open weights (restricted use),llama-2-7b@none,2026-12-17
+qwen-1,Qwen 1,epoch-eci,61.22,https://epoch.ai/eci,"[42.51, 76.85]",Epoch AI (CC BY); Unknown,qwen-1@default,2026-12-17

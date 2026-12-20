@@ -1,0 +1,13 @@
+modelId,model,benchmarkId,variantId,value,note,observedAt,sourceUrl,usable_pct,publisherEstimate,details
+claude-fable-5.2,Fable 5.2,harvey-lab-2.0,claude-fable-5.2@dec18-harvey-complete,21.0,Harvey Figure 4 · Complete work,,https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0,88,False,{}
+claude-opus-5.5,Opus 5.5,harvey-lab-2.0,claude-opus-5.5@dec18-harvey-complete,10.0,Harvey Figure 4 · Complete work,,https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0,87,False,{}
+claude-sonnet-5.5,Sonnet 5.5,harvey-lab-2.0,claude-sonnet-5.5@dec18-harvey-complete,11.0,Harvey Figure 4 · Complete work,,https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0,83,False,{}
+gpt-6.3-astra,GPT-6.3 Astra,harvey-lab-2.0,gpt-6.3-astra@dec18-harvey-complete,9.0,Harvey Figure 4 · Complete work,,https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0,80,True,"{""basis"": ""Partial human review and model comparisons""}"
+gpt-6.2-astra,GPT-6.2 Astra,harvey-lab-2.0,gpt-6.2-astra@dec18-harvey-complete,3.0,Harvey Figure 4 · Complete work,,https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0,73,False,{}
+gpt-6.2-sol,GPT-6.2 Sol,harvey-lab-2.0,gpt-6.2-sol@dec18-harvey-complete,4.0,Harvey Figure 4 · Complete work,,https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0,69,False,{}
+claude-haiku-5.5,Haiku 5.5,harvey-lab-2.0,claude-haiku-5.5@dec18-harvey-complete,1.0,Harvey Figure 4 · Complete work,,https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0,58,False,{}
+grok-4.7,Grok 4.7,harvey-lab-2.0,grok-4.7@dec18-harvey-complete,3.0,Harvey Figure 4 · Complete work,,https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0,51,False,{}
+gemini-4-neon,Gemini 4 Neon,harvey-lab-2.0,gemini-4-neon@dec18-harvey-complete,4.0,Harvey Figure 4 · Complete work,,https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0,49,False,{}
+gemini-4-carbon,Gemini 4 Carbon,harvey-lab-2.0,gemini-4-carbon@dec18-harvey-complete,4.0,Harvey Figure 4 · Complete work,,https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0,45,False,{}
+aa-muse-wonder,Muse Wonder,harvey-lab-2.0,aa-muse-wonder@dec18-harvey-complete,0.0,Harvey Figure 4 · Complete work,,https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0,29,False,{}
+gpt-6-luna,GPT-6 Luna,harvey-lab-2.0,gpt-6-luna@dec18-harvey-complete,1.0,Harvey Figure 4 · Complete work,,https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0,20,False,{}

@@ -1,0 +1,10 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-fable-5.2,Fable 5.2,bg-solidworks-bench,True,57.3,https://www.markovstudios.com/research/solidworks-bench,claude-fable-5.2@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-solidworks-bench,True,42.6,https://www.markovstudios.com/research/solidworks-bench,gpt-6-astra@default,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-solidworks-bench,True,34.699999999999996,https://www.markovstudios.com/research/solidworks-bench,claude-sonnet-5.5@default,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-solidworks-bench,True,34.2,https://www.markovstudios.com/research/solidworks-bench,claude-opus-5.5@default,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-solidworks-bench,True,19.6,https://www.markovstudios.com/research/solidworks-bench,kimi-k3.1@default,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-solidworks-bench,True,12.7,https://www.markovstudios.com/research/solidworks-bench,deepseek-v4.1-flash@default,2026-12-16
+aa-muse-spark-open,Muse Spark Open,bg-solidworks-bench,True,7.3,https://www.markovstudios.com/research/solidworks-bench,aa-muse-spark-open@default,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,bg-solidworks-bench,True,6.4,https://www.markovstudios.com/research/solidworks-bench,glm-5.3-flash@default,2026-12-16
+minimax-m3.1,MiniMax M3.1,bg-solidworks-bench,True,2.4,https://www.markovstudios.com/research/solidworks-bench,minimax-m3.1@default,2026-12-16

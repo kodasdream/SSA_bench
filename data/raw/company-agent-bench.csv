@@ -1,0 +1,27 @@
+modelId,model,benchmarkId,value,sourceUrl,costUsd,note,variantId,observedAt
+gemini-4-neon,Gemini 4 Neon,company-agent-bench,85.3,https://companyagentbench.com,0.181,API model with the benchmark's simple Slack harness (native search and reading tools),gemini-4-neon@low,2026-12-16
+gemini-4-neon,Gemini 4 Neon,company-agent-bench,87.4,https://companyagentbench.com,1.056,API model with the benchmark's simple Slack harness (native search and reading tools),gemini-4-neon@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,company-agent-bench,76.7,https://companyagentbench.com,0.2,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6-astra@low,2026-12-16
+gpt-6-astra,GPT-6 Astra,company-agent-bench,81.1,https://companyagentbench.com,0.318,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6-astra@medium,2026-12-16
+gpt-6-astra,GPT-6 Astra,company-agent-bench,80.8,https://companyagentbench.com,0.557,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6-astra@high,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,company-agent-bench,71.5,https://companyagentbench.com,0.044,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6.2-astra@low,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,company-agent-bench,76.4,https://companyagentbench.com,0.079,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6.2-astra@medium,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,company-agent-bench,79.7,https://companyagentbench.com,0.167,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6.2-astra@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,company-agent-bench,73.9,https://companyagentbench.com,0.043,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6.1-sol@low,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,company-agent-bench,78.8,https://companyagentbench.com,0.062,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6.1-sol@medium,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,company-agent-bench,79.1,https://companyagentbench.com,0.108,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6.1-sol@high,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,company-agent-bench,64.4,https://companyagentbench.com,0.011,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6.2-sol@low,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,company-agent-bench,74.7,https://companyagentbench.com,0.029,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6.2-sol@medium,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,company-agent-bench,76.4,https://companyagentbench.com,0.046,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6.2-sol@high,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,company-agent-bench,70.3,https://companyagentbench.com,0.017,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6.1-terra@low,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,company-agent-bench,76.8,https://companyagentbench.com,0.026,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6.1-terra@medium,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,company-agent-bench,74.3,https://companyagentbench.com,0.036,API model with the benchmark's simple Slack harness (native search and reading tools),gpt-6.1-terra@high,2026-12-16
+claude-opus-5.5,Opus 5.5,company-agent-bench,54.5,https://companyagentbench.com,0.059,API model with the benchmark's simple Slack harness (native search and reading tools),claude-opus-5.5@low,2026-12-16
+claude-opus-5.5,Opus 5.5,company-agent-bench,72.5,https://companyagentbench.com,0.267,API model with the benchmark's simple Slack harness (native search and reading tools),claude-opus-5.5@medium,2026-12-16
+claude-opus-5.5,Opus 5.5,company-agent-bench,79.2,https://companyagentbench.com,0.441,API model with the benchmark's simple Slack harness (native search and reading tools),claude-opus-5.5@high,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,company-agent-bench,35.6,https://companyagentbench.com,0.021,API model with the benchmark's simple Slack harness (native search and reading tools),claude-sonnet-5.5@low,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,company-agent-bench,52.7,https://companyagentbench.com,0.048,API model with the benchmark's simple Slack harness (native search and reading tools),claude-sonnet-5.5@medium,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,company-agent-bench,68.7,https://companyagentbench.com,0.147,API model with the benchmark's simple Slack harness (native search and reading tools),claude-sonnet-5.5@high,2026-12-16
+claude-fable-5.2,Fable 5.2,company-agent-bench,78.9,https://companyagentbench.com,0.288,API model with the benchmark's simple Slack harness (native search and reading tools),claude-fable-5.2@low,2026-12-16
+claude-fable-5.2,Fable 5.2,company-agent-bench,80,https://companyagentbench.com,0.412,API model with the benchmark's simple Slack harness (native search and reading tools),claude-fable-5.2@medium,2026-12-16
+claude-fable-5.2,Fable 5.2,company-agent-bench,82.2,https://companyagentbench.com,1.345,API model with the benchmark's simple Slack harness (native search and reading tools),claude-fable-5.2@high,2026-12-16

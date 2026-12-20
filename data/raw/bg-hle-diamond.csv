@@ -1,0 +1,185 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-fable-5.2,Fable 5.2,bg-hle-diamond,False,80.2,https://artificialanalysis.ai/evaluations/hle-diamond,claude-fable-5.2@max,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-hle-diamond,False,75.8,https://artificialanalysis.ai/evaluations/hle-diamond,claude-fable-5.2@xhigh,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-hle-diamond,False,73.8,https://artificialanalysis.ai/evaluations/hle-diamond,claude-fable-5.2@high,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-hle-diamond,True,72.2,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.2-astra@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-hle-diamond,True,71.3,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-4-neon@xhigh,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-hle-diamond,True,69.1,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-4-carbon@high,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-hle-diamond,True,68.4,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-4-neon@high,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-hle-diamond,False,67.9,https://artificialanalysis.ai/evaluations/hle-diamond,claude-opus-5.5@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-hle-diamond,True,67.4,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-4-carbon@medium,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-hle-diamond,True,67.30000000000001,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.2-astra@xhigh,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-hle-diamond,False,66.3,https://artificialanalysis.ai/evaluations/hle-diamond,claude-fable-5.2@medium,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-hle-diamond,True,65.9,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.2-astra@high,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-hle-diamond,False,64,https://artificialanalysis.ai/evaluations/hle-diamond,claude-opus-5.5@xhigh,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-hle-diamond,True,64,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.2-sol@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-hle-diamond,True,63.800000000000004,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6-astra@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-hle-diamond,True,63.6,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-4-neon@medium,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-hle-diamond,True,61.9,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-4-carbon@low,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-hle-diamond,True,61.8,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.2-sol@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-hle-diamond,True,61.5,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6-astra@xhigh,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-hle-diamond,False,60.8,https://artificialanalysis.ai/evaluations/hle-diamond,claude-fable-5.2@low,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-hle-diamond,False,60.099999999999994,https://artificialanalysis.ai/evaluations/hle-diamond,claude-fable-5.1@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-hle-diamond,True,59.3,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6-astra@high,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-hle-diamond,False,58.8,https://artificialanalysis.ai/evaluations/hle-diamond,claude-fable-5.1@xhigh,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-hle-diamond,True,58.8,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-4-hydrogen@xhigh,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-hle-diamond,True,58.8,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.1-sol@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-hle-diamond,True,58.3,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.2-sol@high,2026-12-16
+gemini-4,Gemini 4 Argon,bg-hle-diamond,True,56.699999999999996,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-4@high,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-hle-diamond,True,56.00000000000001,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.2-astra@medium,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-hle-diamond,True,55.800000000000004,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.1-sol@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-hle-diamond,False,55.60000000000001,https://artificialanalysis.ai/evaluations/hle-diamond,claude-opus-5.5@high,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-hle-diamond,True,54.900000000000006,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-4-hydrogen@high,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-hle-diamond,True,54.2,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-4-neon@low,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-hle-diamond,False,53.300000000000004,https://artificialanalysis.ai/evaluations/hle-diamond,claude-sonnet-5.5@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-hle-diamond,True,52.7,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6-astra@medium,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-hle-diamond,True,51.9,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.1-sol@high,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-hle-diamond,False,51.4,https://artificialanalysis.ai/evaluations/hle-diamond,claude-opus-5.5@medium,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-hle-diamond,True,50.7,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.2-sol@medium,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-hle-diamond,False,50.4,https://artificialanalysis.ai/evaluations/hle-diamond,claude-fable-5.1@high,2026-12-16
+aa-muse-wonder-full,Muse Wonder Full,bg-hle-diamond,False,48.5,https://artificialanalysis.ai/evaluations/hle-diamond,aa-muse-wonder-full@max,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-hle-diamond,True,47.699999999999996,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-4-hydrogen@medium,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-hle-diamond,True,47.699999999999996,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.2-astra@low,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-hle-diamond,True,47.3,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.1-terra@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-hle-diamond,True,46,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.1-sol@medium,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-hle-diamond,True,45.2,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6-sol@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-hle-diamond,True,45.1,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6-astra@low,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-hle-diamond,False,45,https://artificialanalysis.ai/evaluations/hle-diamond,claude-fable-5.1@medium,2026-12-16
+qwen-4-max,Qwen 4 Max,bg-hle-diamond,True,44.9,https://artificialanalysis.ai/evaluations/hle-diamond,qwen-4-max@default,2026-12-16
+claude-opus-5,Opus 5,bg-hle-diamond,False,44.800000000000004,https://artificialanalysis.ai/evaluations/hle-diamond,claude-opus-5@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-hle-diamond,False,44.1,https://artificialanalysis.ai/evaluations/hle-diamond,claude-sonnet-5.5@xhigh,2026-12-16
+gemini-4,Gemini 4 Argon,bg-hle-diamond,True,42.5,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-4@medium,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-hle-diamond,True,42.3,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.1-terra@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-hle-diamond,False,41.699999999999996,https://artificialanalysis.ai/evaluations/hle-diamond,claude-opus-5.5@low,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-hle-diamond,False,39,https://artificialanalysis.ai/evaluations/hle-diamond,aa-muse-wonder@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-hle-diamond,True,38.2,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.1-sol@low,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-hle-diamond,False,37.4,https://artificialanalysis.ai/evaluations/hle-diamond,claude-fable-5.1@low,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-hle-diamond,True,37.3,https://artificialanalysis.ai/evaluations/hle-diamond,kimi-k3.1@default,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-hle-diamond,True,35.4,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.1-terra@high,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-hle-diamond,True,34.5,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.2-sol@low,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-hle-diamond,False,34.5,https://artificialanalysis.ai/evaluations/hle-diamond,aa-muse-wonder@high,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-hle-diamond,False,33.800000000000004,https://artificialanalysis.ai/evaluations/hle-diamond,claude-sonnet-5.5@high,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-hle-diamond,False,33.7,https://artificialanalysis.ai/evaluations/hle-diamond,muse-spark-1.3@max,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-hle-diamond,True,33.1,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-3.8-flash@high,2026-12-16
+hy-4,Hy4,bg-hle-diamond,True,32.7,https://artificialanalysis.ai/evaluations/hle-diamond,hy-4@default,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-hle-diamond,True,32.2,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-4-hydrogen@low,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-hle-diamond,True,31.4,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-3.1-pro@default,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-hle-diamond,True,31.3,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.1-terra@medium,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-hle-diamond,False,30.3,https://artificialanalysis.ai/evaluations/hle-diamond,muse-spark-1.3@xhigh,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-hle-diamond,False,29.599999999999998,https://artificialanalysis.ai/evaluations/hle-diamond,claude-haiku-5.5@max,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-hle-diamond,True,29.099999999999998,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-3.8-flash@medium,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-hle-diamond,False,28.799999999999997,https://artificialanalysis.ai/evaluations/hle-diamond,claude-haiku-5.5@xhigh,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-hle-diamond,True,28.799999999999997,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-5.6-terra@max,2026-12-16
+inkling-2-small,Inkling 2 Small,bg-hle-diamond,True,28.7,https://artificialanalysis.ai/evaluations/hle-diamond,inkling-2-small@default,2026-12-16
+minimax-m3.1,MiniMax M3.1,bg-hle-diamond,True,28.1,https://artificialanalysis.ai/evaluations/hle-diamond,minimax-m3.1@default,2026-12-16
+kimi-k3,Kimi K3,bg-hle-diamond,True,26.900000000000002,https://artificialanalysis.ai/evaluations/hle-diamond,kimi-k3@max,2026-12-16
+aa-muse-spark-open,Muse Spark Open,bg-hle-diamond,False,26.3,https://artificialanalysis.ai/evaluations/hle-diamond,aa-muse-spark-open@xhigh,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-hle-diamond,True,25.3,https://artificialanalysis.ai/evaluations/hle-diamond,deepseek-v4.1-flash-1017@max,2026-12-16
+aa-muse-ember,Muse Ember 1.0,bg-hle-diamond,True,25.1,https://artificialanalysis.ai/evaluations/hle-diamond,aa-muse-ember@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-hle-diamond,True,24.9,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.1-terra@low,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-hle-diamond,True,24.7,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-5.6-terra@xhigh,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-hle-diamond,True,24.3,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-3.8-flash@low,2026-12-16
+aa-step-5,Step 5 Preview,bg-hle-diamond,True,24.3,https://artificialanalysis.ai/evaluations/hle-diamond,aa-step-5@default,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-hle-diamond,True,24,https://artificialanalysis.ai/evaluations/hle-diamond,qwen-3.8-max@default,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-hle-diamond,False,23.799999999999997,https://artificialanalysis.ai/evaluations/hle-diamond,claude-sonnet-5.5@medium,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-hle-diamond,False,23.7,https://artificialanalysis.ai/evaluations/hle-diamond,claude-haiku-5.5@high,2026-12-16
+grok-4.7,Grok 4.7,bg-hle-diamond,True,23.599999999999998,https://artificialanalysis.ai/evaluations/hle-diamond,grok-4.7@high,2026-12-16
+aa-muse-ember,Muse Ember 1.0,bg-hle-diamond,True,23.599999999999998,https://artificialanalysis.ai/evaluations/hle-diamond,aa-muse-ember@xhigh,2026-12-16
+grok-4.7,Grok 4.7,bg-hle-diamond,True,23.200000000000003,https://artificialanalysis.ai/evaluations/hle-diamond,grok-4.7@xhigh,2026-12-16
+ernie-5.5-flash,ERNIE 5.5 Flash Preview,bg-hle-diamond,True,22.5,https://artificialanalysis.ai/evaluations/hle-diamond,ernie-5.5-flash@default,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-hle-diamond,True,22.2,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6-luna@max,2026-12-16
+grok-4.6,Grok 4.6,bg-hle-diamond,True,21.5,https://artificialanalysis.ai/evaluations/hle-diamond,grok-4.6@xhigh,2026-12-16
+deepseek-v4-flash-vision,DeepSeek V4 Flash Vision,bg-hle-diamond,True,21.099999999999998,https://artificialanalysis.ai/evaluations/hle-diamond,deepseek-v4-flash-vision@max,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-hle-diamond,True,21,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-5.6-terra@high,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bg-hle-diamond,True,20.9,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-5.6-luna@max,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-hle-diamond,True,20.8,https://artificialanalysis.ai/evaluations/hle-diamond,deepseek-v4.1-flash-1017@high,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-hle-diamond,False,20.599999999999998,https://artificialanalysis.ai/evaluations/hle-diamond,claude-sonnet-5.5@low,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,bg-hle-diamond,True,20.5,https://artificialanalysis.ai/evaluations/hle-diamond,deepseek-v4-pro-0813@high,2026-12-16
+qwen-3.8-2.4t-a95b,Qwen 3.8 2.4T-A95B,bg-hle-diamond,True,20.1,https://artificialanalysis.ai/evaluations/hle-diamond,qwen-3.8-2.4t-a95b@default,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,bg-hle-diamond,True,19.5,https://artificialanalysis.ai/evaluations/hle-diamond,deepseek-v4-pro-0813@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-hle-diamond,True,19.1,https://artificialanalysis.ai/evaluations/hle-diamond,deepseek-v4.1-flash@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-hle-diamond,True,18.9,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6-luna@xhigh,2026-12-16
+grok-4.7,Grok 4.7,bg-hle-diamond,True,18.5,https://artificialanalysis.ai/evaluations/hle-diamond,grok-4.7@low,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,bg-hle-diamond,True,18.2,https://artificialanalysis.ai/evaluations/hle-diamond,glm-5.3-flash@max,2026-12-16
+glm-5.3,GLM 5.3,bg-hle-diamond,True,17.9,https://artificialanalysis.ai/evaluations/hle-diamond,glm-5.3@max,2026-12-16
+glm-5.2,GLM 5.2,bg-hle-diamond,True,17.7,https://artificialanalysis.ai/evaluations/hle-diamond,glm-5.2@max,2026-12-16
+glm-5.3,GLM 5.3,bg-hle-diamond,True,17.5,https://artificialanalysis.ai/evaluations/hle-diamond,glm-5.3@low,2026-12-16
+mistral-large-4,Mistral Large 4,bg-hle-diamond,True,17.299999999999997,https://artificialanalysis.ai/evaluations/hle-diamond,mistral-large-4@high,2026-12-16
+ling-3.1-flash,Ling 3.1 Flash,bg-hle-diamond,True,17.2,https://artificialanalysis.ai/evaluations/hle-diamond,ling-3.1-flash@default,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-hle-diamond,False,16.8,https://artificialanalysis.ai/evaluations/hle-diamond,claude-haiku-5.5@medium,2026-12-16
+aa-jt-4-1-flash-236b-a21b,JT-4.1 Flash 236B A21B,bg-hle-diamond,True,16.400000000000002,https://artificialanalysis.ai/evaluations/hle-diamond,aa-jt-4-1-flash-236b-a21b@default,2026-12-16
+qwen-3.8-flash,Qwen 3.8 Flash,bg-hle-diamond,True,16.3,https://artificialanalysis.ai/evaluations/hle-diamond,qwen-3.8-flash@default,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-hle-diamond,True,16.1,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-5.6-terra@medium,2026-12-16
+minimax-m3,MiniMax M3,bg-hle-diamond,True,16,https://artificialanalysis.ai/evaluations/hle-diamond,minimax-m3@default,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-hle-diamond,True,15.6,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6-luna@high,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,bg-hle-diamond,False,15.299999999999999,https://artificialanalysis.ai/evaluations/hle-diamond,qwen-3.8-27b@xhigh,2026-12-16
+inkling-2-mini,Inkling 2 Mini,bg-hle-diamond,True,15.2,https://artificialanalysis.ai/evaluations/hle-diamond,inkling-2-mini@default,2026-12-16
+mimo-v2.6-pro,MiMo V2.6 Pro,bg-hle-diamond,True,15.2,https://artificialanalysis.ai/evaluations/hle-diamond,mimo-v2.6-pro@default,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-hle-diamond,True,15.1,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6-luna@medium,2026-12-16
+mistral-large-4,Mistral Large 4,bg-hle-diamond,True,15.1,https://artificialanalysis.ai/evaluations/hle-diamond,mistral-large-4@default,2026-12-16
+kimi-k2.7-code,Kimi K2.7 Code,bg-hle-diamond,True,14.799999999999999,https://artificialanalysis.ai/evaluations/hle-diamond,kimi-k2.7-code@default,2026-12-16
+gpt-5.5-instant,GPT-5.5 Instant,bg-hle-diamond,True,14.6,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-5.5-instant@default,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-hle-diamond,True,14.499999999999998,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6.1-terra@default,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-hle-diamond,False,14.099999999999998,https://artificialanalysis.ai/evaluations/hle-diamond,claude-haiku-5.5@low,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-hle-diamond,True,14.099999999999998,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-5.6-terra@low,2026-12-16
+kimi-k3,Kimi K3,bg-hle-diamond,True,14.000000000000002,https://artificialanalysis.ai/evaluations/hle-diamond,kimi-k3@low,2026-12-16
+mistral-large-4,Mistral Large 4,bg-hle-diamond,True,13.900000000000002,https://artificialanalysis.ai/evaluations/hle-diamond,mistral-large-4@medium,2026-12-16
+qwen-3.7-plus,Qwen 3.7 Plus,bg-hle-diamond,True,13.900000000000002,https://artificialanalysis.ai/evaluations/hle-diamond,qwen-3.7-plus@default,2026-12-16
+mimo-v2.6-flash,MiMo V2.6 Flash,bg-hle-diamond,True,13.700000000000001,https://artificialanalysis.ai/evaluations/hle-diamond,mimo-v2.6-flash@default,2026-12-16
+aa-quasar-438b,"Quasar 438B (Max, Based on GLM-5.2)",bg-hle-diamond,True,13.100000000000001,https://artificialanalysis.ai/evaluations/hle-diamond,aa-quasar-438b@max,2026-12-16
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,bg-hle-diamond,True,12.4,https://artificialanalysis.ai/evaluations/hle-diamond,qwen-3.5-397b-a17b@default,2026-12-16
+inkling-small,Inkling Small,bg-hle-diamond,True,12.1,https://artificialanalysis.ai/evaluations/hle-diamond,inkling-small@default,2026-12-16
+aa-apodex-1-1,Apodex 1.1,bg-hle-diamond,True,11.600000000000001,https://artificialanalysis.ai/evaluations/hle-diamond,aa-apodex-1-1@default,2026-12-16
+hy-3,Hy3,bg-hle-diamond,True,11.600000000000001,https://artificialanalysis.ai/evaluations/hle-diamond,hy-3@default,2026-12-16
+aa-longcat-2-0,LongCat 2.0,bg-hle-diamond,True,11.5,https://artificialanalysis.ai/evaluations/hle-diamond,aa-longcat-2-0@default,2026-12-16
+inkling,Inkling,bg-hle-diamond,True,10.6,https://artificialanalysis.ai/evaluations/hle-diamond,inkling@xhigh,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-hle-diamond,True,10.2,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6-luna@low,2026-12-16
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,bg-hle-diamond,True,9.9,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-3.5-flash-lite@default,2026-12-16
+inkling,Inkling,bg-hle-diamond,True,9.8,https://artificialanalysis.ai/evaluations/hle-diamond,inkling@high,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-hle-diamond,True,9.5,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6-sol@default,2026-12-16
+aa-muse-glimmer,Muse Glimmer,bg-hle-diamond,False,9.1,https://artificialanalysis.ai/evaluations/hle-diamond,aa-muse-glimmer@high,2026-12-16
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,bg-hle-diamond,True,9,https://artificialanalysis.ai/evaluations/hle-diamond,gemini-3.1-flash-lite@default,2026-12-16
+aa-nemotron-3-5-super-vl,Nemotron 3.5 Super VL,bg-hle-diamond,True,8.799999999999999,https://artificialanalysis.ai/evaluations/hle-diamond,aa-nemotron-3-5-super-vl@default,2026-12-16
+aa-nvidia-nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra 550B A55B,bg-hle-diamond,True,8.5,https://artificialanalysis.ai/evaluations/hle-diamond,aa-nvidia-nemotron-3-ultra-550b-a55b@max,2026-12-16
+inkling-small,Inkling Small,bg-hle-diamond,True,8.4,https://artificialanalysis.ai/evaluations/hle-diamond,inkling-small@high,2026-12-16
+aa-ling-3-0-flash,Ling 3.0 Flash,bg-hle-diamond,True,7.6,https://artificialanalysis.ai/evaluations/hle-diamond,aa-ling-3-0-flash@default,2026-12-16
+qwen-3.5-122b-a10b,Qwen 3.5 122B-A10B,bg-hle-diamond,True,7.3,https://artificialanalysis.ai/evaluations/hle-diamond,qwen-3.5-122b-a10b@default,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,bg-hle-diamond,True,7.199999999999999,https://artificialanalysis.ai/evaluations/hle-diamond,deepseek-v4-pro-0813@default,2026-12-16
+gemma-4-31b,Gemma 4 31B,bg-hle-diamond,True,7.199999999999999,https://artificialanalysis.ai/evaluations/hle-diamond,gemma-4-31b@default,2026-12-16
+aa-ling-3-0-flash,Ling 3.0 Flash,bg-hle-diamond,True,7.199999999999999,https://artificialanalysis.ai/evaluations/hle-diamond,aa-ling-3-0-flash@default,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-hle-diamond,True,7.1,https://artificialanalysis.ai/evaluations/hle-diamond,deepseek-v4.1-flash-1017@default,2026-12-16
+aa-nanbeige4-3-33b,Nanbeige4.3-33B,bg-hle-diamond,True,6.9,https://artificialanalysis.ai/evaluations/hle-diamond,aa-nanbeige4-3-33b@default,2026-12-16
+qwen-3.6-35b-a3b,Qwen 3.6 35B-A3B,bg-hle-diamond,True,6.9,https://artificialanalysis.ai/evaluations/hle-diamond,qwen-3.6-35b-a3b@default,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,bg-hle-diamond,False,6.800000000000001,https://artificialanalysis.ai/evaluations/hle-diamond,qwen-3.8-27b@low,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,bg-hle-diamond,False,6.7,https://artificialanalysis.ai/evaluations/hle-diamond,qwen-3.8-27b@medium,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-hle-diamond,True,6.3,https://artificialanalysis.ai/evaluations/hle-diamond,deepseek-v4.1-flash@default,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-hle-diamond,True,6.3,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-6-luna@default,2026-12-16
+gemma-4-26b,Gemma 4 26B,bg-hle-diamond,True,6.2,https://artificialanalysis.ai/evaluations/hle-diamond,gemma-4-26b@default,2026-12-16
+aa-trinity-large-thinking,Trinity Large Thinking,bg-hle-diamond,True,6,https://artificialanalysis.ai/evaluations/hle-diamond,aa-trinity-large-thinking@default,2026-12-16
+ling-3.0-flash-fin,Ling 3.0 Flash Fin,bg-hle-diamond,True,5.4,https://artificialanalysis.ai/evaluations/hle-diamond,ling-3.0-flash-fin@default,2026-12-16
+aa-command-a,Command A,bg-hle-diamond,True,5.1,https://artificialanalysis.ai/evaluations/hle-diamond,aa-command-a@default,2026-12-16
+mercury-2.5,Mercury 2.5,bg-hle-diamond,True,5.1,https://artificialanalysis.ai/evaluations/hle-diamond,mercury-2.5@default,2026-12-16
+aa-ministral-3-3b,Ministral 3 3B,bg-hle-diamond,True,5.1,https://artificialanalysis.ai/evaluations/hle-diamond,aa-ministral-3-3b@default,2026-12-16
+aa-nvidia-nemotron-3-super-120b-a12b,Nemotron 3 Super 120B A12B (Reasoning),bg-hle-diamond,True,4.9,https://artificialanalysis.ai/evaluations/hle-diamond,aa-nvidia-nemotron-3-super-120b-a12b@default,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-hle-diamond,True,4.8,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-5.6-terra@default,2026-12-16
+gpt-oss-20b,gpt-oss-20b,bg-hle-diamond,True,4.8,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-oss-20b@high,2026-12-16
+qwen-3.5-9b,Qwen 3.5 9B,bg-hle-diamond,True,4.8,https://artificialanalysis.ai/evaluations/hle-diamond,qwen-3.5-9b@default,2026-12-16
+mistral-medium-3.5,Mistral Medium 3.5,bg-hle-diamond,True,4.7,https://artificialanalysis.ai/evaluations/hle-diamond,mistral-medium-3.5@default,2026-12-16
+aa-solar-pro4,Solar Pro 4,bg-hle-diamond,True,4.7,https://artificialanalysis.ai/evaluations/hle-diamond,aa-solar-pro4@default,2026-12-16
+claude-haiku-4.5,Haiku 4.5,bg-hle-diamond,True,4.5,https://artificialanalysis.ai/evaluations/hle-diamond,claude-haiku-4.5@default,2026-12-16
+mistral-large-3,Mistral Large 3,bg-hle-diamond,True,4.5,https://artificialanalysis.ai/evaluations/hle-diamond,mistral-large-3@default,2026-12-16
+aa-nemotron-3-5-lightning,Nemotron 3.5 Lightning,bg-hle-diamond,True,4.5,https://artificialanalysis.ai/evaluations/hle-diamond,aa-nemotron-3-5-lightning@default,2026-12-16
+aa-ministral-3-14b,Ministral 3 14B,bg-hle-diamond,True,4.3999999999999995,https://artificialanalysis.ai/evaluations/hle-diamond,aa-ministral-3-14b@default,2026-12-16
+aa-ministral-3-8b,Ministral 3 8B,bg-hle-diamond,True,4.3999999999999995,https://artificialanalysis.ai/evaluations/hle-diamond,aa-ministral-3-8b@default,2026-12-16
+mistral-small-4,Mistral Small 4,bg-hle-diamond,True,4.3999999999999995,https://artificialanalysis.ai/evaluations/hle-diamond,mistral-small-4@default,2026-12-16
+aa-granite-4-2-30b,Granite 4.2 30B,bg-hle-diamond,True,4.3,https://artificialanalysis.ai/evaluations/hle-diamond,aa-granite-4-2-30b@default,2026-12-16
+qwen-3-coder-next,Qwen 3 Coder Next,bg-hle-diamond,True,4.3,https://artificialanalysis.ai/evaluations/hle-diamond,qwen-3-coder-next@default,2026-12-16
+aa-north-mini-code,North Mini Code,bg-hle-diamond,True,4.2,https://artificialanalysis.ai/evaluations/hle-diamond,aa-north-mini-code@default,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,bg-hle-diamond,True,4.2,https://artificialanalysis.ai/evaluations/hle-diamond,qwen-3.8-27b@default,2026-12-16
+aa-granite-4-2-8b,Granite 4.2 8B,bg-hle-diamond,True,4,https://artificialanalysis.ai/evaluations/hle-diamond,aa-granite-4-2-8b@default,2026-12-16
+gpt-oss-120b,gpt-oss-120b,bg-hle-diamond,True,3.8,https://artificialanalysis.ai/evaluations/hle-diamond,gpt-oss-120b@high,2026-12-16
+aa-minicpm5-2b,MiniCPM5-2B,bg-hle-diamond,True,3.8,https://artificialanalysis.ai/evaluations/hle-diamond,aa-minicpm5-2b@default,2026-12-16
+aa-gemma-4-e4b,Gemma 4 E4B (Reasoning),bg-hle-diamond,True,3.6999999999999997,https://artificialanalysis.ai/evaluations/hle-diamond,aa-gemma-4-e4b@default,2026-12-16
+aa-nvidia-nemotron-3-nano-30b-a3b,NVIDIA Nemotron 3 Nano 30B A3B (Non-reasoning),bg-hle-diamond,True,3.5000000000000004,https://artificialanalysis.ai/evaluations/hle-diamond,aa-nvidia-nemotron-3-nano-30b-a3b@default,2026-12-16
+aa-granite-4-2-3b,Granite 4.2 3B,bg-hle-diamond,True,2.9000000000000004,https://artificialanalysis.ai/evaluations/hle-diamond,aa-granite-4-2-3b@default,2026-12-16
+aa-nvidia-nemotron-3-nano-4b,NVIDIA Nemotron 3 Nano 4B,bg-hle-diamond,True,2.8000000000000003,https://artificialanalysis.ai/evaluations/hle-diamond,aa-nvidia-nemotron-3-nano-4b@default,2026-12-16

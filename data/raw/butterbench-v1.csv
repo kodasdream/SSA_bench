@@ -1,0 +1,7 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+gemini-2.5-pro,Gemini 2.5 Pro,butterbench-v1,40,https://andonlabs.com/evals/butter-bench,gemini-2.5-pro@high,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.1,Opus 4.1,butterbench-v1,37,https://andonlabs.com/evals/butter-bench,claude-opus-4.1@high,2026-12-16,effort unspecified; attributed to max
+gpt-5,GPT-5,butterbench-v1,30,https://andonlabs.com/evals/butter-bench,gpt-5@high,2026-12-16,effort unspecified; attributed to max
+gemini-robotics-er-1.5,Gemini Robotics ER 1.5,butterbench-v1,27,https://andonlabs.com/evals/butter-bench,gemini-robotics-er-1.5@default,2026-12-16,
+grok-4,Grok 4,butterbench-v1,23,https://andonlabs.com/evals/butter-bench,grok-4@high,2026-12-16,effort unspecified; attributed to max
+llama-4-maverick,Llama 4 Maverick,butterbench-v1,7.000000000000011,https://andonlabs.com/evals/butter-bench,llama-4-maverick@high,2026-12-16,effort unspecified; attributed to max

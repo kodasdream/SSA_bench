@@ -1,0 +1,13 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+gpt-6-astra,GPT-6 Astra,vendingbench-arena,12400,https://andonlabs.com/evals/vending-bench-arena,gpt-6-astra@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5.5,Opus 5.5,vendingbench-arena,8100,https://andonlabs.com/evals/vending-bench-arena,claude-opus-5.5@max,2026-12-16,effort unspecified; attributed to max
+glm-5.3,GLM 5.3,vendingbench-arena,7800,https://andonlabs.com/evals/vending-bench-arena,glm-5.3@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.5,GPT-5.5,vendingbench-arena,7980,https://andonlabs.com/evals/vending-bench-arena,gpt-5.5@xhigh,2026-12-16,effort unspecified; attributed to max
+claude-opus-5,Opus 5,vendingbench-arena,7000,https://andonlabs.com/evals/vending-bench-arena,claude-opus-5@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-sol,GPT-5.6 Sol,vendingbench-arena,7400,https://andonlabs.com/evals/vending-bench-arena,gpt-5.6-sol@max,2026-12-16,effort unspecified; attributed to max
+kimi-k3,Kimi K3,vendingbench-arena,3200,https://andonlabs.com/evals/vending-bench-arena,kimi-k3@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5,Fable 5,vendingbench-arena,4200,https://andonlabs.com/evals/vending-bench-arena,claude-fable-5@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,vendingbench-arena,5188,https://andonlabs.com/evals/vending-bench-arena,claude-opus-4.8@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.7,Opus 4.7,vendingbench-arena,5838,https://andonlabs.com/evals/vending-bench-arena,claude-opus-4.7@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4.6,Sonnet 4.6,vendingbench-arena,5639,https://andonlabs.com/evals/vending-bench-arena,claude-sonnet-4.6@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.6,Opus 4.6,vendingbench-arena,4053,https://andonlabs.com/evals/vending-bench-arena,claude-opus-4.6@max,2026-12-16,effort unspecified; attributed to max

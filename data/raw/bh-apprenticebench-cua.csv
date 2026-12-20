@@ -1,0 +1,30 @@
+modelId,model,benchmarkId,value,sourceUrl,harness,variantId,observedAt
+claude-fable-5.1,Fable 5.1,bh-apprenticebench-cua,72,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-fable-5.1@max,2026-12-16
+gpt-6-astra-codex,GPT-6 Astra Codex,bh-apprenticebench-cua,68,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-6-astra-codex@max,2026-12-16
+gpt-6-astra-codex,GPT-6 Astra Codex,bh-apprenticebench-cua,61,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-6-astra-codex@xhigh,2026-12-16
+claude-fable-5.1,Fable 5.1,bh-apprenticebench-cua,59,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-fable-5.1@xhigh,2026-12-16
+claude-fable-5,Fable 5,bh-apprenticebench-cua,43,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-fable-5@xhigh,2026-12-16
+claude-opus-5,Opus 5,bh-apprenticebench-cua,36,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-opus-5@max,2026-12-16
+claude-fable-5,Fable 5,bh-apprenticebench-cua,35,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-fable-5@high,2026-12-16
+claude-fable-5,Fable 5,bh-apprenticebench-cua,34,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-fable-5@max,2026-12-16
+gpt-5.6-sol-codex,GPT-5.6 Sol Codex,bh-apprenticebench-cua,26,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-5.6-sol-codex@max,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bh-apprenticebench-cua,24,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,gemini-3.8-flash@max,2026-12-16
+claude-fable-5,Fable 5,bh-apprenticebench-cua,23,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-fable-5@medium,2026-12-16
+gpt-5.6-sol-codex,GPT-5.6 Sol Codex,bh-apprenticebench-cua,20,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-5.6-sol-codex@high,2026-12-16
+gpt-5.5-codex,GPT-5.5 Codex,bh-apprenticebench-cua,20,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-5.5-codex@xhigh,2026-12-16
+claude-fable-5,Fable 5,bh-apprenticebench-cua,19,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-fable-5@low,2026-12-16
+gpt-5.6-sol-codex,GPT-5.6 Sol Codex,bh-apprenticebench-cua,19,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-5.6-sol-codex@xhigh,2026-12-16
+grok-4.6,Grok 4.6,bh-apprenticebench-cua,13,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,grok-4.6@max,2026-12-16
+kimi-k3,Kimi K3,bh-apprenticebench-cua,18,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,kimi-k3@max,2026-12-16
+claude-sonnet-5,Sonnet 5,bh-apprenticebench-cua,16,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-sonnet-5@max,2026-12-16
+gpt-5.6-terra-codex,GPT-5.6 Terra Codex,bh-apprenticebench-cua,16,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-5.6-terra-codex@max,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bh-apprenticebench-cua,19,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,muse-spark-1.3@max,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,bh-apprenticebench-cua,16,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,gemini-3.7-flash@max,2026-12-16
+gpt-5.4-codex,GPT-5.4 Codex,bh-apprenticebench-cua,11,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-5.4-codex@xhigh,2026-12-16
+gpt-5.6-sol-codex,GPT-5.6 Sol Codex,bh-apprenticebench-cua,10,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-5.6-sol-codex@medium,2026-12-16
+claude-opus-4.7,Opus 4.7,bh-apprenticebench-cua,7,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-opus-4.7@max,2026-12-16
+gpt-5.6-luna-codex,GPT-5.6 Luna Codex,bh-apprenticebench-cua,7,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-5.6-luna-codex@max,2026-12-16
+claude-opus-4.6,Opus 4.6,bh-apprenticebench-cua,5,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-opus-4.6@max,2026-12-16
+gpt-5.6-sol-codex,GPT-5.6 Sol Codex,bh-apprenticebench-cua,4,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-5.6-sol-codex@low,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,bh-apprenticebench-cua,2,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-sonnet-4.6@max,2026-12-16
+gpt-5.6-sol-codex,GPT-5.6 Sol Codex,bh-apprenticebench-cua,0,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-5.6-sol-codex@none,2026-12-16

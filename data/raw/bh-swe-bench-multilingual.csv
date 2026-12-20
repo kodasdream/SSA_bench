@@ -1,0 +1,28 @@
+modelId,model,benchmarkId,value,sourceUrl,harness,note,variantId,observedAt
+gemini-3-flash,Gemini 3 Flash,bh-swe-bench-multilingual,72.7,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gemini-3-flash@high,2026-12-16
+claude-opus-4.6,Opus 4.6,bh-swe-bench-multilingual,72,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,claude-opus-4.6@max,2026-12-16
+claude-opus-4.5,Opus 4.5,bh-swe-bench-multilingual,70.7,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,claude-opus-4.5@max,2026-12-16
+glm-5,GLM 5,bh-swe-bench-multilingual,69.7,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,glm-5@high,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bh-swe-bench-multilingual,68.7,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gemini-3-pro@high,2026-12-16
+minimax-m2.5,MiniMax M2.5,bh-swe-bench-multilingual,68.3,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,minimax-m2.5@high,2026-12-16
+kimi-k2.5,Kimi K2.5,bh-swe-bench-multilingual,67.3,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,kimi-k2.5@max,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,bh-swe-bench-multilingual,67,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,claude-sonnet-4.5@high,2026-12-16
+gpt-5.2,GPT-5.2,bh-swe-bench-multilingual,66.7,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-5.2@high,2026-12-16
+gpt-5.2-codex,GPT-5.2 Codex,bh-swe-bench-multilingual,66.3,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-5.2-codex@xhigh,2026-12-16
+claude-haiku-4.5,Haiku 4.5,bh-swe-bench-multilingual,64.7,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,claude-haiku-4.5@xhigh,2026-12-16
+deepseek-v3.2,DeepSeek V3.2,bh-swe-bench-multilingual,59,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,deepseek-v3.2@high,2026-12-16
+gpt-5-mini,GPT-5 Mini,bh-swe-bench-multilingual,39.7,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-5-mini@high,2026-12-16
+claude-opus-5,Opus 5,bh-swe-bench-multilingual,89.5,https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf,,self-reported by the model's vendor,claude-opus-5@max,2026-12-16
+qwen-3.7-plus,Qwen 3.7 Plus,bh-swe-bench-multilingual,75.8,https://huggingface.co/Qwen/Qwen3.8-Flash-Next/raw/main/README.md,mini-SWE-agent harness,self-reported by the model's vendor,qwen-3.7-plus@high,2026-12-16
+qwen-3.5-27b,Qwen 3.5 27B,bh-swe-bench-multilingual,69.3,https://huggingface.co/Qwen/Qwen3.6-27B/raw/main/README.md,internal agent scaffold (bash + file-edit tools),self-reported by the model's vendor,qwen-3.5-27b@high,2026-12-16
+qwen-3.8-flash,Qwen 3.8 Flash,bh-swe-bench-multilingual,81,https://huggingface.co/Qwen/Qwen3.8-Flash-Next/raw/main/README.md,mini-SWE-agent harness,self-reported by the model's vendor,qwen-3.8-flash@max,2026-12-16
+claude-opus-4.8,Opus 4.8,bh-swe-bench-multilingual,84.4,https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf,,self-reported by the model's vendor,claude-opus-4.8@max,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,bh-swe-bench-multilingual,73.8,https://huggingface.co/Qwen/Qwen3.8-Flash-Next/raw/main/README.md,mini-SWE-agent harness,self-reported by the model's vendor,qwen-3.8-27b@max,2026-12-16
+mimo-v2-flash,MiMo V2 Flash,bh-swe-bench-multilingual,71.7,https://raw.githubusercontent.com/XiaomiMiMo/MiMo-V2-Flash/main/README.md,,self-reported by the model's vendor,mimo-v2-flash@high,2026-12-16
+qwen-3.6-27b,Qwen 3.6 27B,bh-swe-bench-multilingual,71.3,https://huggingface.co/Qwen/Qwen3.6-27B/raw/main/README.md,internal agent scaffold (bash + file-edit tools),self-reported by the model's vendor,qwen-3.6-27b@max,2026-12-16
+qwen-3.6-35b-a3b,Qwen 3.6 35B-A3B,bh-swe-bench-multilingual,67.2,https://huggingface.co/Qwen/Qwen3.6-27B/raw/main/README.md,internal agent scaffold (bash + file-edit tools),self-reported by the model's vendor,qwen-3.6-35b-a3b@max,2026-12-16
+kimi-k2.6,Kimi K2.6,bh-swe-bench-multilingual,76.7,https://huggingface.co/moonshotai/Kimi-K2.6,"in-house evaluation framework adapted from SWE-agent (minimal tools: bash, createfile, insert, view, strreplace, submit)",self-reported by the model's vendor,kimi-k2.6@max,2026-12-16
+claude-fable-5.1,Fable 5.1,bh-swe-bench-multilingual,89.1,https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf,,self-reported by the model's vendor,claude-fable-5.1@max,2026-12-16
+claude-opus-4.7,Opus 4.7,bh-swe-bench-multilingual,80.5,https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf,,self-reported by the model's vendor,claude-opus-4.7@max,2026-12-16
+claude-fable-5,Fable 5,bh-swe-bench-multilingual,86.6,https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf,,self-reported by the model's vendor,claude-fable-5@max,2026-12-16
+kimi-k2.5,Kimi K2.5,bh-swe-bench-multilingual,73,https://huggingface.co/moonshotai/Kimi-K2.6,"in-house evaluation framework adapted from SWE-agent (minimal tools: bash, createfile, insert, view, strreplace, submit)",self-reported by the model's vendor,kimi-k2.5@max,2026-12-16

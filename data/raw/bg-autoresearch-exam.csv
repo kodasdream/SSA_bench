@@ -1,0 +1,12 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-opus-5.5,Opus 5.5,bg-autoresearch-exam,True,60.925052674691806,https://benchmarks.bespokelabs.ai/autoresearchexam/,claude-opus-5.5@default,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-autoresearch-exam,True,60.24326804582145,https://benchmarks.bespokelabs.ai/autoresearchexam/,claude-fable-5.1@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-autoresearch-exam,True,60.008945309462824,https://benchmarks.bespokelabs.ai/autoresearchexam/,gpt-6-astra@default,2026-12-16
+claude-opus-5,Opus 5,bg-autoresearch-exam,True,57.90323080032505,https://benchmarks.bespokelabs.ai/autoresearchexam/,claude-opus-5@default,2026-12-16
+grok-4.7,Grok 4.7,bg-autoresearch-exam,True,52.27267004954371,https://benchmarks.bespokelabs.ai/autoresearchexam/,grok-4.7@default,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-autoresearch-exam,True,51.31796443845165,https://benchmarks.bespokelabs.ai/autoresearchexam/,gpt-5.6-sol@default,2026-12-16
+grok-4.6,Grok 4.6,bg-autoresearch-exam,True,49.31355237085956,https://benchmarks.bespokelabs.ai/autoresearchexam/,grok-4.6@default,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-autoresearch-exam,True,48.350995545208974,https://benchmarks.bespokelabs.ai/autoresearchexam/,gemini-3.8-flash@default,2026-12-16
+kimi-k3,Kimi K3,bg-autoresearch-exam,True,43.54533572796542,https://benchmarks.bespokelabs.ai/autoresearchexam/,kimi-k3@default,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-autoresearch-exam,True,42.34121630633122,https://benchmarks.bespokelabs.ai/autoresearchexam/,qwen-3.8-max@default,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-autoresearch-exam,True,37.88564220570439,https://benchmarks.bespokelabs.ai/autoresearchexam/,muse-spark-1.3@default,2026-12-16

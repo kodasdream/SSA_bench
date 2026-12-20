@@ -1,0 +1,374 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+claude-fable-5,Fable 5,openrouter-latency,3.672,https://openrouter.ai/anthropic/claude-fable-5,claude-fable-5@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5.1,Fable 5.1,openrouter-latency,2.8493,https://openrouter.ai/anthropic/claude-fable-5.1,claude-fable-5.1@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5.2,Fable 5.2,openrouter-latency,4.3525,https://openrouter.ai/anthropic/claude-fable-5.2,claude-fable-5.2@max,2026-12-16,effort unspecified; attributed to max
+claude-haiku-4.5,Haiku 4.5,openrouter-latency,0.49,https://openrouter.ai/anthropic/claude-haiku-4.5,claude-haiku-4.5@xhigh,2026-12-16,effort unspecified; attributed to max
+claude-haiku-5.5,Haiku 5.5,openrouter-latency,1.2152,https://openrouter.ai/anthropic/claude-haiku-5.5,claude-haiku-5.5@max,2026-12-16,effort unspecified; attributed to max
+claude-mythos-5.2,Claude Mythos 5.2,openrouter-latency,2.0565,https://openrouter.ai/anthropic/claude-mythos-5.2,claude-mythos-5.2@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.1,Opus 4.1,openrouter-latency,4.156,https://openrouter.ai/anthropic/claude-opus-4.1,claude-opus-4.1@high,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.5,Opus 4.5,openrouter-latency,1.0006,https://openrouter.ai/anthropic/claude-opus-4.5,claude-opus-4.5@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.6,Opus 4.6,openrouter-latency,1.357,https://openrouter.ai/anthropic/claude-opus-4.6,claude-opus-4.6@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.7,Opus 4.7,openrouter-latency,0.7718,https://openrouter.ai/anthropic/claude-opus-4.7,claude-opus-4.7@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,openrouter-latency,1.0415,https://openrouter.ai/anthropic/claude-opus-4.8,claude-opus-4.8@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5,Opus 5,openrouter-latency,1.898,https://openrouter.ai/anthropic/claude-opus-5,claude-opus-5@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5.5,Opus 5.5,openrouter-latency,2.236,https://openrouter.ai/anthropic/claude-opus-5.5,claude-opus-5.5@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4.5,Sonnet 4.5,openrouter-latency,1.049,https://openrouter.ai/anthropic/claude-sonnet-4.5,claude-sonnet-4.5@high,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4.6,Sonnet 4.6,openrouter-latency,0.7115,https://openrouter.ai/anthropic/claude-sonnet-4.6,claude-sonnet-4.6@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-5,Sonnet 5,openrouter-latency,1.4527,https://openrouter.ai/anthropic/claude-sonnet-5,claude-sonnet-5@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-5.5,Sonnet 5.5,openrouter-latency,1.3865,https://openrouter.ai/anthropic/claude-sonnet-5.5,claude-sonnet-5.5@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v3,DeepSeek V3,openrouter-latency,0.774,https://openrouter.ai/deepseek/deepseek-chat,deepseek-v3@none,2026-12-16,effort unspecified; attributed to max
+deepseek-v3.1,DeepSeek V3.1,openrouter-latency,0.8621,https://openrouter.ai/deepseek/deepseek-chat-v3.1,deepseek-v3.1@none,2026-12-16,effort unspecified; attributed to max
+deepseek-v3.2,DeepSeek V3.2,openrouter-latency,1.3998,https://openrouter.ai/deepseek/deepseek-v3.2,deepseek-v3.2@high,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-flash-0423,DeepSeek V4 Flash 0423,openrouter-latency,0.715,https://openrouter.ai/deepseek/deepseek-v4-flash,deepseek-v4-flash-0423@default,2026-12-16,
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,openrouter-latency,0.436,https://openrouter.ai/deepseek/deepseek-v4-flash-0731,deepseek-v4-flash-0731@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-flash-vision,DeepSeek V4 Flash Vision,openrouter-latency,2.5074,https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp,deepseek-v4-flash-vision@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-pro-0423,DeepSeek V4 Pro 0423,openrouter-latency,1.1205,https://openrouter.ai/deepseek/deepseek-v4-pro,deepseek-v4-pro-0423@default,2026-12-16,
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,openrouter-latency,0.6773,https://openrouter.ai/deepseek/deepseek-v4-pro-0813,deepseek-v4-pro-0813@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,openrouter-latency,0.442,https://openrouter.ai/deepseek/deepseek-v4.1-flash,deepseek-v4.1-flash@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,openrouter-latency,0.638,https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017,deepseek-v4.1-flash-1017@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,openrouter-latency,0.6322,https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214@max,2026-12-16,effort unspecified; attributed to max
+gemini-2.5-flash-lite,Gemini 2.5 Flash-Lite,openrouter-latency,0.409,https://openrouter.ai/google/gemini-2.5-flash-lite,gemini-2.5-flash-lite@none,2026-12-16,effort unspecified; attributed to max
+gemini-3-flash,Gemini 3 Flash,openrouter-latency,1.4084,https://openrouter.ai/google/gemini-3-flash-preview,gemini-3-flash@high,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,openrouter-latency,0.6665,https://openrouter.ai/google/gemini-3.1-flash-lite,gemini-3.1-flash-lite@high,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-pro,Gemini 3.1 Pro,openrouter-latency,3.55,https://openrouter.ai/google/gemini-3.1-pro-preview,gemini-3.1-pro@high,2026-12-16,effort unspecified; attributed to max
+gemini-3.5-flash,Gemini 3.5 Flash,openrouter-latency,1.3733,https://openrouter.ai/google/gemini-3.5-flash,gemini-3.5-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,openrouter-latency,0.7066,https://openrouter.ai/google/gemini-3.5-flash-lite,gemini-3.5-flash-lite@xhigh,2026-12-16,effort unspecified; attributed to max
+gemini-3.6-flash,Gemini 3.6 Flash,openrouter-latency,1.2339,https://openrouter.ai/google/gemini-3.6-flash,gemini-3.6-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+gemini-3.7-flash,Gemini 3.7 Flash,openrouter-latency,2.3465,https://openrouter.ai/google/gemini-3.7-flash,gemini-3.7-flash@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.8-flash,Gemini 3.8 Flash,openrouter-latency,2.181,https://openrouter.ai/google/gemini-3.8-flash,gemini-3.8-flash@max,2026-12-16,effort unspecified; attributed to max
+gemini-4,Gemini 4 Argon,openrouter-latency,4.4965,https://openrouter.ai/google/gemini-4-argon,gemini-4@max,2026-12-16,effort unspecified; attributed to max
+gemini-4-carbon,Gemini 4 Carbon,openrouter-latency,5.826,https://openrouter.ai/google/gemini-4-carbon,gemini-4-carbon@max,2026-12-16,effort unspecified; attributed to max
+gemini-4-hydrogen,Gemini 4 Hydrogen,openrouter-latency,2.487,https://openrouter.ai/google/gemini-4-hydrogen,gemini-4-hydrogen@max,2026-12-16,effort unspecified; attributed to max
+gemini-4-neon,Gemini 4 Neon,openrouter-latency,4.3835,https://openrouter.ai/google/gemini-4-neon,gemini-4-neon@max,2026-12-16,effort unspecified; attributed to max
+gemma-2-27b,Gemma 2 27B,openrouter-latency,1.1805,https://openrouter.ai/google/gemma-2-27b-it,gemma-2-27b@default,2026-12-16,
+gemma-3-12b,Gemma 3 12B,openrouter-latency,0.6178,https://openrouter.ai/google/gemma-3-12b-it,gemma-3-12b@none,2026-12-16,effort unspecified; attributed to max
+gemma-3-27b,Gemma 3 27B,openrouter-latency,1.179,https://openrouter.ai/google/gemma-3-27b-it,gemma-3-27b@none,2026-12-16,effort unspecified; attributed to max
+gemma-3-4b,Gemma 3 4B,openrouter-latency,0.599,https://openrouter.ai/google/gemma-3-4b-it,gemma-3-4b@none,2026-12-16,effort unspecified; attributed to max
+gemma-4-26b,Gemma 4 26B,openrouter-latency,0.4725,https://openrouter.ai/google/gemma-4-26b-a4b-it,gemma-4-26b@xhigh,2026-12-16,effort unspecified; attributed to max
+gemma-4-31b,Gemma 4 31B,openrouter-latency,0.5385,https://openrouter.ai/google/gemma-4-31b-it,gemma-4-31b@max,2026-12-16,effort unspecified; attributed to max
+gemini-2.5-flash,Gemini 2.5 Flash,openrouter-latency,1.085,https://openrouter.ai/google/gemini-2.5-flash-image,gemini-2.5-flash@medium,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-flash,Gemini 3.1 Flash,openrouter-latency,1.207,https://openrouter.ai/google/gemini-3.1-flash-image,gemini-3.1-flash@default,2026-12-16,
+gemini-3-pro,Gemini 3 Pro,openrouter-latency,2.228,https://openrouter.ai/google/gemini-3-pro-image,gemini-3-pro@high,2026-12-16,effort unspecified; attributed to max
+llama-3.1-70b,Llama 3.1 70b,openrouter-latency,0.357,https://openrouter.ai/meta-llama/llama-3.1-70b-instruct,llama-3.1-70b@none,2026-12-16,effort unspecified; attributed to max
+llama-3.1-8b,Llama 3.1 8b,openrouter-latency,0.2685,https://openrouter.ai/meta-llama/llama-3.1-8b-instruct,llama-3.1-8b@medium,2026-12-16,effort unspecified; attributed to max
+llama-3.2-3b,Llama 3.2 3b,openrouter-latency,0.323,https://openrouter.ai/meta-llama/llama-3.2-3b-instruct,llama-3.2-3b@none,2026-12-16,effort unspecified; attributed to max
+llama-3.3-70b,Llama 3.3 70b,openrouter-latency,0.549,https://openrouter.ai/meta-llama/llama-3.3-70b-instruct,llama-3.3-70b@none,2026-12-16,effort unspecified; attributed to max
+llama-4-maverick,Llama 4 Maverick,openrouter-latency,0.365,https://openrouter.ai/meta-llama/llama-4-maverick,llama-4-maverick@high,2026-12-16,effort unspecified; attributed to max
+llama-4-scout,Llama 4 Scout,openrouter-latency,0.433,https://openrouter.ai/meta-llama/llama-4-scout,llama-4-scout@medium,2026-12-16,effort unspecified; attributed to max
+aa-muse-ember,Muse Ember 1.0,openrouter-latency,3.0208,https://openrouter.ai/meta/muse-ember,aa-muse-ember@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-glimmer,Muse Glimmer,openrouter-latency,0.336,https://openrouter.ai/meta/muse-glimmer-30b,aa-muse-glimmer@xhigh,2026-12-16,effort unspecified; attributed to max
+muse-spark-1.1,Muse Spark 1.1,openrouter-latency,1.6307,https://openrouter.ai/meta/muse-spark-1.1,muse-spark-1.1@max,2026-12-16,effort unspecified; attributed to max
+muse-spark-1.2,Muse Spark 1.2,openrouter-latency,2.359,https://openrouter.ai/meta/muse-spark-1.2,muse-spark-1.2@max,2026-12-16,effort unspecified; attributed to max
+muse-spark-1.3,Muse Spark 1.3,openrouter-latency,2.389,https://openrouter.ai/meta/muse-spark-1.3,muse-spark-1.3@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-spark-open,Muse Spark Open,openrouter-latency,0.3655,https://openrouter.ai/meta/muse-spark-open,aa-muse-spark-open@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-wonder,Muse Wonder,openrouter-latency,1.9395,https://openrouter.ai/meta/muse-wonder,aa-muse-wonder@max,2026-12-16,effort unspecified; attributed to max
+minimax-m2.5,MiniMax M2.5,openrouter-latency,0.7335,https://openrouter.ai/minimax/minimax-m2.5,minimax-m2.5@high,2026-12-16,effort unspecified; attributed to max
+minimax-m2.7,MiniMax M2.7,openrouter-latency,0.668,https://openrouter.ai/minimax/minimax-m2.7,minimax-m2.7@high,2026-12-16,effort unspecified; attributed to max
+minimax-m3,MiniMax M3,openrouter-latency,1.0445,https://openrouter.ai/minimax/minimax-m3,minimax-m3@max,2026-12-16,effort unspecified; attributed to max
+minimax-m3.1,MiniMax M3.1,openrouter-latency,0.849,https://openrouter.ai/minimax/minimax-m3.1-flash,minimax-m3.1@max,2026-12-16,effort unspecified; attributed to max
+minimax-m4,MiniMax M4,openrouter-latency,1.516,https://openrouter.ai/minimax/minimax-m4,minimax-m4@max,2026-12-16,effort unspecified; attributed to max
+codestral-2508,Codestral 2508,openrouter-latency,0.2536,https://openrouter.ai/mistralai/codestral-2508,codestral-2508@default,2026-12-16,
+mistral-large-3,Mistral Large 3,openrouter-latency,0.695,https://openrouter.ai/mistralai/mistral-large-2512,mistral-large-3@none,2026-12-16,effort unspecified; attributed to max
+mistral-large-4,Mistral Large 4,openrouter-latency,1.064,https://openrouter.ai/mistralai/mistral-large-4-0,mistral-large-4@max,2026-12-16,effort unspecified; attributed to max
+mistral-medium-3.5,Mistral Medium 3.5,openrouter-latency,0.636,https://openrouter.ai/mistralai/mistral-medium-3-5,mistral-medium-3.5@high,2026-12-16,effort unspecified; attributed to max
+mistral,Mistral,openrouter-latency,0.76,https://openrouter.ai/mistralai/mistral-nemo,mistral@none,2026-12-16,effort unspecified; attributed to max
+mistral-small-3,Mistral Small 3,openrouter-latency,0.7521,https://openrouter.ai/mistralai/mistral-small-24b-instruct-2501,mistral-small-3@none,2026-12-16,effort unspecified; attributed to max
+mistral-small-3.1,Mistral Small 3.1,openrouter-latency,0.392,https://openrouter.ai/mistralai/mistral-small-3.1-24b-instruct,mistral-small-3.1@none,2026-12-16,effort unspecified; attributed to max
+mistral-small-3.2,Mistral Small 3.2,openrouter-latency,0.3782,https://openrouter.ai/mistralai/mistral-small-3.2-24b-instruct,mistral-small-3.2@none,2026-12-16,effort unspecified; attributed to max
+mistral-small-4,Mistral Small 4,openrouter-latency,0.379,https://openrouter.ai/mistralai/mistral-small-2603,mistral-small-4@high,2026-12-16,effort unspecified; attributed to max
+kimi-k2.5,Kimi K2.5,openrouter-latency,0.936,https://openrouter.ai/moonshotai/kimi-k2.5,kimi-k2.5@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.6,Kimi K2.6,openrouter-latency,0.762,https://openrouter.ai/moonshotai/kimi-k2.6,kimi-k2.6@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.7-code,Kimi K2.7 Code,openrouter-latency,1.1169,https://openrouter.ai/moonshotai/kimi-k2.7-code,kimi-k2.7-code@max,2026-12-16,effort unspecified; attributed to max
+kimi-k3,Kimi K3,openrouter-latency,0.9573,https://openrouter.ai/moonshotai/kimi-k3,kimi-k3@max,2026-12-16,effort unspecified; attributed to max
+kimi-k3.1,Kimi K3.1-Pro,openrouter-latency,0.9417,https://openrouter.ai/moonshotai/kimi-k3.1-pro,kimi-k3.1@max,2026-12-16,effort unspecified; attributed to max
+gpt-4.1,GPT-4.1,openrouter-latency,1.0209,https://openrouter.ai/openai/gpt-4.1,gpt-4.1@high,2026-12-16,effort unspecified; attributed to max
+gpt-4.1-mini,GPT-4.1 Mini,openrouter-latency,1.0295,https://openrouter.ai/openai/gpt-4.1-mini,gpt-4.1-mini@high,2026-12-16,effort unspecified; attributed to max
+gpt-4.1-nano,GPT-4.1 Nano,openrouter-latency,0.749,https://openrouter.ai/openai/gpt-4.1-nano,gpt-4.1-nano@high,2026-12-16,effort unspecified; attributed to max
+gpt-4o,GPT-4o,openrouter-latency,0.893,https://openrouter.ai/openai/gpt-4o,gpt-4o@high,2026-12-16,effort unspecified; attributed to max
+gpt-4o-mini,GPT-4o mini,openrouter-latency,0.5493,https://openrouter.ai/openai/gpt-4o-mini,gpt-4o-mini@high,2026-12-16,effort unspecified; attributed to max
+gpt-5,GPT-5,openrouter-latency,3.7325,https://openrouter.ai/openai/gpt-5,gpt-5@high,2026-12-16,effort unspecified; attributed to max
+gpt-5-mini,GPT-5 Mini,openrouter-latency,3.004,https://openrouter.ai/openai/gpt-5-mini,gpt-5-mini@high,2026-12-16,effort unspecified; attributed to max
+gpt-5-nano,GPT-5 Nano,openrouter-latency,1.9912,https://openrouter.ai/openai/gpt-5-nano,gpt-5-nano@high,2026-12-16,effort unspecified; attributed to max
+gpt-5.1,GPT-5.1,openrouter-latency,0.9858,https://openrouter.ai/openai/gpt-5.1,gpt-5.1@high,2026-12-16,effort unspecified; attributed to max
+gpt-5.1-codex,GPT-5.1 Codex,openrouter-latency,2.334,https://openrouter.ai/openai/gpt-5.1-codex,gpt-5.1-codex@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.1-codex-mini,GPT-5.1 Codex Mini,openrouter-latency,2.207,https://openrouter.ai/openai/gpt-5.1-codex-mini,gpt-5.1-codex-mini@high,2026-12-16,effort unspecified; attributed to max
+gpt-5.2,GPT-5.2,openrouter-latency,3.3526,https://openrouter.ai/openai/gpt-5.2,gpt-5.2@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.2-pro,GPT-5.2 Pro,openrouter-latency,9.635,https://openrouter.ai/openai/gpt-5.2-pro,gpt-5.2-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.2-codex,GPT-5.2 Codex,openrouter-latency,1.4255,https://openrouter.ai/openai/gpt-5.2-codex,gpt-5.2-codex@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.3-codex,GPT-5.3 Codex,openrouter-latency,3.0137,https://openrouter.ai/openai/gpt-5.3-codex,gpt-5.3-codex@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.4,GPT-5.4,openrouter-latency,1.0895,https://openrouter.ai/openai/gpt-5.4,gpt-5.4@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.4-mini,GPT-5.4 Mini,openrouter-latency,0.8025,https://openrouter.ai/openai/gpt-5.4-mini,gpt-5.4-mini@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.4-nano,GPT-5.4 Nano,openrouter-latency,0.786,https://openrouter.ai/openai/gpt-5.4-nano,gpt-5.4-nano@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.5,GPT-5.5,openrouter-latency,3.0817,https://openrouter.ai/openai/gpt-5.5,gpt-5.5@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.5-pro,GPT-5.5 Pro,openrouter-latency,29.205,https://openrouter.ai/openai/gpt-5.5-pro,gpt-5.5-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-luna,GPT-5.6 Luna,openrouter-latency,1.0882,https://openrouter.ai/openai/gpt-5.6-luna,gpt-5.6-luna@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-luna-pro,GPT-5.6 Luna Pro,openrouter-latency,8.765,https://openrouter.ai/openai/gpt-5.6-luna-pro,gpt-5.6-luna-pro@default,2026-12-16,
+gpt-5.6-sol,GPT-5.6 Sol,openrouter-latency,2.1037,https://openrouter.ai/openai/gpt-5.6-sol,gpt-5.6-sol@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-sol-pro,GPT-5.6 Sol Pro,openrouter-latency,6.005,https://openrouter.ai/openai/gpt-5.6-sol-pro,gpt-5.6-sol-pro@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-terra,GPT-5.6 Terra,openrouter-latency,1.6175,https://openrouter.ai/openai/gpt-5.6-terra,gpt-5.6-terra@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-terra-pro,GPT-5.6 Terra Pro,openrouter-latency,6.8635,https://openrouter.ai/openai/gpt-5.6-terra-pro,gpt-5.6-terra-pro@default,2026-12-16,
+gpt-6-astra,GPT-6 Astra,openrouter-latency,2.552,https://openrouter.ai/openai/gpt-6-astra,gpt-6-astra@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-astra-pro,GPT-6 Astra Pro,openrouter-latency,12.6519,https://openrouter.ai/openai/gpt-6-astra-pro,gpt-6-astra-pro@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-luna,GPT-6 Luna,openrouter-latency,1.458,https://openrouter.ai/openai/gpt-6-luna,gpt-6-luna@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-luna-pro,GPT-6 Luna Pro,openrouter-latency,7.2655,https://openrouter.ai/openai/gpt-6-luna-pro,gpt-6-luna-pro@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-sol,GPT-6 Sol,openrouter-latency,1.828,https://openrouter.ai/openai/gpt-6-sol,gpt-6-sol@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-sol-pro,GPT-6 Sol Pro,openrouter-latency,3.3945,https://openrouter.ai/openai/gpt-6-sol-pro,gpt-6-sol-pro@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-sol,GPT-6.1 Sol,openrouter-latency,3.1515,https://openrouter.ai/openai/gpt-6.1-sol,gpt-6.1-sol@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-sol-pro,GPT-6.1 Sol Pro,openrouter-latency,10.7602,https://openrouter.ai/openai/gpt-6.1-sol-pro,gpt-6.1-sol-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-terra,GPT-6.1 Terra,openrouter-latency,1.962,https://openrouter.ai/openai/gpt-6.1-terra,gpt-6.1-terra@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-terra-pro,GPT-6.1 Terra Pro,openrouter-latency,8.2766,https://openrouter.ai/openai/gpt-6.1-terra-pro,gpt-6.1-terra-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-6.2-astra,GPT-6.2 Astra,openrouter-latency,2.9863,https://openrouter.ai/openai/gpt-6.2-astra,gpt-6.2-astra@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.2-astra-pro,GPT-6.2 Astra Pro,openrouter-latency,12.0207,https://openrouter.ai/openai/gpt-6.2-astra-pro,gpt-6.2-astra-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-6.2-sol,GPT-6.2 Sol,openrouter-latency,1.6155,https://openrouter.ai/openai/gpt-6.2-sol,gpt-6.2-sol@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.2-sol-pro,GPT-6.2 Sol Pro,openrouter-latency,6.219,https://openrouter.ai/openai/gpt-6.2-sol-pro,gpt-6.2-sol-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-6.3-astra,GPT-6.3 Astra,openrouter-latency,2.216,https://openrouter.ai/openai/gpt-6.3-astra,gpt-6.3-astra@max,2026-12-16,effort unspecified; attributed to max
+gpt-oss-120b,gpt-oss-120b,openrouter-latency,0.388,https://openrouter.ai/openai/gpt-oss-120b,gpt-oss-120b@high,2026-12-16,effort unspecified; attributed to max
+gpt-oss-20b,gpt-oss-20b,openrouter-latency,0.448,https://openrouter.ai/openai/gpt-oss-20b,gpt-oss-20b@high,2026-12-16,effort unspecified; attributed to max
+qwen-2.5-vl-72b,Qwen 2.5 VL 72B,openrouter-latency,1.073,https://openrouter.ai/qwen/qwen2.5-vl-72b-instruct,qwen-2.5-vl-72b@default,2026-12-16,
+qwen-3-14b,Qwen 3 14B,openrouter-latency,0.7222,https://openrouter.ai/qwen/qwen3-14b,qwen-3-14b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-235b-a22b,Qwen 3 235B-A22B,openrouter-latency,0.446,https://openrouter.ai/qwen/qwen3-235b-a22b-2507,qwen-3-235b-a22b@xhigh,2026-12-16,effort unspecified; attributed to max
+qwen-3-30b-a3b,Qwen 3 30B-A3B,openrouter-latency,0.5115,https://openrouter.ai/qwen/qwen3-30b-a3b,qwen-3-30b-a3b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-32b,Qwen 3 32B,openrouter-latency,0.9048,https://openrouter.ai/qwen/qwen3-32b,qwen-3-32b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-coder,Qwen 3 Coder,openrouter-latency,0.752,https://openrouter.ai/qwen/qwen3-coder,qwen-3-coder@medium,2026-12-16,effort unspecified; attributed to max
+qwen-3-coder-next,Qwen 3 Coder Next,openrouter-latency,0.699,https://openrouter.ai/qwen/qwen3-coder-next,qwen-3-coder-next@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-next-80b-a3b,Qwen 3 Next 80B-A3B,openrouter-latency,0.387,https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct,qwen-3-next-80b-a3b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-vl-235b-a22b,Qwen 3 VL 235B-A22B,openrouter-latency,0.9663,https://openrouter.ai/qwen/qwen3-vl-235b-a22b-instruct,qwen-3-vl-235b-a22b@high,2026-12-16,effort unspecified; attributed to max
+qwen-3-vl-30b-a3b,Qwen 3 VL 30B-A3B,openrouter-latency,0.9554,https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct,qwen-3-vl-30b-a3b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-vl-8b,Qwen 3 VL 8B,openrouter-latency,0.563,https://openrouter.ai/qwen/qwen3-vl-8b-instruct,qwen-3-vl-8b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,openrouter-latency,0.8822,https://openrouter.ai/qwen/qwen3.5-397b-a17b,qwen-3.5-397b-a17b@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-plus,Qwen 3.5 Plus,openrouter-latency,2.3195,https://openrouter.ai/qwen/qwen3.5-plus-02-15,qwen-3.5-plus@none,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-122b-a10b,Qwen 3.5 122B-A10B,openrouter-latency,0.751,https://openrouter.ai/qwen/qwen3.5-122b-a10b,qwen-3.5-122b-a10b@none,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-27b,Qwen 3.5 27B,openrouter-latency,1.202,https://openrouter.ai/qwen/qwen3.5-27b,qwen-3.5-27b@high,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-35b-a3b,Qwen 3.5 35B-A3B,openrouter-latency,0.805,https://openrouter.ai/qwen/qwen3.5-35b-a3b,qwen-3.5-35b-a3b@low,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-9b,Qwen 3.5 9B,openrouter-latency,0.3465,https://openrouter.ai/qwen/qwen3.5-9b,qwen-3.5-9b@low,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-flash,Qwen 3.5 Flash,openrouter-latency,0.675,https://openrouter.ai/qwen/qwen3.5-flash-02-23,qwen-3.5-flash@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.6-27b,Qwen 3.6 27B,openrouter-latency,0.5779,https://openrouter.ai/qwen/qwen3.6-27b,qwen-3.6-27b@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.6-35b-a3b,Qwen 3.6 35B-A3B,openrouter-latency,0.5895,https://openrouter.ai/qwen/qwen3.6-35b-a3b,qwen-3.6-35b-a3b@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.6-flash,Qwen 3.6 Flash,openrouter-latency,0.58,https://openrouter.ai/qwen/qwen3.6-flash,qwen-3.6-flash@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.6-plus,Qwen 3.6 Plus,openrouter-latency,1.13,https://openrouter.ai/qwen/qwen3.6-plus,qwen-3.6-plus@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.7-flash,Qwen 3.7 Flash,openrouter-latency,0.7572,https://openrouter.ai/qwen/qwen3.7-flash,qwen-3.7-flash@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.7-max,Qwen 3.7 Max,openrouter-latency,0.8879,https://openrouter.ai/qwen/qwen3.7-max,qwen-3.7-max@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.7-plus,Qwen 3.7 Plus,openrouter-latency,1.1407,https://openrouter.ai/qwen/qwen3.7-plus,qwen-3.7-plus@high,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-2.4t-a95b,Qwen 3.8 2.4T-A95B,openrouter-latency,0.855,https://openrouter.ai/qwen/qwen3.8-2.4t-a95b,qwen-3.8-2.4t-a95b@xhigh,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-27b,Qwen 3.8 27B,openrouter-latency,0.6775,https://openrouter.ai/qwen/qwen3.8-27b,qwen-3.8-27b@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-flash,Qwen 3.8 Flash,openrouter-latency,1.208,https://openrouter.ai/qwen/qwen3.8-flash,qwen-3.8-flash@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-max,Qwen 3.8 Max,openrouter-latency,1.567,https://openrouter.ai/qwen/qwen3.8-max-0902,qwen-3.8-max@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-omni,Qwen 3.8 Omni,openrouter-latency,1.825,https://openrouter.ai/qwen/qwen3.8-omni-flash,qwen-3.8-omni@max,2026-12-16,effort unspecified; attributed to max
+qwen-4-35b-a3b,Qwen 4 35B-A3B,openrouter-latency,0.543,https://openrouter.ai/qwen/qwen4-35b-a3b,qwen-4-35b-a3b@max,2026-12-16,effort unspecified; attributed to max
+qwen-4-max,Qwen 4 Max,openrouter-latency,1.227,https://openrouter.ai/qwen/qwen4-max,qwen-4-max@max,2026-12-16,effort unspecified; attributed to max
+qwen-2.5-72b,Qwen 2.5 72B,openrouter-latency,0.5275,https://openrouter.ai/qwen/qwen-2.5-72b-instruct,qwen-2.5-72b@none,2026-12-16,effort unspecified; attributed to max
+qwen-2.5-coder,Qwen 2.5 Coder,openrouter-latency,0.444,https://openrouter.ai/qwen/qwen-2.5-coder-32b-instruct,qwen-2.5-coder@none,2026-12-16,effort unspecified; attributed to max
+grok-4.20,Grok 4.20,openrouter-latency,0.5515,https://openrouter.ai/x-ai/grok-4.20,grok-4.20@xhigh,2026-12-16,effort unspecified; attributed to max
+grok-4.20-multi-agent,Grok 4.20 Multi-Agent,openrouter-latency,8.5947,https://openrouter.ai/x-ai/grok-4.20-multi-agent,grok-4.20-multi-agent@xhigh,2026-12-16,effort unspecified; attributed to max
+grok-4.3,Grok 4.3,openrouter-latency,0.9911,https://openrouter.ai/x-ai/grok-4.3,grok-4.3@xhigh,2026-12-16,effort unspecified; attributed to max
+grok-4.5,Grok 4.5,openrouter-latency,1.4035,https://openrouter.ai/x-ai/grok-4.5,grok-4.5@max,2026-12-16,effort unspecified; attributed to max
+grok-4.6,Grok 4.6,openrouter-latency,1.5176,https://openrouter.ai/x-ai/grok-4.6,grok-4.6@max,2026-12-16,effort unspecified; attributed to max
+grok-4.7,Grok 4.7,openrouter-latency,1.1465,https://openrouter.ai/x-ai/grok-4.7,grok-4.7@max,2026-12-16,effort unspecified; attributed to max
+hy-4,Hy4,openrouter-latency,1.8565,https://openrouter.ai/tencent/hy4,hy-4@max,2026-12-16,effort unspecified; attributed to max
+hy-4-flash,Hy4 Flash,openrouter-latency,1.7317,https://openrouter.ai/tencent/hy4-flash,hy-4-flash@high,2026-12-16,effort unspecified; attributed to max
+inkling,Inkling,openrouter-latency,0.3985,https://openrouter.ai/thinkingmachines/inkling,inkling@max,2026-12-16,effort unspecified; attributed to max
+inkling-2-mini,Inkling 2 Mini,openrouter-latency,0.4959,https://openrouter.ai/thinkingmachines/inkling-2-mini,inkling-2-mini@max,2026-12-16,effort unspecified; attributed to max
+inkling-2-small,Inkling 2 Small,openrouter-latency,0.742,https://openrouter.ai/thinkingmachines/inkling-2-small,inkling-2-small@max,2026-12-16,effort unspecified; attributed to max
+inkling-small,Inkling Small,openrouter-latency,0.3835,https://openrouter.ai/thinkingmachines/inkling-small,inkling-small@max,2026-12-16,effort unspecified; attributed to max
+mimo-v2.6-flash,MiMo V2.6 Flash,openrouter-latency,1.6411,https://openrouter.ai/xiaomi/mimo-v2.6-flash,mimo-v2.6-flash@high,2026-12-16,effort unspecified; attributed to max
+mimo-v2.6-pro,MiMo V2.6 Pro,openrouter-latency,0.8855,https://openrouter.ai/xiaomi/mimo-v2.6-pro,mimo-v2.6-pro@max,2026-12-16,effort unspecified; attributed to max
+glm-4.5,GLM 4.5,openrouter-latency,0.91,https://openrouter.ai/z-ai/glm-4.5,glm-4.5@xhigh,2026-12-16,effort unspecified; attributed to max
+glm-4.5-air,GLM 4.5 Air,openrouter-latency,0.6421,https://openrouter.ai/z-ai/glm-4.5-air,glm-4.5-air@default,2026-12-16,
+glm-4.5-v,GLM 4.5 V,openrouter-latency,1.252,https://openrouter.ai/z-ai/glm-4.5v,glm-4.5-v@none,2026-12-16,effort unspecified; attributed to max
+glm-4.6,GLM 4.6,openrouter-latency,0.9905,https://openrouter.ai/z-ai/glm-4.6,glm-4.6@none,2026-12-16,effort unspecified; attributed to max
+glm-4.6-v,GLM 4.6 V,openrouter-latency,1.8862,https://openrouter.ai/z-ai/glm-4.6v,glm-4.6-v@low,2026-12-16,effort unspecified; attributed to max
+glm-4.7,GLM 4.7,openrouter-latency,1.15,https://openrouter.ai/z-ai/glm-4.7,glm-4.7@none,2026-12-16,effort unspecified; attributed to max
+glm-4.7-flash,GLM 4.7 Flash,openrouter-latency,0.438,https://openrouter.ai/z-ai/glm-4.7-flash,glm-4.7-flash@none,2026-12-16,effort unspecified; attributed to max
+glm-5,GLM 5,openrouter-latency,1.0415,https://openrouter.ai/z-ai/glm-5,glm-5@high,2026-12-16,effort unspecified; attributed to max
+glm-5-turbo,GLM 5 Turbo,openrouter-latency,1.0237,https://openrouter.ai/z-ai/glm-5-turbo,glm-5-turbo@high,2026-12-16,effort unspecified; attributed to max
+glm-5.1,GLM 5.1,openrouter-latency,1.0956,https://openrouter.ai/z-ai/glm-5.1,glm-5.1@max,2026-12-16,effort unspecified; attributed to max
+glm-5.2,GLM 5.2,openrouter-latency,0.7788,https://openrouter.ai/z-ai/glm-5.2,glm-5.2@max,2026-12-16,effort unspecified; attributed to max
+glm-5.3,GLM 5.3,openrouter-latency,0.6195,https://openrouter.ai/z-ai/glm-5.3,glm-5.3@max,2026-12-16,effort unspecified; attributed to max
+glm-5.3-flash,GLM 5.3 Flash,openrouter-latency,0.5677,https://openrouter.ai/z-ai/glm-5.3-flash,glm-5.3-flash@max,2026-12-16,effort unspecified; attributed to max
+glm-5.3-flashx,GLM 5.3 FlashX,openrouter-latency,1.258,https://openrouter.ai/z-ai/glm-5.3-flashx,glm-5.3-flashx@max,2026-12-16,effort unspecified; attributed to max
+glm-5.4,GLM 5.4,openrouter-latency,0.929,https://openrouter.ai/z-ai/glm-5.4,glm-5.4@max,2026-12-16,effort unspecified; attributed to max
+glm-5-v,GLM 5 V,openrouter-latency,1.2228,https://openrouter.ai/z-ai/glm-5v-turbo,glm-5-v@high,2026-12-16,effort unspecified; attributed to max
+claude-fable-5,Fable 5,openrouter-latency,3.528,https://openrouter.ai/anthropic/claude-fable-5,claude-fable-5@max,2026-12-17,effort unspecified; attributed to max
+claude-fable-5.1,Fable 5.1,openrouter-latency,2.8422,https://openrouter.ai/anthropic/claude-fable-5.1,claude-fable-5.1@max,2026-12-17,effort unspecified; attributed to max
+claude-fable-5.2,Fable 5.2,openrouter-latency,4.3425,https://openrouter.ai/anthropic/claude-fable-5.2,claude-fable-5.2@max,2026-12-17,effort unspecified; attributed to max
+claude-haiku-4.5,Haiku 4.5,openrouter-latency,0.4875,https://openrouter.ai/anthropic/claude-haiku-4.5,claude-haiku-4.5@xhigh,2026-12-17,effort unspecified; attributed to max
+claude-haiku-5.5,Haiku 5.5,openrouter-latency,1.1707,https://openrouter.ai/anthropic/claude-haiku-5.5,claude-haiku-5.5@max,2026-12-17,effort unspecified; attributed to max
+claude-mythos-5.2,Claude Mythos 5.2,openrouter-latency,2.0795,https://openrouter.ai/anthropic/claude-mythos-5.2,claude-mythos-5.2@max,2026-12-17,effort unspecified; attributed to max
+claude-opus-4.1,Opus 4.1,openrouter-latency,4.42,https://openrouter.ai/anthropic/claude-opus-4.1,claude-opus-4.1@high,2026-12-17,effort unspecified; attributed to max
+claude-opus-4.5,Opus 4.5,openrouter-latency,1.0112,https://openrouter.ai/anthropic/claude-opus-4.5,claude-opus-4.5@max,2026-12-17,effort unspecified; attributed to max
+claude-opus-4.6,Opus 4.6,openrouter-latency,1.406,https://openrouter.ai/anthropic/claude-opus-4.6,claude-opus-4.6@max,2026-12-17,effort unspecified; attributed to max
+claude-opus-4.7,Opus 4.7,openrouter-latency,0.886,https://openrouter.ai/anthropic/claude-opus-4.7,claude-opus-4.7@max,2026-12-17,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,openrouter-latency,0.8955,https://openrouter.ai/anthropic/claude-opus-4.8,claude-opus-4.8@max,2026-12-17,effort unspecified; attributed to max
+claude-opus-5,Opus 5,openrouter-latency,1.833,https://openrouter.ai/anthropic/claude-opus-5,claude-opus-5@max,2026-12-17,effort unspecified; attributed to max
+claude-opus-5.5,Opus 5.5,openrouter-latency,2.4115,https://openrouter.ai/anthropic/claude-opus-5.5,claude-opus-5.5@max,2026-12-17,effort unspecified; attributed to max
+claude-sonnet-4.5,Sonnet 4.5,openrouter-latency,1.061,https://openrouter.ai/anthropic/claude-sonnet-4.5,claude-sonnet-4.5@high,2026-12-17,effort unspecified; attributed to max
+claude-sonnet-4.6,Sonnet 4.6,openrouter-latency,0.7215,https://openrouter.ai/anthropic/claude-sonnet-4.6,claude-sonnet-4.6@max,2026-12-17,effort unspecified; attributed to max
+claude-sonnet-5,Sonnet 5,openrouter-latency,1.3906,https://openrouter.ai/anthropic/claude-sonnet-5,claude-sonnet-5@max,2026-12-17,effort unspecified; attributed to max
+claude-sonnet-5.5,Sonnet 5.5,openrouter-latency,1.4396,https://openrouter.ai/anthropic/claude-sonnet-5.5,claude-sonnet-5.5@max,2026-12-17,effort unspecified; attributed to max
+deepseek-v3,DeepSeek V3,openrouter-latency,0.7735,https://openrouter.ai/deepseek/deepseek-chat,deepseek-v3@none,2026-12-17,effort unspecified; attributed to max
+deepseek-v3.1,DeepSeek V3.1,openrouter-latency,0.8615,https://openrouter.ai/deepseek/deepseek-chat-v3.1,deepseek-v3.1@none,2026-12-17,effort unspecified; attributed to max
+deepseek-v3.2,DeepSeek V3.2,openrouter-latency,1.4828,https://openrouter.ai/deepseek/deepseek-v3.2,deepseek-v3.2@high,2026-12-17,effort unspecified; attributed to max
+deepseek-v4-flash-0423,DeepSeek V4 Flash 0423,openrouter-latency,0.744,https://openrouter.ai/deepseek/deepseek-v4-flash,deepseek-v4-flash-0423@default,2026-12-17,
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,openrouter-latency,0.4888,https://openrouter.ai/deepseek/deepseek-v4-flash-0731,deepseek-v4-flash-0731@max,2026-12-17,effort unspecified; attributed to max
+deepseek-v4-flash-vision,DeepSeek V4 Flash Vision,openrouter-latency,2.662,https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp,deepseek-v4-flash-vision@max,2026-12-17,effort unspecified; attributed to max
+deepseek-v4-pro-0423,DeepSeek V4 Pro 0423,openrouter-latency,1.147,https://openrouter.ai/deepseek/deepseek-v4-pro,deepseek-v4-pro-0423@default,2026-12-17,
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,openrouter-latency,0.6348,https://openrouter.ai/deepseek/deepseek-v4-pro-0813,deepseek-v4-pro-0813@max,2026-12-17,effort unspecified; attributed to max
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,openrouter-latency,0.4405,https://openrouter.ai/deepseek/deepseek-v4.1-flash,deepseek-v4.1-flash@max,2026-12-17,effort unspecified; attributed to max
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,openrouter-latency,0.593,https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017,deepseek-v4.1-flash-1017@max,2026-12-17,effort unspecified; attributed to max
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,openrouter-latency,0.6225,https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214,deepseek-v4.1-flash-1214@max,2026-12-17,effort unspecified; attributed to max
+gemini-2.5-flash-lite,Gemini 2.5 Flash-Lite,openrouter-latency,0.42,https://openrouter.ai/google/gemini-2.5-flash-lite,gemini-2.5-flash-lite@none,2026-12-17,effort unspecified; attributed to max
+gemini-3-flash,Gemini 3 Flash,openrouter-latency,1.436,https://openrouter.ai/google/gemini-3-flash-preview,gemini-3-flash@high,2026-12-17,effort unspecified; attributed to max
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,openrouter-latency,0.6805,https://openrouter.ai/google/gemini-3.1-flash-lite,gemini-3.1-flash-lite@high,2026-12-17,effort unspecified; attributed to max
+gemini-3.1-pro,Gemini 3.1 Pro,openrouter-latency,3.5543,https://openrouter.ai/google/gemini-3.1-pro-preview,gemini-3.1-pro@high,2026-12-17,effort unspecified; attributed to max
+gemini-3.5-flash,Gemini 3.5 Flash,openrouter-latency,1.418,https://openrouter.ai/google/gemini-3.5-flash,gemini-3.5-flash@xhigh,2026-12-17,effort unspecified; attributed to max
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,openrouter-latency,0.7083,https://openrouter.ai/google/gemini-3.5-flash-lite,gemini-3.5-flash-lite@xhigh,2026-12-17,effort unspecified; attributed to max
+gemini-3.6-flash,Gemini 3.6 Flash,openrouter-latency,1.3073,https://openrouter.ai/google/gemini-3.6-flash,gemini-3.6-flash@xhigh,2026-12-17,effort unspecified; attributed to max
+gemini-3.7-flash,Gemini 3.7 Flash,openrouter-latency,2.468,https://openrouter.ai/google/gemini-3.7-flash,gemini-3.7-flash@max,2026-12-17,effort unspecified; attributed to max
+gemini-3.8-flash,Gemini 3.8 Flash,openrouter-latency,2.257,https://openrouter.ai/google/gemini-3.8-flash,gemini-3.8-flash@max,2026-12-17,effort unspecified; attributed to max
+gemini-4,Gemini 4 Argon,openrouter-latency,4.6318,https://openrouter.ai/google/gemini-4-argon,gemini-4@max,2026-12-17,effort unspecified; attributed to max
+gemini-4-carbon,Gemini 4 Carbon,openrouter-latency,5.8085,https://openrouter.ai/google/gemini-4-carbon,gemini-4-carbon@max,2026-12-17,effort unspecified; attributed to max
+gemini-4-hydrogen,Gemini 4 Hydrogen,openrouter-latency,2.661,https://openrouter.ai/google/gemini-4-hydrogen,gemini-4-hydrogen@max,2026-12-17,effort unspecified; attributed to max
+gemini-4-neon,Gemini 4 Neon,openrouter-latency,4.3205,https://openrouter.ai/google/gemini-4-neon,gemini-4-neon@max,2026-12-17,effort unspecified; attributed to max
+gemma-2-27b,Gemma 2 27B,openrouter-latency,1.1795,https://openrouter.ai/google/gemma-2-27b-it,gemma-2-27b@default,2026-12-17,
+gemma-3-12b,Gemma 3 12B,openrouter-latency,0.612,https://openrouter.ai/google/gemma-3-12b-it,gemma-3-12b@none,2026-12-17,effort unspecified; attributed to max
+gemma-3-27b,Gemma 3 27B,openrouter-latency,1.3135,https://openrouter.ai/google/gemma-3-27b-it,gemma-3-27b@none,2026-12-17,effort unspecified; attributed to max
+gemma-3-4b,Gemma 3 4B,openrouter-latency,0.6288,https://openrouter.ai/google/gemma-3-4b-it,gemma-3-4b@none,2026-12-17,effort unspecified; attributed to max
+gemma-4-26b,Gemma 4 26B,openrouter-latency,0.4615,https://openrouter.ai/google/gemma-4-26b-a4b-it,gemma-4-26b@xhigh,2026-12-17,effort unspecified; attributed to max
+gemma-4-31b,Gemma 4 31B,openrouter-latency,0.545,https://openrouter.ai/google/gemma-4-31b-it,gemma-4-31b@max,2026-12-17,effort unspecified; attributed to max
+gemini-2.5-flash,Gemini 2.5 Flash,openrouter-latency,1.0938,https://openrouter.ai/google/gemini-2.5-flash-image,gemini-2.5-flash@medium,2026-12-17,effort unspecified; attributed to max
+gemini-3.1-flash,Gemini 3.1 Flash,openrouter-latency,1.194,https://openrouter.ai/google/gemini-3.1-flash-image,gemini-3.1-flash@default,2026-12-17,
+gemini-3-pro,Gemini 3 Pro,openrouter-latency,2.2679,https://openrouter.ai/google/gemini-3-pro-image,gemini-3-pro@high,2026-12-17,effort unspecified; attributed to max
+llama-3.1-70b,Llama 3.1 70b,openrouter-latency,0.355,https://openrouter.ai/meta-llama/llama-3.1-70b-instruct,llama-3.1-70b@none,2026-12-17,effort unspecified; attributed to max
+llama-3.1-8b,Llama 3.1 8b,openrouter-latency,0.2615,https://openrouter.ai/meta-llama/llama-3.1-8b-instruct,llama-3.1-8b@medium,2026-12-17,effort unspecified; attributed to max
+llama-3.2-3b,Llama 3.2 3b,openrouter-latency,0.3365,https://openrouter.ai/meta-llama/llama-3.2-3b-instruct,llama-3.2-3b@none,2026-12-17,effort unspecified; attributed to max
+llama-3.3-70b,Llama 3.3 70b,openrouter-latency,0.591,https://openrouter.ai/meta-llama/llama-3.3-70b-instruct,llama-3.3-70b@none,2026-12-17,effort unspecified; attributed to max
+llama-4-maverick,Llama 4 Maverick,openrouter-latency,0.369,https://openrouter.ai/meta-llama/llama-4-maverick,llama-4-maverick@high,2026-12-17,effort unspecified; attributed to max
+llama-4-scout,Llama 4 Scout,openrouter-latency,0.451,https://openrouter.ai/meta-llama/llama-4-scout,llama-4-scout@medium,2026-12-17,effort unspecified; attributed to max
+aa-muse-ember,Muse Ember 1.0,openrouter-latency,3.0478,https://openrouter.ai/meta/muse-ember,aa-muse-ember@max,2026-12-17,effort unspecified; attributed to max
+muse-ember-1.1,Muse Ember 1.1,openrouter-latency,1.5737,https://openrouter.ai/meta/muse-ember-1.1,muse-ember-1.1@max,2026-12-17,effort unspecified; attributed to max
+aa-muse-glimmer,Muse Glimmer,openrouter-latency,0.3659,https://openrouter.ai/meta/muse-glimmer-30b,aa-muse-glimmer@xhigh,2026-12-17,effort unspecified; attributed to max
+muse-spark-1.1,Muse Spark 1.1,openrouter-latency,1.68,https://openrouter.ai/meta/muse-spark-1.1,muse-spark-1.1@max,2026-12-17,effort unspecified; attributed to max
+muse-spark-1.2,Muse Spark 1.2,openrouter-latency,1.781,https://openrouter.ai/meta/muse-spark-1.2,muse-spark-1.2@max,2026-12-17,effort unspecified; attributed to max
+muse-spark-1.3,Muse Spark 1.3,openrouter-latency,2.7157,https://openrouter.ai/meta/muse-spark-1.3,muse-spark-1.3@max,2026-12-17,effort unspecified; attributed to max
+aa-muse-spark-open,Muse Spark Open,openrouter-latency,0.3825,https://openrouter.ai/meta/muse-spark-open,aa-muse-spark-open@max,2026-12-17,effort unspecified; attributed to max
+aa-muse-wonder,Muse Wonder,openrouter-latency,2.0227,https://openrouter.ai/meta/muse-wonder,aa-muse-wonder@max,2026-12-17,effort unspecified; attributed to max
+minimax-m2.5,MiniMax M2.5,openrouter-latency,0.762,https://openrouter.ai/minimax/minimax-m2.5,minimax-m2.5@high,2026-12-17,effort unspecified; attributed to max
+minimax-m2.7,MiniMax M2.7,openrouter-latency,0.577,https://openrouter.ai/minimax/minimax-m2.7,minimax-m2.7@high,2026-12-17,effort unspecified; attributed to max
+minimax-m3,MiniMax M3,openrouter-latency,0.9097,https://openrouter.ai/minimax/minimax-m3,minimax-m3@max,2026-12-17,effort unspecified; attributed to max
+minimax-m3.1,MiniMax M3.1,openrouter-latency,0.866,https://openrouter.ai/minimax/minimax-m3.1-flash,minimax-m3.1@max,2026-12-17,effort unspecified; attributed to max
+minimax-m4,MiniMax M4,openrouter-latency,1.5875,https://openrouter.ai/minimax/minimax-m4,minimax-m4@max,2026-12-17,effort unspecified; attributed to max
+codestral-2508,Codestral 2508,openrouter-latency,0.2978,https://openrouter.ai/mistralai/codestral-2508,codestral-2508@default,2026-12-17,
+mistral-large-3,Mistral Large 3,openrouter-latency,0.684,https://openrouter.ai/mistralai/mistral-large-2512,mistral-large-3@none,2026-12-17,effort unspecified; attributed to max
+mistral-large-4,Mistral Large 4,openrouter-latency,1.0811,https://openrouter.ai/mistralai/mistral-large-4-0,mistral-large-4@max,2026-12-17,effort unspecified; attributed to max
+mistral-medium-3.5,Mistral Medium 3.5,openrouter-latency,0.5815,https://openrouter.ai/mistralai/mistral-medium-3-5,mistral-medium-3.5@high,2026-12-17,effort unspecified; attributed to max
+mistral,Mistral,openrouter-latency,0.721,https://openrouter.ai/mistralai/mistral-nemo,mistral@none,2026-12-17,effort unspecified; attributed to max
+mistral-small-3,Mistral Small 3,openrouter-latency,0.697,https://openrouter.ai/mistralai/mistral-small-24b-instruct-2501,mistral-small-3@none,2026-12-17,effort unspecified; attributed to max
+mistral-small-3.1,Mistral Small 3.1,openrouter-latency,0.396,https://openrouter.ai/mistralai/mistral-small-3.1-24b-instruct,mistral-small-3.1@none,2026-12-17,effort unspecified; attributed to max
+mistral-small-3.2,Mistral Small 3.2,openrouter-latency,0.38,https://openrouter.ai/mistralai/mistral-small-3.2-24b-instruct,mistral-small-3.2@none,2026-12-17,effort unspecified; attributed to max
+mistral-small-4,Mistral Small 4,openrouter-latency,0.386,https://openrouter.ai/mistralai/mistral-small-2603,mistral-small-4@high,2026-12-17,effort unspecified; attributed to max
+kimi-k2.5,Kimi K2.5,openrouter-latency,0.794,https://openrouter.ai/moonshotai/kimi-k2.5,kimi-k2.5@max,2026-12-17,effort unspecified; attributed to max
+kimi-k2.6,Kimi K2.6,openrouter-latency,0.9125,https://openrouter.ai/moonshotai/kimi-k2.6,kimi-k2.6@max,2026-12-17,effort unspecified; attributed to max
+kimi-k2.7-code,Kimi K2.7 Code,openrouter-latency,1.5263,https://openrouter.ai/moonshotai/kimi-k2.7-code,kimi-k2.7-code@max,2026-12-17,effort unspecified; attributed to max
+kimi-k3,Kimi K3,openrouter-latency,0.984,https://openrouter.ai/moonshotai/kimi-k3,kimi-k3@max,2026-12-17,effort unspecified; attributed to max
+kimi-k3.1,Kimi K3.1-Pro,openrouter-latency,1.063,https://openrouter.ai/moonshotai/kimi-k3.1-pro,kimi-k3.1@max,2026-12-17,effort unspecified; attributed to max
+gpt-4.1,GPT-4.1,openrouter-latency,1.0442,https://openrouter.ai/openai/gpt-4.1,gpt-4.1@high,2026-12-17,effort unspecified; attributed to max
+gpt-4.1-mini,GPT-4.1 Mini,openrouter-latency,0.9307,https://openrouter.ai/openai/gpt-4.1-mini,gpt-4.1-mini@high,2026-12-17,effort unspecified; attributed to max
+gpt-4.1-nano,GPT-4.1 Nano,openrouter-latency,0.7615,https://openrouter.ai/openai/gpt-4.1-nano,gpt-4.1-nano@high,2026-12-17,effort unspecified; attributed to max
+gpt-4o,GPT-4o,openrouter-latency,0.997,https://openrouter.ai/openai/gpt-4o,gpt-4o@high,2026-12-17,effort unspecified; attributed to max
+gpt-4o-mini,GPT-4o mini,openrouter-latency,0.5685,https://openrouter.ai/openai/gpt-4o-mini,gpt-4o-mini@high,2026-12-17,effort unspecified; attributed to max
+gpt-5,GPT-5,openrouter-latency,3.8975,https://openrouter.ai/openai/gpt-5,gpt-5@high,2026-12-17,effort unspecified; attributed to max
+gpt-5-mini,GPT-5 Mini,openrouter-latency,3.1045,https://openrouter.ai/openai/gpt-5-mini,gpt-5-mini@high,2026-12-17,effort unspecified; attributed to max
+gpt-5-nano,GPT-5 Nano,openrouter-latency,2.0587,https://openrouter.ai/openai/gpt-5-nano,gpt-5-nano@high,2026-12-17,effort unspecified; attributed to max
+gpt-5.1,GPT-5.1,openrouter-latency,1.0006,https://openrouter.ai/openai/gpt-5.1,gpt-5.1@high,2026-12-17,effort unspecified; attributed to max
+gpt-5.1-codex,GPT-5.1 Codex,openrouter-latency,2.8035,https://openrouter.ai/openai/gpt-5.1-codex,gpt-5.1-codex@max,2026-12-17,effort unspecified; attributed to max
+gpt-5.1-codex-mini,GPT-5.1 Codex Mini,openrouter-latency,2.172,https://openrouter.ai/openai/gpt-5.1-codex-mini,gpt-5.1-codex-mini@high,2026-12-17,effort unspecified; attributed to max
+gpt-5.2,GPT-5.2,openrouter-latency,3.2388,https://openrouter.ai/openai/gpt-5.2,gpt-5.2@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.2-codex,GPT-5.2 Codex,openrouter-latency,1.4598,https://openrouter.ai/openai/gpt-5.2-codex,gpt-5.2-codex@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.3-codex,GPT-5.3 Codex,openrouter-latency,3.027,https://openrouter.ai/openai/gpt-5.3-codex,gpt-5.3-codex@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.4,GPT-5.4,openrouter-latency,1.1499,https://openrouter.ai/openai/gpt-5.4,gpt-5.4@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.4-mini,GPT-5.4 Mini,openrouter-latency,0.8755,https://openrouter.ai/openai/gpt-5.4-mini,gpt-5.4-mini@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.5,GPT-5.5,openrouter-latency,3.302,https://openrouter.ai/openai/gpt-5.5,gpt-5.5@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.5-pro,GPT-5.5 Pro,openrouter-latency,32.9085,https://openrouter.ai/openai/gpt-5.5-pro,gpt-5.5-pro@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-5.6-luna,GPT-5.6 Luna,openrouter-latency,1.2152,https://openrouter.ai/openai/gpt-5.6-luna,gpt-5.6-luna@max,2026-12-17,effort unspecified; attributed to max
+gpt-5.6-luna-pro,GPT-5.6 Luna Pro,openrouter-latency,8.3565,https://openrouter.ai/openai/gpt-5.6-luna-pro,gpt-5.6-luna-pro@default,2026-12-17,
+gpt-5.6-sol,GPT-5.6 Sol,openrouter-latency,2.2668,https://openrouter.ai/openai/gpt-5.6-sol,gpt-5.6-sol@max,2026-12-17,effort unspecified; attributed to max
+gpt-5.6-sol-pro,GPT-5.6 Sol Pro,openrouter-latency,5.8145,https://openrouter.ai/openai/gpt-5.6-sol-pro,gpt-5.6-sol-pro@max,2026-12-17,effort unspecified; attributed to max
+gpt-5.6-terra,GPT-5.6 Terra,openrouter-latency,1.638,https://openrouter.ai/openai/gpt-5.6-terra,gpt-5.6-terra@max,2026-12-17,effort unspecified; attributed to max
+gpt-6-astra,GPT-6 Astra,openrouter-latency,2.878,https://openrouter.ai/openai/gpt-6-astra,gpt-6-astra@max,2026-12-17,effort unspecified; attributed to max
+gpt-6-astra-pro,GPT-6 Astra Pro,openrouter-latency,13.559,https://openrouter.ai/openai/gpt-6-astra-pro,gpt-6-astra-pro@max,2026-12-17,effort unspecified; attributed to max
+gpt-6-luna,GPT-6 Luna,openrouter-latency,1.6382,https://openrouter.ai/openai/gpt-6-luna,gpt-6-luna@max,2026-12-17,effort unspecified; attributed to max
+gpt-6-luna-pro,GPT-6 Luna Pro,openrouter-latency,7.8398,https://openrouter.ai/openai/gpt-6-luna-pro,gpt-6-luna-pro@max,2026-12-17,effort unspecified; attributed to max
+gpt-6-sol,GPT-6 Sol,openrouter-latency,2.1655,https://openrouter.ai/openai/gpt-6-sol,gpt-6-sol@max,2026-12-17,effort unspecified; attributed to max
+gpt-6-sol-pro,GPT-6 Sol Pro,openrouter-latency,3.58,https://openrouter.ai/openai/gpt-6-sol-pro,gpt-6-sol-pro@max,2026-12-17,effort unspecified; attributed to max
+gpt-6.1-sol,GPT-6.1 Sol,openrouter-latency,3.3455,https://openrouter.ai/openai/gpt-6.1-sol,gpt-6.1-sol@max,2026-12-17,effort unspecified; attributed to max
+gpt-6.1-sol-pro,GPT-6.1 Sol Pro,openrouter-latency,11.3528,https://openrouter.ai/openai/gpt-6.1-sol-pro,gpt-6.1-sol-pro@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-6.1-terra,GPT-6.1 Terra,openrouter-latency,2.12,https://openrouter.ai/openai/gpt-6.1-terra,gpt-6.1-terra@max,2026-12-17,effort unspecified; attributed to max
+gpt-6.1-terra-pro,GPT-6.1 Terra Pro,openrouter-latency,8.67,https://openrouter.ai/openai/gpt-6.1-terra-pro,gpt-6.1-terra-pro@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-6.2-astra,GPT-6.2 Astra,openrouter-latency,2.9525,https://openrouter.ai/openai/gpt-6.2-astra,gpt-6.2-astra@max,2026-12-17,effort unspecified; attributed to max
+gpt-6.2-astra-pro,GPT-6.2 Astra Pro,openrouter-latency,16.1045,https://openrouter.ai/openai/gpt-6.2-astra-pro,gpt-6.2-astra-pro@xhigh,2026-12-17,effort unspecified; attributed to max
+gpt-6.2-sol,GPT-6.2 Sol,openrouter-latency,1.562,https://openrouter.ai/openai/gpt-6.2-sol,gpt-6.2-sol@max,2026-12-17,effort unspecified; attributed to max
+gpt-6.3-astra,GPT-6.3 Astra,openrouter-latency,2.473,https://openrouter.ai/openai/gpt-6.3-astra,gpt-6.3-astra@max,2026-12-17,effort unspecified; attributed to max
+gpt-oss-120b,gpt-oss-120b,openrouter-latency,0.39,https://openrouter.ai/openai/gpt-oss-120b,gpt-oss-120b@high,2026-12-17,effort unspecified; attributed to max
+gpt-oss-20b,gpt-oss-20b,openrouter-latency,0.44,https://openrouter.ai/openai/gpt-oss-20b,gpt-oss-20b@high,2026-12-17,effort unspecified; attributed to max
+qwen-2.5-vl-72b,Qwen 2.5 VL 72B,openrouter-latency,1.151,https://openrouter.ai/qwen/qwen2.5-vl-72b-instruct,qwen-2.5-vl-72b@default,2026-12-17,
+qwen-3-14b,Qwen 3 14B,openrouter-latency,0.6813,https://openrouter.ai/qwen/qwen3-14b,qwen-3-14b@none,2026-12-17,effort unspecified; attributed to max
+qwen-3-235b-a22b,Qwen 3 235B-A22B,openrouter-latency,0.4517,https://openrouter.ai/qwen/qwen3-235b-a22b-2507,qwen-3-235b-a22b@xhigh,2026-12-17,effort unspecified; attributed to max
+qwen-3-30b-a3b,Qwen 3 30B-A3B,openrouter-latency,0.5198,https://openrouter.ai/qwen/qwen3-30b-a3b,qwen-3-30b-a3b@none,2026-12-17,effort unspecified; attributed to max
+qwen-3-32b,Qwen 3 32B,openrouter-latency,0.955,https://openrouter.ai/qwen/qwen3-32b,qwen-3-32b@none,2026-12-17,effort unspecified; attributed to max
+qwen-3-coder,Qwen 3 Coder,openrouter-latency,0.87,https://openrouter.ai/qwen/qwen3-coder,qwen-3-coder@medium,2026-12-17,effort unspecified; attributed to max
+qwen-3-coder-next,Qwen 3 Coder Next,openrouter-latency,0.671,https://openrouter.ai/qwen/qwen3-coder-next,qwen-3-coder-next@none,2026-12-17,effort unspecified; attributed to max
+qwen-3-next-80b-a3b,Qwen 3 Next 80B-A3B,openrouter-latency,0.3725,https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct,qwen-3-next-80b-a3b@none,2026-12-17,effort unspecified; attributed to max
+qwen-3-vl-235b-a22b,Qwen 3 VL 235B-A22B,openrouter-latency,0.965,https://openrouter.ai/qwen/qwen3-vl-235b-a22b-instruct,qwen-3-vl-235b-a22b@high,2026-12-17,effort unspecified; attributed to max
+qwen-3-vl-30b-a3b,Qwen 3 VL 30B-A3B,openrouter-latency,0.9643,https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct,qwen-3-vl-30b-a3b@none,2026-12-17,effort unspecified; attributed to max
+qwen-3-vl-8b,Qwen 3 VL 8B,openrouter-latency,0.592,https://openrouter.ai/qwen/qwen3-vl-8b-instruct,qwen-3-vl-8b@none,2026-12-17,effort unspecified; attributed to max
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,openrouter-latency,0.9006,https://openrouter.ai/qwen/qwen3.5-397b-a17b,qwen-3.5-397b-a17b@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.5-plus,Qwen 3.5 Plus,openrouter-latency,2.255,https://openrouter.ai/qwen/qwen3.5-plus-02-15,qwen-3.5-plus@none,2026-12-17,effort unspecified; attributed to max
+qwen-3.5-122b-a10b,Qwen 3.5 122B-A10B,openrouter-latency,0.912,https://openrouter.ai/qwen/qwen3.5-122b-a10b,qwen-3.5-122b-a10b@none,2026-12-17,effort unspecified; attributed to max
+qwen-3.5-27b,Qwen 3.5 27B,openrouter-latency,1.1466,https://openrouter.ai/qwen/qwen3.5-27b,qwen-3.5-27b@high,2026-12-17,effort unspecified; attributed to max
+qwen-3.5-35b-a3b,Qwen 3.5 35B-A3B,openrouter-latency,0.7635,https://openrouter.ai/qwen/qwen3.5-35b-a3b,qwen-3.5-35b-a3b@low,2026-12-17,effort unspecified; attributed to max
+qwen-3.5-9b,Qwen 3.5 9B,openrouter-latency,0.338,https://openrouter.ai/qwen/qwen3.5-9b,qwen-3.5-9b@low,2026-12-17,effort unspecified; attributed to max
+qwen-3.6-27b,Qwen 3.6 27B,openrouter-latency,0.583,https://openrouter.ai/qwen/qwen3.6-27b,qwen-3.6-27b@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.6-35b-a3b,Qwen 3.6 35B-A3B,openrouter-latency,0.6025,https://openrouter.ai/qwen/qwen3.6-35b-a3b,qwen-3.6-35b-a3b@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.6-flash,Qwen 3.6 Flash,openrouter-latency,0.588,https://openrouter.ai/qwen/qwen3.6-flash,qwen-3.6-flash@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.6-plus,Qwen 3.6 Plus,openrouter-latency,1.1385,https://openrouter.ai/qwen/qwen3.6-plus,qwen-3.6-plus@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.7-flash,Qwen 3.7 Flash,openrouter-latency,0.759,https://openrouter.ai/qwen/qwen3.7-flash,qwen-3.7-flash@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.7-max,Qwen 3.7 Max,openrouter-latency,0.9002,https://openrouter.ai/qwen/qwen3.7-max,qwen-3.7-max@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.7-plus,Qwen 3.7 Plus,openrouter-latency,1.1476,https://openrouter.ai/qwen/qwen3.7-plus,qwen-3.7-plus@high,2026-12-17,effort unspecified; attributed to max
+qwen-3.8-2.4t-a95b,Qwen 3.8 2.4T-A95B,openrouter-latency,0.8935,https://openrouter.ai/qwen/qwen3.8-2.4t-a95b,qwen-3.8-2.4t-a95b@xhigh,2026-12-17,effort unspecified; attributed to max
+qwen-3.8-27b,Qwen 3.8 27B,openrouter-latency,0.6606,https://openrouter.ai/qwen/qwen3.8-27b,qwen-3.8-27b@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.8-flash,Qwen 3.8 Flash,openrouter-latency,1.26,https://openrouter.ai/qwen/qwen3.8-flash,qwen-3.8-flash@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.8-max,Qwen 3.8 Max,openrouter-latency,1.612,https://openrouter.ai/qwen/qwen3.8-max-0902,qwen-3.8-max@max,2026-12-17,effort unspecified; attributed to max
+qwen-3.8-omni,Qwen 3.8 Omni,openrouter-latency,1.7668,https://openrouter.ai/qwen/qwen3.8-omni-flash,qwen-3.8-omni@max,2026-12-17,effort unspecified; attributed to max
+qwen-4-35b-a3b,Qwen 4 35B-A3B,openrouter-latency,0.5018,https://openrouter.ai/qwen/qwen4-35b-a3b,qwen-4-35b-a3b@max,2026-12-17,effort unspecified; attributed to max
+qwen-4-max,Qwen 4 Max,openrouter-latency,1.2457,https://openrouter.ai/qwen/qwen4-max,qwen-4-max@max,2026-12-17,effort unspecified; attributed to max
+qwen-2.5-72b,Qwen 2.5 72B,openrouter-latency,0.5874,https://openrouter.ai/qwen/qwen-2.5-72b-instruct,qwen-2.5-72b@none,2026-12-17,effort unspecified; attributed to max
+qwen-2.5-coder,Qwen 2.5 Coder,openrouter-latency,0.468,https://openrouter.ai/qwen/qwen-2.5-coder-32b-instruct,qwen-2.5-coder@none,2026-12-17,effort unspecified; attributed to max
+grok-4.20,Grok 4.20,openrouter-latency,0.566,https://openrouter.ai/x-ai/grok-4.20,grok-4.20@xhigh,2026-12-17,effort unspecified; attributed to max
+grok-4.3,Grok 4.3,openrouter-latency,1.0075,https://openrouter.ai/x-ai/grok-4.3,grok-4.3@xhigh,2026-12-17,effort unspecified; attributed to max
+grok-4.5,Grok 4.5,openrouter-latency,1.4387,https://openrouter.ai/x-ai/grok-4.5,grok-4.5@max,2026-12-17,effort unspecified; attributed to max
+grok-4.6,Grok 4.6,openrouter-latency,1.685,https://openrouter.ai/x-ai/grok-4.6,grok-4.6@max,2026-12-17,effort unspecified; attributed to max
+grok-4.7,Grok 4.7,openrouter-latency,1.201,https://openrouter.ai/x-ai/grok-4.7,grok-4.7@max,2026-12-17,effort unspecified; attributed to max
+hy-4,Hy4,openrouter-latency,1.8855,https://openrouter.ai/tencent/hy4,hy-4@max,2026-12-17,effort unspecified; attributed to max
+hy-4-flash,Hy4 Flash,openrouter-latency,1.7147,https://openrouter.ai/tencent/hy4-flash,hy-4-flash@high,2026-12-17,effort unspecified; attributed to max
+inkling,Inkling,openrouter-latency,0.386,https://openrouter.ai/thinkingmachines/inkling,inkling@max,2026-12-17,effort unspecified; attributed to max
+inkling-2-mini,Inkling 2 Mini,openrouter-latency,0.5065,https://openrouter.ai/thinkingmachines/inkling-2-mini,inkling-2-mini@max,2026-12-17,effort unspecified; attributed to max
+inkling-2-small,Inkling 2 Small,openrouter-latency,0.7702,https://openrouter.ai/thinkingmachines/inkling-2-small,inkling-2-small@max,2026-12-17,effort unspecified; attributed to max
+inkling-small,Inkling Small,openrouter-latency,0.415,https://openrouter.ai/thinkingmachines/inkling-small,inkling-small@max,2026-12-17,effort unspecified; attributed to max
+mimo-v2.6-flash,MiMo V2.6 Flash,openrouter-latency,1.7183,https://openrouter.ai/xiaomi/mimo-v2.6-flash,mimo-v2.6-flash@high,2026-12-17,effort unspecified; attributed to max
+mimo-v2.6-pro,MiMo V2.6 Pro,openrouter-latency,0.921,https://openrouter.ai/xiaomi/mimo-v2.6-pro,mimo-v2.6-pro@max,2026-12-17,effort unspecified; attributed to max
+glm-4.5,GLM 4.5,openrouter-latency,0.932,https://openrouter.ai/z-ai/glm-4.5,glm-4.5@xhigh,2026-12-17,effort unspecified; attributed to max
+glm-4.5-air,GLM 4.5 Air,openrouter-latency,0.6192,https://openrouter.ai/z-ai/glm-4.5-air,glm-4.5-air@default,2026-12-17,
+glm-4.5-v,GLM 4.5 V,openrouter-latency,1.2677,https://openrouter.ai/z-ai/glm-4.5v,glm-4.5-v@none,2026-12-17,effort unspecified; attributed to max
+glm-4.6,GLM 4.6,openrouter-latency,1.032,https://openrouter.ai/z-ai/glm-4.6,glm-4.6@none,2026-12-17,effort unspecified; attributed to max
+glm-4.6-v,GLM 4.6 V,openrouter-latency,2.153,https://openrouter.ai/z-ai/glm-4.6v,glm-4.6-v@low,2026-12-17,effort unspecified; attributed to max
+glm-4.7,GLM 4.7,openrouter-latency,1.163,https://openrouter.ai/z-ai/glm-4.7,glm-4.7@none,2026-12-17,effort unspecified; attributed to max
+glm-4.7-flash,GLM 4.7 Flash,openrouter-latency,0.432,https://openrouter.ai/z-ai/glm-4.7-flash,glm-4.7-flash@none,2026-12-17,effort unspecified; attributed to max
+glm-5,GLM 5,openrouter-latency,1.039,https://openrouter.ai/z-ai/glm-5,glm-5@high,2026-12-17,effort unspecified; attributed to max
+glm-5-turbo,GLM 5 Turbo,openrouter-latency,1.024,https://openrouter.ai/z-ai/glm-5-turbo,glm-5-turbo@high,2026-12-17,effort unspecified; attributed to max
+glm-5.1,GLM 5.1,openrouter-latency,1.0417,https://openrouter.ai/z-ai/glm-5.1,glm-5.1@max,2026-12-17,effort unspecified; attributed to max
+glm-5.2,GLM 5.2,openrouter-latency,0.792,https://openrouter.ai/z-ai/glm-5.2,glm-5.2@max,2026-12-17,effort unspecified; attributed to max
+glm-5.3,GLM 5.3,openrouter-latency,0.6703,https://openrouter.ai/z-ai/glm-5.3,glm-5.3@max,2026-12-17,effort unspecified; attributed to max
+glm-5.3-flash,GLM 5.3 Flash,openrouter-latency,0.6,https://openrouter.ai/z-ai/glm-5.3-flash,glm-5.3-flash@max,2026-12-17,effort unspecified; attributed to max
+glm-5.3-flashx,GLM 5.3 FlashX,openrouter-latency,1.325,https://openrouter.ai/z-ai/glm-5.3-flashx,glm-5.3-flashx@max,2026-12-17,effort unspecified; attributed to max
+glm-5.4,GLM 5.4,openrouter-latency,1.1396,https://openrouter.ai/z-ai/glm-5.4,glm-5.4@max,2026-12-17,effort unspecified; attributed to max
+glm-5-v,GLM 5 V,openrouter-latency,1.29,https://openrouter.ai/z-ai/glm-5v-turbo,glm-5-v@high,2026-12-17,effort unspecified; attributed to max

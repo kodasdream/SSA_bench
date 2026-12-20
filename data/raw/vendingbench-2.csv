@@ -1,0 +1,76 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+gemini-4-neon,Gemini 4 Neon,vendingbench-2,16843.41,https://andonlabs.com/evals/vending-bench-2,gemini-4-neon@max,2026-12-16,effort unspecified; attributed to max
+gemini-4-carbon,Gemini 4 Carbon,vendingbench-2,16484.21,https://andonlabs.com/evals/vending-bench-2,gemini-4-carbon@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-astra,GPT-6 Astra,vendingbench-2,15514.7,https://andonlabs.com/evals/vending-bench-2,gpt-6-astra@max,2026-12-16,effort unspecified; attributed to max
+gemini-4-hydrogen,Gemini 4 Hydrogen,vendingbench-2,14549.49,https://andonlabs.com/evals/vending-bench-2,gemini-4-hydrogen@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-sol,GPT-6 Sol,vendingbench-2,14427.85,https://andonlabs.com/evals/vending-bench-2,gpt-6-sol@max,2026-12-16,effort unspecified; attributed to max
+gemini-4,Gemini 4 Argon,vendingbench-2,13718.16,https://andonlabs.com/evals/vending-bench-2,gemini-4@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-sol,GPT-6.1 Sol,vendingbench-2,12860.61,https://andonlabs.com/evals/vending-bench-2,gpt-6.1-sol@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-wonder-full,Muse Wonder Full,vendingbench-2,12291.56,https://andonlabs.com/evals/vending-bench-2,aa-muse-wonder-full@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5,Opus 5,vendingbench-2,11181.87,https://andonlabs.com/evals/vending-bench-2,claude-opus-5@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-5.5,Sonnet 5.5,vendingbench-2,11165.28,https://andonlabs.com/evals/vending-bench-2,claude-sonnet-5.5@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.7,Opus 4.7,vendingbench-2,10936.76,https://andonlabs.com/evals/vending-bench-2,claude-opus-4.7@max,2026-12-16,effort unspecified; attributed to max
+grok-4.7,Grok 4.7,vendingbench-2,10536.83,https://andonlabs.com/evals/vending-bench-2,grok-4.7@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5.2,Fable 5.2,vendingbench-2,9628.48,https://andonlabs.com/evals/vending-bench-2,claude-fable-5.2@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-sol,GPT-5.6 Sol,vendingbench-2,9619.37,https://andonlabs.com/evals/vending-bench-2,gpt-5.6-sol@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-wonder,Muse Wonder,vendingbench-2,9432.18,https://andonlabs.com/evals/vending-bench-2,aa-muse-wonder@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5.5,Opus 5.5,vendingbench-2,9235.25,https://andonlabs.com/evals/vending-bench-2,claude-opus-5.5@max,2026-12-16,effort unspecified; attributed to max
+gpt-6.1-terra,GPT-6.1 Terra,vendingbench-2,9107.46,https://andonlabs.com/evals/vending-bench-2,gpt-6.1-terra@max,2026-12-16,effort unspecified; attributed to max
+grok-4.6,Grok 4.6,vendingbench-2,9047.03,https://andonlabs.com/evals/vending-bench-2,grok-4.6@max,2026-12-16,effort unspecified; attributed to max
+glm-5.2,GLM 5.2,vendingbench-2,8313.78,https://andonlabs.com/evals/vending-bench-2,glm-5.2@max,2026-12-16,effort unspecified; attributed to max
+glm-5.3,GLM 5.3,vendingbench-2,8163.61,https://andonlabs.com/evals/vending-bench-2,glm-5.3@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.6,Opus 4.6,vendingbench-2,8017.59,https://andonlabs.com/evals/vending-bench-2,claude-opus-4.6@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.5,GPT-5.5,vendingbench-2,7523.84,https://andonlabs.com/evals/vending-bench-2,gpt-5.5@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-terra,GPT-5.6 Terra,vendingbench-2,7343.21,https://andonlabs.com/evals/vending-bench-2,gpt-5.6-terra@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4.6,Sonnet 4.6,vendingbench-2,7204.14,https://andonlabs.com/evals/vending-bench-2,claude-sonnet-4.6@max,2026-12-16,effort unspecified; attributed to max
+muse-spark-1.1,Muse Spark 1.1,vendingbench-2,6520.47,https://andonlabs.com/evals/vending-bench-2,muse-spark-1.1@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-5,Sonnet 5,vendingbench-2,6377.7,https://andonlabs.com/evals/vending-bench-2,claude-sonnet-5@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.6,Kimi K2.6,vendingbench-2,6204.57,https://andonlabs.com/evals/vending-bench-2,kimi-k2.6@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.4,GPT-5.4,vendingbench-2,6144.18,https://andonlabs.com/evals/vending-bench-2,gpt-5.4@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-5.3-codex,GPT-5.3 Codex,vendingbench-2,5940.12,https://andonlabs.com/evals/vending-bench-2,gpt-5.3-codex@xhigh,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,vendingbench-2,5787.43,https://andonlabs.com/evals/vending-bench-2,claude-opus-4.8@high,2026-12-16,
+claude-fable-5,Fable 5,vendingbench-2,5680.26,https://andonlabs.com/evals/vending-bench-2,claude-fable-5@high,2026-12-16,
+glm-5.1,GLM 5.1,vendingbench-2,5634.41,https://andonlabs.com/evals/vending-bench-2,glm-5.1@max,2026-12-16,effort unspecified; attributed to max
+gemini-3-pro,Gemini 3 Pro,vendingbench-2,5478.16,https://andonlabs.com/evals/vending-bench-2,gemini-3-pro@high,2026-12-16,effort unspecified; attributed to max
+claude-fable-5.1,Fable 5.1,vendingbench-2,5421.56,https://andonlabs.com/evals/vending-bench-2,claude-fable-5.1@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.5-flash,Gemini 3.5 Flash,vendingbench-2,5396.42,https://andonlabs.com/evals/vending-bench-2,gemini-3.5-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+kimi-k3,Kimi K3,vendingbench-2,5165.04,https://andonlabs.com/evals/vending-bench-2,kimi-k3@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.6-plus,Qwen 3.6 Plus,vendingbench-2,5114.87,https://andonlabs.com/evals/vending-bench-2,qwen-3.6-plus@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.8-flash,Gemini 3.8 Flash,vendingbench-2,5093.79,https://andonlabs.com/evals/vending-bench-2,gemini-3.8-flash@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.7-code,Kimi K2.7 Code,vendingbench-2,5082.94,https://andonlabs.com/evals/vending-bench-2,kimi-k2.7-code@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5,Fable 5,vendingbench-2,5018.52,https://andonlabs.com/evals/vending-bench-2,claude-fable-5@low,2026-12-16,
+claude-opus-4.5,Opus 4.5,vendingbench-2,4967.06,https://andonlabs.com/evals/vending-bench-2,claude-opus-4.5@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5,Fable 5,vendingbench-2,4966.64,https://andonlabs.com/evals/vending-bench-2,claude-fable-5@max,2026-12-16,
+grok-4.20,Grok 4.20,vendingbench-2,4662.85,https://andonlabs.com/evals/vending-bench-2,grok-4.20@xhigh,2026-12-16,effort unspecified; attributed to max
+claude-fable-5,Fable 5,vendingbench-2,4529.94,https://andonlabs.com/evals/vending-bench-2,claude-fable-5@none,2026-12-16,
+glm-5,GLM 5,vendingbench-2,4432.12,https://andonlabs.com/evals/vending-bench-2,glm-5@high,2026-12-16,effort unspecified; attributed to max
+claude-fable-5,Fable 5,vendingbench-2,4339.81,https://andonlabs.com/evals/vending-bench-2,claude-fable-5@medium,2026-12-16,
+qwen-3.6-max,Qwen 3.6 Max,vendingbench-2,4254.19,https://andonlabs.com/evals/vending-bench-2,qwen-3.6-max@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-luna,GPT-5.6 Luna,vendingbench-2,4094.71,https://andonlabs.com/evals/vending-bench-2,gpt-5.6-luna@max,2026-12-16,effort unspecified; attributed to max
+grok-4.5,Grok 4.5,vendingbench-2,3887.43,https://andonlabs.com/evals/vending-bench-2,grok-4.5@max,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4.5,Sonnet 4.5,vendingbench-2,3838.74,https://andonlabs.com/evals/vending-bench-2,claude-sonnet-4.5@high,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-pro,Gemini 3.1 Pro,vendingbench-2,3774.25,https://andonlabs.com/evals/vending-bench-2,gemini-3.1-pro@high,2026-12-16,effort unspecified; attributed to max
+gemini-3-flash,Gemini 3 Flash,vendingbench-2,3634.72,https://andonlabs.com/evals/vending-bench-2,gemini-3-flash@high,2026-12-16,effort unspecified; attributed to max
+claude-haiku-5.5,Haiku 5.5,vendingbench-2,3602.46,https://andonlabs.com/evals/vending-bench-2,claude-haiku-5.5@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.2,GPT-5.2,vendingbench-2,3591.33,https://andonlabs.com/evals/vending-bench-2,gpt-5.2@xhigh,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-pro,DeepSeek V4 Pro,vendingbench-2,3284.52,https://andonlabs.com/evals/vending-bench-2,deepseek-v4-pro@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,vendingbench-2,2992.34,https://andonlabs.com/evals/vending-bench-2,claude-opus-4.8@max,2026-12-16,
+glm-4.7,GLM 4.7,vendingbench-2,2376.82,https://andonlabs.com/evals/vending-bench-2,glm-4.7@none,2026-12-16,effort unspecified; attributed to max
+minimax-m3,MiniMax M3,vendingbench-2,2157.77,https://andonlabs.com/evals/vending-bench-2,minimax-m3@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.1,GPT-5.1,vendingbench-2,1473.43,https://andonlabs.com/evals/vending-bench-2,gpt-5.1@high,2026-12-16,effort unspecified; attributed to max
+kimi-k2.5,Kimi K2.5,vendingbench-2,1198.46,https://andonlabs.com/evals/vending-bench-2,kimi-k2.5@max,2026-12-16,effort unspecified; attributed to max
+grok-4.1-fast,Grok 4.1 Fast,vendingbench-2,1106.63,https://andonlabs.com/evals/vending-bench-2,grok-4.1-fast@high,2026-12-16,effort unspecified; attributed to max
+deepseek-v3.2,DeepSeek V3.2,vendingbench-2,1034,https://andonlabs.com/evals/vending-bench-2,deepseek-v3.2@high,2026-12-16,effort unspecified; attributed to max
+gemini-2.5-pro,Gemini 2.5 Pro,vendingbench-2,573.64,https://andonlabs.com/evals/vending-bench-2,gemini-2.5-pro@high,2026-12-16,effort unspecified; attributed to max
+gemini-2.5-flash,Gemini 2.5 Flash,vendingbench-2,548.84,https://andonlabs.com/evals/vending-bench-2,gemini-2.5-flash@medium,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-35b-a3b,Qwen 3.5 35B-A3B,vendingbench-2,462.69,https://andonlabs.com/evals/vending-bench-2,qwen-3.5-35b-a3b@low,2026-12-16,effort unspecified; attributed to max
+claude-haiku-4.5,Haiku 4.5,vendingbench-2,458.89,https://andonlabs.com/evals/vending-bench-2,claude-haiku-4.5@xhigh,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-27b,Qwen 3.5 27B,vendingbench-2,201.98,https://andonlabs.com/evals/vending-bench-2,qwen-3.5-27b@high,2026-12-16,effort unspecified; attributed to max
+minimax-m2,MiniMax M2,vendingbench-2,160.6,https://andonlabs.com/evals/vending-bench-2,minimax-m2@default,2026-12-16,
+qwen-3-max,Qwen 3 Max,vendingbench-2,71.57,https://andonlabs.com/evals/vending-bench-2,qwen-3-max@max,2026-12-16,effort unspecified; attributed to max
+grok-4.3,Grok 4.3,vendingbench-2,35.26,https://andonlabs.com/evals/vending-bench-2,grok-4.3@xhigh,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-plus,Qwen 3.5 Plus,vendingbench-2,0.54,https://andonlabs.com/evals/vending-bench-2,qwen-3.5-plus@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-235b-a22b,Qwen 3 235B-A22B,vendingbench-2,-11.34,https://andonlabs.com/evals/vending-bench-2,qwen-3-235b-a22b@xhigh,2026-12-16,effort unspecified; attributed to max
+gpt-oss-120b,gpt-oss-120b,vendingbench-2,-21.53,https://andonlabs.com/evals/vending-bench-2,gpt-oss-120b@high,2026-12-16,effort unspecified; attributed to max
+minimax-m2.5,MiniMax M2.5,vendingbench-2,-23.16,https://andonlabs.com/evals/vending-bench-2,minimax-m2.5@high,2026-12-16,effort unspecified; attributed to max
+gpt-5-mini,GPT-5 Mini,vendingbench-2,-31.18,https://andonlabs.com/evals/vending-bench-2,gpt-5-mini@high,2026-12-16,effort unspecified; attributed to max

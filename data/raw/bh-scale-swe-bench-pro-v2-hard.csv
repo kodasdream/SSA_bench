@@ -1,0 +1,19 @@
+modelId,model,benchmarkId,value,ci,harness,sourceUrl,note,variantId,observedAt
+claude-opus-5,Opus 5,bh-scale-swe-bench-pro-v2-hard,98,"[98, 98]",Claude Code,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,Claude Opus 5 (Claude Code) xhigh,claude-opus-5@xhigh,2026-12-16
+claude-fable-5.1,Fable 5.1,bh-scale-swe-bench-pro-v2-hard,92.2,"[92.2, 92.2]",Claude Code,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,Claude Fable 5.1 (Claude Code) high,claude-fable-5.1@high,2026-12-16
+gemini-4,Gemini 4 Argon,bh-scale-swe-bench-pro-v2-hard,92.16,"[92.16, 92.16]",mini-swe-agent,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,Gemini 4 Argon (mini-swe-agent) high,gemini-4@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,bh-scale-swe-bench-pro-v2-hard,90.2,"[90.2, 90.2]",Codex,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,GPT 6 Astra (Codex) high,gpt-6-astra@high,2026-12-16
+aa-muse-wonder,Muse Wonder,bh-scale-swe-bench-pro-v2-hard,90.2,"[90.2, 90.2]",mini-swe-agent,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,Muse Wonder 1.0 (mini-swe-agent) xhigh,aa-muse-wonder@xhigh,2026-12-16
+claude-sonnet-5,Sonnet 5,bh-scale-swe-bench-pro-v2-hard,88.2,"[88.2, 88.2]",Claude Code,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,Claude Sonnet 5 (Claude Code) xhigh,claude-sonnet-5@xhigh,2026-12-16
+kimi-k3,Kimi K3,bh-scale-swe-bench-pro-v2-hard,88.2,"[88.2, 88.2]",mini-swe-agent,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,Kimi K3 (mini-swe-agent) max,kimi-k3@max,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bh-scale-swe-bench-pro-v2-hard,86.3,"[86.3, 86.3]",Codex,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,GPT 5.6 Terra (Codex) xhigh,gpt-5.6-terra@xhigh,2026-12-16
+inkling-2-small,Inkling 2 Small,bh-scale-swe-bench-pro-v2-hard,86.27,"[86.27, 86.27]",mini-swe-agent,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,Inkling 2 Small (mini-swe-agent) xhigh,inkling-2-small@xhigh,2026-12-16
+minimax-m3.1,MiniMax M3.1,bh-scale-swe-bench-pro-v2-hard,84.31,"[84.31, 84.31]",mini-swe-agent,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,MiniMax M3.1 Flash (mini-swe-agent) xhigh,minimax-m3.1@xhigh,2026-12-16
+glm-5.3,GLM 5.3,bh-scale-swe-bench-pro-v2-hard,84.3,"[84.3, 84.3]",mini-swe-agent,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,GLM 5.3 (mini-swe-agent) max,glm-5.3@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bh-scale-swe-bench-pro-v2-hard,82.4,"[82.4, 82.4]",Codex,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,GPT 5.6 Sol (Codex) xhigh,gpt-5.6-sol@xhigh,2026-12-16
+aa-muse-spark-open,Muse Spark Open,bh-scale-swe-bench-pro-v2-hard,82.35,"[82.35, 82.35]",mini-swe-agent,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,Muse Spark Open (mini-swe-agent) xhigh,aa-muse-spark-open@xhigh,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bh-scale-swe-bench-pro-v2-hard,70.59,"[70.59, 70.59]",mini-swe-agent,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,Claude Sonnet 5.5 (mini-swe-agent) xhigh,claude-sonnet-5.5@xhigh,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bh-scale-swe-bench-pro-v2-hard,58.8,"[58.8, 58.8]",mini-swe-agent,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,Gemini 3.8 Flash (mini-swe-agent) high,gemini-3.8-flash@high,2026-12-16
+inkling,Inkling,bh-scale-swe-bench-pro-v2-hard,56.9,"[56.9, 56.9]",mini-swe-agent,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,Inkling (mini-swe-agent) xhigh,inkling@xhigh,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bh-scale-swe-bench-pro-v2-hard,52.94,"[39.93, 65.95]",mini-swe-agent,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,Claude Haiku 5.5 (mini-swe-agent) high,claude-haiku-5.5@high,2026-12-16
+claude-haiku-4.5,Haiku 4.5,bh-scale-swe-bench-pro-v2-hard,25.5,"[25.5, 25.5]",Claude Code,https://labs.scale.com/leaderboard/swe_bench_pro_public_v2,Claude Haiku 4.5 (Claude Code) xhigh,claude-haiku-4.5@xhigh,2026-12-16

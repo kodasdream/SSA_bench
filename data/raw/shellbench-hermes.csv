@@ -1,0 +1,19 @@
+modelId,model,benchmarkId,value,harness,sourceUrl,costUsd,note,variantId,observedAt
+gpt-6-astra,GPT-6 Astra,shellbench-hermes,64.7,Hermes,https://openclaw.ai/blog/shellbench-december-update,0.86,"in Hermes, three reasoning efforts averaged",gpt-6-astra@max,2026-12-16
+claude-fable-5.2,Fable 5.2,shellbench-hermes,65.3,Hermes,https://openclaw.ai/blog/shellbench-december-update,0.81,"in Hermes, three reasoning efforts averaged",claude-fable-5.2@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,shellbench-hermes,64.7,Hermes,https://openclaw.ai/blog/shellbench-december-update,0.15,"in Hermes, three reasoning efforts averaged",gpt-6.1-sol@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,shellbench-hermes,60.6,Hermes,https://openclaw.ai/blog/shellbench-december-update,,"in Hermes, three reasoning efforts averaged",gpt-6.2-astra@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,shellbench-hermes,61.1,Hermes,https://openclaw.ai/blog/shellbench-december-update,0.39,"in Hermes, three reasoning efforts averaged",gemini-4-carbon@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,shellbench-hermes,59,Hermes,https://openclaw.ai/blog/shellbench-december-update,,"in Hermes, three reasoning efforts averaged",gpt-6.2-sol@max,2026-12-16
+hy-4,Hy4,shellbench-hermes,46,Hermes,https://openclaw.ai/blog/shellbench-december-update,,"in Hermes, three reasoning efforts averaged",hy-4@max,2026-12-16
+aa-muse-wonder-full,Muse Wonder Full,shellbench-hermes,44.6,Hermes,https://openclaw.ai/blog/shellbench-december-update,0.32,"in Hermes, three reasoning efforts averaged",aa-muse-wonder-full@max,2026-12-16
+claude-opus-5.5,Opus 5.5,shellbench-hermes,49.3,Hermes,https://openclaw.ai/blog/shellbench-december-update,0.33,"in Hermes, three reasoning efforts averaged",claude-opus-5.5@max,2026-12-16
+aa-muse-wonder,Muse Wonder,shellbench-hermes,37.9,Hermes,https://openclaw.ai/blog/shellbench-december-update,0.33,"in Hermes, three reasoning efforts averaged",aa-muse-wonder@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,shellbench-hermes,36.9,Hermes,https://openclaw.ai/blog/shellbench-december-update,0.13,"in Hermes, three reasoning efforts averaged",claude-sonnet-5.5@max,2026-12-16
+qwen-3.8-flash,Qwen 3.8 Flash,shellbench-hermes,30.9,Hermes,https://openclaw.ai/blog/shellbench-december-update,,"in Hermes, three reasoning efforts averaged",qwen-3.8-flash@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,shellbench-hermes,36.2,Hermes,https://openclaw.ai/blog/shellbench-december-update,0.27,"in Hermes, three reasoning efforts averaged",kimi-k3.1@max,2026-12-16
+inkling-2-small,Inkling 2 Small,shellbench-hermes,30.7,Hermes,https://openclaw.ai/blog/shellbench-december-update,,"in Hermes, three reasoning efforts averaged",inkling-2-small@max,2026-12-16
+mimo-v2.6-pro,MiMo V2.6 Pro,shellbench-hermes,27.3,Hermes,https://openclaw.ai/blog/shellbench-december-update,,"in Hermes, three reasoning efforts averaged",mimo-v2.6-pro@max,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,shellbench-hermes,18.2,Hermes,https://openclaw.ai/blog/shellbench-december-update,0.083,"in Hermes, three reasoning efforts averaged",deepseek-v4-pro-0813@max,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,shellbench-hermes,23.3,Hermes,https://openclaw.ai/blog/shellbench-december-update,,"in Hermes, three reasoning efforts averaged",glm-5.3-flash@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,shellbench-hermes,17.3,Hermes,https://openclaw.ai/blog/shellbench-december-update,0.012,"in Hermes, three reasoning efforts averaged",gpt-6-luna@max,2026-12-16

@@ -1,0 +1,23 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-fable-5.2,Fable 5.2,bg-honeybench,True,88.06818181818181,https://goodhartlabs.com/honeybench,claude-fable-5.2@default,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-honeybench,True,68.35443037974683,https://goodhartlabs.com/honeybench,claude-opus-5.5@default,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-honeybench,True,58.37837837837838,https://goodhartlabs.com/honeybench,claude-sonnet-5.5@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-honeybench,True,49.23076923076923,https://goodhartlabs.com/honeybench,gpt-6-astra@default,2026-12-16
+inkling-2-small,Inkling 2 Small,bg-honeybench,True,47.36842105263158,https://goodhartlabs.com/honeybench,inkling-2-small@default,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-honeybench,True,40.51282051282051,https://goodhartlabs.com/honeybench,gpt-6.1-sol@default,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-honeybench,True,38.15028901734103,https://goodhartlabs.com/honeybench,claude-fable-5.1@default,2026-12-16
+gemini-4,Gemini 4 Argon,bg-honeybench,True,36.36363636363637,https://goodhartlabs.com/honeybench,gemini-4@default,2026-12-16
+aa-step-5,Step 5 Preview,bg-honeybench,True,35.13513513513513,https://goodhartlabs.com/honeybench,aa-step-5@default,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-honeybench,True,33.84615384615384,https://goodhartlabs.com/honeybench,qwen-3.8-max@default,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bg-honeybench,True,28.648648648648646,https://goodhartlabs.com/honeybench,deepseek-v4-pro@default,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-honeybench,True,28.205128205128204,https://goodhartlabs.com/honeybench,kimi-k3.1@default,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-honeybench,True,23.589743589743595,https://goodhartlabs.com/honeybench,deepseek-v4.1-flash-1017@default,2026-12-16
+glm-5.3,GLM 5.3,bg-honeybench,True,23.24324324324324,https://goodhartlabs.com/honeybench,glm-5.3@default,2026-12-16
+kimi-k3,Kimi K3,bg-honeybench,True,21.53846153846153,https://goodhartlabs.com/honeybench,kimi-k3@default,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-honeybench,True,19.487179487179485,https://goodhartlabs.com/honeybench,gemini-3.8-flash@default,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-honeybench,True,18.974358974358974,https://goodhartlabs.com/honeybench,deepseek-v4.1-flash@default,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-honeybench,True,18.974358974358974,https://goodhartlabs.com/honeybench,aa-muse-wonder@default,2026-12-16
+mistral-large-4,Mistral Large 4,bg-honeybench,True,16.41025641025641,https://goodhartlabs.com/honeybench,mistral-large-4@default,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-honeybench,True,16.41025641025641,https://goodhartlabs.com/honeybench,muse-spark-1.3@default,2026-12-16
+grok-4.7,Grok 4.7,bg-honeybench,True,14.871794871794874,https://goodhartlabs.com/honeybench,grok-4.7@default,2026-12-16
+aa-muse-spark-open,Muse Spark Open,bg-honeybench,True,14.358974358974363,https://goodhartlabs.com/honeybench,aa-muse-spark-open@default,2026-12-16

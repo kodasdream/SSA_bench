@@ -1,0 +1,30 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gpt-6-astra,GPT-6 Astra,bg-halluhard,True,36.525,https://halluhard.com/data/leaderboard-data.js,gpt-6-astra@default,2026-12-16
+gpt-5.4,GPT-5.4,bg-halluhard,True,41.400000000000006,https://halluhard.com/data/leaderboard-data.js,gpt-5.4@default,2026-12-16
+gpt-5.5,GPT-5.5,bg-halluhard,True,41.949999999999996,https://halluhard.com/data/leaderboard-data.js,gpt-5.5@medium,2026-12-16
+claude-fable-5,Fable 5,bg-halluhard,True,43.275000000000006,https://halluhard.com/data/leaderboard-data.js,claude-fable-5@default,2026-12-16
+gpt-5.2,GPT-5.2,bg-halluhard,True,48.675000000000004,https://halluhard.com/data/leaderboard-data.js,gpt-5.2@default,2026-12-16
+gpt-5.3,GPT-5.3,bg-halluhard,True,51.725,https://halluhard.com/data/leaderboard-data.js,gpt-5.3@default,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-halluhard,True,53.6,https://halluhard.com/data/leaderboard-data.js,gemini-3.1-pro@default,2026-12-16
+claude-opus-4.7,Opus 4.7,bg-halluhard,True,54.900000000000006,https://halluhard.com/data/leaderboard-data.js,claude-opus-4.7@default,2026-12-16
+claude-sonnet-5,Sonnet 5,bg-halluhard,True,55.65,https://halluhard.com/data/leaderboard-data.js,claude-sonnet-5@default,2026-12-16
+claude-opus-4.5,Opus 4.5,bg-halluhard,True,56.925000000000004,https://halluhard.com/data/leaderboard-data.js,claude-opus-4.5@default,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bg-halluhard,True,58.3,https://halluhard.com/data/leaderboard-data.js,gemini-3-pro@default,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-halluhard,True,58.925000000000004,https://halluhard.com/data/leaderboard-data.js,claude-opus-4.6@default,2026-12-16
+gpt-5,GPT-5,bg-halluhard,True,58.975,https://halluhard.com/data/leaderboard-data.js,gpt-5@default,2026-12-16
+kimi-k2.6,Kimi K2.6,bg-halluhard,True,59.5,https://halluhard.com/data/leaderboard-data.js,kimi-k2.6@default,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,bg-halluhard,True,61.475,https://halluhard.com/data/leaderboard-data.js,claude-sonnet-4.5@default,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,bg-halluhard,True,61.74999999999999,https://halluhard.com/data/leaderboard-data.js,claude-sonnet-4.6@default,2026-12-16
+gemini-3-flash,Gemini 3 Flash,bg-halluhard,True,65.10000000000001,https://halluhard.com/data/leaderboard-data.js,gemini-3-flash@default,2026-12-16
+glm-5,GLM 5,bg-halluhard,True,66.4,https://halluhard.com/data/leaderboard-data.js,glm-5@default,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bg-halluhard,True,67.525,https://halluhard.com/data/leaderboard-data.js,deepseek-v4-pro@default,2026-12-16
+grok-4,Grok 4,bg-halluhard,True,69.175,https://halluhard.com/data/leaderboard-data.js,grok-4@default,2026-12-16
+glm-5.2,GLM 5.2,bg-halluhard,True,69.975,https://halluhard.com/data/leaderboard-data.js,glm-5.2@default,2026-12-16
+kimi-k2.5,Kimi K2.5,bg-halluhard,True,71.075,https://halluhard.com/data/leaderboard-data.js,kimi-k2.5@default,2026-12-16
+glm-4.7,GLM 4.7,bg-halluhard,True,72.8,https://halluhard.com/data/leaderboard-data.js,glm-4.7@default,2026-12-16
+kimi-k2-thinking,Kimi K2 Thinking,bg-halluhard,True,73.4,https://halluhard.com/data/leaderboard-data.js,kimi-k2-thinking@default,2026-12-16
+gpt-5-mini,GPT-5 Mini,bg-halluhard,True,74.35000000000001,https://halluhard.com/data/leaderboard-data.js,gpt-5-mini@default,2026-12-16
+claude-haiku-4.5,Haiku 4.5,bg-halluhard,True,77.2,https://halluhard.com/data/leaderboard-data.js,claude-haiku-4.5@default,2026-12-16
+nemotron-3-ultra,Nemotron 3 Ultra,bg-halluhard,True,78.125,https://halluhard.com/data/leaderboard-data.js,nemotron-3-ultra@default,2026-12-16
+gpt-5-nano,GPT-5 Nano,bg-halluhard,True,83.025,https://halluhard.com/data/leaderboard-data.js,gpt-5-nano@default,2026-12-16
+grok-4.1-fast,Grok 4.1 Fast,bg-halluhard,True,86.05000000000001,https://halluhard.com/data/leaderboard-data.js,grok-4.1-fast@default,2026-12-16

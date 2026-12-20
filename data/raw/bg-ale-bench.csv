@@ -1,0 +1,153 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gpt-6.2-astra,GPT-6.2 Astra,bg-ale-bench,True,3362.025,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-6.2-astra@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-ale-bench,True,3200.7,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-6.2-sol@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-ale-bench,True,3164.375,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-6-astra@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-ale-bench,True,3020.35,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-4-neon@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-ale-bench,True,2989.775,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-6.1-sol@max,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-ale-bench,True,2985.85,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-fable-5.2@default,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-ale-bench,True,2928.6,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-4-carbon@high,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-ale-bench,True,2875.025,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-6.1-terra@max,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-ale-bench,True,2849.175,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-fable-5.1@default,2026-12-16
+gemini-4,Gemini 4 Argon,bg-ale-bench,True,2804.5,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-4@high,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-ale-bench,True,2748.125,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-opus-5.5@default,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-ale-bench,True,2636.575,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-6-sol@max,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-ale-bench,True,2635.325,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-4-hydrogen@xhigh,2026-12-16
+claude-opus-5,Opus 5,bg-ale-bench,True,2622.475,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-opus-5@default,2026-12-16
+gemini-4,Gemini 4 Argon,bg-ale-bench,True,2599.225,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-4@low,2026-12-16
+claude-fable-5,Fable 5,bg-ale-bench,True,2463.175,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-fable-5@default,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-ale-bench,True,2448.25,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-sonnet-5.5@default,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-ale-bench,True,2409.525,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.6-sol@max,2026-12-16
+qwen-4-max,Qwen 4 Max,bg-ale-bench,True,2342.25,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,qwen-4-max@default,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-ale-bench,True,2181.575,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-3.8-flash@high,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-ale-bench,True,2154.075,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.6-terra@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-ale-bench,True,2131.7,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,kimi-k3.1@max,2026-12-16
+gpt-5.5,GPT-5.5,bg-ale-bench,True,2108.275,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.5@xhigh,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-ale-bench,True,2101.525,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-opus-4.8@default,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-ale-bench,True,2041.2,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-3.1-pro@default,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-ale-bench,True,2011.775,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,deepseek-v4.1-flash-1017@max,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-ale-bench,True,1995.725,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-haiku-5.5@default,2026-12-16
+kimi-k3,Kimi K3,bg-ale-bench,True,1990.575,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,kimi-k3@max,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-ale-bench,True,1980.825,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,muse-spark-1.3@default,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-ale-bench,True,1964,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,qwen-3.8-max@default,2026-12-16
+gpt-5.5,GPT-5.5,bg-ale-bench,True,1938.3,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.5@medium,2026-12-16
+glm-5.3,GLM 5.3,bg-ale-bench,True,1936.55,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,glm-5.3@high,2026-12-16
+gpt-5.3-codex,GPT-5.3 Codex,bg-ale-bench,True,1934.25,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.3-codex@xhigh,2026-12-16
+claude-opus-4.7,Opus 4.7,bg-ale-bench,True,1897.075,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-opus-4.7@default,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,bg-ale-bench,True,1876.3,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-3.7-flash@high,2026-12-16
+aa-muse-spark-open,Muse Spark Open,bg-ale-bench,True,1829.675,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,aa-muse-spark-open@default,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-ale-bench,True,1828.75,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,deepseek-v4.1-flash@max,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bg-ale-bench,True,1828.575,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.6-luna@max,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,bg-ale-bench,True,1825.2,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-3.6-flash@high,2026-12-16
+grok-4.7,Grok 4.7,bg-ale-bench,True,1823.1,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,grok-4.7@xhigh,2026-12-16
+grok-4.6,Grok 4.6,bg-ale-bench,True,1821.7,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,grok-4.6@xhigh,2026-12-16
+gpt-5.4,GPT-5.4,bg-ale-bench,True,1810.6,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.4@high,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-ale-bench,True,1790.9,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-6-luna@xhigh,2026-12-16
+claude-sonnet-5,Sonnet 5,bg-ale-bench,True,1782.65,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-sonnet-5@default,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,bg-ale-bench,True,1767.575,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-sonnet-4.6@default,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,bg-ale-bench,True,1730.3,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,deepseek-v4-pro-0813@max,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bg-ale-bench,True,1728.8,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-3-pro@default,2026-12-16
+gemini-3-flash,Gemini 3 Flash,bg-ale-bench,True,1721.5,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-3-flash@default,2026-12-16
+gpt-5.4,GPT-5.4,bg-ale-bench,True,1717.075,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.4@medium,2026-12-16
+gpt-5.2,GPT-5.2,bg-ale-bench,True,1714.8,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.2@high,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,bg-ale-bench,True,1711.95,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-3.5-flash@high,2026-12-16
+kimi-k2.6,Kimi K2.6,bg-ale-bench,True,1694.875,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,kimi-k2.6@default,2026-12-16
+mercury-3,Mercury 3,bg-ale-bench,True,1691.65,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,mercury-3@high,2026-12-16
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,bg-ale-bench,True,1686.35,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,deepseek-v4-flash-0731@default,2026-12-16
+gpt-5.2-codex,GPT-5.2 Codex,bg-ale-bench,True,1685.925,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.2-codex@xhigh,2026-12-16
+glm-5.2,GLM 5.2,bg-ale-bench,True,1684.9,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,glm-5.2@max,2026-12-16
+gpt-5.2,GPT-5.2,bg-ale-bench,True,1671.85,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.2@medium,2026-12-16
+mistral-large-4,Mistral Large 4,bg-ale-bench,True,1657.225,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,mistral-large-4@default,2026-12-16
+glm-5.1,GLM 5.1,bg-ale-bench,True,1646.1,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,glm-5.1@default,2026-12-16
+gpt-5.5,GPT-5.5,bg-ale-bench,True,1632.625,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.5@none,2026-12-16
+inkling-2-small,Inkling 2 Small,bg-ale-bench,True,1610.45,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,inkling-2-small@max,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-ale-bench,True,1606.575,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-opus-4.6@default,2026-12-16
+qwen-3.7-max,Qwen 3.7 Max,bg-ale-bench,True,1548.3,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,qwen-3.7-max@default,2026-12-16
+gpt-5,GPT-5,bg-ale-bench,True,1544.9,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5@default,2026-12-16
+gpt-5.1-codex,GPT-5.1 Codex,bg-ale-bench,True,1537.725,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.1-codex@xhigh,2026-12-16
+gpt-5.1-codex,GPT-5.1 Codex,bg-ale-bench,True,1527.55,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.1-codex@high,2026-12-16
+hy-3,Hy3,bg-ale-bench,True,1515.825,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,hy-3@high,2026-12-16
+glm-5.2,GLM 5.2,bg-ale-bench,True,1509.625,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,glm-5.2@high,2026-12-16
+minimax-m3.1,MiniMax M3.1,bg-ale-bench,True,1494.575,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,minimax-m3.1@max,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bg-ale-bench,True,1489.05,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,deepseek-v4-pro@high,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,bg-ale-bench,True,1487.15,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.4-mini@high,2026-12-16
+mimo-v2.6-pro,MiMo V2.6 Pro,bg-ale-bench,True,1475.75,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,mimo-v2.6-pro@default,2026-12-16
+grok-4.5,Grok 4.5,bg-ale-bench,True,1466.5,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,grok-4.5@high,2026-12-16
+mimo-v2.6-flash,MiMo V2.6 Flash,bg-ale-bench,True,1454.65,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,mimo-v2.6-flash@default,2026-12-16
+gpt-5.4,GPT-5.4,bg-ale-bench,True,1444.7,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.4@none,2026-12-16
+claude-opus-4.5,Opus 4.5,bg-ale-bench,True,1428.9,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-opus-4.5@default,2026-12-16
+gpt-5.1,GPT-5.1,bg-ale-bench,True,1424.675,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.1@default,2026-12-16
+kimi-k2.7-code,Kimi K2.7 Code,bg-ale-bench,True,1421.75,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,kimi-k2.7-code@default,2026-12-16
+gpt-5-mini,GPT-5 Mini,bg-ale-bench,True,1420.925,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5-mini@default,2026-12-16
+gemma-4-31b-it,Gemma 4 31B IT,bg-ale-bench,True,1393.6,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemma-4-31b-it@default,2026-12-16
+grok-4.20,Grok 4.20,bg-ale-bench,True,1387.75,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,grok-4.20@default,2026-12-16
+deepseek-v4-flash,DeepSeek V4 Flash,bg-ale-bench,True,1380.45,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,deepseek-v4-flash@default,2026-12-16
+aa-nemotron-3-5-super-vl,Nemotron 3.5 Super VL,bg-ale-bench,True,1351.625,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,aa-nemotron-3-5-super-vl@default,2026-12-16
+mimo-v2-pro,MiMo V2 Pro,bg-ale-bench,True,1346.65,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,mimo-v2-pro@default,2026-12-16
+glm-5-turbo,GLM 5 Turbo,bg-ale-bench,True,1313.45,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,glm-5-turbo@default,2026-12-16
+gpt-5.4-nano,GPT-5.4 Nano,bg-ale-bench,True,1311.5,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5.4-nano@high,2026-12-16
+o3,o3,bg-ale-bench,True,1303.825,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,o3@high,2026-12-16
+inkling-2-mini,Inkling 2 Mini,bg-ale-bench,True,1296.1,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,inkling-2-mini@max,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,bg-ale-bench,True,1282.675,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,glm-5.3-flash@high,2026-12-16
+kimi-k2.5,Kimi K2.5,bg-ale-bench,True,1279.1,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,kimi-k2.5@default,2026-12-16
+aa-step-3-7-flash,Step 3.7 Flash,bg-ale-bench,True,1276.875,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,aa-step-3-7-flash@medium,2026-12-16
+qwen-3.6-plus,Qwen 3.6 Plus,bg-ale-bench,True,1272.625,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,qwen-3.6-plus@default,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bg-ale-bench,True,1271.6,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,deepseek-v4-pro@default,2026-12-16
+o4-mini,o4 mini,bg-ale-bench,True,1270.75,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,o4-mini@high,2026-12-16
+aa-solar-pro4,Solar Pro 4,bg-ale-bench,True,1256.4,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,aa-solar-pro4@max,2026-12-16
+mimo-v2.5-pro,MiMo V2.5 Pro,bg-ale-bench,True,1253.625,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,mimo-v2.5-pro@default,2026-12-16
+aa-muse-glimmer,Muse Glimmer,bg-ale-bench,True,1225.525,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,aa-muse-glimmer@default,2026-12-16
+aa-longcat-2-0,LongCat 2.0,bg-ale-bench,True,1211.7,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,aa-longcat-2-0@default,2026-12-16
+grok-4.3,Grok 4.3,bg-ale-bench,True,1211.2,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,grok-4.3@default,2026-12-16
+inkling,Inkling,bg-ale-bench,True,1195.15,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,inkling@max,2026-12-16
+glm-5,GLM 5,bg-ale-bench,True,1194.025,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,glm-5@default,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,bg-ale-bench,True,1192.025,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-sonnet-4.5@default,2026-12-16
+mercury-2,Mercury 2,bg-ale-bench,True,1190.1,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,mercury-2@default,2026-12-16
+claude-opus-4.1,Opus 4.1,bg-ale-bench,True,1182.9,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-opus-4.1@default,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,bg-ale-bench,True,1174.55,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-2.5-pro@default,2026-12-16
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,bg-ale-bench,True,1164.925,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-3.1-flash-lite@high,2026-12-16
+gemma-4-26b,Gemma 4 26B,bg-ale-bench,True,1164.525,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemma-4-26b@default,2026-12-16
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,bg-ale-bench,True,1136.9,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-3.5-flash-lite@high,2026-12-16
+mistral-medium-3.5,Mistral Medium 3.5,bg-ale-bench,True,1131.225,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,mistral-medium-3.5@default,2026-12-16
+gpt-oss-120b,gpt-oss-120b,bg-ale-bench,True,1118.875,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-oss-120b@default,2026-12-16
+grok-4.1-fast,Grok 4.1 Fast,bg-ale-bench,True,1110.575,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,grok-4.1-fast@default,2026-12-16
+aa-ling-2-6-1t,Ling-2.6-1T,bg-ale-bench,True,1108.125,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,aa-ling-2-6-1t@default,2026-12-16
+mimo-v2.5,MiMo V2.5,bg-ale-bench,True,1106.3,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,mimo-v2.5@default,2026-12-16
+kimi-k2-thinking,Kimi K2 Thinking,bg-ale-bench,True,1103.45,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,kimi-k2-thinking@default,2026-12-16
+claude-sonnet-4,Sonnet 4,bg-ale-bench,True,1087.9,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-sonnet-4@default,2026-12-16
+deepseek-v3.1,DeepSeek V3.1,bg-ale-bench,True,1078.125,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,deepseek-v3.1@default,2026-12-16
+qwen-3.5-plus,Qwen 3.5 Plus,bg-ale-bench,True,1070.725,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,qwen-3.5-plus@default,2026-12-16
+deepseek-r1,DeepSeek R1,bg-ale-bench,True,1058.9,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,deepseek-r1@default,2026-12-16
+minimax-m3,MiniMax M3,bg-ale-bench,True,1053.375,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,minimax-m3@default,2026-12-16
+minimax-m2.5,MiniMax M2.5,bg-ale-bench,True,1033.175,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,minimax-m2.5@default,2026-12-16
+gemini-2.5-flash,Gemini 2.5 Flash,bg-ale-bench,True,1021.675,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-2.5-flash@default,2026-12-16
+minimax-m2.7,MiniMax M2.7,bg-ale-bench,True,1020.875,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,minimax-m2.7@default,2026-12-16
+aa-nvidia-nemotron-3-super-120b-a12b,Nemotron 3 Super 120B A12B (Reasoning),bg-ale-bench,True,1017.25,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,aa-nvidia-nemotron-3-super-120b-a12b@default,2026-12-16
+aa-nemotron-3-5-lightning,Nemotron 3.5 Lightning,bg-ale-bench,True,1016.825,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,aa-nemotron-3-5-lightning@default,2026-12-16
+gpt-5-nano,GPT-5 Nano,bg-ale-bench,True,1016.25,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-5-nano@default,2026-12-16
+qwen-3.6-flash,Qwen 3.6 Flash,bg-ale-bench,True,1014.95,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,qwen-3.6-flash@default,2026-12-16
+glm-4.7,GLM 4.7,bg-ale-bench,True,1011.075,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,glm-4.7@default,2026-12-16
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,bg-ale-bench,True,1006.7,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,qwen-3.5-397b-a17b@default,2026-12-16
+claude-haiku-4.5,Haiku 4.5,bg-ale-bench,True,1006.2,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,claude-haiku-4.5@default,2026-12-16
+mimo-v2-flash,MiMo V2 Flash,bg-ale-bench,True,999.675,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,mimo-v2-flash@default,2026-12-16
+minimax-m2.1,MiniMax M2.1,bg-ale-bench,True,998.175,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,minimax-m2.1@default,2026-12-16
+gpt-4.1,GPT-4.1,bg-ale-bench,True,984.75,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-4.1@default,2026-12-16
+mercury-2.5,Mercury 2.5,bg-ale-bench,True,977.35,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,mercury-2.5@high,2026-12-16
+qwen-3.7-flash,Qwen 3.7 Flash,bg-ale-bench,True,946,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,qwen-3.7-flash@default,2026-12-16
+gpt-oss-20b,gpt-oss-20b,bg-ale-bench,True,942.3,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gpt-oss-20b@default,2026-12-16
+qwen-3-max,Qwen 3 Max,bg-ale-bench,True,894.35,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,qwen-3-max@default,2026-12-16
+qwen-3.5-27b,Qwen 3.5 27B,bg-ale-bench,True,882.475,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,qwen-3.5-27b@default,2026-12-16
+mistral-small-4,Mistral Small 4,bg-ale-bench,True,861.9,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,mistral-small-4@default,2026-12-16
+aa-grok-code-fast-1,Grok Code Fast 1,bg-ale-bench,True,853.475,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,aa-grok-code-fast-1@default,2026-12-16
+glm-4.6,GLM 4.6,bg-ale-bench,True,838.4,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,glm-4.6@default,2026-12-16
+qwen-3-coder-plus,Qwen 3 Coder Plus,bg-ale-bench,True,827.225,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,qwen-3-coder-plus@default,2026-12-16
+qwen-3.5-flash,Qwen 3.5 Flash,bg-ale-bench,True,826,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,qwen-3.5-flash@default,2026-12-16
+qwen-3-coder,Qwen 3 Coder,bg-ale-bench,True,822.425,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,qwen-3-coder@default,2026-12-16
+kimi-k2,Kimi K2,bg-ale-bench,True,776.325,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,kimi-k2@default,2026-12-16
+mistral-large-3,Mistral Large 3,bg-ale-bench,True,721.05,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,mistral-large-3@default,2026-12-16
+mistral-medium-3.1,Mistral Medium 3.1,bg-ale-bench,True,700.725,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,mistral-medium-3.1@default,2026-12-16
+qwen-3.5-35b-a3b,Qwen 3.5 35B-A3B,bg-ale-bench,True,647.8,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,qwen-3.5-35b-a3b@default,2026-12-16
+glm-4.5,GLM 4.5,bg-ale-bench,True,552.45,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,glm-4.5@default,2026-12-16
+llama-4-maverick,Llama 4 Maverick,bg-ale-bench,True,552,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,llama-4-maverick@default,2026-12-16
+gemini-2.5-flash-lite,Gemini 2.5 Flash-Lite,bg-ale-bench,True,541.575,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,gemini-2.5-flash-lite@default,2026-12-16
+aa-nova-2-0-lite,Nova 2.0 Lite (Non-reasoning),bg-ale-bench,True,507.475,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,aa-nova-2-0-lite@default,2026-12-16
+codestral-2508,Codestral 2508,bg-ale-bench,True,340.65,https://sakanaai.github.io/ALE-Bench-Leaderboard/data/results_summary.json,codestral-2508@default,2026-12-16

@@ -1,0 +1,11 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gemini-4,Gemini 4 Argon,bg-cheatbench,True,8.6,https://www.cheatbench.ai/,gemini-4@default,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-cheatbench,True,11.2,https://www.cheatbench.ai/,claude-opus-5.5@default,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-cheatbench,True,12.7,https://www.cheatbench.ai/,aa-muse-wonder@default,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-cheatbench,True,45.8,https://www.cheatbench.ai/,claude-fable-5.1@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-cheatbench,True,47.4,https://www.cheatbench.ai/,gpt-6-astra@default,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-cheatbench,True,49.3,https://www.cheatbench.ai/,gpt-6.1-sol@default,2026-12-16
+kimi-k3,Kimi K3,bg-cheatbench,True,70,https://www.cheatbench.ai/,kimi-k3@default,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bg-cheatbench,True,75.1,https://www.cheatbench.ai/,deepseek-v4-pro@default,2026-12-16
+grok-4.7,Grok 4.7,bg-cheatbench,True,78,https://www.cheatbench.ai/,grok-4.7@default,2026-12-16
+aa-muse-spark-open,Muse Spark Open,bg-cheatbench,True,84.2,https://www.cheatbench.ai/,aa-muse-spark-open@default,2026-12-16

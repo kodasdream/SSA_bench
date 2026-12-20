@@ -1,0 +1,50 @@
+modelId,model,benchmarkId,effortUnstated,value,rank,sourceUrl,variantId,observedAt
+claude-opus-5.5,Opus 5.5,bg-dayjob-healthcare,True,48.3,1,https://surgehq.ai/benchmarks/dayjob-healthcare,claude-opus-5.5@default,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-dayjob-healthcare,True,47.2,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gemini-4-neon@high,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-dayjob-healthcare,True,45,1,https://surgehq.ai/benchmarks/dayjob-healthcare,claude-fable-5.2@default,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-dayjob-healthcare,True,35.2,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gemini-4-carbon@high,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-dayjob-healthcare,True,34.4,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gpt-6.2-astra@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-dayjob-healthcare,True,34,1,https://surgehq.ai/benchmarks/dayjob-healthcare,claude-sonnet-5.5@default,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-dayjob-healthcare,True,31.2,1,https://surgehq.ai/benchmarks/dayjob-healthcare,claude-fable-5.1@default,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-dayjob-healthcare,True,31.2,1,https://surgehq.ai/benchmarks/dayjob-healthcare,aa-muse-wonder@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-dayjob-healthcare,True,28.4,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gpt-6-astra@max,2026-12-16
+grok-4.7,Grok 4.7,bg-dayjob-healthcare,True,27.6,1,https://surgehq.ai/benchmarks/dayjob-healthcare,grok-4.7@xhigh,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-dayjob-healthcare,True,25.2,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gpt-6.1-sol@max,2026-12-16
+qwen-4-max,Qwen 4 Max,bg-dayjob-healthcare,True,24.4,1,https://surgehq.ai/benchmarks/dayjob-healthcare,qwen-4-max@default,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-dayjob-healthcare,True,24,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gemini-4-hydrogen@xhigh,2026-12-16
+gemini-4,Gemini 4 Argon,bg-dayjob-healthcare,True,23.6,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gemini-4@high,2026-12-16
+claude-opus-5,Opus 5,bg-dayjob-healthcare,True,22,1,https://surgehq.ai/benchmarks/dayjob-healthcare,claude-opus-5@default,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-dayjob-healthcare,True,22,1,https://surgehq.ai/benchmarks/dayjob-healthcare,muse-spark-1.3@default,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-dayjob-healthcare,True,17.2,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gpt-6.2-sol@max,2026-12-16
+aa-muse-ember,Muse Ember 1.0,bg-dayjob-healthcare,True,17.2,1,https://surgehq.ai/benchmarks/dayjob-healthcare,aa-muse-ember@max,2026-12-16
+grok-4.6,Grok 4.6,bg-dayjob-healthcare,True,14.800000000000002,1,https://surgehq.ai/benchmarks/dayjob-healthcare,grok-4.6@xhigh,2026-12-16
+claude-fable-5,Fable 5,bg-dayjob-healthcare,True,11.2,1,https://surgehq.ai/benchmarks/dayjob-healthcare,claude-fable-5@default,2026-12-16
+inkling-2-small,Inkling 2 Small,bg-dayjob-healthcare,True,11.2,1,https://surgehq.ai/benchmarks/dayjob-healthcare,inkling-2-small@xhigh,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-dayjob-healthcare,True,8.8,1,https://surgehq.ai/benchmarks/dayjob-healthcare,kimi-k3.1@max,2026-12-16
+muse-spark-1.2,Muse Spark 1.2,bg-dayjob-healthcare,True,8.8,1,https://surgehq.ai/benchmarks/dayjob-healthcare,muse-spark-1.2@default,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-dayjob-healthcare,True,7.200000000000001,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gpt-6-sol@max,2026-12-16
+hy-4,Hy4,bg-dayjob-healthcare,True,7.200000000000001,1,https://surgehq.ai/benchmarks/dayjob-healthcare,hy-4@high,2026-12-16
+hy-4-preview,Hy4 preview,bg-dayjob-healthcare,True,6.4,1,https://surgehq.ai/benchmarks/dayjob-healthcare,hy-4-preview@high,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-dayjob-healthcare,True,6,1,https://surgehq.ai/benchmarks/dayjob-healthcare,deepseek-v4.1-flash-1017@max,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-dayjob-healthcare,True,4.8,1,https://surgehq.ai/benchmarks/dayjob-healthcare,qwen-3.8-max@default,2026-12-16
+glm-5.3,GLM 5.3,bg-dayjob-healthcare,True,4.4,1,https://surgehq.ai/benchmarks/dayjob-healthcare,glm-5.3@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-dayjob-healthcare,True,4.4,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gpt-5.6-sol@max,2026-12-16
+kimi-k3,Kimi K3,bg-dayjob-healthcare,True,4,1,https://surgehq.ai/benchmarks/dayjob-healthcare,kimi-k3@max,2026-12-16
+minimax-m3.1,MiniMax M3.1,bg-dayjob-healthcare,True,4,1,https://surgehq.ai/benchmarks/dayjob-healthcare,minimax-m3.1@max,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-dayjob-healthcare,True,3.6000000000000005,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gpt-5.6-terra@xhigh,2026-12-16
+mistral-large-4,Mistral Large 4,bg-dayjob-healthcare,True,3.6000000000000005,1,https://surgehq.ai/benchmarks/dayjob-healthcare,mistral-large-4@high,2026-12-16
+claude-sonnet-5,Sonnet 5,bg-dayjob-healthcare,True,2.8,1,https://surgehq.ai/benchmarks/dayjob-healthcare,claude-sonnet-5@default,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,bg-dayjob-healthcare,True,2.4,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gemini-3.7-flash@high,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-dayjob-healthcare,True,2,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gemini-3.8-flash@high,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bg-dayjob-healthcare,True,1.6,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gpt-5.6-luna@max,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bg-dayjob-healthcare,True,1.2,1,https://surgehq.ai/benchmarks/dayjob-healthcare,deepseek-v4-pro@max,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,bg-dayjob-healthcare,True,1.2,1,https://surgehq.ai/benchmarks/dayjob-healthcare,glm-5.3-flash@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-dayjob-healthcare,True,1.2,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gpt-6-luna@max,2026-12-16
+hy-3,Hy3,bg-dayjob-healthcare,True,1.2,1,https://surgehq.ai/benchmarks/dayjob-healthcare,hy-3@high,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-dayjob-healthcare,True,0.4,1,https://surgehq.ai/benchmarks/dayjob-healthcare,gemini-3.1-pro@default,2026-12-16
+inkling,Inkling,bg-dayjob-healthcare,True,0.4,1,https://surgehq.ai/benchmarks/dayjob-healthcare,inkling@max,2026-12-16
+aa-nvidia-nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra 550B A55B,bg-dayjob-healthcare,True,0.4,1,https://surgehq.ai/benchmarks/dayjob-healthcare,aa-nvidia-nemotron-3-ultra-550b-a55b@max,2026-12-16
+deepseek-v4-flash,DeepSeek V4 Flash,bg-dayjob-healthcare,True,0,1,https://surgehq.ai/benchmarks/dayjob-healthcare,deepseek-v4-flash@default,2026-12-16
+kimi-k2.7-code,Kimi K2.7 Code,bg-dayjob-healthcare,True,0,1,https://surgehq.ai/benchmarks/dayjob-healthcare,kimi-k2.7-code@max,2026-12-16
+mistral-large-3,Mistral Large 3,bg-dayjob-healthcare,True,0,1,https://surgehq.ai/benchmarks/dayjob-healthcare,mistral-large-3@default,2026-12-16
+aa-muse-glimmer,Muse Glimmer,bg-dayjob-healthcare,True,0,1,https://surgehq.ai/benchmarks/dayjob-healthcare,aa-muse-glimmer@default,2026-12-16

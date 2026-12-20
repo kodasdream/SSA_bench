@@ -1,0 +1,13 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gpt-3.5,GPT-3.5,bg-openbookqa,True,86,https://epoch.ai/data/external_benchmarks/open_book_qa.csv,gpt-3.5@default,2026-12-16
+aa-mixtral-8x7b-instruct,Mixtral 8x7B Instruct,bg-openbookqa,True,85.8,https://epoch.ai/data/external_benchmarks/open_book_qa.csv,aa-mixtral-8x7b-instruct@default,2026-12-16
+llama-3-8b,Llama 3 8b,bg-openbookqa,True,82.6,https://epoch.ai/data/external_benchmarks/open_book_qa.csv,llama-3-8b@default,2026-12-16
+mistral,Mistral,bg-openbookqa,True,79.80000000000001,https://epoch.ai/data/external_benchmarks/open_book_qa.csv,mistral@default,2026-12-16
+llama-2-70b,Llama 2 70b,bg-openbookqa,True,60.199999999999996,https://epoch.ai/data/external_benchmarks/open_book_qa.csv,llama-2-70b@default,2026-12-16
+llama-6-5b,Llama 6 5b,bg-openbookqa,True,60.199999999999996,https://epoch.ai/data/external_benchmarks/open_book_qa.csv,llama-6-5b@default,2026-12-16
+llama-2-7b,Llama 2 7b,bg-openbookqa,True,58.599999999999994,https://epoch.ai/data/external_benchmarks/open_book_qa.csv,llama-2-7b@default,2026-12-16
+llama-3-3b,Llama 3 3b,bg-openbookqa,True,58.599999999999994,https://epoch.ai/data/external_benchmarks/open_book_qa.csv,llama-3-3b@default,2026-12-16
+llama-2-34b,Llama 2 34b,bg-openbookqa,True,58.199999999999996,https://epoch.ai/data/external_benchmarks/open_book_qa.csv,llama-2-34b@default,2026-12-16
+llama-2-13b,Llama 2 13b,bg-openbookqa,True,56.99999999999999,https://epoch.ai/data/external_benchmarks/open_book_qa.csv,llama-2-13b@default,2026-12-16
+llama-1-3b,Llama 1 3b,bg-openbookqa,True,56.39999999999999,https://epoch.ai/data/external_benchmarks/open_book_qa.csv,llama-1-3b@default,2026-12-16
+gpt-2,GPT-2,bg-openbookqa,True,22.400000000000002,https://epoch.ai/data/external_benchmarks/open_book_qa.csv,gpt-2@default,2026-12-16

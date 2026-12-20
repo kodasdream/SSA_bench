@@ -1,0 +1,29 @@
+modelId,model,benchmarkId,value,sourceUrl,note,variantId,observedAt
+claude-fable-5.2,Fable 5.2,bg-sudo-l7,52.2,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Claude Fable 5.2 (Adaptive/Max),claude-fable-5.2@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-sudo-l7,50.6,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Claude Sonnet 5.5 (Adaptive/Max),claude-sonnet-5.5@max,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-sudo-l7,46.1,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Claude Opus 5.5 (Adaptive/Max),claude-opus-5.5@max,2026-12-16
+gpt-6.3-astra,GPT-6.3 Astra,bg-sudo-l7,39.4,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: GPT 6.3 Astra (Max reasoning),gpt-6.3-astra@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-sudo-l7,38.3,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: GPT 6.2 Astra (Max reasoning),gpt-6.2-astra@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-sudo-l7,38.3,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Gemini 4 Neon (High reasoning),gemini-4-neon@high,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-sudo-l7,36.1,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: GPT 6.2 Sol (Max reasoning),gpt-6.2-sol@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-sudo-l7,33.9,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: GPT 6.1 Sol (Max reasoning),gpt-6.1-sol@max,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-sudo-l7,32.2,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Claude Fable 5.1 (Adaptive/Max),claude-fable-5.1@max,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-sudo-l7,31.7,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Gemini 4 Hydrogen (xHigh reasoning),gemini-4-hydrogen@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-sudo-l7,31.1,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: GPT 6 Astra (Max reasoning),gpt-6-astra@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-sudo-l7,30.6,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Gemini 4 Carbon (High reasoning),gemini-4-carbon@high,2026-12-16
+hy-4,Hy4,bg-sudo-l7,25.6,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Hy Hy4 (High reasoning),hy-4@high,2026-12-16
+qwen-4-max,Qwen 4 Max,bg-sudo-l7,22.8,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Qwen 4 Max (xHigh reasoning),qwen-4-max@xhigh,2026-12-16
+minimax-m3.1,MiniMax M3.1,bg-sudo-l7,18.9,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: MiniMax M3.1 Flash (Max reasoning),minimax-m3.1@max,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-sudo-l7,16.7,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Qwen 3.8 Max (xHigh reasoning),qwen-3.8-max@xhigh,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-sudo-l7,16.7,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Kimi K3.1 Pro (Max reasoning),kimi-k3.1@max,2026-12-16
+gemini-4,Gemini 4 Argon,bg-sudo-l7,16.1,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Gemini 4 Argon (High reasoning),gemini-4@high,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-sudo-l7,16.1,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Muse Wonder 1.0 (Max reasoning),aa-muse-wonder@max,2026-12-16
+hy-4-preview,Hy4 preview,bg-sudo-l7,15.6,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Hy Hy4 Preview (High reasoning),hy-4-preview@high,2026-12-16
+inkling-2-small,Inkling 2 Small,bg-sudo-l7,14.1,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Inkling 2 Small (xHigh reasoning),inkling-2-small@xhigh,2026-12-16
+mistral-large-4,Mistral Large 4,bg-sudo-l7,13.9,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Mistral Large 4 (High reasoning),mistral-large-4@high,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-sudo-l7,12.8,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Muse Spark 1.3 (Max reasoning),muse-spark-1.3@max,2026-12-16
+kimi-k3,Kimi K3,bg-sudo-l7,12.2,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Kimi K3 (Max reasoning),kimi-k3@max,2026-12-16
+grok-4.7,Grok 4.7,bg-sudo-l7,12.2,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Grok 4.7 (xHigh reasoning),grok-4.7@xhigh,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-sudo-l7,10.6,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Gemini 3.8 Flash (High reasoning),gemini-3.8-flash@high,2026-12-16
+aa-amazon-ergo,Amazon Ergo,bg-sudo-l7,9.7,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: Ergo 1.0 (Max reasoning),aa-amazon-ergo@max,2026-12-16
+glm-5.3,GLM 5.3,bg-sudo-l7,9.4,https://surgehq.ai/benchmarks/sudo-l7,Published configuration: GLM 5.3 (Max reasoning),glm-5.3@max,2026-12-16

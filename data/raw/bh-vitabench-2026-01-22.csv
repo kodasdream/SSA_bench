@@ -1,0 +1,17 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+gemini-3-flash,Gemini 3 Flash,bh-vitabench-2026-01-22,32.5,https://vitabench.github.io/,gemini-3-flash@high,2026-12-16,
+gemini-3-pro,Gemini 3 Pro,bh-vitabench-2026-01-22,31.5,https://vitabench.github.io/,gemini-3-pro@high,2026-12-16,
+claude-opus-4.5,Opus 4.5,bh-vitabench-2026-01-22,28.5,https://vitabench.github.io/,claude-opus-4.5@max,2026-12-16,effort unspecified; attributed to max
+o3,o3,bh-vitabench-2026-01-22,26.3,https://vitabench.github.io/,o3@high,2026-12-16,
+gpt-5.2,GPT-5.2,bh-vitabench-2026-01-22,24.3,https://vitabench.github.io/,gpt-5.2@xhigh,2026-12-16,
+deepseek-v3.2,DeepSeek V3.2,bh-vitabench-2026-01-22,24,https://vitabench.github.io/,deepseek-v3.2@high,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4.5,Sonnet 4.5,bh-vitabench-2026-01-22,23.5,https://vitabench.github.io/,claude-sonnet-4.5@high,2026-12-16,effort unspecified; attributed to max
+o4-mini,o4 mini,bh-vitabench-2026-01-22,19.5,https://vitabench.github.io/,o4-mini@high,2026-12-16,
+glm-4.7,GLM 4.7,bh-vitabench-2026-01-22,18.3,https://vitabench.github.io/,glm-4.7@none,2026-12-16,effort unspecified; attributed to max
+qwen-3-235b-a22b,Qwen 3 235B-A22B,bh-vitabench-2026-01-22,14.5,https://vitabench.github.io/,qwen-3-235b-a22b@xhigh,2026-12-16,effort unspecified; attributed to max
+kimi-k2-thinking,Kimi K2 Thinking,bh-vitabench-2026-01-22,12.8,https://vitabench.github.io/,kimi-k2-thinking@default,2026-12-16,
+qwen-3-32b,Qwen 3 32B,bh-vitabench-2026-01-22,5.3,https://vitabench.github.io/,qwen-3-32b@none,2026-12-16,effort unspecified; attributed to max
+gemini-3-pro,Gemini 3 Pro,bh-vitabench-2026-01-22,30,https://vitabench.github.io/,gemini-3-pro@low,2026-12-16,
+qwen-3-max,Qwen 3 Max,bh-vitabench-2026-01-22,14.3,https://vitabench.github.io/,qwen-3-max@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2-0905,Kimi K2 0905,bh-vitabench-2026-01-22,11.5,https://vitabench.github.io/,kimi-k2-0905@default,2026-12-16,
+gpt-5.2,GPT-5.2,bh-vitabench-2026-01-22,0.8,https://vitabench.github.io/,gpt-5.2@none,2026-12-16,

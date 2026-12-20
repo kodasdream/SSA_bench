@@ -1,0 +1,18 @@
+modelId,model,harness,sourceUrl,benchmarkId,value,note,variantId,observedAt
+gpt-6.2-sol,GPT-6.2 Sol,Codex,https://frontier-rsi.org/,frontier-rsi-kernels,25.71,avg@4 over 9 Kernels tasks,gpt-6.2-sol@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,Antigravity CLI,https://frontier-rsi.org/,frontier-rsi-kernels,53.99,avg@4 over 9 Kernels tasks,gemini-4-neon@xhigh,2026-12-16
+claude-fable-5.2,Fable 5.2,Claude Code,https://frontier-rsi.org/,frontier-rsi-kernels,30.71,avg@4 over 9 Kernels tasks,claude-fable-5.2@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,Codex,https://frontier-rsi.org/,frontier-rsi-kernels,23.2,avg@4 over 9 Kernels tasks,gpt-6.1-sol@max,2026-12-16
+glm-5.4,GLM 5.4,Claude Code,https://frontier-rsi.org/,frontier-rsi-kernels,23.6,avg@4 over 9 Kernels tasks,glm-5.4@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,Codex,https://frontier-rsi.org/,frontier-rsi-kernels,28.97,avg@4 over 9 Kernels tasks,gpt-6-astra@max,2026-12-16
+claude-opus-5.5,Opus 5.5,Claude Code,https://frontier-rsi.org/,frontier-rsi-kernels,44.89,avg@4 over 9 Kernels tasks,claude-opus-5.5@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,Antigravity CLI,https://frontier-rsi.org/,frontier-rsi-kernels,52.05,avg@4 over 9 Kernels tasks,gemini-4-carbon@high,2026-12-16
+gemini-4,Gemini 4 Argon,Antigravity CLI,https://frontier-rsi.org/,frontier-rsi-kernels,35.76,avg@4 over 9 Kernels tasks,gemini-4@high,2026-12-16
+grok-4.7,Grok 4.7,Grok Build,https://frontier-rsi.org/,frontier-rsi-kernels,9.85,avg@4 over 9 Kernels tasks,grok-4.7@xhigh,2026-12-16
+minimax-m4,MiniMax M4,Claude Code,https://frontier-rsi.org/,frontier-rsi-kernels,24.2,avg@4 over 9 Kernels tasks,minimax-m4@max,2026-12-16
+aa-muse-wonder,Muse Wonder,Muse Code,https://frontier-rsi.org/,frontier-rsi-kernels,16.64,avg@4 over 9 Kernels tasks,aa-muse-wonder@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,Claude Code,https://frontier-rsi.org/,frontier-rsi-kernels,19.02,avg@4 over 9 Kernels tasks,kimi-k3.1@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,Codex,https://frontier-rsi.org/,frontier-rsi-kernels,28.99,avg@4 over 9 Kernels tasks,gpt-6.2-astra@max,2026-12-16
+inkling-2-small,Inkling 2 Small,mini-swe-agent,https://frontier-rsi.org/,frontier-rsi-kernels,14.73,avg@4 over 9 Kernels tasks,inkling-2-small@max,2026-12-16
+glm-5.3,GLM 5.3,Claude Code,https://frontier-rsi.org/,frontier-rsi-kernels,16.04,avg@4 over 9 Kernels tasks,glm-5.3@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,Claude Code,https://frontier-rsi.org/,frontier-rsi-kernels,17.22,avg@4 over 9 Kernels tasks,deepseek-v4.1-flash@max,2026-12-16

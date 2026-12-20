@@ -1,0 +1,90 @@
+modelId,model,value,sourceUrl,note,benchmarkId,variantId,observedAt
+gemini-4-carbon,Gemini 4 Carbon,60.4,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gemini-4-carbon@high,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,60.1,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gemini-4-carbon@medium,2026-12-16
+claude-fable-5.2,Fable 5.2,60,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-fable-5.2@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,58.6,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gemini-4-carbon@low,2026-12-16
+claude-opus-5.5,Opus 5.5,57.8,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-opus-5.5@max,2026-12-16
+claude-fable-5.2,Fable 5.2,56.9,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-fable-5.2@high,2026-12-16
+claude-fable-5.2,Fable 5.2,56.3,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-fable-5.2@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,56,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-opus-5.5@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,56,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-opus-5.5@high,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,55.5,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-sonnet-5.5@max,2026-12-16
+claude-fable-5.2,Fable 5.2,54.8,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-fable-5.2@medium,2026-12-16
+claude-fable-5.2,Fable 5.2,53.2,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-fable-5.2@low,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,53.1,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-sonnet-5.5@xhigh,2026-12-16
+gemini-4,Gemini 4 Argon,52.9,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gemini-4@high,2026-12-16
+gemini-4,Gemini 4 Argon,52.8,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gemini-4@medium,2026-12-16
+claude-opus-5.5,Opus 5.5,52.5,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-opus-5.5@medium,2026-12-16
+claude-fable-5.1,Fable 5.1,51.8,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-fable-5.1@max,2026-12-16
+claude-fable-5.1,Fable 5.1,51.6,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-fable-5.1@xhigh,2026-12-16
+gemini-4,Gemini 4 Argon,50.6,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gemini-4@low,2026-12-16
+aa-muse-wonder,Muse Wonder,50.4,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,aa-muse-wonder@max,2026-12-16
+claude-fable-5.1,Fable 5.1,49.2,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-fable-5.1@high,2026-12-16
+claude-haiku-5.5,Haiku 5.5,48.4,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-haiku-5.5@max,2026-12-16
+aa-muse-wonder,Muse Wonder,48.2,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,aa-muse-wonder@xhigh,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,47.8,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-sonnet-5.5@high,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,47.7,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,deepseek-v4.1-flash-1017@max,2026-12-16
+claude-fable-5.1,Fable 5.1,46.8,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-fable-5.1@medium,2026-12-16
+claude-opus-5,Opus 5,46.6,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-opus-5@max,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,46.3,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,deepseek-v4.1-flash-1017@medium,2026-12-16
+grok-4.7,Grok 4.7,46.3,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,grok-4.7@xhigh,2026-12-16
+aa-muse-wonder,Muse Wonder,46.1,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,aa-muse-wonder@high,2026-12-16
+claude-opus-5,Opus 5,46.1,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-opus-5@xhigh,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,45.6,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,deepseek-v4.1-flash-1017@high,2026-12-16
+aa-muse-wonder,Muse Wonder,45.2,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,aa-muse-wonder@medium,2026-12-16
+claude-fable-5.1,Fable 5.1,45.1,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-fable-5.1@low,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,44.9,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,deepseek-v4.1-flash-1017@low,2026-12-16
+claude-opus-5,Opus 5,44.7,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-opus-5@high,2026-12-16
+claude-haiku-5.5,Haiku 5.5,44.3,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-haiku-5.5@xhigh,2026-12-16
+grok-4.7,Grok 4.7,43.9,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,grok-4.7@high,2026-12-16
+claude-opus-5.5,Opus 5.5,43.7,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-opus-5.5@low,2026-12-16
+claude-opus-5,Opus 5,43.3,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-opus-5@medium,2026-12-16
+glm-5.3,GLM 5.3,42.6,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,glm-5.3@max,2026-12-16
+claude-haiku-5.5,Haiku 5.5,42.3,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-haiku-5.5@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,41.7,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-sol@max,2026-12-16
+aa-muse-wonder,Muse Wonder,41.7,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,aa-muse-wonder@low,2026-12-16
+grok-4.7,Grok 4.7,41.6,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,grok-4.7@medium,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,41.6,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,muse-spark-1.3@max,2026-12-16
+grok-4.6,Grok 4.6,41.4,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,grok-4.6@xhigh,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,41.3,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-terra@max,2026-12-16
+claude-opus-5,Opus 5,40.7,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-opus-5@low,2026-12-16
+grok-4.6,Grok 4.6,40.4,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,grok-4.6@high,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,39.6,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gemini-3.8-flash@high,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,39.2,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-sonnet-5.5@medium,2026-12-16
+glm-5.3,GLM 5.3,38,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,glm-5.3@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,37.7,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-sol@xhigh,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,37.5,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,muse-spark-1.3@xhigh,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,37.3,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gemini-3.8-flash@medium,2026-12-16
+claude-haiku-5.5,Haiku 5.5,36.9,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-haiku-5.5@medium,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,36.8,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,glm-5.3-flash@max,2026-12-16
+grok-4.6,Grok 4.6,36.1,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,grok-4.6@medium,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,35.9,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-luna@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,35.8,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-sonnet-5.5@low,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,35.7,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-sol@high,2026-12-16
+aa-muse-wonder,Muse Wonder,34.2,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,aa-muse-wonder@minimal,2026-12-16
+claude-sonnet-5,Sonnet 5,34.1,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-sonnet-5@max,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,33.6,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-terra@xhigh,2026-12-16
+grok-4.6,Grok 4.6,33.4,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,grok-4.6@low,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,33.4,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,muse-spark-1.3@high,2026-12-16
+glm-5.3,GLM 5.3,33.3,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,glm-5.3@low,2026-12-16
+grok-4.7,Grok 4.7,33.1,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,grok-4.7@low,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,33,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-luna@xhigh,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,32.6,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,muse-spark-1.3@medium,2026-12-16
+claude-sonnet-5,Sonnet 5,32,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-sonnet-5@xhigh,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,31.1,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,glm-5.3-flash@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,31.1,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-sol@medium,2026-12-16
+claude-haiku-5.5,Haiku 5.5,30.9,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-haiku-5.5@low,2026-12-16
+claude-sonnet-5,Sonnet 5,30.8,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-sonnet-5@high,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,30.7,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-terra@high,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,29.4,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-luna@high,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,29.3,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,muse-spark-1.3@low,2026-12-16
+claude-sonnet-5,Sonnet 5,28,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-sonnet-5@medium,2026-12-16
+composer-2.5,Composer 2.5,27.7,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,composer-2.5@none,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,27.6,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-terra@medium,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,26.9,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,glm-5.3-flash@low,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,25.2,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-terra@low,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,24.6,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-sol@low,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,24.3,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,muse-spark-1.3@minimal,2026-12-16
+claude-sonnet-5,Sonnet 5,24.1,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,claude-sonnet-5@low,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,22.2,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-luna@medium,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,16,https://cursor.com/cursorbench,frozen at v4.0,bh-cursorbench-4.0,gpt-5.6-luna@low,2026-12-16

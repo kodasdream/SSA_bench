@@ -1,0 +1,14 @@
+modelId,model,benchmarkId,value,sourceUrl,note,variantId,observedAt
+gpt-6.3-astra,GPT-6.3 Astra,wojak-bench-3d,1443,https://wojak-bench.dev.pion.dev/,community blind votes between figures made from the same drawing,gpt-6.3-astra@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,wojak-bench-3d,1254,https://wojak-bench.dev.pion.dev/,community blind votes between figures made from the same drawing,gpt-6.2-astra@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,wojak-bench-3d,1188,https://wojak-bench.dev.pion.dev/,community blind votes between figures made from the same drawing,gemini-4-carbon@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,wojak-bench-3d,1163,https://wojak-bench.dev.pion.dev/,community blind votes between figures made from the same drawing,gpt-6.2-sol@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,wojak-bench-3d,1039,https://wojak-bench.dev.pion.dev/,community blind votes between figures made from the same drawing,gemini-4-neon@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,wojak-bench-3d,1023,https://wojak-bench.dev.pion.dev/,community blind votes between figures made from the same drawing,gpt-6-astra@max,2026-12-16
+claude-fable-5.2,Fable 5.2,wojak-bench-3d,994,https://wojak-bench.dev.pion.dev/,community blind votes between figures made from the same drawing,claude-fable-5.2@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,wojak-bench-3d,987,https://wojak-bench.dev.pion.dev/,community blind votes between figures made from the same drawing,gpt-6.1-sol@max,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,wojak-bench-3d,960,https://wojak-bench.dev.pion.dev/,community blind votes between figures made from the same drawing,gemini-4-hydrogen@max,2026-12-16
+claude-opus-5.5,Opus 5.5,wojak-bench-3d,871,https://wojak-bench.dev.pion.dev/,community blind votes between figures made from the same drawing,claude-opus-5.5@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,wojak-bench-3d,671,https://wojak-bench.dev.pion.dev/,community blind votes between figures made from the same drawing,claude-sonnet-5.5@max,2026-12-16
+grok-4.7,Grok 4.7,wojak-bench-3d,658,https://wojak-bench.dev.pion.dev/,community blind votes between figures made from the same drawing,grok-4.7@max,2026-12-16
+glm-5.4,GLM 5.4,wojak-bench-3d,572,https://wojak-bench.dev.pion.dev/,community blind votes between figures made from the same drawing,glm-5.4@max,2026-12-16

@@ -1,0 +1,18 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-opus-5.5,Opus 5.5,bg-hermes-bench,True,76.73,https://portal.nousresearch.com/bench,claude-opus-5.5@default,2026-12-16
+grok-4.7,Grok 4.7,bg-hermes-bench,True,74.38,https://portal.nousresearch.com/bench,grok-4.7@default,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-hermes-bench,True,73.93,https://portal.nousresearch.com/bench,gpt-6.1-sol@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-hermes-bench,True,73.67,https://portal.nousresearch.com/bench,gpt-6-astra@default,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-hermes-bench,True,73.5,https://portal.nousresearch.com/bench,gpt-6-sol@default,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-hermes-bench,True,73.46,https://portal.nousresearch.com/bench,claude-sonnet-5.5@default,2026-12-16
+glm-5.3,GLM 5.3,bg-hermes-bench,True,71.82,https://portal.nousresearch.com/bench,glm-5.3@default,2026-12-16
+kimi-k3,Kimi K3,bg-hermes-bench,True,71.52,https://portal.nousresearch.com/bench,kimi-k3@default,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-hermes-bench,True,70.97,https://portal.nousresearch.com/bench,claude-haiku-5.5@default,2026-12-16
+hy-4,Hy4,bg-hermes-bench,True,70.8,https://portal.nousresearch.com/bench,hy-4@default,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-hermes-bench,True,70.74,https://portal.nousresearch.com/bench,deepseek-v4.1-flash@default,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-hermes-bench,True,70.5,https://portal.nousresearch.com/bench,qwen-3.8-max@default,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-hermes-bench,True,70.47,https://portal.nousresearch.com/bench,gpt-6-luna@default,2026-12-16
+aa-step-5,Step 5 Preview,bg-hermes-bench,True,69.2,https://portal.nousresearch.com/bench,aa-step-5@default,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,bg-hermes-bench,True,68.88,https://portal.nousresearch.com/bench,glm-5.3-flash@default,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-hermes-bench,True,62.19,https://portal.nousresearch.com/bench,gemini-3.8-flash@default,2026-12-16
+aa-ling-3-0-flash,Ling 3.0 Flash,bg-hermes-bench,True,53.83,https://portal.nousresearch.com/bench,aa-ling-3-0-flash@default,2026-12-16

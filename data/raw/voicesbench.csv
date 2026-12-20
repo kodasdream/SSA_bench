@@ -1,0 +1,8 @@
+modelId,model,benchmarkId,value,sourceUrl,note,variantId,observedAt
+claude-fable-5.2,Fable 5.2,voicesbench,64.8,https://x.com/Ananth7e/status/2131106892747514296,"Read from the chart in @Ananth7e's post. GPT-6.3 Astra, then unreleased, is first at 847.3.",claude-fable-5.2@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,voicesbench,62.2,https://x.com/Ananth7e/status/2131106892747514296,"Read from the chart in @Ananth7e's post. GPT-6.3 Astra, then unreleased, is first at 847.3.",gpt-6.2-astra@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,voicesbench,61.5,https://x.com/Ananth7e/status/2131106892747514296,"Read from the chart in @Ananth7e's post. GPT-6.3 Astra, then unreleased, is first at 847.3.",gemini-4-neon@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,voicesbench,59.1,https://x.com/Ananth7e/status/2131106892747514296,"Read from the chart in @Ananth7e's post. GPT-6.3 Astra, then unreleased, is first at 847.3.",claude-opus-5.5@max,2026-12-16
+aa-muse-wonder-full,Muse Wonder Full,voicesbench,49.9,https://x.com/Ananth7e/status/2131106892747514296,"Read from the chart in @Ananth7e's post. GPT-6.3 Astra, then unreleased, is first at 847.3.",aa-muse-wonder-full@max,2026-12-16
+minimax-m4,MiniMax M4,voicesbench,46.7,https://x.com/Ananth7e/status/2131106892747514296,"Read from the chart in @Ananth7e's post. GPT-6.3 Astra, then unreleased, is first at 847.3.",minimax-m4@max,2026-12-16
+grok-4.7,Grok 4.7,voicesbench,35.4,https://x.com/Ananth7e/status/2131106892747514296,"Read from the chart in @Ananth7e's post. GPT-6.3 Astra, then unreleased, is first at 847.3.",grok-4.7@xhigh,2026-12-16

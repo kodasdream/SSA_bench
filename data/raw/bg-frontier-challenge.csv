@@ -1,0 +1,13 @@
+modelId,model,benchmarkId,effortUnstated,value,rank,sourceUrl,variantId,observedAt
+gpt-5.6-sol,GPT-5.6 Sol,bg-frontier-challenge,True,20.6,1,https://apodexai.github.io/FrontierAgent/benchmarks/FrontierChallenge/,gpt-5.6-sol@default,2026-12-16
+grok-4.6,Grok 4.6,bg-frontier-challenge,True,20.6,2,https://apodexai.github.io/FrontierAgent/benchmarks/FrontierChallenge/,grok-4.6@default,2026-12-16
+claude-opus-5,Opus 5,bg-frontier-challenge,True,17.5,4,https://apodexai.github.io/FrontierAgent/benchmarks/FrontierChallenge/,claude-opus-5@default,2026-12-16
+kimi-k3,Kimi K3,bg-frontier-challenge,True,17.5,3,https://apodexai.github.io/FrontierAgent/benchmarks/FrontierChallenge/,kimi-k3@default,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-frontier-challenge,True,15.5,5,https://apodexai.github.io/FrontierAgent/benchmarks/FrontierChallenge/,gpt-5.6-terra@max,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-frontier-challenge,True,15.5,6,https://apodexai.github.io/FrontierAgent/benchmarks/FrontierChallenge/,qwen-3.8-max@default,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,bg-frontier-challenge,True,13.4,7,https://apodexai.github.io/FrontierAgent/benchmarks/FrontierChallenge/,deepseek-v4-pro-0813@default,2026-12-16
+aa-apodex-1-1,Apodex 1.1,bg-frontier-challenge,True,12.4,9,https://apodexai.github.io/FrontierAgent/benchmarks/FrontierChallenge/,aa-apodex-1-1@default,2026-12-16
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,bg-frontier-challenge,True,12.4,8,https://apodexai.github.io/FrontierAgent/benchmarks/FrontierChallenge/,deepseek-v4-flash-0731@default,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,bg-frontier-challenge,True,10.3,10,https://apodexai.github.io/FrontierAgent/benchmarks/FrontierChallenge/,gemini-3.7-flash@default,2026-12-16
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,bg-frontier-challenge,True,4.1,12,https://apodexai.github.io/FrontierAgent/benchmarks/FrontierChallenge/,qwen-3.5-397b-a17b@default,2026-12-16
+glm-5.2,GLM 5.2,bg-frontier-challenge,True,3.1,13,https://apodexai.github.io/FrontierAgent/benchmarks/FrontierChallenge/,glm-5.2@default,2026-12-16

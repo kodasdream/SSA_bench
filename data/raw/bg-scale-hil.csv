@@ -1,0 +1,42 @@
+modelId,model,benchmarkId,value,ci,harness,sourceUrl,note,variantId,observedAt
+aa-muse-wonder,Muse Wonder,bg-scale-hil,79.67,"[75.5, 83.84]",SWE-agent,https://labs.scale.com/leaderboard/hil,Muse Wonder 1.0 (SWE-agent),aa-muse-wonder@max,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-scale-hil,77.33,"[72.95, 81.71]",SWE-agent,https://labs.scale.com/leaderboard/hil,Claude Fable 5.2 (SWE-agent) medium,claude-fable-5.2@medium,2026-12-16
+grok-4.7,Grok 4.7,bg-scale-hil,76,"[71.52, 80.48]",SWE-agent,https://labs.scale.com/leaderboard/hil,Grok 4.7 (SWE-agent),grok-4.7@max,2026-12-16
+aa-muse-ember,Muse Ember 1.0,bg-scale-hil,74,"[69.36, 78.64]",SWE-agent,https://labs.scale.com/leaderboard/hil,Muse Ember 1.0 (SWE-agent),aa-muse-ember@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-scale-hil,68,"[62.980000000000004, 73.02]",SWE-agent,https://labs.scale.com/leaderboard/hil,GPT 6.1 Terra (SWE-agent) medium,gpt-6.1-terra@medium,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-scale-hil,66.89,"[61.77, 72.01]",SWE-agent,https://labs.scale.com/leaderboard/hil,Muse Spark 1.3 (SWE-agent),muse-spark-1.3@max,2026-12-16
+minimax-m3.1,MiniMax M3.1,bg-scale-hil,65.67,"[60.53, 70.81]",SWE-agent,https://labs.scale.com/leaderboard/hil,MiniMax M3.1 Flash (SWE-agent),minimax-m3.1@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-scale-hil,65.32,"[60.129999999999995, 70.50999999999999]",SWE-agent,https://labs.scale.com/leaderboard/hil,GPT 6 Astra (SWE-agent),gpt-6-astra@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-scale-hil,62.33,"[57.03, 67.63]",SWE-agent,https://labs.scale.com/leaderboard/hil,GPT 6.1 Sol (SWE-agent) medium,gpt-6.1-sol@medium,2026-12-16
+gemini-4,Gemini 4 Argon,bg-scale-hil,62,"[56.69, 67.31]",SWE-agent,https://labs.scale.com/leaderboard/hil,Gemini 4 Argon (SWE-agent) medium,gemini-4@medium,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-scale-hil,61.5,"[55.03, 67.97]",SWE-agent,https://labs.scale.com/leaderboard/hil,Claude Fable 5.1 (SWE-agent) · Public set only,claude-fable-5.1@max,2026-12-16
+swe-2,SWE 2,bg-scale-hil,61.5,"[55.03, 67.97]",Devin,https://labs.scale.com/leaderboard/hil,SWE-2 (Devin),swe-2@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-scale-hil,61.33,"[56, 66.66]",SWE-agent,https://labs.scale.com/leaderboard/hil,DeepSeek V4.1 Flash (SWE-agent),deepseek-v4.1-flash@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-scale-hil,61.33,"[55.989999999999995, 66.67]",SWE-agent,https://labs.scale.com/leaderboard/hil,Kimi K3.1 Pro (SWE-agent) max,kimi-k3.1@max,2026-12-16
+aa-muse-spark-open,Muse Spark Open,bg-scale-hil,59.67,"[54.27, 65.07000000000001]",SWE-agent,https://labs.scale.com/leaderboard/hil,Muse Spark Open (SWE-agent) xhigh,aa-muse-spark-open@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-scale-hil,59,"[53.58, 64.42]",SWE-agent,https://labs.scale.com/leaderboard/hil,Claude Opus 5.5 (SWE-agent),claude-opus-5.5@max,2026-12-16
+glm-5.3,GLM 5.3,bg-scale-hil,58.33,"[52.89, 63.769999999999996]",SWE-agent,https://labs.scale.com/leaderboard/hil,GLM 5.3 (SWE-agent),glm-5.3@max,2026-12-16
+claude-opus-5,Opus 5,bg-scale-hil,57,"[51.519999999999996, 62.480000000000004]",SWE-agent,https://labs.scale.com/leaderboard/hil,Claude Opus 5 (SWE-agent),claude-opus-5@max,2026-12-16
+claude-fable-5,Fable 5,bg-scale-hil,56.33,"[50.83, 61.83]",SWE-agent,https://labs.scale.com/leaderboard/hil,Claude Fable 5 (SWE-agent),claude-fable-5@max,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,bg-scale-hil,56.33,"[50.83, 61.83]",SWE-agent,https://labs.scale.com/leaderboard/hil,GLM 5.3 Flash (SWE-agent),glm-5.3-flash@max,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-scale-hil,55.33,"[49.81, 60.849999999999994]",SWE-agent,https://labs.scale.com/leaderboard/hil,Gemini 4 Hydrogen (SWE-agent) high,gemini-4-hydrogen@high,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-scale-hil,50.33,"[44.71, 55.949999999999996]",SWE-agent,https://labs.scale.com/leaderboard/hil,Gemini 4 Carbon (SWE-agent) medium,gemini-4-carbon@medium,2026-12-16
+deepseek-v4-flash,DeepSeek V4 Flash,bg-scale-hil,47.81,"[42.14, 53.480000000000004]",SWE-agent,https://labs.scale.com/leaderboard/hil,DeepSeek V4 Flash (SWE-agent),deepseek-v4-flash@max,2026-12-16
+glm-5.2,GLM 5.2,bg-scale-hil,43.67,"[38.02, 49.32]",SWE-agent,https://labs.scale.com/leaderboard/hil,GLM 5.2 (SWE-agent),glm-5.2@max,2026-12-16
+kimi-k3,Kimi K3,bg-scale-hil,42.67,"[37.02, 48.32]",SWE-agent,https://labs.scale.com/leaderboard/hil,Kimi K3 (SWE-agent),kimi-k3@max,2026-12-16
+claude-opus-4.7,Opus 4.7,bg-scale-hil,41.67,"[36.02, 47.32]",SWE-agent,https://labs.scale.com/leaderboard/hil,Claude Opus 4.7 (SWE-agent),claude-opus-4.7@max,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-scale-hil,41.47,"[35.81, 47.129999999999995]",SWE-agent,https://labs.scale.com/leaderboard/hil,Gemini 3.8 Flash (SWE-agent),gemini-3.8-flash@max,2026-12-16
+gpt-5.5,GPT-5.5,bg-scale-hil,39.67,"[34.04, 45.300000000000004]",SWE-agent,https://labs.scale.com/leaderboard/hil,GPT 5.5 (SWE-agent),gpt-5.5@xhigh,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bg-scale-hil,38.46,"[32.83, 44.09]",SWE-agent,https://labs.scale.com/leaderboard/hil,DeepSeek V4 Pro (SWE-agent),deepseek-v4-pro@max,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-scale-hil,38.33,"[32.71, 43.949999999999996]",SWE-agent,https://labs.scale.com/leaderboard/hil,Claude Opus 4.6 (SWE-agent),claude-opus-4.6@max,2026-12-16
+minimax-m3,MiniMax M3,bg-scale-hil,38.26,"[32.629999999999995, 43.89]",SWE-agent,https://labs.scale.com/leaderboard/hil,MiniMax M3 (SWE-agent),minimax-m3@max,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-scale-hil,35.33,"[29.759999999999998, 40.9]",SWE-agent,https://labs.scale.com/leaderboard/hil,Claude Opus 4.8 (SWE-agent),claude-opus-4.8@max,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-scale-hil,35.33,"[29.759999999999998, 40.9]",SWE-agent,https://labs.scale.com/leaderboard/hil,Gemini 3.1 Pro (SWE-agent),gemini-3.1-pro@high,2026-12-16
+mistral-large-4,Mistral Large 4,bg-scale-hil,35.33,"[29.77, 40.89]",SWE-agent,https://labs.scale.com/leaderboard/hil,Mistral Large 4 (SWE-agent) high,mistral-large-4@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-scale-hil,32.33,"[26.839999999999996, 37.82]",SWE-agent,https://labs.scale.com/leaderboard/hil,GPT 5.6 Sol (SWE-agent),gpt-5.6-sol@max,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,bg-scale-hil,27.67,"[22.35, 32.99]",SWE-agent,https://labs.scale.com/leaderboard/hil,Gemini 3.5 Flash (SWE-agent),gemini-3.5-flash@xhigh,2026-12-16
+grok-4.20,Grok 4.20,bg-scale-hil,20,"[13.91, 26.09]",SWE-agent,https://labs.scale.com/leaderboard/hil,Grok 4.20 (SWE-agent) · Public set only,grok-4.20@xhigh,2026-12-16
+kimi-k2.6,Kimi K2.6,bg-scale-hil,18.67,"[13.880000000000003, 23.46]",SWE-agent,https://labs.scale.com/leaderboard/hil,Kimi K2.6 (SWE-agent),kimi-k2.6@max,2026-12-16
+gpt-5.4,GPT-5.4,bg-scale-hil,9.67,"[5.8, 13.54]",SWE-agent,https://labs.scale.com/leaderboard/hil,GPT 5.4 (SWE-agent),gpt-5.4@xhigh,2026-12-16
+minimax-m2.5,MiniMax M2.5,bg-scale-hil,6.33,"[2.98, 9.68]",SWE-agent,https://labs.scale.com/leaderboard/hil,MiniMax M2.5 (SWE-agent),minimax-m2.5@high,2026-12-16
+gpt-5.3-codex,GPT-5.3 Codex,bg-scale-hil,4.33,"[1.3900000000000001, 7.27]",SWE-agent,https://labs.scale.com/leaderboard/hil,GPT 5.3 Codex (SWE-agent),gpt-5.3-codex@xhigh,2026-12-16

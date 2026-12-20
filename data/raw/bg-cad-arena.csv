@@ -1,0 +1,14 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gemini-4,Gemini 4 Argon,bg-cad-arena,False,75.4,https://normal.ai/leaderboard/cad-arena,gemini-4@high,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-cad-arena,False,75,https://normal.ai/leaderboard/cad-arena,claude-opus-5.5@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-cad-arena,False,67.10000000000001,https://normal.ai/leaderboard/cad-arena,gpt-6-astra@max,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-cad-arena,False,66.2,https://normal.ai/leaderboard/cad-arena,claude-fable-5.1@max,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-cad-arena,False,52.5,https://normal.ai/leaderboard/cad-arena,gpt-6-sol@max,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-cad-arena,False,41,https://normal.ai/leaderboard/cad-arena,gemini-3.8-flash@high,2026-12-16
+grok-4.6,Grok 4.6,bg-cad-arena,False,34.8,https://normal.ai/leaderboard/cad-arena,grok-4.6@xhigh,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-cad-arena,False,31.8,https://normal.ai/leaderboard/cad-arena,muse-spark-1.3@xhigh,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-cad-arena,False,30.099999999999998,https://normal.ai/leaderboard/cad-arena,gpt-6-luna@max,2026-12-16
+grok-4.7,Grok 4.7,bg-cad-arena,False,25.8,https://normal.ai/leaderboard/cad-arena,grok-4.7@xhigh,2026-12-16
+deepseek-v4-flash-vision,DeepSeek V4 Flash Vision,bg-cad-arena,True,18.7,https://normal.ai/leaderboard/cad-arena,deepseek-v4-flash-vision@default,2026-12-16
+inkling-small,Inkling Small,bg-cad-arena,False,14.299999999999999,https://normal.ai/leaderboard/cad-arena,inkling-small@xhigh,2026-12-16
+inkling,Inkling,bg-cad-arena,False,12.4,https://normal.ai/leaderboard/cad-arena,inkling@xhigh,2026-12-16

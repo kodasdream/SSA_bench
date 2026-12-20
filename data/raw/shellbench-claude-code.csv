@@ -1,0 +1,20 @@
+modelId,model,benchmarkId,value,harness,sourceUrl,costUsd,note,variantId,observedAt
+gpt-6-astra,GPT-6 Astra,shellbench-claude-code,55.4,Claude Code,https://openclaw.ai/blog/shellbench-december-update,1.27,"in Claude Code, three reasoning efforts averaged",gpt-6-astra@max,2026-12-16
+claude-fable-5.2,Fable 5.2,shellbench-claude-code,63,Claude Code,https://openclaw.ai/blog/shellbench-december-update,0.82,"in Claude Code, three reasoning efforts averaged",claude-fable-5.2@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,shellbench-claude-code,53.2,Claude Code,https://openclaw.ai/blog/shellbench-december-update,0.21,"in Claude Code, three reasoning efforts averaged",gpt-6.1-sol@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,shellbench-claude-code,56.6,Claude Code,https://openclaw.ai/blog/shellbench-december-update,,"in Claude Code, three reasoning efforts averaged",gpt-6.2-astra@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,shellbench-claude-code,54.1,Claude Code,https://openclaw.ai/blog/shellbench-december-update,0.53,"in Claude Code, three reasoning efforts averaged",gemini-4-carbon@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,shellbench-claude-code,51.2,Claude Code,https://openclaw.ai/blog/shellbench-december-update,,"in Claude Code, three reasoning efforts averaged",gpt-6.2-sol@max,2026-12-16
+hy-4,Hy4,shellbench-claude-code,51.6,Claude Code,https://openclaw.ai/blog/shellbench-december-update,,"in Claude Code, three reasoning efforts averaged",hy-4@max,2026-12-16
+aa-muse-wonder-full,Muse Wonder Full,shellbench-claude-code,38.1,Claude Code,https://openclaw.ai/blog/shellbench-december-update,0.5,"in Claude Code, three reasoning efforts averaged",aa-muse-wonder-full@max,2026-12-16
+claude-opus-5.5,Opus 5.5,shellbench-claude-code,45.6,Claude Code,https://openclaw.ai/blog/shellbench-december-update,0.34,"in Claude Code, three reasoning efforts averaged",claude-opus-5.5@max,2026-12-16
+aa-muse-wonder,Muse Wonder,shellbench-claude-code,42.4,Claude Code,https://openclaw.ai/blog/shellbench-december-update,0.51,"in Claude Code, three reasoning efforts averaged",aa-muse-wonder@max,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,shellbench-claude-code,43.8,Claude Code,https://openclaw.ai/blog/shellbench-december-update,0.15,"in Claude Code, three reasoning efforts averaged",deepseek-v4.1-flash-1017@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,shellbench-claude-code,41.9,Claude Code,https://openclaw.ai/blog/shellbench-december-update,0.16,"in Claude Code, three reasoning efforts averaged",claude-sonnet-5.5@max,2026-12-16
+qwen-3.8-flash,Qwen 3.8 Flash,shellbench-claude-code,36,Claude Code,https://openclaw.ai/blog/shellbench-december-update,,"in Claude Code, three reasoning efforts averaged",qwen-3.8-flash@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,shellbench-claude-code,39.2,Claude Code,https://openclaw.ai/blog/shellbench-december-update,0.83,"in Claude Code, three reasoning efforts averaged",kimi-k3.1@max,2026-12-16
+inkling-2-small,Inkling 2 Small,shellbench-claude-code,35.8,Claude Code,https://openclaw.ai/blog/shellbench-december-update,,"in Claude Code, three reasoning efforts averaged",inkling-2-small@max,2026-12-16
+mimo-v2.6-pro,MiMo V2.6 Pro,shellbench-claude-code,35.4,Claude Code,https://openclaw.ai/blog/shellbench-december-update,,"in Claude Code, three reasoning efforts averaged",mimo-v2.6-pro@max,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,shellbench-claude-code,23.4,Claude Code,https://openclaw.ai/blog/shellbench-december-update,0.48,"in Claude Code, three reasoning efforts averaged",deepseek-v4-pro-0813@max,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,shellbench-claude-code,24.1,Claude Code,https://openclaw.ai/blog/shellbench-december-update,,"in Claude Code, three reasoning efforts averaged",glm-5.3-flash@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,shellbench-claude-code,15.1,Claude Code,https://openclaw.ai/blog/shellbench-december-update,0.02,"in Claude Code, three reasoning efforts averaged",gpt-6-luna@max,2026-12-16

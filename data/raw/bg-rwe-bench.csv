@@ -1,0 +1,20 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-fable-5.2,Fable 5.2,bg-rwe-bench,False,62,https://xplore.ai/rwe-bench,claude-fable-5.2@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-rwe-bench,False,40,https://xplore.ai/rwe-bench,gpt-6.2-astra@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-rwe-bench,False,37,https://xplore.ai/rwe-bench,gpt-6-astra@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-rwe-bench,False,30,https://xplore.ai/rwe-bench,gpt-6.2-sol@max,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-rwe-bench,False,28.999999999999996,https://xplore.ai/rwe-bench,claude-opus-5.5@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-rwe-bench,False,27,https://xplore.ai/rwe-bench,gemini-4-neon@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-rwe-bench,False,25,https://xplore.ai/rwe-bench,gpt-6.1-sol@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-rwe-bench,False,20,https://xplore.ai/rwe-bench,gemini-4-carbon@high,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-rwe-bench,False,19,https://xplore.ai/rwe-bench,gpt-6.1-terra@max,2026-12-16
+gemini-4,Gemini 4 Argon,bg-rwe-bench,False,12,https://xplore.ai/rwe-bench,gemini-4@high,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-rwe-bench,False,8,https://xplore.ai/rwe-bench,gemini-4-hydrogen@high,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-rwe-bench,False,7.000000000000001,https://xplore.ai/rwe-bench,claude-fable-5.1@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-rwe-bench,False,1,https://xplore.ai/rwe-bench,kimi-k3.1@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-rwe-bench,False,0,https://xplore.ai/rwe-bench,deepseek-v4.1-flash@max,2026-12-16
+glm-5.3,GLM 5.3,bg-rwe-bench,False,0,https://xplore.ai/rwe-bench,glm-5.3@max,2026-12-16
+grok-4.7,Grok 4.7,bg-rwe-bench,False,0,https://xplore.ai/rwe-bench,grok-4.7@xhigh,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-rwe-bench,False,0,https://xplore.ai/rwe-bench,aa-muse-wonder@max,2026-12-16
+aa-nemotron-3-5-super-vl,Nemotron 3.5 Super VL,bg-rwe-bench,False,0,https://xplore.ai/rwe-bench,aa-nemotron-3-5-super-vl@max,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-rwe-bench,False,0,https://xplore.ai/rwe-bench,qwen-3.8-max@xhigh,2026-12-16

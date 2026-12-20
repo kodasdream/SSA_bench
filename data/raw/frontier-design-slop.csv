@@ -1,0 +1,23 @@
+modelId,model,sourceUrl,benchmarkId,value,note,variantId,observedAt
+gpt-6.2-astra,GPT-6.2 Astra,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,57.7,20 landing pages,gpt-6.2-astra@max,2026-12-16
+claude-fable-5.2,Fable 5.2,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,31.4,24 landing pages,claude-fable-5.2@max,2026-12-16
+claude-opus-5.5,Opus 5.5,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,31.5,25 landing pages,claude-opus-5.5@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,66.4,25 landing pages,kimi-k3.1@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,52.8,25 landing pages,gpt-6.1-sol@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,37.7,20 landing pages,claude-sonnet-5.5@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,41.4,19 landing pages,gpt-6-astra@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,53.7,20 landing pages,gpt-6.2-sol@max,2026-12-16
+hy-4,Hy4,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,50.6,20 landing pages,hy-4@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,40.3,18 landing pages,gemini-4-neon@max,2026-12-16
+minimax-m3.1,MiniMax M3.1,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,28.1,20 landing pages,minimax-m3.1@max,2026-12-16
+hy-4-flash,Hy4 Flash,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,44,20 landing pages,hy-4-flash@high,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,31.6,20 landing pages,qwen-3.8-max@max,2026-12-16
+kimi-k3,Kimi K3,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,17.5,20 landing pages,kimi-k3@max,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,44.5,19 landing pages,gemini-4-hydrogen@max,2026-12-16
+glm-5.3,GLM 5.3,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,24.5,20 landing pages,glm-5.3@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,53.6,25 landing pages,gemini-4-carbon@max,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,35.4,25 landing pages,muse-spark-1.3@max,2026-12-16
+aa-muse-wonder,Muse Wonder,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,33,25 landing pages,aa-muse-wonder@max,2026-12-16
+gemini-4,Gemini 4 Argon,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,57.3,24 landing pages,gemini-4@max,2026-12-16
+grok-4.7,Grok 4.7,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,25.5,25 landing pages,grok-4.7@max,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,https://contralabs.com/frontierdesign/leaderboard,frontier-design-slop,1.2,20 landing pages,deepseek-v4-pro@max,2026-12-16

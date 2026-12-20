@@ -1,0 +1,23 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gemini-4-neon,Gemini 4 Neon,bg-ple-bench,True,52.5,https://ple-bench.com/leaderboard,gemini-4-neon@default,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-ple-bench,True,48.6,https://ple-bench.com/leaderboard,claude-opus-5.5@default,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-ple-bench,True,46.800000000000004,https://ple-bench.com/leaderboard,gemini-4-carbon@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-ple-bench,True,45.800000000000004,https://ple-bench.com/leaderboard,gpt-6-astra@default,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-ple-bench,True,45.1,https://ple-bench.com/leaderboard,claude-sonnet-5.5@default,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-ple-bench,True,43.7,https://ple-bench.com/leaderboard,gemini-4-hydrogen@default,2026-12-16
+claude-opus-5,Opus 5,bg-ple-bench,True,42.6,https://ple-bench.com/leaderboard,claude-opus-5@default,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-ple-bench,True,41.699999999999996,https://ple-bench.com/leaderboard,claude-fable-5.1@default,2026-12-16
+gemini-4,Gemini 4 Argon,bg-ple-bench,True,41.099999999999994,https://ple-bench.com/leaderboard,gemini-4@default,2026-12-16
+claude-fable-5,Fable 5,bg-ple-bench,True,34.5,https://ple-bench.com/leaderboard,claude-fable-5@default,2026-12-16
+grok-4.7,Grok 4.7,bg-ple-bench,True,30.2,https://ple-bench.com/leaderboard,grok-4.7@default,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-ple-bench,True,28.199999999999996,https://ple-bench.com/leaderboard,gemini-3.8-flash@default,2026-12-16
+glm-5.2,GLM 5.2,bg-ple-bench,True,25,https://ple-bench.com/leaderboard,glm-5.2@default,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-ple-bench,True,22.5,https://ple-bench.com/leaderboard,deepseek-v4.1-flash@default,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-ple-bench,True,14.799999999999999,https://ple-bench.com/leaderboard,gemini-3.1-pro@default,2026-12-16
+kimi-k2-thinking,Kimi K2 Thinking,bg-ple-bench,True,6.2,https://ple-bench.com/leaderboard,kimi-k2-thinking@default,2026-12-16
+qwen-3-coder,Qwen 3 Coder,bg-ple-bench,True,6.2,https://ple-bench.com/leaderboard,qwen-3-coder@default,2026-12-16
+minimax-m2,MiniMax M2,bg-ple-bench,True,5.7,https://ple-bench.com/leaderboard,minimax-m2@default,2026-12-16
+gpt-oss-120b,gpt-oss-120b,bg-ple-bench,True,4.6,https://ple-bench.com/leaderboard,gpt-oss-120b@default,2026-12-16
+gemma-4-26b,Gemma 4 26B,bg-ple-bench,True,4.5,https://ple-bench.com/leaderboard,gemma-4-26b@default,2026-12-16
+qwen-3-next-80b-a3b,Qwen 3 Next 80B-A3B,bg-ple-bench,True,4.3,https://ple-bench.com/leaderboard,qwen-3-next-80b-a3b@default,2026-12-16
+llama-4-maverick,Llama 4 Maverick,bg-ple-bench,True,0.7000000000000001,https://ple-bench.com/leaderboard,llama-4-maverick@default,2026-12-16

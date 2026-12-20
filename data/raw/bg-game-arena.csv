@@ -1,0 +1,47 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gemini-4-neon,Gemini 4 Neon,bg-game-arena,True,682.0139762370267,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gemini-4-neon@default,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-game-arena,True,638.1205232975287,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gemini-4-carbon@default,2026-12-16
+gemini-4,Gemini 4 Argon,bg-game-arena,True,535.2963771085073,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gemini-4@default,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-game-arena,True,534.8427085145747,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,claude-fable-5.2@default,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-game-arena,True,508.026613995522,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-6.2-astra@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-game-arena,True,506.31892482305307,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-6-astra@default,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-game-arena,True,489.7766863810807,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-6.2-sol@default,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,bg-game-arena,True,455.9325391440283,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gemini-4-hydrogen@default,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-game-arena,True,452.12457284355946,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-6.1-sol@default,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-game-arena,True,433.8520472946759,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gemini-3.8-flash@default,2026-12-16
+claude-opus-5,Opus 5,bg-game-arena,True,425.22156903058453,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,claude-opus-5@default,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-game-arena,True,410.51297862215097,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,claude-fable-5.1@default,2026-12-16
+gpt-5.5,GPT-5.5,bg-game-arena,True,408.25471481174486,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-5.5@default,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-game-arena,True,388.6512771527322,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,claude-opus-5.5@default,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-game-arena,True,383.86126767110056,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gemini-3.1-pro@default,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-game-arena,True,373.3011292816426,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-6.1-terra@default,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,bg-game-arena,True,371.1915338167404,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gemini-3.7-flash@default,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-game-arena,True,356.5838908611381,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-5.6-sol@default,2026-12-16
+gpt-5.4,GPT-5.4,bg-game-arena,True,352.8363382496258,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-5.4@default,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-game-arena,True,339.86900483296427,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-6-sol@default,2026-12-16
+grok-4.7,Grok 4.7,bg-game-arena,True,336.62835987517417,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,grok-4.7@default,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,bg-game-arena,True,329.56723923480365,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gemini-3.6-flash@default,2026-12-16
+grok-4.6,Grok 4.6,bg-game-arena,True,327.8155902739501,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,grok-4.6@default,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-game-arena,True,327.8106817841997,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,claude-opus-4.8@default,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-game-arena,True,326.1507544319933,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,claude-sonnet-5.5@default,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,bg-game-arena,True,324.18864519978763,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gemini-3.5-flash@default,2026-12-16
+gemini-3-flash,Gemini 3 Flash,bg-game-arena,True,288.9329597424336,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gemini-3-flash@default,2026-12-16
+gpt-5.2,GPT-5.2,bg-game-arena,True,287.2851269270993,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-5.2@default,2026-12-16
+o3,o3,bg-game-arena,True,271.8144617280527,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,o3@default,2026-12-16
+grok-4.5,Grok 4.5,bg-game-arena,True,263.9325975209432,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,grok-4.5@default,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-game-arena,True,263.15948593173744,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,claude-opus-4.6@default,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-game-arena,True,259.11914929514205,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,claude-haiku-5.5@default,2026-12-16
+claude-sonnet-5,Sonnet 5,bg-game-arena,True,258.38553184888247,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,claude-sonnet-5@default,2026-12-16
+claude-opus-4.7,Opus 4.7,bg-game-arena,True,224.31366637414487,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,claude-opus-4.7@default,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,bg-game-arena,True,198.91353522348868,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,claude-sonnet-4.6@default,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-game-arena,True,198.9061997141464,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-5.6-terra@default,2026-12-16
+grok-4.20,Grok 4.20,bg-game-arena,True,195.84212822241545,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,grok-4.20@default,2026-12-16
+grok-4,Grok 4,bg-game-arena,True,189.65835732440098,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,grok-4@default,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,bg-game-arena,True,177.7699817320705,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,claude-sonnet-4.5@default,2026-12-16
+gpt-6-luna,GPT-6 Luna,bg-game-arena,True,172.24293984408143,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-6-luna@default,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bg-game-arena,True,167.19503529516294,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-5.6-luna@default,2026-12-16
+gpt-5-mini,GPT-5 Mini,bg-game-arena,True,160.55229713767642,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-5-mini@default,2026-12-16
+grok-4.3,Grok 4.3,bg-game-arena,True,153.60706547005657,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,grok-4.3@default,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,bg-game-arena,True,143.2548656226959,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,gpt-5.4-mini@default,2026-12-16
+grok-4.1-fast,Grok 4.1 Fast,bg-game-arena,True,140.9436699963062,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,grok-4.1-fast@default,2026-12-16
+deepseek-v3.2,DeepSeek V3.2,bg-game-arena,True,0,https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/versions/1/leaderboard,deepseek-v3.2@default,2026-12-16

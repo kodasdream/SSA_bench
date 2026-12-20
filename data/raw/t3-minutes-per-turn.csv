@@ -1,0 +1,35 @@
+modelId,model,benchmarkId,value,sourceUrl,note,variantId,observedAt
+gemini-3.8-flash,Gemini 3.8 Flash,t3-minutes-per-turn,5.733804471286289,https://slopalytics.com,"average completed turn, 3,146 timed; 3,566 T3 Code turns, 2026-11-16 to 2026-12-15",gemini-3.8-flash@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,t3-minutes-per-turn,11.2728763186434,https://slopalytics.com,"average completed turn, 10,143 timed; 11,156 T3 Code turns, 2026-11-16 to 2026-12-15",gemini-4-carbon@max,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,t3-minutes-per-turn,4.432462863232099,https://slopalytics.com,"average completed turn, 16,266 timed; 17,441 T3 Code turns, 2026-11-16 to 2026-12-15",gemini-4-hydrogen@max,2026-12-16
+claude-opus-5.5,Opus 5.5,t3-minutes-per-turn,4.464333729452885,https://slopalytics.com,"average completed turn, 1,471,273 timed; 1,504,893 T3 Code turns, 2026-11-16 to 2026-12-15",claude-opus-5.5@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,t3-minutes-per-turn,5.133788782258465,https://slopalytics.com,"average completed turn, 120,666 timed; 124,687 T3 Code turns, 2026-11-16 to 2026-12-15",claude-sonnet-5.5@max,2026-12-16
+claude-fable-5.1,Fable 5.1,t3-minutes-per-turn,4.037326616915423,https://slopalytics.com,"average completed turn, 3,149 timed; 3,343 T3 Code turns, 2026-11-16 to 2026-12-15",claude-fable-5.1@max,2026-12-16
+claude-fable-5.2,Fable 5.2,t3-minutes-per-turn,4.657393620123115,https://slopalytics.com,"average completed turn, 203,494 timed; 210,462 T3 Code turns, 2026-11-16 to 2026-12-15",claude-fable-5.2@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,t3-minutes-per-turn,4.921660212040893,https://slopalytics.com,"average completed turn, 26,410 timed; 27,614 T3 Code turns, 2026-11-16 to 2026-12-15",gpt-6-astra@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,t3-minutes-per-turn,5.84207044356011,https://slopalytics.com,"average completed turn, 18,344 timed; 19,350 T3 Code turns, 2026-11-16 to 2026-12-15",gpt-6-luna@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,t3-minutes-per-turn,6.669413138282891,https://slopalytics.com,"average completed turn, 92,318 timed; 96,447 T3 Code turns, 2026-11-16 to 2026-12-15",gpt-6.1-sol@max,2026-12-16
+claude-haiku-5.5,Haiku 5.5,t3-minutes-per-turn,2.184984732727054,https://slopalytics.com,"average completed turn, 22,212 timed; 23,060 T3 Code turns, 2026-11-16 to 2026-12-15",claude-haiku-5.5@max,2026-12-16
+claude-opus-5,Opus 5,t3-minutes-per-turn,5.767929909105155,https://slopalytics.com,"average completed turn, 2,127 timed; 2,242 T3 Code turns, 2026-11-16 to 2026-12-15",claude-opus-5@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,t3-minutes-per-turn,2.7852853306262584,https://slopalytics.com,"average completed turn, 10,097 timed; 10,421 T3 Code turns, 2026-11-16 to 2026-12-15",gpt-6.1-terra@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,t3-minutes-per-turn,5.719581544468405,https://slopalytics.com,"average completed turn, 51,010 timed; 53,170 T3 Code turns, 2026-11-16 to 2026-12-15",gpt-6.2-astra@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,t3-minutes-per-turn,5.740181958106441,https://slopalytics.com,"average completed turn, 126,161 timed; 131,127 T3 Code turns, 2026-11-16 to 2026-12-15",gpt-6.2-sol@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,t3-minutes-per-turn,6.242180823950148,https://slopalytics.com,"average completed turn, 222,206 timed; 229,927 T3 Code turns, 2026-11-16 to 2026-12-15",gemini-4-neon@max,2026-12-16
+gpt-6.3-astra,GPT-6.3 Astra,t3-minutes-per-turn,7.301919705467126,https://slopalytics.com,"average completed turn, 85,944 timed; 88,798 T3 Code turns, 2026-11-16 to 2026-12-15",gpt-6.3-astra@max,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,t3-minutes-per-turn,5.686605407710679,https://slopalytics.com,"average completed turn, 2,931 timed; 3,314 T3 Code turns, 2026-11-17 to 2026-12-16",gemini-3.8-flash@max,2026-12-17
+gemini-4-carbon,Gemini 4 Carbon,t3-minutes-per-turn,11.141408379028379,https://slopalytics.com,"average completed turn, 10,395 timed; 11,405 T3 Code turns, 2026-11-17 to 2026-12-16",gemini-4-carbon@max,2026-12-17
+gemini-4-hydrogen,Gemini 4 Hydrogen,t3-minutes-per-turn,4.373785641055627,https://slopalytics.com,"average completed turn, 17,102 timed; 18,323 T3 Code turns, 2026-11-17 to 2026-12-16",gemini-4-hydrogen@max,2026-12-17
+claude-opus-5.5,Opus 5.5,t3-minutes-per-turn,4.471553573055721,https://slopalytics.com,"average completed turn, 1,452,291 timed; 1,485,598 T3 Code turns, 2026-11-17 to 2026-12-16",claude-opus-5.5@max,2026-12-17
+claude-sonnet-5.5,Sonnet 5.5,t3-minutes-per-turn,5.113671713318834,https://slopalytics.com,"average completed turn, 120,466 timed; 124,456 T3 Code turns, 2026-11-17 to 2026-12-16",claude-sonnet-5.5@max,2026-12-17
+claude-fable-5.1,Fable 5.1,t3-minutes-per-turn,4.011765895889186,https://slopalytics.com,"average completed turn, 2,984 timed; 3,157 T3 Code turns, 2026-11-17 to 2026-12-16",claude-fable-5.1@max,2026-12-17
+claude-fable-5.2,Fable 5.2,t3-minutes-per-turn,4.677359588788108,https://slopalytics.com,"average completed turn, 199,443 timed; 206,224 T3 Code turns, 2026-11-17 to 2026-12-16",claude-fable-5.2@max,2026-12-17
+gpt-6-astra,GPT-6 Astra,t3-minutes-per-turn,4.804786743024335,https://slopalytics.com,"average completed turn, 23,355 timed; 24,467 T3 Code turns, 2026-11-17 to 2026-12-16",gpt-6-astra@max,2026-12-17
+gpt-6-luna,GPT-6 Luna,t3-minutes-per-turn,5.781787963524161,https://slopalytics.com,"average completed turn, 18,149 timed; 19,151 T3 Code turns, 2026-11-17 to 2026-12-16",gpt-6-luna@max,2026-12-17
+gpt-6.1-sol,GPT-6.1 Sol,t3-minutes-per-turn,6.47171756894022,https://slopalytics.com,"average completed turn, 79,743 timed; 83,493 T3 Code turns, 2026-11-17 to 2026-12-16",gpt-6.1-sol@max,2026-12-17
+claude-haiku-5.5,Haiku 5.5,t3-minutes-per-turn,2.172273004398805,https://slopalytics.com,"average completed turn, 22,203 timed; 23,046 T3 Code turns, 2026-11-17 to 2026-12-16",claude-haiku-5.5@max,2026-12-17
+claude-opus-5,Opus 5,t3-minutes-per-turn,5.878609685906923,https://slopalytics.com,"average completed turn, 2,027 timed; 2,140 T3 Code turns, 2026-11-17 to 2026-12-16",claude-opus-5@max,2026-12-17
+gpt-6.1-terra,GPT-6.1 Terra,t3-minutes-per-turn,2.7819185817655576,https://slopalytics.com,"average completed turn, 10,365 timed; 10,702 T3 Code turns, 2026-11-17 to 2026-12-16",gpt-6.1-terra@max,2026-12-17
+gpt-6.2-astra,GPT-6.2 Astra,t3-minutes-per-turn,5.704360738749618,https://slopalytics.com,"average completed turn, 51,339 timed; 53,515 T3 Code turns, 2026-11-17 to 2026-12-16",gpt-6.2-astra@max,2026-12-17
+gpt-6.2-sol,GPT-6.2 Sol,t3-minutes-per-turn,5.7138847559904065,https://slopalytics.com,"average completed turn, 128,984 timed; 134,047 T3 Code turns, 2026-11-17 to 2026-12-16",gpt-6.2-sol@max,2026-12-17
+gemini-4-neon,Gemini 4 Neon,t3-minutes-per-turn,6.164965512070169,https://slopalytics.com,"average completed turn, 235,277 timed; 243,358 T3 Code turns, 2026-11-17 to 2026-12-16",gemini-4-neon@max,2026-12-17
+gpt-6.3-astra,GPT-6.3 Astra,t3-minutes-per-turn,7.178919167906293,https://slopalytics.com,"average completed turn, 106,887 timed; 110,393 T3 Code turns, 2026-11-17 to 2026-12-16",gpt-6.3-astra@max,2026-12-17

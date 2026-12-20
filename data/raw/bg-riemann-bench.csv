@@ -1,0 +1,28 @@
+modelId,model,benchmarkId,effortUnstated,value,rank,sourceUrl,variantId,observedAt
+gemini-4-neon,Gemini 4 Neon,bg-riemann-bench,True,84,1,https://surgehq.ai/benchmarks/riemann-bench,gemini-4-neon@high,2026-12-16
+claude-fable-5.2,Fable 5.2,bg-riemann-bench,True,83.2,1,https://surgehq.ai/benchmarks/riemann-bench,claude-fable-5.2@default,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-riemann-bench,True,83.2,1,https://surgehq.ai/benchmarks/riemann-bench,gpt-5.6-sol@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-riemann-bench,True,81.6,1,https://surgehq.ai/benchmarks/riemann-bench,gpt-6-astra@max,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-riemann-bench,True,80,1,https://surgehq.ai/benchmarks/riemann-bench,claude-opus-5.5@default,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-riemann-bench,True,80,1,https://surgehq.ai/benchmarks/riemann-bench,gemini-4-carbon@high,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-riemann-bench,True,80,1,https://surgehq.ai/benchmarks/riemann-bench,gpt-6.2-sol@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-riemann-bench,True,79.2,1,https://surgehq.ai/benchmarks/riemann-bench,gpt-6.1-sol@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-riemann-bench,True,76.8,1,https://surgehq.ai/benchmarks/riemann-bench,claude-sonnet-5.5@default,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-riemann-bench,True,76,1,https://surgehq.ai/benchmarks/riemann-bench,gpt-6.2-astra@max,2026-12-16
+gemini-4,Gemini 4 Argon,bg-riemann-bench,True,74.4,1,https://surgehq.ai/benchmarks/riemann-bench,gemini-4@high,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-riemann-bench,True,71.2,1,https://surgehq.ai/benchmarks/riemann-bench,claude-fable-5.1@default,2026-12-16
+aa-muse-wonder-full,Muse Wonder Full,bg-riemann-bench,True,63.2,1,https://surgehq.ai/benchmarks/riemann-bench,aa-muse-wonder-full@default,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-riemann-bench,True,60.8,1,https://surgehq.ai/benchmarks/riemann-bench,kimi-k3.1@max,2026-12-16
+aa-muse-wonder,Muse Wonder,bg-riemann-bench,True,59.20000000000001,1,https://surgehq.ai/benchmarks/riemann-bench,aa-muse-wonder@default,2026-12-16
+grok-4.7,Grok 4.7,bg-riemann-bench,True,57.60000000000001,1,https://surgehq.ai/benchmarks/riemann-bench,grok-4.7@xhigh,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-riemann-bench,True,56.8,1,https://surgehq.ai/benchmarks/riemann-bench,gemini-3.8-flash@high,2026-12-16
+aa-muse-ember,Muse Ember 1.0,bg-riemann-bench,True,53.6,1,https://surgehq.ai/benchmarks/riemann-bench,aa-muse-ember@max,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bg-riemann-bench,True,53.6,1,https://surgehq.ai/benchmarks/riemann-bench,muse-spark-1.3@default,2026-12-16
+hy-4,Hy4,bg-riemann-bench,True,51.2,1,https://surgehq.ai/benchmarks/riemann-bench,hy-4@high,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bg-riemann-bench,True,48,1,https://surgehq.ai/benchmarks/riemann-bench,qwen-3.8-max@default,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,bg-riemann-bench,True,38.4,1,https://surgehq.ai/benchmarks/riemann-bench,deepseek-v4.1-flash-1017@max,2026-12-16
+kimi-k3,Kimi K3,bg-riemann-bench,True,36.8,1,https://surgehq.ai/benchmarks/riemann-bench,kimi-k3@max,2026-12-16
+hy-4-preview,Hy4 preview,bg-riemann-bench,True,24,1,https://surgehq.ai/benchmarks/riemann-bench,hy-4-preview@high,2026-12-16
+minimax-m3.1,MiniMax M3.1,bg-riemann-bench,True,24,1,https://surgehq.ai/benchmarks/riemann-bench,minimax-m3.1@max,2026-12-16
+glm-5.3,GLM 5.3,bg-riemann-bench,True,20.8,1,https://surgehq.ai/benchmarks/riemann-bench,glm-5.3@max,2026-12-16
+mistral-large-4,Mistral Large 4,bg-riemann-bench,True,20,1,https://surgehq.ai/benchmarks/riemann-bench,mistral-large-4@high,2026-12-16

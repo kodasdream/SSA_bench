@@ -1,0 +1,132 @@
+modelId,model,benchmarkId,value,sourceUrl,costUsd,outputTokens,note,variantId,observedAt
+gemini-4-neon,Gemini 4 Neon,roboflow-visual-reasoning,94,https://playground.roboflow.com/evals/visual-reasoning,0.038,3500,"94.0% ±0.7 , Mean of 3 runs, range 93.4 to 94.7",gemini-4-neon@high,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,roboflow-visual-reasoning,93.6,https://playground.roboflow.com/evals/visual-reasoning,0.0032,1300,"93.6% ±1.0 , Mean of 3 runs, range 92.7 to 94.7",gpt-6.2-sol@high,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,roboflow-visual-reasoning,93.4,https://playground.roboflow.com/evals/visual-reasoning,0.015,1400,"93.4% ±0.7 , Mean of 3 runs, range 92.7 to 94.0",gpt-6.2-astra@high,2026-12-16
+gemini-4-neon,Gemini 4 Neon,roboflow-visual-reasoning,92.9,https://playground.roboflow.com/evals/visual-reasoning,0.011,1700,"92.9% ±0.3 , Mean of 3 runs, range 92.7 to 93.4",gemini-4-neon@low,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,roboflow-visual-reasoning,92.3,https://playground.roboflow.com/evals/visual-reasoning,0.0027,1300,"92.3% ±0.7 , Mean of 3 runs, range 91.4 to 92.7",gpt-6.2-sol@low,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,roboflow-visual-reasoning,92.3,https://playground.roboflow.com/evals/visual-reasoning,0.011,1300,"92.3% ±1.0 , Mean of 3 runs, range 91.4 to 93.4",gpt-6.2-astra@low,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,roboflow-visual-reasoning,92.3,https://playground.roboflow.com/evals/visual-reasoning,0.057,6700,"92.3% ±0.3 , Mean of 3 runs, range 92.0 to 92.7",gemini-4-carbon@high,2026-12-16
+claude-fable-5.2,Fable 5.2,roboflow-visual-reasoning,92,https://playground.roboflow.com/evals/visual-reasoning,0.024,1700,"92.0% ±1.0 , Mean of 3 runs, range 91.4 to 93.4",claude-fable-5.2@high,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,roboflow-visual-reasoning,91.8,https://playground.roboflow.com/evals/visual-reasoning,0.013,2700,"91.8% ±0.3 , Mean of 3 runs, range 91.4 to 92.0",gemini-4-hydrogen@high,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,roboflow-visual-reasoning,91.4,https://playground.roboflow.com/evals/visual-reasoning,0.0025,1200,"91.4% ±1.7 , Mean of 3 runs, range 90.1 to 93.4",gemini-4-carbon@low,2026-12-16
+gemini-4,Gemini 4 Argon,roboflow-visual-reasoning,91.4,https://playground.roboflow.com/evals/visual-reasoning,0.025,2200,"91.4% ±0.7 , Mean of 3 runs, range 90.7 to 92.0",gemini-4@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,roboflow-visual-reasoning,91.2,https://playground.roboflow.com/evals/visual-reasoning,0.021,1400,"91.2% ±0.3 , Mean of 3 runs, range 90.7 to 91.4",gpt-6-astra@high,2026-12-16
+gemini-4,Gemini 4 Argon,roboflow-visual-reasoning,89.4,https://playground.roboflow.com/evals/visual-reasoning,0.0048,1200,"89.4% ±1.3 , Mean of 3 runs, range 88.1 to 90.7",gemini-4@low,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,roboflow-visual-reasoning,88.7,https://playground.roboflow.com/evals/visual-reasoning,0.0042,1400,"88.7% ±2.0 , Mean of 3 runs, range 87.4 to 91.4",gpt-6.1-sol@high,2026-12-16
+claude-fable-5.2,Fable 5.2,roboflow-visual-reasoning,88.1,https://playground.roboflow.com/evals/visual-reasoning,0.016,1500,"88.1% ±1.3 , Mean of 3 runs, range 86.8 to 89.4",claude-fable-5.2@low,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,roboflow-visual-reasoning,88.1,https://playground.roboflow.com/evals/visual-reasoning,0.0046,1600,"88.1% ±0.7 , Mean of 3 runs, range 87.4 to 88.7",gemini-4-hydrogen@low,2026-12-16
+gpt-6-astra,GPT-6 Astra,roboflow-visual-reasoning,87.2,https://playground.roboflow.com/evals/visual-reasoning,0.016,1300,"87.2% ±1.0 , Mean of 3 runs, range 86.1 to 88.1",gpt-6-astra@low,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,roboflow-visual-reasoning,87,https://playground.roboflow.com/evals/visual-reasoning,0.0023,1500,"87.0% ±1.3 , Mean of 3 runs, range 85.4 to 88.1",gpt-6.1-terra@high,2026-12-16
+claude-opus-5.5,Opus 5.5,roboflow-visual-reasoning,85.9,https://playground.roboflow.com/evals/visual-reasoning,0.011,1700,"85.9% ±2.6 , Mean of 3 runs, range 82.8 to 88.1",claude-opus-5.5@high,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,roboflow-visual-reasoning,85.4,https://playground.roboflow.com/evals/visual-reasoning,0.0016,1400,"85.4% ±1.7 , Mean of 3 runs, range 83.4 to 86.8",gpt-6.1-terra@low,2026-12-16
+aa-muse-wonder,Muse Wonder,roboflow-visual-reasoning,85.2,https://playground.roboflow.com/evals/visual-reasoning,0.024,2300,"85.2% ±0.3 , Mean of 3 runs, range 84.8 to 85.4",aa-muse-wonder@low,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,roboflow-visual-reasoning,84.5,https://playground.roboflow.com/evals/visual-reasoning,0.023,6500,"84.5% ±1.0 , Mean of 3 runs, range 83.4 to 85.4",gemini-3.8-flash@high,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,roboflow-visual-reasoning,83.9,https://playground.roboflow.com/evals/visual-reasoning,0.0061,1700,"83.9% ±1.7 , Mean of 3 runs, range 82.1 to 85.4",claude-sonnet-5.5@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,roboflow-visual-reasoning,83.7,https://playground.roboflow.com/evals/visual-reasoning,0.0033,1400,"83.7% ±1.3 , Mean of 3 runs, range 82.1 to 84.8",gpt-6.1-sol@low,2026-12-16
+aa-muse-wonder,Muse Wonder,roboflow-visual-reasoning,83.4,https://playground.roboflow.com/evals/visual-reasoning,0.047,3400,"83.4% ±0.7 , Mean of 3 runs, range 82.8 to 84.1",aa-muse-wonder@high,2026-12-16
+claude-opus-5.5,Opus 5.5,roboflow-visual-reasoning,83,https://playground.roboflow.com/evals/visual-reasoning,0.009,1600,"83.0% ±1.0 , Mean of 3 runs, range 82.1 to 84.1",claude-opus-5.5@low,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,roboflow-visual-reasoning,82.1,https://playground.roboflow.com/evals/visual-reasoning,0.0082,1900,"82.1% ±2.0 , Mean of 3 runs, range 80.1 to 84.1",gemini-3.5-flash@low,2026-12-16
+aa-muse-ember,Muse Ember 1.0,roboflow-visual-reasoning,81.9,https://playground.roboflow.com/evals/visual-reasoning,0.0013,3600,"81.9% ±1.7 , Mean of 3 runs, range 80.1 to 83.4",aa-muse-ember@high,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,roboflow-visual-reasoning,81.9,https://playground.roboflow.com/evals/visual-reasoning,0.005,2300,"81.9% ±1.3 , Mean of 3 runs, range 80.1 to 82.8",gemini-3.7-flash@high,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,roboflow-visual-reasoning,81.2,https://playground.roboflow.com/evals/visual-reasoning,0.0038,1800,"81.2% ±0.3 , Mean of 3 runs, range 80.8 to 81.5",gemini-3.8-flash@low,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,roboflow-visual-reasoning,81,https://playground.roboflow.com/evals/visual-reasoning,0.018,2900,"81.0% ±1.7 , Mean of 3 runs, range 79.5 to 82.8",gemini-3.5-flash@high,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,roboflow-visual-reasoning,81,https://playground.roboflow.com/evals/visual-reasoning,0.0091,3300,"81.0% ±2.0 , Mean of 3 runs, range 79.5 to 83.4",gemini-3.6-flash@high,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,roboflow-visual-reasoning,80.8,https://playground.roboflow.com/evals/visual-reasoning,0.0022,1500,"80.8% ±2.0 , Mean of 3 runs, range 78.8 to 82.8",gemini-3.7-flash@low,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,roboflow-visual-reasoning,80.3,https://playground.roboflow.com/evals/visual-reasoning,0.011,2500,"80.3% ±2.0 , Mean of 3 runs, range 78.2 to 82.1",qwen-3.8-max@high,2026-12-16
+qwen-4-max,Qwen 4 Max,roboflow-visual-reasoning,79.5,https://playground.roboflow.com/evals/visual-reasoning,0.0031,1400,"79.5% ±1.0 , Mean of 3 runs, range 78.8 to 80.8",qwen-4-max@low,2026-12-16
+qwen-4-max,Qwen 4 Max,roboflow-visual-reasoning,78.4,https://playground.roboflow.com/evals/visual-reasoning,0.0035,1500,"78.4% ±1.3 , Mean of 3 runs, range 76.8 to 79.5",qwen-4-max@high,2026-12-16
+aa-muse-ember,Muse Ember 1.0,roboflow-visual-reasoning,78.2,https://playground.roboflow.com/evals/visual-reasoning,0.0006,2300,"78.2% ±1.3 , Mean of 3 runs, range 76.8 to 79.5",aa-muse-ember@low,2026-12-16
+gpt-6-sol,GPT-6 Sol,roboflow-visual-reasoning,77.7,https://playground.roboflow.com/evals/visual-reasoning,0.0061,1600,"77.7% ±1.0 , Mean of 3 runs, range 76.8 to 78.8",gpt-6-sol@high,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,roboflow-visual-reasoning,77.7,https://playground.roboflow.com/evals/visual-reasoning,0.0031,1700,"77.7% ±2.0 , Mean of 3 runs, range 76.2 to 80.1",gemini-3.6-flash@low,2026-12-16
+muse-spark-1.1,Muse Spark 1.1,roboflow-visual-reasoning,76.6,https://playground.roboflow.com/evals/visual-reasoning,0.013,4100,"76.6% ±1.3 , Mean of 3 runs, range 75.5 to 78.2",muse-spark-1.1@high,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,roboflow-visual-reasoning,76.4,https://playground.roboflow.com/evals/visual-reasoning,0.0049,1600,"76.4% ±0.7 , Mean of 3 runs, range 75.5 to 76.8",claude-sonnet-5.5@low,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,roboflow-visual-reasoning,75.9,https://playground.roboflow.com/evals/visual-reasoning,0.0048,1500,"75.9% ±2.0 , Mean of 3 runs, range 73.5 to 77.5",qwen-3.8-max@low,2026-12-16
+muse-spark-1.2,Muse Spark 1.2,roboflow-visual-reasoning,75.7,https://playground.roboflow.com/evals/visual-reasoning,0.012,3900,"75.7% ±0.3 , Mean of 3 runs, range 75.5 to 76.2",muse-spark-1.2@high,2026-12-16
+muse-spark-1.2,Muse Spark 1.2,roboflow-visual-reasoning,75.1,https://playground.roboflow.com/evals/visual-reasoning,0.0073,2700,"75.1% ±0.3 , Mean of 3 runs, range 74.8 to 75.5",muse-spark-1.2@low,2026-12-16
+claude-haiku-5.5,Haiku 5.5,roboflow-visual-reasoning,74.8,https://playground.roboflow.com/evals/visual-reasoning,0.0006,2300,"74.8% ±2.6 , Mean of 3 runs, range 72.2 to 77.5",claude-haiku-5.5@high,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,roboflow-visual-reasoning,74.8,https://playground.roboflow.com/evals/visual-reasoning,0.021,2700,74.8%,gemini-3.1-pro@high,2026-12-16
+gemini-3-flash,Gemini 3 Flash,roboflow-visual-reasoning,74.2,https://playground.roboflow.com/evals/visual-reasoning,0.004,2300,74.2%,gemini-3-flash@high,2026-12-16
+muse-spark-1.1,Muse Spark 1.1,roboflow-visual-reasoning,74.2,https://playground.roboflow.com/evals/visual-reasoning,0.0061,2400,"74.2% ±1.7 , Mean of 3 runs, range 72.2 to 75.5",muse-spark-1.1@low,2026-12-16
+claude-opus-5,Opus 5,roboflow-visual-reasoning,74.2,https://playground.roboflow.com/evals/visual-reasoning,0.018,1800,74.2%,claude-opus-5@high,2026-12-16
+kimi-k3,Kimi K3,roboflow-visual-reasoning,74.2,https://playground.roboflow.com/evals/visual-reasoning,0.035,3600,74.2%,kimi-k3@high,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,roboflow-visual-reasoning,73.3,https://playground.roboflow.com/evals/visual-reasoning,0.0064,2400,"73.3% ±1.0 , Mean of 3 runs, range 72.2 to 74.2",muse-spark-1.3@low,2026-12-16
+claude-fable-5.1,Fable 5.1,roboflow-visual-reasoning,73.1,https://playground.roboflow.com/evals/visual-reasoning,0.028,1700,"73.1% ±2.0 , Mean of 3 runs, range 71.5 to 75.5",claude-fable-5.1@high,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,roboflow-visual-reasoning,73.1,https://playground.roboflow.com/evals/visual-reasoning,0.012,3800,"73.1% ±1.0 , Mean of 3 runs, range 72.2 to 74.2",muse-spark-1.3@high,2026-12-16
+gpt-6-sol,GPT-6 Sol,roboflow-visual-reasoning,72.6,https://playground.roboflow.com/evals/visual-reasoning,0.0037,1400,"72.6% ±3.6 , Mean of 3 runs, range 69.5 to 76.8",gpt-6-sol@low,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,roboflow-visual-reasoning,72.2,https://playground.roboflow.com/evals/visual-reasoning,0.012,1900,72.2%,gemini-3.1-pro@low,2026-12-16
+gpt-5.5,GPT-5.5,roboflow-visual-reasoning,72.2,https://playground.roboflow.com/evals/visual-reasoning,0.044,2500,"72.2% ±3.6 , Mean of 3 runs, range 68.9 to 76.2",gpt-5.5@high,2026-12-16
+claude-fable-5.1,Fable 5.1,roboflow-visual-reasoning,72,https://playground.roboflow.com/evals/visual-reasoning,0.019,1500,"72.0% ±1.3 , Mean of 3 runs, range 70.9 to 73.5",claude-fable-5.1@low,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,roboflow-visual-reasoning,71.7,https://playground.roboflow.com/evals/visual-reasoning,0.017,1600,"71.7% ±1.3 , Mean of 3 runs, range 70.2 to 72.8",gpt-5.6-sol@high,2026-12-16
+claude-opus-5,Opus 5,roboflow-visual-reasoning,71.5,https://playground.roboflow.com/evals/visual-reasoning,0.01,1500,71.5%,claude-opus-5@low,2026-12-16
+gpt-6-luna,GPT-6 Luna,roboflow-visual-reasoning,71.1,https://playground.roboflow.com/evals/visual-reasoning,0.0004,1900,"71.1% ±2.3 , Mean of 3 runs, range 68.2 to 72.8",gpt-6-luna@high,2026-12-16
+gpt-5.5,GPT-5.5,roboflow-visual-reasoning,70.6,https://playground.roboflow.com/evals/visual-reasoning,0.015,1600,"70.6% ±1.0 , Mean of 3 runs, range 69.5 to 71.5",gpt-5.5@low,2026-12-16
+qwen-3.8-flash,Qwen 3.8 Flash,roboflow-visual-reasoning,69.5,https://playground.roboflow.com/evals/visual-reasoning,0.0011,3000,"69.5% ±0.7 , Mean of 3 runs, range 68.9 to 70.2",qwen-3.8-flash@high,2026-12-16
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,roboflow-visual-reasoning,68.9,https://playground.roboflow.com/evals/visual-reasoning,0.0042,2700,68.9%,gemini-3.5-flash-lite@high,2026-12-16
+claude-haiku-5.5,Haiku 5.5,roboflow-visual-reasoning,68.9,https://playground.roboflow.com/evals/visual-reasoning,0.0004,1900,"68.9% ±2.0 , Mean of 3 runs, range 66.9 to 70.9",claude-haiku-5.5@low,2026-12-16
+qwen-3.7-plus,Qwen 3.7 Plus,roboflow-visual-reasoning,68.2,https://playground.roboflow.com/evals/visual-reasoning,0.0043,4100,68.2%,qwen-3.7-plus@high,2026-12-16
+grok-4.7,Grok 4.7,roboflow-visual-reasoning,66.9,https://playground.roboflow.com/evals/visual-reasoning,0.024,5600,"66.9% ±1.3 , Mean of 3 runs, range 65.6 to 68.2",grok-4.7@high,2026-12-16
+claude-fable-5,Fable 5,roboflow-visual-reasoning,66.2,https://playground.roboflow.com/evals/visual-reasoning,0.018,1500,66.2%,claude-fable-5@low,2026-12-16
+claude-fable-5,Fable 5,roboflow-visual-reasoning,66.2,https://playground.roboflow.com/evals/visual-reasoning,0.024,1600,66.2%,claude-fable-5@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,roboflow-visual-reasoning,66,https://playground.roboflow.com/evals/visual-reasoning,0.012,1500,"66.0% ±2.6 , Mean of 3 runs, range 63.6 to 68.9",gpt-5.6-sol@low,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,roboflow-visual-reasoning,66,https://playground.roboflow.com/evals/visual-reasoning,0,3900,"66.0% ±0.7 , Mean of 3 runs, range 65.6 to 66.9",qwen-3.8-27b@high,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,roboflow-visual-reasoning,65.6,https://playground.roboflow.com/evals/visual-reasoning,0.0015,2300,"65.6% ±3.6 , Mean of 3 runs, range 60.9 to 68.2",gpt-5.6-luna@high,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,roboflow-visual-reasoning,65.3,https://playground.roboflow.com/evals/visual-reasoning,0.0067,1600,"65.3% ±1.0 , Mean of 3 runs, range 64.2 to 66.2",gpt-5.6-terra@high,2026-12-16
+aa-muse-spark-open,Muse Spark Open,roboflow-visual-reasoning,65.1,https://playground.roboflow.com/evals/visual-reasoning,0.012,3900,"65.1% ±3.0 , Mean of 3 runs, range 62.3 to 68.2",aa-muse-spark-open@high,2026-12-16
+gemini-3-flash,Gemini 3 Flash,roboflow-visual-reasoning,64.9,https://playground.roboflow.com/evals/visual-reasoning,0.002,1600,64.9%,gemini-3-flash@low,2026-12-16
+gpt-6-luna,GPT-6 Luna,roboflow-visual-reasoning,64.2,https://playground.roboflow.com/evals/visual-reasoning,0.0003,1500,"64.2% ±3.0 , Mean of 3 runs, range 60.3 to 66.2",gpt-6-luna@low,2026-12-16
+grok-4.7,Grok 4.7,roboflow-visual-reasoning,64.2,https://playground.roboflow.com/evals/visual-reasoning,0.015,4000,"64.2% ±2.3 , Mean of 3 runs, range 62.3 to 66.9",grok-4.7@low,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,roboflow-visual-reasoning,64,https://playground.roboflow.com/evals/visual-reasoning,0.0096,3200,"64.0% ±1.3 , Mean of 3 runs, range 62.9 to 65.6",gpt-5.4-mini@high,2026-12-16
+aa-muse-spark-open,Muse Spark Open,roboflow-visual-reasoning,63.8,https://playground.roboflow.com/evals/visual-reasoning,0.0049,2200,"63.8% ±1.0 , Mean of 3 runs, range 62.9 to 64.9",aa-muse-spark-open@low,2026-12-16
+grok-4.6,Grok 4.6,roboflow-visual-reasoning,63.8,https://playground.roboflow.com/evals/visual-reasoning,0.032,6400,"63.8% ±2.0 , Mean of 3 runs, range 62.3 to 66.2",grok-4.6@high,2026-12-16
+aa-muse-glimmer,Muse Glimmer,roboflow-visual-reasoning,62.9,https://playground.roboflow.com/evals/visual-reasoning,0.0018,3300,62.9%,aa-muse-glimmer@high,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,roboflow-visual-reasoning,62.3,https://playground.roboflow.com/evals/visual-reasoning,0.011,1300,62.3%,gemini-2.5-pro@high,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,roboflow-visual-reasoning,62,https://playground.roboflow.com/evals/visual-reasoning,0,1700,"62.0% ±2.0 , Mean of 3 runs, range 60.3 to 64.2",qwen-3.8-27b@low,2026-12-16
+qwen-3.7-flash,Qwen 3.7 Flash,roboflow-visual-reasoning,61.6,https://playground.roboflow.com/evals/visual-reasoning,0.0005,4600,61.6%,qwen-3.7-flash@high,2026-12-16
+qwen-3.5-27b,Qwen 3.5 27B,roboflow-visual-reasoning,61.6,https://playground.roboflow.com/evals/visual-reasoning,0.011,5100,61.6%,qwen-3.5-27b@high,2026-12-16
+grok-4.6,Grok 4.6,roboflow-visual-reasoning,61.1,https://playground.roboflow.com/evals/visual-reasoning,0.0093,2600,"61.1% ±1.3 , Mean of 3 runs, range 59.6 to 62.3",grok-4.6@low,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,roboflow-visual-reasoning,60.9,https://playground.roboflow.com/evals/visual-reasoning,0.0051,1500,"60.9% ±2.0 , Mean of 3 runs, range 59.6 to 63.6",gpt-5.6-terra@low,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,roboflow-visual-reasoning,60.5,https://playground.roboflow.com/evals/visual-reasoning,0.0006,1600,"60.5% ±5.0 , Mean of 3 runs, range 55.0 to 64.9",gpt-5.6-luna@low,2026-12-16
+grok-4.5,Grok 4.5,roboflow-visual-reasoning,59.8,https://playground.roboflow.com/evals/visual-reasoning,0.019,4100,"59.8% ±2.6 , Mean of 3 runs, range 57.0 to 62.3",grok-4.5@high,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,roboflow-visual-reasoning,59.6,https://playground.roboflow.com/evals/visual-reasoning,0.0001,1600,59.6%,glm-5.3-flash@high,2026-12-16
+qwen-3.6-27b,Qwen 3.6 27B,roboflow-visual-reasoning,59.2,https://playground.roboflow.com/evals/visual-reasoning,0,5600,"59.2% ±1.7 , Mean of 3 runs, range 57.6 to 60.9",qwen-3.6-27b@low,2026-12-16
+kimi-k2.6,Kimi K2.6,roboflow-visual-reasoning,58.9,https://playground.roboflow.com/evals/visual-reasoning,0.02,6800,58.9%,kimi-k2.6@high,2026-12-16
+mimo-v2.6-flash,MiMo V2.6 Flash,roboflow-visual-reasoning,58.5,https://playground.roboflow.com/evals/visual-reasoning,0.0008,3300,"58.5% ±1.3 , Mean of 3 runs, range 57.0 to 59.6",mimo-v2.6-flash@high,2026-12-16
+qwen-3.5-27b,Qwen 3.5 27B,roboflow-visual-reasoning,58.1,https://playground.roboflow.com/evals/visual-reasoning,0,5500,"58.1% ±2.3 , Mean of 3 runs, range 55.6 to 60.3",qwen-3.5-27b@low,2026-12-16
+aa-muse-glimmer,Muse Glimmer,roboflow-visual-reasoning,57.6,https://playground.roboflow.com/evals/visual-reasoning,0.0005,1800,57.6%,aa-muse-glimmer@low,2026-12-16
+grok-4.5,Grok 4.5,roboflow-visual-reasoning,57.6,https://playground.roboflow.com/evals/visual-reasoning,0.0082,2400,"57.6% ±1.7 , Mean of 3 runs, range 55.6 to 58.9",grok-4.5@low,2026-12-16
+mistral-large-4,Mistral Large 4,roboflow-visual-reasoning,57.6,https://playground.roboflow.com/evals/visual-reasoning,0.013,7300,"57.6% ±2.0 , Mean of 3 runs, range 55.6 to 59.6",mistral-large-4@high,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,roboflow-visual-reasoning,57,https://playground.roboflow.com/evals/visual-reasoning,0.0022,1600,"57.0% ±3.3 , Mean of 3 runs, range 54.3 to 60.9",gpt-5.4-mini@low,2026-12-16
+mimo-v2.6-pro,MiMo V2.6 Pro,roboflow-visual-reasoning,55.9,https://playground.roboflow.com/evals/visual-reasoning,0.0026,3500,"55.9% ±2.3 , Mean of 3 runs, range 54.3 to 58.9",mimo-v2.6-pro@high,2026-12-16
+qwen-3.6-35b-a3b,Qwen 3.6 35B-A3B,roboflow-visual-reasoning,54.8,https://playground.roboflow.com/evals/visual-reasoning,0,6700,"54.8% ±1.3 , Mean of 3 runs, range 53.0 to 55.6",qwen-3.6-35b-a3b@low,2026-12-16
+qwen-3.6-27b,Qwen 3.6 27B,roboflow-visual-reasoning,54.3,https://playground.roboflow.com/evals/visual-reasoning,0.014,5200,54.3%,qwen-3.6-27b@high,2026-12-16
+qwen-3.5-35b-a3b,Qwen 3.5 35B-A3B,roboflow-visual-reasoning,54.1,https://playground.roboflow.com/evals/visual-reasoning,0,6800,"54.1% ±0.3 , Mean of 3 runs, range 53.6 to 54.3",qwen-3.5-35b-a3b@low,2026-12-16
+claude-opus-4.8,Opus 4.8,roboflow-visual-reasoning,53,https://playground.roboflow.com/evals/visual-reasoning,0.0078,1400,53.0%,claude-opus-4.8@low,2026-12-16
+gemma-4-31b,Gemma 4 31B,roboflow-visual-reasoning,52.8,https://playground.roboflow.com/evals/visual-reasoning,0,1400,"52.8% ±1.3 , Mean of 3 runs, range 51.7 to 54.3",gemma-4-31b@low,2026-12-16
+claude-opus-4.8,Opus 4.8,roboflow-visual-reasoning,52.3,https://playground.roboflow.com/evals/visual-reasoning,0.0078,1400,52.3%,claude-opus-4.8@high,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,roboflow-visual-reasoning,51,https://playground.roboflow.com/evals/visual-reasoning,0.0001,1500,51.0%,glm-5.3-flash@low,2026-12-16
+glm-5-v,GLM 5 V,roboflow-visual-reasoning,49.7,https://playground.roboflow.com/evals/visual-reasoning,0.0069,2700,49.7%,glm-5-v@high,2026-12-16
+deepseek-v4-flash-vision,DeepSeek V4 Flash Vision,roboflow-visual-reasoning,49,https://playground.roboflow.com/evals/visual-reasoning,0.0025,2200,49.0%,deepseek-v4-flash-vision@high,2026-12-16
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,roboflow-visual-reasoning,48.3,https://playground.roboflow.com/evals/visual-reasoning,0.0012,1500,48.3%,gemini-3.5-flash-lite@low,2026-12-16
+gemma-4-26b,Gemma 4 26B,roboflow-visual-reasoning,47.7,https://playground.roboflow.com/evals/visual-reasoning,0,3500,"47.7% ±2.0 , Mean of 3 runs, range 45.0 to 49.0",gemma-4-26b@low,2026-12-16
+qwen-3.5-9b,Qwen 3.5 9B,roboflow-visual-reasoning,45.9,https://playground.roboflow.com/evals/visual-reasoning,0,8200,"45.9% ±1.7 , Mean of 3 runs, range 44.4 to 47.7",qwen-3.5-9b@low,2026-12-16
+claude-sonnet-5,Sonnet 5,roboflow-visual-reasoning,43,https://playground.roboflow.com/evals/visual-reasoning,0.0032,1400,43.0%,claude-sonnet-5@low,2026-12-16
+claude-sonnet-5,Sonnet 5,roboflow-visual-reasoning,43,https://playground.roboflow.com/evals/visual-reasoning,0.0043,1600,43.0%,claude-sonnet-5@high,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,roboflow-visual-reasoning,42.4,https://playground.roboflow.com/evals/visual-reasoning,0.0013,403,42.4%,gemini-2.5-pro@low,2026-12-16
+kimi-k3,Kimi K3,roboflow-visual-reasoning,42.4,https://playground.roboflow.com/evals/visual-reasoning,0.0005,1400,42.4%,kimi-k3@low,2026-12-16
+glm-4.6-v,GLM 4.6 V,roboflow-visual-reasoning,41.5,https://playground.roboflow.com/evals/visual-reasoning,0,2400,"41.5% ±1.0 , Mean of 3 runs, range 40.4 to 42.4",glm-4.6-v@low,2026-12-16
+qwen-3.7-plus,Qwen 3.7 Plus,roboflow-visual-reasoning,39.7,https://playground.roboflow.com/evals/visual-reasoning,0.0003,1100,39.7%,qwen-3.7-plus@low,2026-12-16
+kimi-k2.6,Kimi K2.6,roboflow-visual-reasoning,39.1,https://playground.roboflow.com/evals/visual-reasoning,0.0013,1500,39.1%,kimi-k2.6@low,2026-12-16
+mistral-large-4,Mistral Large 4,roboflow-visual-reasoning,38.9,https://playground.roboflow.com/evals/visual-reasoning,0.0013,1600,"38.9% ±0.3 , Mean of 3 runs, range 38.4 to 39.1",mistral-large-4@low,2026-12-16
+qwen-3.5-4b,Qwen 3.5 4B,roboflow-visual-reasoning,38.6,https://playground.roboflow.com/evals/visual-reasoning,0,9300,"38.6% ±2.3 , Mean of 3 runs, range 35.8 to 40.4",qwen-3.5-4b@low,2026-12-16
+qwen-3.8-flash,Qwen 3.8 Flash,roboflow-visual-reasoning,35.1,https://playground.roboflow.com/evals/visual-reasoning,0.0002,1100,"35.1% ±3.3 , Mean of 3 runs, range 31.1 to 37.8",qwen-3.8-flash@low,2026-12-16
+mimo-v2.6-pro,MiMo V2.6 Pro,roboflow-visual-reasoning,35.1,https://playground.roboflow.com/evals/visual-reasoning,0.0005,1100,"35.1% ±2.6 , Mean of 3 runs, range 32.5 to 37.8",mimo-v2.6-pro@low,2026-12-16
+qwen-3.7-flash,Qwen 3.7 Flash,roboflow-visual-reasoning,34.4,https://playground.roboflow.com/evals/visual-reasoning,,1100,34.4%,qwen-3.7-flash@low,2026-12-16
+qwen-3-vl-235b-a22b,Qwen 3 VL 235B-A22B,roboflow-visual-reasoning,33.8,https://playground.roboflow.com/evals/visual-reasoning,0.0002,1100,33.8%,qwen-3-vl-235b-a22b@high,2026-12-16
+aa-gemma-4-e2b,Gemma 4 E2B (Reasoning),roboflow-visual-reasoning,33.1,https://playground.roboflow.com/evals/visual-reasoning,0,1100,"33.1% ±2.3 , Mean of 3 runs, range 30.5 to 35.1",aa-gemma-4-e2b@low,2026-12-16
+mimo-v2.6-flash,MiMo V2.6 Flash,roboflow-visual-reasoning,33.1,https://playground.roboflow.com/evals/visual-reasoning,0.0002,1100,"33.1% ±2.0 , Mean of 3 runs, range 31.1 to 35.1",mimo-v2.6-flash@low,2026-12-16
+aa-gemma-4-e4b,Gemma 4 E4B (Reasoning),roboflow-visual-reasoning,32.7,https://playground.roboflow.com/evals/visual-reasoning,0,1000,"32.7% ±1.0 , Mean of 3 runs, range 31.8 to 33.8",aa-gemma-4-e4b@low,2026-12-16
+deepseek-v4-flash-vision,DeepSeek V4 Flash Vision,roboflow-visual-reasoning,31.8,https://playground.roboflow.com/evals/visual-reasoning,0.0002,391,31.8%,deepseek-v4-flash-vision@low,2026-12-16
+glm-5-v,GLM 5 V,roboflow-visual-reasoning,31.8,https://playground.roboflow.com/evals/visual-reasoning,0.0017,1400,31.8%,glm-5-v@low,2026-12-16
+qwen-3-vl-235b-a22b,Qwen 3 VL 235B-A22B,roboflow-visual-reasoning,29.8,https://playground.roboflow.com/evals/visual-reasoning,0.0002,1100,29.8%,qwen-3-vl-235b-a22b@low,2026-12-16
+aa-molmo2-8b,Molmo2-8B,roboflow-visual-reasoning,27.8,https://playground.roboflow.com/evals/visual-reasoning,0,1100,"27.8% ±2.7 , Mean of 3 runs, range 25.8 to 31.1",aa-molmo2-8b@low,2026-12-16
+qwen-3.5-2b,Qwen 3.5 2B,roboflow-visual-reasoning,27.1,https://playground.roboflow.com/evals/visual-reasoning,0,10400,"27.1% ±1.3 , Mean of 3 runs, range 25.8 to 28.5",qwen-3.5-2b@low,2026-12-16

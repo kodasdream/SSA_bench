@@ -1,0 +1,6 @@
+modelId,model,benchmarkId,value,ci,sourceUrl,note,variantId,observedAt
+claude-fable-5,Fable 5,enigmaeval,39.28,"[36.480000000000004, 42.08]",https://labs.scale.com/leaderboard/enigma_eval,claude-fable-5-high,claude-fable-5@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,enigmaeval,37.12,"[34.32, 39.919999999999995]",https://labs.scale.com/leaderboard/enigma_eval,gpt-5.6-sol-high,gpt-5.6-sol@high,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,enigmaeval,36.78,"[34.07, 39.49]",https://labs.scale.com/leaderboard/enigma_eval,gemini-3.1-pro-preview-high,gemini-3.1-pro@high,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,enigmaeval,25.41,"[22.96, 27.86]",https://labs.scale.com/leaderboard/enigma_eval,gemini-3.5-flash-high,gemini-3.5-flash@high,2026-12-16
+claude-opus-4.8,Opus 4.8,enigmaeval,23.51,"[21.1, 25.92]",https://labs.scale.com/leaderboard/enigma_eval,claude-opus-4-8-xhigh,claude-opus-4.8@xhigh,2026-12-16

@@ -1,0 +1,26 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+glm-5.3-flash,GLM 5.3 Flash,bh-toolathlon-verified-2026-06-30,78.4,https://toolathlon.xyz/docs/leaderboard,glm-5.3-flash@max,2026-12-16,
+kimi-k3,Kimi K3,bh-toolathlon-verified-2026-06-30,76.5,https://toolathlon.xyz/docs/leaderboard,kimi-k3@max,2026-12-16,
+claude-opus-4.8,Opus 4.8,bh-toolathlon-verified-2026-06-30,76.2,https://toolathlon.xyz/docs/leaderboard,claude-opus-4.8@max,2026-12-16,
+muse-spark-1.2,Muse Spark 1.2,bh-toolathlon-verified-2026-06-30,75.9,https://toolathlon.xyz/docs/leaderboard,muse-spark-1.2@xhigh,2026-12-16,
+muse-spark-1.1,Muse Spark 1.1,bh-toolathlon-verified-2026-06-30,75.6,https://toolathlon.xyz/docs/leaderboard,muse-spark-1.1@xhigh,2026-12-16,
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,bh-toolathlon-verified-2026-06-30,74.4,https://toolathlon.xyz/docs/leaderboard,deepseek-v4-pro-0813@max,2026-12-16,
+gpt-5.5,GPT-5.5,bh-toolathlon-verified-2026-06-30,73.5,https://toolathlon.xyz/docs/leaderboard,gpt-5.5@xhigh,2026-12-16,
+claude-sonnet-5,Sonnet 5,bh-toolathlon-verified-2026-06-30,71.6,https://toolathlon.xyz/docs/leaderboard,claude-sonnet-5@max,2026-12-16,
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,bh-toolathlon-verified-2026-06-30,70.7,https://toolathlon.xyz/docs/leaderboard,deepseek-v4-flash-0731@max,2026-12-16,
+gemini-3.5-flash,Gemini 3.5 Flash,bh-toolathlon-verified-2026-06-30,67.3,https://toolathlon.xyz/docs/leaderboard,gemini-3.5-flash@high,2026-12-16,
+gemini-3.1-pro,Gemini 3.1 Pro,bh-toolathlon-verified-2026-06-30,61.1,https://toolathlon.xyz/docs/leaderboard,gemini-3.1-pro@high,2026-12-16,
+glm-5.2,GLM 5.2,bh-toolathlon-verified-2026-06-30,59.9,https://toolathlon.xyz/docs/leaderboard,glm-5.2@max,2026-12-16,
+kimi-k2.6,Kimi K2.6,bh-toolathlon-verified-2026-06-30,58,https://toolathlon.xyz/docs/leaderboard,kimi-k2.6@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.7-code,Kimi K2.7 Code,bh-toolathlon-verified-2026-06-30,58,https://toolathlon.xyz/docs/leaderboard,kimi-k2.7-code@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,bh-toolathlon-verified-2026-06-30,57.1,https://toolathlon.xyz/docs/leaderboard,gemini-3.5-flash-lite@high,2026-12-16,
+hy-3,Hy3,bh-toolathlon-verified-2026-06-30,56.8,https://toolathlon.xyz/docs/leaderboard,hy-3@high,2026-12-16,
+deepseek-v4-pro,DeepSeek V4 Pro,bh-toolathlon-verified-2026-06-30,55.9,https://toolathlon.xyz/docs/leaderboard,deepseek-v4-pro@max,2026-12-16,
+inkling-small,Inkling Small,bh-toolathlon-verified-2026-06-30,54.4,https://toolathlon.xyz/docs/leaderboard,inkling-small@xhigh,2026-12-16,
+deepseek-v4-flash,DeepSeek V4 Flash,bh-toolathlon-verified-2026-06-30,50.9,https://toolathlon.xyz/docs/leaderboard,deepseek-v4-flash@max,2026-12-16,
+mimo-v2.5,MiMo V2.5,bh-toolathlon-verified-2026-06-30,49.1,https://toolathlon.xyz/docs/leaderboard,mimo-v2.5@xhigh,2026-12-16,effort unspecified; attributed to max
+minimax-m2.7,MiniMax M2.7,bh-toolathlon-verified-2026-06-30,47.5,https://toolathlon.xyz/docs/leaderboard,minimax-m2.7@high,2026-12-16,effort unspecified; attributed to max
+inkling,Inkling,bh-toolathlon-verified-2026-06-30,45.5,https://toolathlon.xyz/docs/leaderboard,inkling@xhigh,2026-12-16,
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,bh-toolathlon-verified-2026-06-30,40.7,https://toolathlon.xyz/docs/leaderboard,qwen-3.5-397b-a17b@max,2026-12-16,effort unspecified; attributed to max
+aa-nvidia-nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra 550B A55B,bh-toolathlon-verified-2026-06-30,34.3,https://toolathlon.xyz/docs/leaderboard,aa-nvidia-nemotron-3-ultra-550b-a55b@max,2026-12-16,
+kimi-k2.5,Kimi K2.5,bh-toolathlon-verified-2026-06-30,33,https://toolathlon.xyz/docs/leaderboard,kimi-k2.5@max,2026-12-16,effort unspecified; attributed to max

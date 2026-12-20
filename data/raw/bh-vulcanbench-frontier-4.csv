@@ -1,0 +1,59 @@
+modelId,model,benchmarkId,value,sourceUrl,harness,variantId,observedAt
+claude-sonnet-5.5,Sonnet 5.5,bh-vulcanbench-frontier-4,92.0184,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-sonnet-5.5@max,2026-12-16
+claude-fable-5.1,Fable 5.1,bh-vulcanbench-frontier-4,91.8365,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-fable-5.1@max,2026-12-16
+claude-opus-5.5,Opus 5.5,bh-vulcanbench-frontier-4,90.8635,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-opus-5.5@medium,2026-12-16
+claude-fable-5.1,Fable 5.1,bh-vulcanbench-frontier-4,90.7543,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-fable-5.1@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,bh-vulcanbench-frontier-4,90.6788,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-opus-5.5@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,bh-vulcanbench-frontier-4,90.2197,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-opus-5.5@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bh-vulcanbench-frontier-4,90.2037,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-sonnet-5.5@xhigh,2026-12-16
+claude-fable-5.1,Fable 5.1,bh-vulcanbench-frontier-4,90.1293,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-fable-5.1@medium,2026-12-16
+claude-fable-5.1,Fable 5.1,bh-vulcanbench-frontier-4,90.0689,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-fable-5.1@high,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bh-vulcanbench-frontier-4,89.9973,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6.1-terra@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bh-vulcanbench-frontier-4,89.3033,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6-astra@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bh-vulcanbench-frontier-4,89.1616,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6-astra@xhigh,2026-12-16
+claude-fable-5.1,Fable 5.1,bh-vulcanbench-frontier-4,89.1225,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-fable-5.1@low,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bh-vulcanbench-frontier-4,89.0535,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.6-terra@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bh-vulcanbench-frontier-4,88.7805,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6.1-sol@xhigh,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bh-vulcanbench-frontier-4,88.3478,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6.1-sol@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bh-vulcanbench-frontier-4,88.2342,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6.1-sol@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,bh-vulcanbench-frontier-4,88.158,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6-astra@high,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bh-vulcanbench-frontier-4,88.015,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-haiku-5.5@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,bh-vulcanbench-frontier-4,87.7262,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6-astra@medium,2026-12-16
+gpt-6-astra,GPT-6 Astra,bh-vulcanbench-frontier-4,87.4325,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6-astra@low,2026-12-16
+gpt-6-sol,GPT-6 Sol,bh-vulcanbench-frontier-4,86.8189,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6-sol@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bh-vulcanbench-frontier-4,86.7923,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-sonnet-5.5@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bh-vulcanbench-frontier-4,86.4669,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.6-sol@xhigh,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bh-vulcanbench-frontier-4,86.441,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6.1-sol@medium,2026-12-16
+claude-opus-5.5,Opus 5.5,bh-vulcanbench-frontier-4,86.3631,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-opus-5.5@low,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bh-vulcanbench-frontier-4,86.2213,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6.1-sol@low,2026-12-16
+gpt-6-sol,GPT-6 Sol,bh-vulcanbench-frontier-4,85.9384,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6-sol@xhigh,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bh-vulcanbench-frontier-4,85.7577,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.6-sol@high,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bh-vulcanbench-frontier-4,84.4242,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-haiku-5.5@low,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bh-vulcanbench-frontier-4,84.1469,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.6-luna@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bh-vulcanbench-frontier-4,84.0956,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-sonnet-5.5@medium,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bh-vulcanbench-frontier-4,83.6751,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6.1-terra@xhigh,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bh-vulcanbench-frontier-4,83.4578,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.6-terra@xhigh,2026-12-16
+gpt-6-sol,GPT-6 Sol,bh-vulcanbench-frontier-4,82.8261,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6-sol@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bh-vulcanbench-frontier-4,82.5602,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.6-sol@medium,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bh-vulcanbench-frontier-4,81.6257,https://vulcanbench.com/assets/data/swe-v4-board.csv,Claude Code,claude-sonnet-5.5@low,2026-12-16
+gpt-6-luna,GPT-6 Luna,bh-vulcanbench-frontier-4,67.2629,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6-luna@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bh-vulcanbench-frontier-4,80.0953,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6.1-terra@medium,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bh-vulcanbench-frontier-4,79.1898,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6.1-terra@high,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bh-vulcanbench-frontier-4,79.1139,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.6-luna@xhigh,2026-12-16
+gpt-6-luna,GPT-6 Luna,bh-vulcanbench-frontier-4,71.9354,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6-luna@xhigh,2026-12-16
+gpt-5.5,GPT-5.5,bh-vulcanbench-frontier-4,78.4562,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.5@xhigh,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bh-vulcanbench-frontier-4,76.6793,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.6-terra@high,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bh-vulcanbench-frontier-4,74.9479,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6.1-terra@low,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bh-vulcanbench-frontier-4,71.216,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.6-luna@high,2026-12-16
+gpt-5.5,GPT-5.5,bh-vulcanbench-frontier-4,69.9215,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.5@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bh-vulcanbench-frontier-4,69.0493,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.6-sol@low,2026-12-16
+gpt-6-sol,GPT-6 Sol,bh-vulcanbench-frontier-4,67.6214,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6-sol@low,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bh-vulcanbench-frontier-4,66.348,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.6-terra@medium,2026-12-16
+gpt-5.5,GPT-5.5,bh-vulcanbench-frontier-4,63.5399,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.5@medium,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bh-vulcanbench-frontier-4,59.6999,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.6-terra@low,2026-12-16
+gpt-6-luna,GPT-6 Luna,bh-vulcanbench-frontier-4,57.3514,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6-luna@high,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bh-vulcanbench-frontier-4,53.2781,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.6-luna@medium,2026-12-16
+gpt-5.5,GPT-5.5,bh-vulcanbench-frontier-4,49.8034,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.5@low,2026-12-16
+gpt-6-luna,GPT-6 Luna,bh-vulcanbench-frontier-4,45.7192,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6-luna@medium,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bh-vulcanbench-frontier-4,41.2869,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-5.6-luna@low,2026-12-16
+gpt-6-luna,GPT-6 Luna,bh-vulcanbench-frontier-4,40.831,https://vulcanbench.com/assets/data/swe-v4-board.csv,Codex,gpt-6-luna@low,2026-12-16

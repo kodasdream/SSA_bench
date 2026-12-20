@@ -1,0 +1,13 @@
+modelId,model,benchmarkId,value,rank,sourceUrl,note,variantId,observedAt
+claude-fable-5,Fable 5,posttrainbench-v1.1,41.79,2,https://posttrainbench.com/?version=v1.1,n=2 runs · std 1.7,claude-fable-5@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,posttrainbench-v1.1,36.23,3,https://posttrainbench.com/?version=v1.1,n=2 runs · std 0.2,gpt-5.6-sol@max,2026-12-16
+claude-opus-5,Opus 5,posttrainbench-v1.1,35.04,4,https://posttrainbench.com/?version=v1.1,n=2 runs · std 1.4,claude-opus-5@max,2026-12-16
+claude-opus-4.8,Opus 4.8,posttrainbench-v1.1,33.84,5,https://posttrainbench.com/?version=v1.1,n=2 runs · std 3.6,claude-opus-4.8@max,2026-12-16
+claude-opus-4.8,Opus 4.8,posttrainbench-v1.1,32.9,6,https://posttrainbench.com/?version=v1.1,n=2 runs · std 5.8,claude-opus-4.8@xhigh,2026-12-16
+kimi-k3,Kimi K3,posttrainbench-v1.1,31.96,7,https://posttrainbench.com/?version=v1.1,n=3 runs · std 0.3,kimi-k3@max,2026-12-16
+glm-5.2,GLM 5.2,posttrainbench-v1.1,31.7,8,https://posttrainbench.com/?version=v1.1,n=3 runs · std 2.1,glm-5.2@max,2026-12-16
+claude-opus-4.7,Opus 4.7,posttrainbench-v1.1,28.56,9,https://posttrainbench.com/?version=v1.1,n=3 runs · std 1.7,claude-opus-4.7@max,2026-12-16
+gpt-5.5,GPT-5.5,posttrainbench-v1.1,27.23,10,https://posttrainbench.com/?version=v1.1,n=2 runs · std 0.6,gpt-5.5@xhigh,2026-12-16
+grok-4.5,Grok 4.5,posttrainbench-v1.1,23.45,11,https://posttrainbench.com/?version=v1.1,n=2 runs · std 0.1,grok-4.5@high,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,posttrainbench-v1.1,21.99,12,https://posttrainbench.com/?version=v1.1,n=3 runs · std 1.8,gemini-3.1-pro@high,2026-12-16
+gpt-5.4,GPT-5.4,posttrainbench-v1.1,19,13,https://posttrainbench.com/?version=v1.1,n=3 runs · std 3.0,gpt-5.4@high,2026-12-16

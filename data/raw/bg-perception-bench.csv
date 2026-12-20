@@ -1,0 +1,17 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gpt-5.6-sol,GPT-5.6 Sol,bg-perception-bench,True,59.699999999999996,https://www.kimi.com/blog/perception-bench,gpt-5.6-sol@default,2026-12-16
+kimi-k3,Kimi K3,bg-perception-bench,True,58.5,https://www.kimi.com/blog/perception-bench,kimi-k3@default,2026-12-16
+claude-fable-5,Fable 5,bg-perception-bench,True,57.2,https://www.kimi.com/blog/perception-bench,claude-fable-5@default,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-perception-bench,True,56.2,https://www.kimi.com/blog/perception-bench,gemini-3.1-pro@default,2026-12-16
+gpt-5.5,GPT-5.5,bg-perception-bench,True,55.8,https://www.kimi.com/blog/perception-bench,gpt-5.5@default,2026-12-16
+seed-2.1-pro,Seed 2.1 Pro,bg-perception-bench,True,55.00000000000001,https://www.kimi.com/blog/perception-bench,seed-2.1-pro@default,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,bg-perception-bench,True,52,https://www.kimi.com/blog/perception-bench,gemini-3.5-flash@default,2026-12-16
+qwen-3.7-plus,Qwen 3.7 Plus,bg-perception-bench,True,51.1,https://www.kimi.com/blog/perception-bench,qwen-3.7-plus@default,2026-12-16
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,bg-perception-bench,True,47.5,https://www.kimi.com/blog/perception-bench,qwen-3.5-397b-a17b@default,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-perception-bench,True,47.2,https://www.kimi.com/blog/perception-bench,claude-opus-4.8@default,2026-12-16
+kimi-k2.6,Kimi K2.6,bg-perception-bench,True,42.6,https://www.kimi.com/blog/perception-bench,kimi-k2.6@default,2026-12-16
+grok-4.5,Grok 4.5,bg-perception-bench,True,41,https://www.kimi.com/blog/perception-bench,grok-4.5@default,2026-12-16
+gemma-4-31b,Gemma 4 31B,bg-perception-bench,True,40.7,https://www.kimi.com/blog/perception-bench,gemma-4-31b@default,2026-12-16
+glm-5-v,GLM 5 V,bg-perception-bench,True,39.6,https://www.kimi.com/blog/perception-bench,glm-5-v@default,2026-12-16
+minimax-m3,MiniMax M3,bg-perception-bench,True,33.1,https://www.kimi.com/blog/perception-bench,minimax-m3@default,2026-12-16
+glm-4.6-v,GLM 4.6 V,bg-perception-bench,True,32.5,https://www.kimi.com/blog/perception-bench,glm-4.6-v@default,2026-12-16

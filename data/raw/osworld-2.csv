@@ -1,0 +1,7 @@
+modelId,model,benchmarkId,value,sourceUrl,harness,note,variantId,observedAt
+claude-opus-5,Opus 5,osworld-2,22.32,https://osworld-v2.xlang.ai/,batch tool,OSWorld 2.0 v2026.08.08 · full set · 500 steps · batch tool · partial score 54.89% · updated 2026-12-01,claude-opus-5@low,2026-12-16
+claude-opus-5,Opus 5,osworld-2,25.33,https://osworld-v2.xlang.ai/,batch tool,OSWorld 2.0 v2026.08.08 · full set · 500 steps · batch tool · partial score 60.49% · updated 2026-12-01,claude-opus-5@medium,2026-12-16
+claude-opus-5,Opus 5,osworld-2,28.98,https://osworld-v2.xlang.ai/,batch tool,OSWorld 2.0 v2026.08.08 · full set · 500 steps · batch tool · partial score 63.79% · updated 2026-12-01,claude-opus-5@high,2026-12-16
+claude-opus-5,Opus 5,osworld-2,30.21,https://osworld-v2.xlang.ai/,batch tool,OSWorld 2.0 v2026.08.08 · full set · 500 steps · batch tool · partial score 67.67% · updated 2026-12-01,claude-opus-5@xhigh,2026-12-16
+claude-opus-5,Opus 5,osworld-2,31.43,https://osworld-v2.xlang.ai/,batch tool,OSWorld 2.0 v2026.08.08 · full set · 500 steps · batch tool · partial score 68.31% · updated 2026-12-01,claude-opus-5@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,osworld-2,27.34,https://osworld-v2.xlang.ai/,batch tool,OSWorld 2.0 v2026.08.08 · full set · 500 steps · batch tool · partial score 62.72% · updated 2026-12-01,gpt-5.6-sol@max,2026-12-16

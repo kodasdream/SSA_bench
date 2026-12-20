@@ -1,0 +1,15 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+o3,o3,bg-cad-eval,True,74,https://epoch.ai/data/external_benchmarks/cad_eval.csv,o3@medium,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,bg-cad-eval,True,64,https://epoch.ai/data/external_benchmarks/cad_eval.csv,gemini-2.5-pro@default,2026-12-16
+o4-mini,o4 mini,bg-cad-eval,True,62,https://epoch.ai/data/external_benchmarks/cad_eval.csv,o4-mini@medium,2026-12-16
+o1,o1,bg-cad-eval,True,56.00000000000001,https://epoch.ai/data/external_benchmarks/cad_eval.csv,o1@medium,2026-12-16
+claude-sonnet-3.7,Sonnet 3.7,bg-cad-eval,True,54,https://epoch.ai/data/external_benchmarks/cad_eval.csv,claude-sonnet-3.7@default,2026-12-16
+o3-mini,o3 mini,bg-cad-eval,True,54,https://epoch.ai/data/external_benchmarks/cad_eval.csv,o3-mini@medium,2026-12-16
+claude-sonnet-3.6,Sonnet 3.6,bg-cad-eval,True,48,https://epoch.ai/data/external_benchmarks/cad_eval.csv,claude-sonnet-3.6@default,2026-12-16
+gpt-4.1,GPT-4.1,bg-cad-eval,True,42,https://epoch.ai/data/external_benchmarks/cad_eval.csv,gpt-4.1@default,2026-12-16
+gemini-1.5-pro,Gemini 1.5 Pro,bg-cad-eval,True,34,https://epoch.ai/data/external_benchmarks/cad_eval.csv,gemini-1.5-pro@default,2026-12-16
+claude-haiku-3.5,Haiku 3.5,bg-cad-eval,True,32,https://epoch.ai/data/external_benchmarks/cad_eval.csv,claude-haiku-3.5@default,2026-12-16
+gemini-2.0-flash,Gemini 2.0 Flash,bg-cad-eval,True,30,https://epoch.ai/data/external_benchmarks/cad_eval.csv,gemini-2.0-flash@default,2026-12-16
+gpt-4o,GPT-4o,bg-cad-eval,True,26,https://epoch.ai/data/external_benchmarks/cad_eval.csv,gpt-4o@default,2026-12-16
+gpt-4.1-mini,GPT-4.1 Mini,bg-cad-eval,True,16,https://epoch.ai/data/external_benchmarks/cad_eval.csv,gpt-4.1-mini@default,2026-12-16
+claude-haiku-3,Haiku 3,bg-cad-eval,True,12,https://epoch.ai/data/external_benchmarks/cad_eval.csv,claude-haiku-3@default,2026-12-16

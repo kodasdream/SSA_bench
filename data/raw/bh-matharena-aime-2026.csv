@@ -1,0 +1,32 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+gpt-5.5,GPT-5.5,bh-matharena-aime-2026,100,https://matharena.ai/competition_tables/aime--aime_2026,gpt-5.5@xhigh,2026-12-16,
+claude-opus-4.8,Opus 4.8,bh-matharena-aime-2026,100,https://matharena.ai/competition_tables/aime--aime_2026,claude-opus-4.8@max,2026-12-16,
+gpt-5.4,GPT-5.4,bh-matharena-aime-2026,99.17,https://matharena.ai/competition_tables/aime--aime_2026,gpt-5.4@xhigh,2026-12-16,
+gpt-5.2,GPT-5.2,bh-matharena-aime-2026,98.33,https://matharena.ai/competition_tables/aime--aime_2026,gpt-5.2@high,2026-12-16,
+gemini-3.1-pro,Gemini 3.1 Pro,bh-matharena-aime-2026,98.33,https://matharena.ai/competition_tables/aime--aime_2026,gemini-3.1-pro@high,2026-12-16,effort unspecified; attributed to max
+aa-step-3-5-flash-0202,Step 3.5 Flash,bh-matharena-aime-2026,96.67,https://matharena.ai/competition_tables/aime--aime_2026,aa-step-3-5-flash-0202@xhigh,2026-12-16,effort unspecified; attributed to max
+gemini-3-flash,Gemini 3 Flash,bh-matharena-aime-2026,96.67,https://matharena.ai/competition_tables/aime--aime_2026,gemini-3-flash@high,2026-12-16,effort unspecified; attributed to max
+glm-5,GLM 5,bh-matharena-aime-2026,96.67,https://matharena.ai/competition_tables/aime--aime_2026,glm-5@high,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-pro,DeepSeek V4 Pro,bh-matharena-aime-2026,96.67,https://matharena.ai/competition_tables/aime--aime_2026,deepseek-v4-pro@max,2026-12-16,
+gemini-3.6-flash,Gemini 3.6 Flash,bh-matharena-aime-2026,96.67,https://matharena.ai/competition_tables/aime--aime_2026,gemini-3.6-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+kimi-k3,Kimi K3,bh-matharena-aime-2026,96.67,https://matharena.ai/competition_tables/aime--aime_2026,kimi-k3@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.6,Opus 4.6,bh-matharena-aime-2026,96.67,https://matharena.ai/competition_tables/aime--aime_2026,claude-opus-4.6@high,2026-12-16,
+deepseek-v4-flash,DeepSeek V4 Flash,bh-matharena-aime-2026,95.83,https://matharena.ai/competition_tables/aime--aime_2026,deepseek-v4-flash@max,2026-12-16,
+kimi-k2.5,Kimi K2.5,bh-matharena-aime-2026,95.83,https://matharena.ai/competition_tables/aime--aime_2026,kimi-k2.5@max,2026-12-16,effort unspecified; attributed to max
+glm-5.1,GLM 5.1,bh-matharena-aime-2026,95.83,https://matharena.ai/competition_tables/aime--aime_2026,glm-5.1@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.6,Kimi K2.6,bh-matharena-aime-2026,95.83,https://matharena.ai/competition_tables/aime--aime_2026,kimi-k2.6@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.7,Opus 4.7,bh-matharena-aime-2026,95.83,https://matharena.ai/competition_tables/aime--aime_2026,claude-opus-4.7@xhigh,2026-12-16,
+aa-step-3-7-flash,Step 3.7 Flash,bh-matharena-aime-2026,95,https://matharena.ai/competition_tables/aime--aime_2026,aa-step-3-7-flash@high,2026-12-16,effort unspecified; attributed to max
+gemini-3.5-flash,Gemini 3.5 Flash,bh-matharena-aime-2026,95,https://matharena.ai/competition_tables/aime--aime_2026,gemini-3.5-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+grok-4.1-fast,Grok 4.1 Fast,bh-matharena-aime-2026,94.17,https://matharena.ai/competition_tables/aime--aime_2026,grok-4.1-fast@high,2026-12-16,effort unspecified; attributed to max
+deepseek-v3.2,DeepSeek V3.2,bh-matharena-aime-2026,94.17,https://matharena.ai/competition_tables/aime--aime_2026,deepseek-v3.2@high,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,bh-matharena-aime-2026,94.17,https://matharena.ai/competition_tables/aime--aime_2026,qwen-3.5-397b-a17b@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-35b-a3b,Qwen 3.5 35B-A3B,bh-matharena-aime-2026,93.33,https://matharena.ai/competition_tables/aime--aime_2026,qwen-3.5-35b-a3b@low,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-9b,Qwen 3.5 9B,bh-matharena-aime-2026,92.5,https://matharena.ai/competition_tables/aime--aime_2026,qwen-3.5-9b@low,2026-12-16,effort unspecified; attributed to max
+aa-nvidia-nemotron-3-super-120b-a12b,Nemotron 3 Super 120B A12B (Reasoning),bh-matharena-aime-2026,91.67,https://matharena.ai/competition_tables/aime--aime_2026,aa-nvidia-nemotron-3-super-120b-a12b@xhigh,2026-12-16,effort unspecified; attributed to max
+qwen-3.5-27b,Qwen 3.5 27B,bh-matharena-aime-2026,91.67,https://matharena.ai/competition_tables/aime--aime_2026,qwen-3.5-27b@high,2026-12-16,effort unspecified; attributed to max
+gemini-3-pro,Gemini 3 Pro,bh-matharena-aime-2026,91.67,https://matharena.ai/competition_tables/aime--aime_2026,gemini-3-pro@high,2026-12-16,effort unspecified; attributed to max
+glm-5.2,GLM 5.2,bh-matharena-aime-2026,90,https://matharena.ai/competition_tables/aime--aime_2026,glm-5.2@max,2026-12-16,effort unspecified; attributed to max
+qwen-3-30b-a3b,Qwen 3 30B-A3B,bh-matharena-aime-2026,88.33,https://matharena.ai/competition_tables/aime--aime_2026,qwen-3-30b-a3b@none,2026-12-16,effort unspecified; attributed to max
+qed-nano,QED-Nano,bh-matharena-aime-2026,82.5,https://matharena.ai/competition_tables/aime--aime_2026,qed-nano@default,2026-12-16,
+qwen-3-4b,Qwen 3 4B,bh-matharena-aime-2026,82.5,https://matharena.ai/competition_tables/aime--aime_2026,qwen-3-4b@none,2026-12-16,effort unspecified; attributed to max

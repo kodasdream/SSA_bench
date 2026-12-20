@@ -1,0 +1,34 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-fable-5.2,Fable 5.2,bg-frontierphysics,False,52.400000000000006,https://www.benchflow.ai/frontierphysics,claude-fable-5.2@max,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-frontierphysics,False,45.8,https://www.benchflow.ai/frontierphysics,claude-opus-5.5@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,bg-frontierphysics,False,45.8,https://www.benchflow.ai/frontierphysics,gemini-4-neon@high,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,bg-frontierphysics,False,42.9,https://www.benchflow.ai/frontierphysics,gpt-6.2-astra@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-frontierphysics,False,41.1,https://www.benchflow.ai/frontierphysics,claude-sonnet-5.5@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,bg-frontierphysics,False,39.3,https://www.benchflow.ai/frontierphysics,gemini-4-carbon@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-frontierphysics,False,39.3,https://www.benchflow.ai/frontierphysics,gpt-6-astra@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-frontierphysics,False,38.7,https://www.benchflow.ai/frontierphysics,gpt-6-astra@xhigh,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-frontierphysics,False,33.3,https://www.benchflow.ai/frontierphysics,gpt-6.1-sol@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,bg-frontierphysics,False,32.1,https://www.benchflow.ai/frontierphysics,gpt-6.2-sol@max,2026-12-16
+gemini-4,Gemini 4 Argon,bg-frontierphysics,False,31.5,https://www.benchflow.ai/frontierphysics,gemini-4@high,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-frontierphysics,False,31,https://www.benchflow.ai/frontierphysics,claude-fable-5.1@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-frontierphysics,False,28.6,https://www.benchflow.ai/frontierphysics,gpt-6.1-terra@max,2026-12-16
+gpt-6-sol,GPT-6 Sol,bg-frontierphysics,False,27.399999999999995,https://www.benchflow.ai/frontierphysics,gpt-6-sol@max,2026-12-16
+claude-opus-5,Opus 5,bg-frontierphysics,False,20.2,https://www.benchflow.ai/frontierphysics,claude-opus-5@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-frontierphysics,False,19.6,https://www.benchflow.ai/frontierphysics,gpt-5.6-sol@max,2026-12-16
+grok-4.7,Grok 4.7,bg-frontierphysics,False,16.7,https://www.benchflow.ai/frontierphysics,grok-4.7@xhigh,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-frontierphysics,False,16.1,https://www.benchflow.ai/frontierphysics,gpt-5.6-terra@max,2026-12-16
+claude-haiku-5.5,Haiku 5.5,bg-frontierphysics,False,15.5,https://www.benchflow.ai/frontierphysics,claude-haiku-5.5@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-frontierphysics,False,15.5,https://www.benchflow.ai/frontierphysics,gpt-5.6-sol@xhigh,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,bg-frontierphysics,False,15.5,https://www.benchflow.ai/frontierphysics,kimi-k3.1@max,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bg-frontierphysics,False,12.5,https://www.benchflow.ai/frontierphysics,gpt-5.6-luna@max,2026-12-16
+kimi-k3,Kimi K3,bg-frontierphysics,False,11.3,https://www.benchflow.ai/frontierphysics,kimi-k3@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-frontierphysics,False,10.7,https://www.benchflow.ai/frontierphysics,deepseek-v4.1-flash@max,2026-12-16
+grok-4.6,Grok 4.6,bg-frontierphysics,True,10.7,https://www.benchflow.ai/frontierphysics,grok-4.6@default,2026-12-16
+mimo-v2.6-pro,MiMo V2.6 Pro,bg-frontierphysics,False,10.1,https://www.benchflow.ai/frontierphysics,mimo-v2.6-pro@max,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,bg-frontierphysics,False,9.5,https://www.benchflow.ai/frontierphysics,gpt-5.6-terra@xhigh,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,bg-frontierphysics,False,8.9,https://www.benchflow.ai/frontierphysics,gpt-5.6-luna@xhigh,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bg-frontierphysics,False,7.7,https://www.benchflow.ai/frontierphysics,gemini-3.8-flash@high,2026-12-16
+inkling-2-small,Inkling 2 Small,bg-frontierphysics,False,7.7,https://www.benchflow.ai/frontierphysics,inkling-2-small@max,2026-12-16
+glm-5.3,GLM 5.3,bg-frontierphysics,False,7.1,https://www.benchflow.ai/frontierphysics,glm-5.3@max,2026-12-16
+mistral-large-4,Mistral Large 4,bg-frontierphysics,False,5.4,https://www.benchflow.ai/frontierphysics,mistral-large-4@max,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bg-frontierphysics,False,3,https://www.benchflow.ai/frontierphysics,deepseek-v4-pro@max,2026-12-16

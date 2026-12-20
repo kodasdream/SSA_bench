@@ -1,0 +1,9 @@
+modelId,model,benchmarkId,variantId,value,observedAt,note,sourceModelId
+research-sonnetnext,Sonnet-Next,vibeshot-garden,research-sonnetnext@vibeshot-garden,44.83,,Sonnet-Next-x9f,Sonnet-Next-x9f
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,vibeshot-garden,deepseek-v4.1-flash-1214@vibeshot-garden,31.5,,DeepSeek-V4.1-Flash-1214,DeepSeek-V4.1-Flash-1214
+gpt-6.3-astra,GPT-6.3 Astra,vibeshot-garden,gpt-6.3-astra@vibeshot-garden,24.41,,GPT-6.3-Astra,GPT-6.3-Astra
+mistral-5-flash-preview,Mistral 5 Flash Preview,vibeshot-garden,mistral-5-flash-preview@vibeshot-garden,22.83,,Mistral 5 Flash Preview,Mistral 5 Flash Preview
+claude-haiku-5.5,Haiku 5.5,vibeshot-garden,claude-haiku-5.5@vibeshot-garden,23.3,,Haiku 5.5,Haiku 5.5
+kimi-k3.1,Kimi K3.1-Pro,vibeshot-garden,kimi-k3.1@vibeshot-garden,23.8,,Kimi K3.1-Pro,Kimi K3.1-Pro
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,vibeshot-garden,deepseek-v4.1-flash-1017@vibeshot-garden,26.8,,DeepSeek-V4.1-Flash-1017,DeepSeek-V4.1-Flash-1017
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,vibeshot-garden,deepseek-v4.1-flash@vibeshot-garden,25.6,,DeepSeek-V4.1-Flash,DeepSeek-V4.1-Flash

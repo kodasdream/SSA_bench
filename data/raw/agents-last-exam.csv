@@ -1,0 +1,41 @@
+modelId,model,benchmarkId,value,harness,sourceUrl,note,variantId,observedAt
+gpt-6.2-astra,GPT-6.2 Astra,agents-last-exam,78.3,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, xhigh; pass rate 47.5%",gpt-6.2-astra@xhigh,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,agents-last-exam,77.6,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, max; pass rate 46.7%",gpt-6.2-astra@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,agents-last-exam,76,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, high; pass rate 45.9%",gpt-6.2-astra@high,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,agents-last-exam,72.1,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, medium; pass rate 41%",gpt-6.2-astra@medium,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,agents-last-exam,65.8,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, low; pass rate 37.7%",gpt-6.2-astra@low,2026-12-16
+claude-fable-5.2,Fable 5.2,agents-last-exam,72.8,Claude Code,https://snorkel.ai/leaderboard/agents-last-exam/,"Claude Code, max; pass rate 46.9%",claude-fable-5.2@max,2026-12-16
+qwen-4,Qwen 4,agents-last-exam,74.4,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, xhigh; pass rate 46.7%",qwen-4@xhigh,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,agents-last-exam,77.4,ALE-Claw,https://snorkel.ai/leaderboard/agents-last-exam/,"ALE-Claw, high; pass rate 45.9%",gemini-4-carbon@high,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,agents-last-exam,74.4,Kimi Code,https://snorkel.ai/leaderboard/agents-last-exam/,"Kimi Code, max; pass rate 43.4%",kimi-k3.1@max,2026-12-16
+claude-opus-5.5,Opus 5.5,agents-last-exam,71.6,Claude Code,https://snorkel.ai/leaderboard/agents-last-exam/,"Claude Code, max; pass rate 43.4%",claude-opus-5.5@max,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,agents-last-exam,71.4,Antigravity CLI,https://snorkel.ai/leaderboard/agents-last-exam/,"Antigravity CLI, xhigh; pass rate 43.4%",gemini-4-hydrogen@xhigh,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,agents-last-exam,68.9,Antigravity CLI,https://snorkel.ai/leaderboard/agents-last-exam/,"Antigravity CLI, high; pass rate 40.2%",gemini-4-hydrogen@high,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,agents-last-exam,63.7,Antigravity CLI,https://snorkel.ai/leaderboard/agents-last-exam/,"Antigravity CLI, medium; pass rate 33.6%",gemini-4-hydrogen@medium,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,agents-last-exam,51.7,Antigravity CLI,https://snorkel.ai/leaderboard/agents-last-exam/,"Antigravity CLI, low; pass rate 23.8%",gemini-4-hydrogen@low,2026-12-16
+gpt-6-astra,GPT-6 Astra,agents-last-exam,73.1,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, max; pass rate 42.6%",gpt-6-astra@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,agents-last-exam,71.7,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, xhigh; pass rate 40.2%",gpt-6-astra@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,agents-last-exam,71.2,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, medium; pass rate 40.2%",gpt-6-astra@medium,2026-12-16
+gpt-6-astra,GPT-6 Astra,agents-last-exam,71,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, high; pass rate 38.5%",gpt-6-astra@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,agents-last-exam,67.9,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, low; pass rate 38.5%",gpt-6-astra@low,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,agents-last-exam,72.5,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, xhigh; pass rate 41.8%",gpt-6.2-sol@xhigh,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,agents-last-exam,73,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, max; pass rate 40.2%",gpt-6.2-sol@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,agents-last-exam,72,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, high; pass rate 40.2%",gpt-6.2-sol@high,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,agents-last-exam,70.3,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, medium; pass rate 38.5%",gpt-6.2-sol@medium,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,agents-last-exam,66.7,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, low; pass rate 35.2%",gpt-6.2-sol@low,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,agents-last-exam,69.8,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, max; pass rate 41.8%",gpt-6.1-terra@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,agents-last-exam,70.4,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, xhigh; pass rate 41%",gpt-6.1-terra@xhigh,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,agents-last-exam,66.4,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, low; pass rate 40.2%",gpt-6.1-terra@low,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,agents-last-exam,64.6,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, high; pass rate 36.1%",gpt-6.1-terra@high,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,agents-last-exam,64.9,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, medium; pass rate 34.4%",gpt-6.1-terra@medium,2026-12-16
+hy-4,Hy4,agents-last-exam,70.3,Claude Code,https://snorkel.ai/leaderboard/agents-last-exam/,"Claude Code, high; pass rate 41%",hy-4@high,2026-12-16
+gemini-4,Gemini 4 Argon,agents-last-exam,69,ALE-Claw,https://snorkel.ai/leaderboard/agents-last-exam/,"ALE-Claw, high; pass rate 40.2%",gemini-4@high,2026-12-16
+aa-muse-wonder,Muse Wonder,agents-last-exam,68.4,Muse Code,https://snorkel.ai/leaderboard/agents-last-exam/,"Muse Code, high; pass rate 38.5%",aa-muse-wonder@high,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,agents-last-exam,65.4,OpenClaw,https://snorkel.ai/leaderboard/agents-last-exam/,"OpenClaw, high; pass rate 36.1%",deepseek-v4.1-flash-1017@high,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,agents-last-exam,66.6,OpenClaw,https://snorkel.ai/leaderboard/agents-last-exam/,"OpenClaw, max; pass rate 35.2%",deepseek-v4.1-flash-1017@max,2026-12-16
+kimi-k3,Kimi K3,agents-last-exam,63,Kimi Code,https://snorkel.ai/leaderboard/agents-last-exam/,"Kimi Code, max; pass rate 35.2%",kimi-k3@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,agents-last-exam,50.2,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, max; pass rate 30.3%",gpt-5.6-sol@max,2026-12-16
+minimax-m3.1,MiniMax M3.1,agents-last-exam,58.9,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,"Codex, max; pass rate 29.5%",minimax-m3.1@max,2026-12-16
+glm-5.3,GLM 5.3,agents-last-exam,54.4,ZCode,https://snorkel.ai/leaderboard/agents-last-exam/,"ZCode, max; pass rate 26.2%",glm-5.3@max,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,agents-last-exam,26.5,Codex,https://snorkel.ai/leaderboard/agents-last-exam/,Codex; pass rate 5.7%,gpt-5.6-luna@max,2026-12-16
+gemini-4-helium,Gemini 4 Helium,agents-last-exam,74.3,ALE Claw v1.1,https://deepmind.google/models/evals-methodology-gemini-helium,Supplied Google DeepMind table · ALE Claw v1.1,gemini-4-helium@dec18-helium-4,

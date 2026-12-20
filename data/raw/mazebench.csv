@@ -1,0 +1,50 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,harness,note,variantId,observedAt
+gpt-6-astra,GPT-6 Astra,mazebench,False,24,https://mazebench.com/leaderboard/ai,Codex,"24 of 100 gems, 122 of 256 rooms, in Codex.",gpt-6-astra@max,2026-12-16
+claude-fable-5.2,Fable 5.2,mazebench,False,22,https://mazebench.com/leaderboard/ai,Claude Code,"22 of 100 gems, 110 of 256 rooms, in Claude Code.",claude-fable-5.2@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,mazebench,False,17,https://mazebench.com/leaderboard/ai,Codex,"17 of 100 gems, 104 of 256 rooms, in Codex. Run still going: the score so far.",gpt-6.2-astra@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,mazebench,False,17,https://mazebench.com/leaderboard/ai,Antigravity,"17 of 100 gems, 99 of 256 rooms, in Antigravity. Run still going: the score so far.",gemini-4-neon@xhigh,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,mazebench,False,18,https://mazebench.com/leaderboard/ai,Codex,"18 of 100 gems, 97 of 256 rooms, in Codex. Run still going: the score so far.",gpt-6.2-sol@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,mazebench,False,16,https://mazebench.com/leaderboard/ai,Google Antigravity,"16 of 100 gems, 97 of 256 rooms, in Google Antigravity.",gemini-4-carbon@high,2026-12-16
+gemini-4,Gemini 4 Argon,mazebench,False,14,https://mazebench.com/leaderboard/ai,Antigravity,"14 of 100 gems, 83 of 256 rooms, in Antigravity.",gemini-4@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,mazebench,False,9,https://mazebench.com/leaderboard/ai,Codex,"9 of 100 gems, 66 of 256 rooms, in Codex.",gpt-6.1-sol@max,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,mazebench,False,8,https://mazebench.com/leaderboard/ai,Codex,"8 of 100 gems, 62 of 256 rooms, in Codex.",gpt-6.1-terra@max,2026-12-16
+claude-opus-5.5,Opus 5.5,mazebench,False,9,https://mazebench.com/leaderboard/ai,Claude Code,"9 of 100 gems, 50 of 256 rooms, in Claude Code.",claude-opus-5.5@max,2026-12-16
+claude-fable-5.1,Fable 5.1,mazebench,False,2,https://mazebench.com/leaderboard/ai,Claude Code,"2 of 100 gems, 12 of 256 rooms, in Claude Code.",claude-fable-5.1@max,2026-12-16
+claude-fable-5,Fable 5,mazebench,False,1,https://mazebench.com/leaderboard/ai,Claude Code,"1 of 71 gems, 10 of 256 rooms, in Claude Code.",claude-fable-5@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,mazebench,False,4,https://mazebench.com/leaderboard/ai,DeepSeek Harness,"4 of 100 gems, 9 of 256 rooms, in DeepSeek Harness.",claude-sonnet-5.5@max,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,mazebench,False,2,https://mazebench.com/leaderboard/ai,Google Antigravity,"2 of 100 gems, 9 of 256 rooms, in Google Antigravity.",gemini-4-hydrogen@xhigh,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,mazebench,False,2,https://mazebench.com/leaderboard/ai,Kimi Code,"2 of 100 gems, 9 of 256 rooms, in Kimi Code.",kimi-k3.1@max,2026-12-16
+aa-muse-wonder-full,Muse Wonder Full,mazebench,False,1,https://mazebench.com/leaderboard/ai,Muse Code,"1 of 100 gems, 8 of 256 rooms, in Muse Code.",aa-muse-wonder-full@max,2026-12-16
+claude-opus-5,Opus 5,mazebench,False,1,https://mazebench.com/leaderboard/ai,Claude Code,"1 of 75 gems, 8 of 256 rooms, in Claude Code.",claude-opus-5@max,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,mazebench,False,1,https://mazebench.com/leaderboard/ai,Prime Inference · direct tools,"1 of 100 gems, 7 of 256 rooms, in Prime Inference · direct tools.",deepseek-v4.1-flash-1017@max,2026-12-16
+gpt-6-sol,GPT-6 Sol,mazebench,False,1,https://mazebench.com/leaderboard/ai,Codex,"1 of 100 gems, 7 of 256 rooms, in Codex.",gpt-6-sol@max,2026-12-16
+grok-4.7,Grok 4.7,mazebench,False,1,https://mazebench.com/leaderboard/ai,Grok Build,"1 of 100 gems, 7 of 256 rooms, in Grok Build.",grok-4.7@xhigh,2026-12-16
+claude-haiku-5.5,Haiku 5.5,mazebench,False,1,https://mazebench.com/leaderboard/ai,Claude Code,"1 of 100 gems, 5 of 256 rooms, in Claude Code.",claude-haiku-5.5@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,mazebench,False,1,https://mazebench.com/leaderboard/ai,Codex,"1 of 71 gems, 4 of 256 rooms, in Codex.",gpt-5.6-sol@max,2026-12-16
+aa-muse-ember,Muse Ember 1.0,mazebench,False,0,https://mazebench.com/leaderboard/ai,Muse Code,"0 of 100 gems, 4 of 256 rooms, in Muse Code. Run still going: the score so far.",aa-muse-ember@max,2026-12-16
+gpt-5.5,GPT-5.5,mazebench,False,0,https://mazebench.com/leaderboard/ai,Codex,"0 of 71 gems, 4 of 256 rooms, in Codex.",gpt-5.5@xhigh,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,mazebench,False,0,https://mazebench.com/leaderboard/ai,Prime Inference · direct tools,"0 of 100 gems, 4 of 256 rooms, in Prime Inference · direct tools.",qwen-3.8-27b@xhigh,2026-12-16
+claude-opus-4.8,Opus 4.8,mazebench,False,0,https://mazebench.com/leaderboard/ai,Claude Code,"0 of 73 gems, 4 of 256 rooms, in Claude Code.",claude-opus-4.8@max,2026-12-16
+aa-muse-wonder,Muse Wonder,mazebench,False,0,https://mazebench.com/leaderboard/ai,Muse Code,"0 of 100 gems, 4 of 256 rooms, in Muse Code.",aa-muse-wonder@max,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,mazebench,False,0,https://mazebench.com/leaderboard/ai,Muse Code,"0 of 100 gems, 3 of 256 rooms, in Muse Code.",muse-spark-1.3@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,mazebench,False,0,https://mazebench.com/leaderboard/ai,Codex,"0 of 100 gems, 2 of 256 rooms, in Codex.",gpt-6-luna@max,2026-12-16
+kimi-k3,Kimi K3,mazebench,False,0,https://mazebench.com/leaderboard/ai,Kimi Code,"0 of 73 gems, 2 of 256 rooms, in Kimi Code.",kimi-k3@high,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,mazebench,False,0,https://mazebench.com/leaderboard/ai,Codex,"0 of 71 gems, 2 of 256 rooms, in Codex.",gpt-5.6-terra@max,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,mazebench,False,0,https://mazebench.com/leaderboard/ai,Claude Code,"0 of 73 gems, 2 of 256 rooms, in Claude Code.",claude-sonnet-4.6@high,2026-12-16
+gpt-5.4,GPT-5.4,mazebench,False,0,https://mazebench.com/leaderboard/ai,Codex,"0 of 71 gems, 2 of 256 rooms, in Codex.",gpt-5.4@xhigh,2026-12-16
+claude-sonnet-5,Sonnet 5,mazebench,False,0,https://mazebench.com/leaderboard/ai,Claude Code,"0 of 71 gems, 1 of 256 rooms, in Claude Code.",claude-sonnet-5@max,2026-12-16
+muse-spark-1.2,Muse Spark 1.2,mazebench,False,0,https://mazebench.com/leaderboard/ai,Muse Code,"0 of 100 gems, 1 of 256 rooms, in Muse Code.",muse-spark-1.2@xhigh,2026-12-16
+aa-nemotron-3-5-lightning,Nemotron 3.5 Lightning,mazebench,True,0,https://mazebench.com/leaderboard/ai,Prime Inference · direct tools,"0 of 100 gems, 1 of 256 rooms, in Prime Inference · direct tools.",aa-nemotron-3-5-lightning@default,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,mazebench,False,0,https://mazebench.com/leaderboard/ai,Codex,"0 of 75 gems, 1 of 256 rooms, in Codex.",gemini-3.1-pro@high,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,mazebench,False,0,https://mazebench.com/leaderboard/ai,Codex,"0 of 71 gems, 1 of 256 rooms, in Codex.",gpt-5.6-luna@max,2026-12-16
+glm-5.2,GLM 5.2,mazebench,False,0,https://mazebench.com/leaderboard/ai,Prime,"0 of 71 gems, 1 of 256 rooms, in Prime.",glm-5.2@high,2026-12-16
+minimax-m3,MiniMax M3,mazebench,False,0,https://mazebench.com/leaderboard/ai,Prime,"0 of 71 gems, 1 of 256 rooms, in Prime.",minimax-m3@high,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,mazebench,False,0,https://mazebench.com/leaderboard/ai,Prime,"0 of 71 gems, 1 of 256 rooms, in Prime.",gemini-3.5-flash@high,2026-12-16
+claude-haiku-4.5,Haiku 4.5,mazebench,True,0,https://mazebench.com/leaderboard/ai,Claude Code,"0 of 71 gems, 1 of 256 rooms, in Claude Code.",claude-haiku-4.5@default,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,mazebench,False,0,https://mazebench.com/leaderboard/ai,Prime,"0 of 71 gems, 1 of 256 rooms, in Prime.",deepseek-v4-pro@high,2026-12-16
+gpt-5.3-codex-spark,GPT-5.3 Codex Spark,mazebench,False,0,https://mazebench.com/leaderboard/ai,Codex,"0 of 71 gems, 1 of 256 rooms, in Codex.",gpt-5.3-codex-spark@xhigh,2026-12-16
+deepseek-v4-flash,DeepSeek V4 Flash,mazebench,False,0,https://mazebench.com/leaderboard/ai,Prime,"0 of 71 gems, 1 of 256 rooms, in Prime.",deepseek-v4-flash@high,2026-12-16
+grok-4.20,Grok 4.20,mazebench,False,0,https://mazebench.com/leaderboard/ai,Prime,"0 of 71 gems, 1 of 256 rooms, in Prime.",grok-4.20@high,2026-12-16
+nemotron-3-ultra,Nemotron 3 Ultra,mazebench,False,0,https://mazebench.com/leaderboard/ai,Prime,"0 of 71 gems, 1 of 256 rooms, in Prime.",nemotron-3-ultra@high,2026-12-16
+mimo-v2.5-pro,MiMo V2.5 Pro,mazebench,False,0,https://mazebench.com/leaderboard/ai,Prime,"0 of 71 gems, 1 of 256 rooms, in Prime.",mimo-v2.5-pro@high,2026-12-16
+llama-4-maverick,Llama 4 Maverick,mazebench,False,0,https://mazebench.com/leaderboard/ai,Prime,"0 of 71 gems, 1 of 256 rooms, in Prime.",llama-4-maverick@high,2026-12-16

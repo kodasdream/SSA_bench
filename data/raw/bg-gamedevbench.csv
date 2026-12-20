@@ -1,0 +1,22 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-opus-5.5,Opus 5.5,bg-gamedevbench,False,70.6,https://waynechi.com/gamedevbench/,claude-opus-5.5@xhigh,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-gamedevbench,True,70,https://waynechi.com/gamedevbench/,gpt-6.1-sol@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-gamedevbench,True,68.8,https://waynechi.com/gamedevbench/,gpt-6-astra@high,2026-12-16
+claude-opus-5.5,Opus 5.5,bg-gamedevbench,False,68.2,https://waynechi.com/gamedevbench/,claude-opus-5.5@high,2026-12-16
+claude-fable-5,Fable 5,bg-gamedevbench,False,67.3,https://waynechi.com/gamedevbench/,claude-fable-5@xhigh,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-gamedevbench,True,63.7,https://waynechi.com/gamedevbench/,gpt-5.6-sol@xhigh,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-gamedevbench,True,63.1,https://waynechi.com/gamedevbench/,gpt-5.6-sol@high,2026-12-16
+muse-spark-1.2,Muse Spark 1.2,bg-gamedevbench,False,61,https://waynechi.com/gamedevbench/,muse-spark-1.2@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-gamedevbench,True,58.599999999999994,https://waynechi.com/gamedevbench/,gpt-5.6-sol@medium,2026-12-16
+kimi-k3,Kimi K3,bg-gamedevbench,True,57.99999999999999,https://waynechi.com/gamedevbench/,kimi-k3@default,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-gamedevbench,True,55.89999999999999,https://waynechi.com/gamedevbench/,claude-opus-4.8@default,2026-12-16
+gpt-5.5,GPT-5.5,bg-gamedevbench,True,54.7,https://waynechi.com/gamedevbench/,gpt-5.5@default,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bg-gamedevbench,True,53.79999999999999,https://waynechi.com/gamedevbench/,gemini-3-pro@default,2026-12-16
+gpt-5.4,GPT-5.4,bg-gamedevbench,True,52,https://waynechi.com/gamedevbench/,gpt-5.4@default,2026-12-16
+gemini-3-flash,Gemini 3 Flash,bg-gamedevbench,True,46.8,https://waynechi.com/gamedevbench/,gemini-3-flash@default,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,bg-gamedevbench,True,43.2,https://waynechi.com/gamedevbench/,gpt-5.4-mini@default,2026-12-16
+glm-5.2,GLM 5.2,bg-gamedevbench,True,38.4,https://waynechi.com/gamedevbench/,glm-5.2@default,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,bg-gamedevbench,True,34.8,https://waynechi.com/gamedevbench/,claude-sonnet-4.5@default,2026-12-16
+kimi-k2.5,Kimi K2.5,bg-gamedevbench,True,20.7,https://waynechi.com/gamedevbench/,kimi-k2.5@default,2026-12-16
+claude-haiku-4.5,Haiku 4.5,bg-gamedevbench,True,18.6,https://waynechi.com/gamedevbench/,claude-haiku-4.5@default,2026-12-16
+qwen-3.5-397b,Qwen 3.5 397B,bg-gamedevbench,True,5.4,https://waynechi.com/gamedevbench/,qwen-3.5-397b@default,2026-12-16

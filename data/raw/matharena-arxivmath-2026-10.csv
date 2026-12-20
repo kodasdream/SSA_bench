@@ -1,0 +1,17 @@
+modelId,model,benchmarkId,value,ci,costUsd,sourceUrl,note,variantId,observedAt
+gpt-6.3-astra,GPT-6.3 Astra,matharena-arxivmath-2026-10,97.87,"[93.74, 100]",3.77,https://matharena.ai/?comp=arxiv--october,GPT-6.3 Astra (max) ⚠️,gpt-6.3-astra@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,matharena-arxivmath-2026-10,95.74,"[89.97, 100]",0.6,https://matharena.ai/?comp=arxiv--october,GPT-6.2 Sol (max) ⚠️,gpt-6.2-sol@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,matharena-arxivmath-2026-10,95.74,"[89.97, 100]",2.31,https://matharena.ai/?comp=arxiv--october,GPT-6.2 Astra (max) ⚠️,gpt-6.2-astra@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,matharena-arxivmath-2026-10,95.74,"[89.97, 100]",6.45,https://matharena.ai/?comp=arxiv--october,Gemini 4 Neon (high) ⚠️,gemini-4-neon@high,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,matharena-arxivmath-2026-10,93.62,"[86.63, 100]",5.29,https://matharena.ai/?comp=arxiv--october,Gemini 4 Carbon (high) ⚠️,gemini-4-carbon@high,2026-12-16
+claude-fable-5.2,Fable 5.2,matharena-arxivmath-2026-10,93.62,"[86.63, 100]",22.28,https://matharena.ai/?comp=arxiv--october,Claude-Fable-5.2 (max) ⚠️,claude-fable-5.2@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,matharena-arxivmath-2026-10,90.43,"[84.48, 96.38]",1.21,https://matharena.ai/?comp=arxiv--october,GPT-6.1 Sol (max),gpt-6.1-sol@max,2026-12-16
+gemini-4,Gemini 4 Argon,matharena-arxivmath-2026-10,82.98,"[75.38, 90.58]",3.26,https://matharena.ai/?comp=arxiv--october,Gemini 4 Argon (high) ⚠️,gemini-4@high,2026-12-16
+claude-opus-5.5,Opus 5.5,matharena-arxivmath-2026-10,79.79,"[71.67, 87.91]",2.19,https://matharena.ai/?comp=arxiv--october,Claude-Opus-5.5 (high),claude-opus-5.5@high,2026-12-16
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,matharena-arxivmath-2026-10,51.06,"[36.77, 65.35]",0.23,https://matharena.ai/?comp=arxiv--october,DeepSeek-V4.1-Flash-1214 (max) ⚠️,deepseek-v4.1-flash-1214@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,matharena-arxivmath-2026-10,45.74,"[35.67, 55.81]",2.5,https://matharena.ai/?comp=arxiv--october,Kimi K3.1 Pro (max) ⚠️,kimi-k3.1@max,2026-12-16
+qwen-4-max,Qwen 4 Max,matharena-arxivmath-2026-10,42.55,"[32.55, 52.55]",1.69,https://matharena.ai/?comp=arxiv--october,Qwen4 Max ⚠️,qwen-4-max@max,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,matharena-arxivmath-2026-10,38.3,"[28.47, 48.13]",0.15,https://matharena.ai/?comp=arxiv--october,"DeepSeek-V4.1-Flash-1017 (max, DSH) ⚠️",deepseek-v4.1-flash-1017@max,2026-12-16
+inkling-2-small,Inkling 2 Small,matharena-arxivmath-2026-10,27.66,"[18.62, 36.7]",0.5,https://matharena.ai/?comp=arxiv--october,Inkling 2 Small (0.99) ⚠️,inkling-2-small@max,2026-12-16
+aa-muse-spark-open,Muse Spark Open,matharena-arxivmath-2026-10,19.15,"[11.2, 27.1]",1,https://matharena.ai/?comp=arxiv--october,Muse Spark Open (xhigh) ⚠️,aa-muse-spark-open@xhigh,2026-12-16
+mistral-large-4,Mistral Large 4,matharena-arxivmath-2026-10,18.09,"[10.31, 25.87]",1.28,https://matharena.ai/?comp=arxiv--october,Mistral Large 4 (high) ⚠️,mistral-large-4@high,2026-12-16

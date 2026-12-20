@@ -1,0 +1,18 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+o1-preview,o1-preview,bh-mazur-divergent-thinking,4.79,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,o1-preview@high,2026-12-16,effort unspecified; attributed to max
+gemini-2.0-flash,Gemini 2.0 Flash,bh-mazur-divergent-thinking,4.65,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,gemini-2.0-flash@medium,2026-12-16,effort unspecified; attributed to max
+claude-opus-3,Opus 3,bh-mazur-divergent-thinking,4.47,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,claude-opus-3@none,2026-12-16,effort unspecified; attributed to max
+grok-2,Grok 2,bh-mazur-divergent-thinking,4.45,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,grok-2@none,2026-12-16,effort unspecified; attributed to max
+llama-3.3-70b,Llama 3.3 70b,bh-mazur-divergent-thinking,4.44,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,llama-3.3-70b@none,2026-12-16,effort unspecified; attributed to max
+gemma-2-27b,Gemma 2 27B,bh-mazur-divergent-thinking,4.37,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,gemma-2-27b@default,2026-12-16,
+o1-mini,o1 mini,bh-mazur-divergent-thinking,4.2,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,o1-mini@high,2026-12-16,effort unspecified; attributed to max
+claude-haiku-3.5,Haiku 3.5,bh-mazur-divergent-thinking,4.16,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,claude-haiku-3.5@medium,2026-12-16,effort unspecified; attributed to max
+mistral-large-2,Mistral Large 2,bh-mazur-divergent-thinking,4.14,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,mistral-large-2@none,2026-12-16,effort unspecified; attributed to max
+gpt-4o-mini,GPT-4o mini,bh-mazur-divergent-thinking,4.12,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,gpt-4o-mini@high,2026-12-16,effort unspecified; attributed to max
+gemini-1.5-flash,Gemini 1.5 Flash,bh-mazur-divergent-thinking,4.09,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,gemini-1.5-flash@none,2026-12-16,effort unspecified; attributed to max
+gemini-1.5-pro,Gemini 1.5 Pro,bh-mazur-divergent-thinking,4.07,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,gemini-1.5-pro@none,2026-12-16,effort unspecified; attributed to max
+claude-haiku-3,Haiku 3,bh-mazur-divergent-thinking,3.98,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,claude-haiku-3@medium,2026-12-16,effort unspecified; attributed to max
+qwen-2.5-72b,Qwen 2.5 72B,bh-mazur-divergent-thinking,3.89,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,qwen-2.5-72b@none,2026-12-16,effort unspecified; attributed to max
+llama-3.1-405b,Llama 3.1 405b,bh-mazur-divergent-thinking,3.83,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,llama-3.1-405b@none,2026-12-16,effort unspecified; attributed to max
+deepseek-v2.5,DeepSeek V2.5,bh-mazur-divergent-thinking,3.76,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,deepseek-v2.5@none,2026-12-16,effort unspecified; attributed to max
+gpt-4o,GPT-4o,bh-mazur-divergent-thinking,3.73,https://raw.githubusercontent.com/lechmazur/divergent/main/README.md,gpt-4o@high,2026-12-16,effort unspecified; attributed to max

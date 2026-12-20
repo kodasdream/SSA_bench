@@ -1,0 +1,15 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+glm-5.2,GLM 5.2,bg-posttrainbench-v1,True,34.29,https://posttrainbench.com/scores-v1.js,glm-5.2@default,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-posttrainbench-v1,True,34.08,https://posttrainbench.com/scores-v1.js,claude-opus-4.8@default,2026-12-16
+claude-opus-4.7,Opus 4.7,bg-posttrainbench-v1,True,28.559999999999995,https://posttrainbench.com/scores-v1.js,claude-opus-4.7@default,2026-12-16
+gpt-5.5,GPT-5.5,bg-posttrainbench-v1,True,25.019999999999996,https://posttrainbench.com/scores-v1.js,gpt-5.5@xhigh,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-posttrainbench-v1,True,24.82,https://posttrainbench.com/scores-v1.js,claude-opus-4.6@default,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-posttrainbench-v1,True,21.59,https://posttrainbench.com/scores-v1.js,gemini-3.1-pro@default,2026-12-16
+gpt-5.2,GPT-5.2,bg-posttrainbench-v1,True,21.38,https://posttrainbench.com/scores-v1.js,gpt-5.2@default,2026-12-16
+gpt-5.4,GPT-5.4,bg-posttrainbench-v1,True,20.23,https://posttrainbench.com/scores-v1.js,gpt-5.4@high,2026-12-16
+gpt-5.1-codex,GPT-5.1 Codex,bg-posttrainbench-v1,True,19.68,https://posttrainbench.com/scores-v1.js,gpt-5.1-codex@max,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bg-posttrainbench-v1,True,18.12,https://posttrainbench.com/scores-v1.js,gemini-3-pro@default,2026-12-16
+gpt-5.3-codex,GPT-5.3 Codex,bg-posttrainbench-v1,True,17.76,https://posttrainbench.com/scores-v1.js,gpt-5.3-codex@high,2026-12-16
+gpt-5.2-codex,GPT-5.2 Codex,bg-posttrainbench-v1,True,17.22,https://posttrainbench.com/scores-v1.js,gpt-5.2-codex@default,2026-12-16
+claude-opus-4.5,Opus 4.5,bg-posttrainbench-v1,True,17.14,https://posttrainbench.com/scores-v1.js,claude-opus-4.5@default,2026-12-16
+gpt-5.3-codex,GPT-5.3 Codex,bg-posttrainbench-v1,True,13.77,https://posttrainbench.com/scores-v1.js,gpt-5.3-codex@medium,2026-12-16

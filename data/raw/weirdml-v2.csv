@@ -1,0 +1,141 @@
+modelId,model,benchmarkId,value,costUsd,sourceUrl,note,variantId,observedAt
+gpt-6-astra-pro,GPT-6 Astra Pro,weirdml-v2,93.57264705882352,29.30575566666667,https://htihle.github.io/weirdml_v2.html,SE ±0.26 · OpenRouter,gpt-6-astra-pro@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,weirdml-v2,93.26238562091503,7.7485079,https://htihle.github.io/weirdml_v2.html,SE ±0.14 · OpenAI responses,gpt-6-astra@xhigh,2026-12-16
+claude-fable-5.1,Fable 5.1,weirdml-v2,92.90058823529411,11.686583529411765,https://htihle.github.io/weirdml_v2.html,SE ±0.13 · OpenRouter,claude-fable-5.1@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,weirdml-v2,92.87356489262372,2.9754056122448977,https://htihle.github.io/weirdml_v2.html,SE ±0.16 · OpenAI responses,gpt-6-astra@high,2026-12-16
+claude-fable-5.1,Fable 5.1,weirdml-v2,92.29596078431372,3.2013411235955056,https://htihle.github.io/weirdml_v2.html,SE ±0.14 · OpenRouter,claude-fable-5.1@high,2026-12-16
+claude-fable-5,Fable 5,weirdml-v2,91.945,8.424409705882352,https://htihle.github.io/weirdml_v2.html,SE ±0.25 · OpenRouter,claude-fable-5@xhigh,2026-12-16
+claude-opus-5,Opus 5,weirdml-v2,91.78490196078431,4.741954558823529,https://htihle.github.io/weirdml_v2.html,SE ±0.32 · OpenRouter,claude-opus-5@xhigh,2026-12-16
+claude-opus-5,Opus 5,weirdml-v2,91.59211764705883,2.1933491176470583,https://htihle.github.io/weirdml_v2.html,SE ±0.19 · OpenRouter,claude-opus-5@high,2026-12-16
+gpt-5.6-sol-pro,GPT-5.6 Sol Pro,weirdml-v2,89.4275,3.8707419117647066,https://htihle.github.io/weirdml_v2.html,SE ±0.64 · OpenAI responses,gpt-5.6-sol-pro@xhigh,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,weirdml-v2,88.75984313725489,1.25479875,https://htihle.github.io/weirdml_v2.html,SE ±0.32 · OpenRouter,gpt-5.6-sol@max,2026-12-16
+claude-fable-5,Fable 5,weirdml-v2,87.84905882352942,3.1068966666666666,https://htihle.github.io/weirdml_v2.html,SE ±0.79 · Anthropic messages,claude-fable-5@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,weirdml-v2,86.96890196078432,2.3122075294117646,https://htihle.github.io/weirdml_v2.html,SE ±0.86 · OpenAI responses,gpt-5.6-sol@xhigh,2026-12-16
+claude-opus-5,Opus 5,weirdml-v2,86.33890196078431,1.419572117647059,https://htihle.github.io/weirdml_v2.html,SE ±1.46 · OpenRouter,claude-opus-5@max,2026-12-16
+gpt-5.5,GPT-5.5,weirdml-v2,84.91499999999999,2.568345317647059,https://htihle.github.io/weirdml_v2.html,SE ±1.14 · OpenRouter,gpt-5.5@xhigh,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,weirdml-v2,84.80543137254904,0.5072680071428571,https://htihle.github.io/weirdml_v2.html,SE ±1.04 · OpenRouter,gemini-3.8-flash@max,2026-12-16
+claude-opus-4.8,Opus 4.8,weirdml-v2,82.88975490196079,2.3498122772277226,https://htihle.github.io/weirdml_v2.html,SE ±1.00 · OpenRouter,claude-opus-4.8@xhigh,2026-12-16
+kimi-k3,Kimi K3,weirdml-v2,82.57178804855276,2.053658983333333,https://htihle.github.io/weirdml_v2.html,SE ±1.49 · OpenRouter,kimi-k3@max,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,weirdml-v2,78.27441176470587,0.2495244931372549,https://htihle.github.io/weirdml_v2.html,SE ±1.50 · OpenRouter,gpt-5.6-terra@max,2026-12-16
+claude-opus-4.6,Opus 4.6,weirdml-v2,77.94985294117647,5.779370588235294,https://htihle.github.io/weirdml_v2.html,SE ±2.35 · Anthropic messages,claude-opus-4.6@max,2026-12-16
+gpt-5.3-codex,GPT-5.3 Codex,weirdml-v2,77.89813725490197,2.452577288823529,https://htihle.github.io/weirdml_v2.html,SE ±1.19 · OpenRouter,gpt-5.3-codex@xhigh,2026-12-16
+gpt-5.4,GPT-5.4,weirdml-v2,77.70205882352941,5.719939852941176,https://htihle.github.io/weirdml_v2.html,SE ±1.58 · OpenAI responses,gpt-5.4@xhigh,2026-12-16
+claude-opus-4.7,Opus 4.7,weirdml-v2,76.43627450980392,1.8207113690476189,https://htihle.github.io/weirdml_v2.html,SE ±1.85 · Anthropic messages,claude-opus-4.7@max,2026-12-16
+claude-opus-4.8,Opus 4.8,weirdml-v2,76.03852941176471,0.847293823529412,https://htihle.github.io/weirdml_v2.html,SE ±1.67 · OpenRouter,claude-opus-4.8@medium,2026-12-16
+claude-opus-4.7,Opus 4.7,weirdml-v2,75.48642156862746,7.99403696969697,https://htihle.github.io/weirdml_v2.html,SE ±2.42 · OpenRouter,claude-opus-4.7@xhigh,2026-12-16
+glm-5.3,GLM 5.3,weirdml-v2,75.40366479925305,0.5351449411428572,https://htihle.github.io/weirdml_v2.html,SE ±1.71 · OpenRouter,glm-5.3@max,2026-12-16
+qwen-3.8,Qwen 3.8,weirdml-v2,76.48766666666667,1.4242017142857144,https://htihle.github.io/weirdml_v2.html,SE ±1.47 · OpenRouter,qwen-3.8@max,2026-12-16
+gpt-5.2,GPT-5.2,weirdml-v2,72.19309803921568,2.047380711764706,https://htihle.github.io/weirdml_v2.html,SE ±1.88 · OpenAI responses,gpt-5.2@xhigh,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,weirdml-v2,72.07256535947712,1.3601870235294116,https://htihle.github.io/weirdml_v2.html,SE ±1.70 · OpenRouter,gemini-3.1-pro@high,2026-12-16
+claude-opus-4.8,Opus 4.8,weirdml-v2,70.4502614379085,0.47520009900990107,https://htihle.github.io/weirdml_v2.html,SE ±1.36 · OpenRouter,claude-opus-4.8@max,2026-12-16
+glm-5.2,GLM 5.2,weirdml-v2,70.12290849673202,0.5072874972,https://htihle.github.io/weirdml_v2.html,SE ±1.60 · OpenRouter,glm-5.2@xhigh,2026-12-16
+gemini-3-pro,Gemini 3 Pro,weirdml-v2,69.92552941176471,0.5257711076923077,https://htihle.github.io/weirdml_v2.html,SE ±1.26 · OpenRouter,gemini-3-pro@high,2026-12-16
+claude-sonnet-5,Sonnet 5,weirdml-v2,68.98186274509803,0.8989897142857144,https://htihle.github.io/weirdml_v2.html,SE ±1.81 · OpenRouter,claude-sonnet-5@high,2026-12-16
+glm-5.2,GLM 5.2,weirdml-v2,67.3102302436126,0.28333104480874316,https://htihle.github.io/weirdml_v2.html,SE ±1.45 · OpenRouter,glm-5.2@max,2026-12-16
+grok-4.6,Grok 4.6,weirdml-v2,67.28549019607843,0.3348323411764706,https://htihle.github.io/weirdml_v2.html,SE ±1.77 · OpenRouter,grok-4.6@max,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,weirdml-v2,66.22327985739751,0.19103203769491522,https://htihle.github.io/weirdml_v2.html,SE ±1.69 · OpenRouter,deepseek-v4-pro-0813@max,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,weirdml-v2,66.06828431372548,2.8593499285714286,https://htihle.github.io/weirdml_v2.html,SE ±3.07 · OpenRouter,claude-sonnet-4.6@max,2026-12-16
+claude-opus-4.5,Opus 4.5,weirdml-v2,63.74237581699346,0.7383040804597703,https://htihle.github.io/weirdml_v2.html,SE ±1.67 · Anthropic messages,claude-opus-4.5@max,2026-12-16
+gpt-5.2,GPT-5.2,weirdml-v2,63.43846405228757,0.4159760980392158,https://htihle.github.io/weirdml_v2.html,SE ±1.49 · OpenAI responses,gpt-5.2@medium,2026-12-16
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,weirdml-v2,62.96266339869281,0.02857826431683169,https://htihle.github.io/weirdml_v2.html,SE ±1.90 · OpenRouter,deepseek-v4-flash-0731@max,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,weirdml-v2,62.64374183006536,0.7560409661764704,https://htihle.github.io/weirdml_v2.html,SE ±2.36 · OpenRouter,gemini-3.5-flash@xhigh,2026-12-16
+gemini-3-flash,Gemini 3 Flash,weirdml-v2,61.604346405228746,0.22158831288659794,https://htihle.github.io/weirdml_v2.html,SE ±1.49 · OpenRouter,gemini-3-flash@high,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,weirdml-v2,60.86377450980392,0.03999804921568628,https://htihle.github.io/weirdml_v2.html,SE ±1.91 · OpenRouter,gpt-5.6-luna@max,2026-12-16
+gpt-5.1,GPT-5.1,weirdml-v2,60.768202614379085,0.691334683168317,https://htihle.github.io/weirdml_v2.html,SE ±1.36 · OpenRouter,gpt-5.1@high,2026-12-16
+gpt-5,GPT-5,weirdml-v2,60.696992530345476,0.5931804044117648,https://htihle.github.io/weirdml_v2.html,SE ±1.67 · OpenAI responses,gpt-5@high,2026-12-16
+gpt-5-pro,GPT-5 Pro,weirdml-v2,60.388431372549014,7.647644117647059,https://htihle.github.io/weirdml_v2.html,SE ±2.48 · OpenAI responses,gpt-5-pro@high,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,weirdml-v2,60.302509803921566,1.2910174676470585,https://htihle.github.io/weirdml_v2.html,SE ±1.61 · OpenAI responses,gpt-5.4-mini@xhigh,2026-12-16
+muse-spark-1.2,Muse Spark 1.2,weirdml-v2,60.381874416433234,0.38010874811320755,https://htihle.github.io/weirdml_v2.html,SE ±2.14 · OpenRouter,muse-spark-1.2@xhigh,2026-12-16
+o3-pro,o3 pro,weirdml-v2,58.21049019607843,2.5403827027027024,https://htihle.github.io/weirdml_v2.html,SE ±1.95 · OpenAI responses,o3-pro@high,2026-12-16
+gpt-5.4,GPT-5.4,weirdml-v2,57.43503267973856,0.2679091323529412,https://htihle.github.io/weirdml_v2.html,SE ±1.48 · OpenRouter,gpt-5.4@none,2026-12-16
+glm-5.1,GLM 5.1,weirdml-v2,57.101758169934634,0.3175119256097561,https://htihle.github.io/weirdml_v2.html,SE ±1.72 · OpenRouter,glm-5.1@max,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,weirdml-v2,56.09709150326797,0.6227120676470588,https://htihle.github.io/weirdml_v2.html,SE ±2.68 · OpenRouter,gemini-3.6-flash@xhigh,2026-12-16
+kimi-k2.6,Kimi K2.6,weirdml-v2,55.86316526610645,0.3503544604201681,https://htihle.github.io/weirdml_v2.html,SE ±1.68 · OpenRouter,kimi-k2.6@max,2026-12-16
+gpt-5-codex,GPT-5 Codex,weirdml-v2,54.52593137254902,1.0956137205882355,https://htihle.github.io/weirdml_v2.html,SE ±1.35 · OpenRouter,gpt-5-codex@high,2026-12-16
+kimi-k2.7-code,Kimi K2.7 Code,weirdml-v2,54.11781279178339,0.23163436923809522,https://htihle.github.io/weirdml_v2.html,SE ±1.71 · OpenRouter,kimi-k2.7-code@max,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,weirdml-v2,54.03066666666668,0.40966013211764707,https://htihle.github.io/weirdml_v2.html,SE ±1.73 · OpenRouter,gemini-2.5-pro@high,2026-12-16
+gpt-5-mini,GPT-5 Mini,weirdml-v2,52.66617647058824,0.1097665111764706,https://htihle.github.io/weirdml_v2.html,SE ±1.51 · OpenAI responses,gpt-5-mini@high,2026-12-16
+o4-mini,o4 mini,weirdml-v2,52.56450980392158,0.19568509999999997,https://htihle.github.io/weirdml_v2.html,SE ±1.83 · OpenRouter,o4-mini@high,2026-12-16
+o3,o3,weirdml-v2,52.422535014005604,0.22606690322580644,https://htihle.github.io/weirdml_v2.html,SE ±1.49 · OpenAI responses,o3@high,2026-12-16
+grok-4.20,Grok 4.20,weirdml-v2,52.2623202614379,0.12628292549019607,https://htihle.github.io/weirdml_v2.html,SE ±1.00 · OpenRouter,grok-4.20@xhigh,2026-12-16
+gemma-4-31b-it,Gemma 4 31B IT,weirdml-v2,52.25554545454546,0.013264671000000004,https://htihle.github.io/weirdml_v2.html,SE ±1.13 · Ollama,gemma-4-31b-it@high,2026-12-16
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,weirdml-v2,52.194869281045754,0.06642397696078432,https://htihle.github.io/weirdml_v2.html,SE ±1.53 · OpenRouter,gemini-3.1-flash-lite@high,2026-12-16
+grok-4.3,Grok 4.3,weirdml-v2,49.887725490196075,0.09031993548387096,https://htihle.github.io/weirdml_v2.html,SE ±1.47 · OpenRouter,grok-4.3@xhigh,2026-12-16
+gpt-5.2,GPT-5.2,weirdml-v2,49.60457282913166,0.21462570000000003,https://htihle.github.io/weirdml_v2.html,SE ±1.50 · OpenAI responses,gpt-5.2@none,2026-12-16
+gpt-5.4-nano,GPT-5.4 Nano,weirdml-v2,49.234526143790845,0.04774718774509803,https://htihle.github.io/weirdml_v2.html,SE ±1.66 · OpenAI responses,gpt-5.4-nano@xhigh,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,weirdml-v2,48.61376470588235,0.08525027975903615,https://htihle.github.io/weirdml_v2.html,SE ±1.78 · fireworks,deepseek-v4-pro@max,2026-12-16
+glm-5,GLM 5,weirdml-v2,48.16877777777778,0.07874515247524753,https://htihle.github.io/weirdml_v2.html,SE ±1.65 · OpenRouter,glm-5@high,2026-12-16
+gpt-oss-120b,gpt-oss-120b,weirdml-v2,48.16694117647059,0.03348301499999999,https://htihle.github.io/weirdml_v2.html,SE ±1.73 · Ollama,gpt-oss-120b@high,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,weirdml-v2,47.70617647058823,0.33437796835443034,https://htihle.github.io/weirdml_v2.html,SE ±1.07 · OpenRouter,claude-sonnet-4.5@high,2026-12-16
+o1-preview,o1-preview,weirdml-v2,47.557941176470585,1.8487597058823528,https://htihle.github.io/weirdml_v2.html,SE ±2.23 · OpenRouter,o1-preview@high,2026-12-16
+deepseek-v3.2,DeepSeek V3.2,weirdml-v2,46.72919467787115,0.03521055254901961,https://htihle.github.io/weirdml_v2.html,SE ±1.72 · OpenRouter,deepseek-v3.2@high,2026-12-16
+grok-4.5,Grok 4.5,weirdml-v2,46.42805555555555,0.08046285647058822,https://htihle.github.io/weirdml_v2.html,SE ±1.71 · OpenRouter,grok-4.5@max,2026-12-16
+claude-sonnet-4,Sonnet 4,weirdml-v2,46.11235294117647,0.33598588636363635,https://htihle.github.io/weirdml_v2.html,SE ±1.44 · OpenRouter,claude-sonnet-4@high,2026-12-16
+o1,o1,weirdml-v2,46.08039215686275,2.0286688235294115,https://htihle.github.io/weirdml_v2.html,SE ±1.08 · OpenRouter,o1@high,2026-12-16
+claude-opus-4.1,Opus 4.1,weirdml-v2,45.85725490196079,1.7555527058823532,https://htihle.github.io/weirdml_v2.html,SE ±1.44 · OpenRouter,claude-opus-4.1@high,2026-12-16
+grok-4,Grok 4,weirdml-v2,45.72705882352941,0.4517731019417476,https://htihle.github.io/weirdml_v2.html,SE ±1.32 · OpenRouter,grok-4@default,2026-12-16
+deepseek-v4-flash,DeepSeek V4 Flash,weirdml-v2,45.631915970597305,0.014616010092615771,https://htihle.github.io/weirdml_v2.html,SE ±0.56 · OpenRouter,deepseek-v4-flash@max,2026-12-16
+kimi-k2.5,Kimi K2.5,weirdml-v2,45.60442810457516,0.052612491000000004,https://htihle.github.io/weirdml_v2.html,SE ±1.42 · OpenRouter,kimi-k2.5@max,2026-12-16
+claude-haiku-4.5,Haiku 4.5,weirdml-v2,45.396124183006535,0.08938744,https://htihle.github.io/weirdml_v2.html,SE ±1.13 · OpenRouter,claude-haiku-4.5@xhigh,2026-12-16
+claude-opus-4,Opus 4,weirdml-v2,43.717333333333336,1.7352728823529413,https://htihle.github.io/weirdml_v2.html,SE ±1.42 · OpenRouter,claude-opus-4@medium,2026-12-16
+mistral-medium-3.5,Mistral Medium 3.5,weirdml-v2,43.70986344537815,0.278465325,https://htihle.github.io/weirdml_v2.html,SE ±1.11 · Ollama,mistral-medium-3.5@high,2026-12-16
+o3-mini,o3 mini,weirdml-v2,43.74541176470588,0.17459703511904762,https://htihle.github.io/weirdml_v2.html,SE ±1.48 · OpenRouter,o3-mini@high,2026-12-16
+nemotron-3-ultra,Nemotron 3 Ultra,weirdml-v2,43.4507116156404,0.0772020119760479,https://htihle.github.io/weirdml_v2.html,SE ±0.85 · OpenRouter,nemotron-3-ultra@max,2026-12-16
+mercury-2,Mercury 2,weirdml-v2,43.20127450980392,0.029776498284313727,https://htihle.github.io/weirdml_v2.html,SE ±1.24 · OpenRouter,mercury-2@high,2026-12-16
+grok-4-fast,Grok 4 Fast,weirdml-v2,42.8637091503268,0.01272623039215686,https://htihle.github.io/weirdml_v2.html,SE ±1.50 · OpenRouter,grok-4-fast@none,2026-12-16
+kimi-k2-thinking,Kimi K2 Thinking,weirdml-v2,42.78670588235294,0.08093773510638298,https://htihle.github.io/weirdml_v2.html,SE ±1.49 · OpenRouter,kimi-k2-thinking@default,2026-12-16
+grok-3-mini,Grok 3 Mini,weirdml-v2,42.584450980392155,0.01739341941176471,https://htihle.github.io/weirdml_v2.html,SE ±1.47 · OpenRouter,grok-3-mini@high,2026-12-16
+gemini-2.5-flash,Gemini 2.5 Flash,weirdml-v2,41.90736694677871,0.07324502983193279,https://htihle.github.io/weirdml_v2.html,SE ±1.03 · OpenRouter,gemini-2.5-flash@medium,2026-12-16
+deepseek-r1-0528,DeepSeek R1 0528,weirdml-v2,41.62766666666667,0.07106829941176471,https://htihle.github.io/weirdml_v2.html,SE ±1.52 · OpenRouter,deepseek-r1-0528@default,2026-12-16
+qwen-3-coder,Qwen 3 Coder,weirdml-v2,41.16602941176471,0.07259235294117648,https://htihle.github.io/weirdml_v2.html,SE ±0.92 · OpenRouter,qwen-3-coder@medium,2026-12-16
+qwen-3-235b-a22b,Qwen 3 235B-A22B,weirdml-v2,41.03707843137254,0.019894731411764708,https://htihle.github.io/weirdml_v2.html,SE ±1.47 · OpenRouter,qwen-3-235b-a22b@xhigh,2026-12-16
+gpt-oss-20b,gpt-oss-20b,weirdml-v2,40.93258823529412,0.010800342499999999,https://htihle.github.io/weirdml_v2.html,SE ±0.94 · Ollama,gpt-oss-20b@high,2026-12-16
+glm-4.5,GLM 4.5,weirdml-v2,40.57937908496733,0.07348009059999999,https://htihle.github.io/weirdml_v2.html,SE ±2.01 · OpenRouter,glm-4.5@xhigh,2026-12-16
+claude-sonnet-3.5,Sonnet 3.5,weirdml-v2,39.973627450980395,0.2483238,https://htihle.github.io/weirdml_v2.html,SE ±1.92 · OpenRouter,claude-sonnet-3.5@medium,2026-12-16
+gpt-5,GPT-5,weirdml-v2,39.76800653594771,0.07855618382352943,https://htihle.github.io/weirdml_v2.html,SE ±1.01 · OpenRouter,gpt-5@high,2026-12-16
+qwen-3.5-27b,Qwen 3.5 27B,weirdml-v2,39.53243137254902,0.040395000000000014,https://htihle.github.io/weirdml_v2.html,SE ±1.94 · Ollama,qwen-3.5-27b@high,2026-12-16
+gpt-4.5,GPT-4.5,weirdml-v2,39.37323529411764,1.575002205882353,https://htihle.github.io/weirdml_v2.html,SE ±1.91 · OpenRouter,gpt-4.5@default,2026-12-16
+kimi-k2,Kimi K2,weirdml-v2,39.36119514472456,0.03429974068181819,https://htihle.github.io/weirdml_v2.html,SE ±1.29 · OpenRouter,kimi-k2@medium,2026-12-16
+gpt-4.1,GPT-4.1,weirdml-v2,39.04019607843137,0.09702961904761902,https://htihle.github.io/weirdml_v2.html,SE ±1.11 · OpenRouter,gpt-4.1@high,2026-12-16
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,weirdml-v2,38.99938422035481,0.04675567557894736,https://htihle.github.io/weirdml_v2.html,SE ±1.76 · OpenRouter,gemini-3.5-flash-lite@xhigh,2026-12-16
+deepseek-v3.1,DeepSeek V3.1,weirdml-v2,38.3564705882353,0.031195809195402296,https://htihle.github.io/weirdml_v2.html,SE ±1.19 · OpenRouter,deepseek-v3.1@none,2026-12-16
+gpt-5-nano,GPT-5 Nano,weirdml-v2,38.05635294117647,0.026220323529411768,https://htihle.github.io/weirdml_v2.html,SE ±1.38 · OpenAI responses,gpt-5-nano@high,2026-12-16
+gpt-5.4-nano,GPT-5.4 Nano,weirdml-v2,37.96261437908497,0.019951820588235296,https://htihle.github.io/weirdml_v2.html,SE ±1.16 · OpenAI responses,gpt-5.4-nano@none,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,weirdml-v2,37.89601960784314,0.0728587323529412,https://htihle.github.io/weirdml_v2.html,SE ±1.05 · OpenAI responses,gpt-5.4-mini@none,2026-12-16
+gpt-4.1-mini,GPT-4.1 Mini,weirdml-v2,37.60621568627451,0.016606658823529415,https://htihle.github.io/weirdml_v2.html,SE ±1.12 · OpenRouter,gpt-4.1-mini@high,2026-12-16
+grok-3,Grok 3,weirdml-v2,37.237352941176475,0.24772464411764705,https://htihle.github.io/weirdml_v2.html,SE ±1.14 · OpenRouter,grok-3@none,2026-12-16
+minimax-m2.7,MiniMax M2.7,weirdml-v2,36.94563725490196,0.03490697524752475,https://htihle.github.io/weirdml_v2.html,SE ±1.51 · OpenRouter,minimax-m2.7@high,2026-12-16
+kimi-k2-0905,Kimi K2 0905,weirdml-v2,36.675522875816995,0.04181978350515464,https://htihle.github.io/weirdml_v2.html,SE ±1.53 · OpenRouter,kimi-k2-0905@default,2026-12-16
+deepseek-r1,DeepSeek R1,weirdml-v2,36.49301960784314,0.07850552000000001,https://htihle.github.io/weirdml_v2.html,SE ±1.10 · OpenRouter,deepseek-r1@xhigh,2026-12-16
+o1-mini,o1 mini,weirdml-v2,36.31578431372549,0.11127495238095236,https://htihle.github.io/weirdml_v2.html,SE ±1.51 · OpenRouter,o1-mini@high,2026-12-16
+deepseek-v3-0324,DeepSeek V3 0324,weirdml-v2,36.08321568627451,0.01390399905882353,https://htihle.github.io/weirdml_v2.html,SE ±1.86 · OpenRouter,deepseek-v3-0324@default,2026-12-16
+gemini-2.5-flash-lite,Gemini 2.5 Flash-Lite,weirdml-v2,35.219607843137254,0.03025316352941176,https://htihle.github.io/weirdml_v2.html,SE ±1.79 · OpenRouter,gemini-2.5-flash-lite@none,2026-12-16
+gemma-4-26b,Gemma 4 26B,weirdml-v2,35.17278074866311,0.020793745,https://htihle.github.io/weirdml_v2.html,SE ±0.99 · Ollama,gemma-4-26b@xhigh,2026-12-16
+aa-grok-code-fast-1,Grok Code Fast 1,weirdml-v2,35.061675070028016,0.023491821454545453,https://htihle.github.io/weirdml_v2.html,SE ±1.39 · OpenRouter,aa-grok-code-fast-1@default,2026-12-16
+qwen-3.6-35b-a3b,Qwen 3.6 35B-A3B,weirdml-v2,34.48519607843137,0.05961612000000001,https://htihle.github.io/weirdml_v2.html,SE ±1.45 · Ollama,qwen-3.6-35b-a3b@max,2026-12-16
+qwen-3-coder-next,Qwen 3 Coder Next,weirdml-v2,34.403300653594776,0.03283042156862745,https://htihle.github.io/weirdml_v2.html,SE ±1.50 · OpenRouter,qwen-3-coder-next@none,2026-12-16
+mistral-medium-3.1,Mistral Medium 3.1,weirdml-v2,33.134764705882354,0.040179830588235294,https://htihle.github.io/weirdml_v2.html,SE ±1.21 · OpenRouter,mistral-medium-3.1@none,2026-12-16
+inkling,Inkling,weirdml-v2,32.292088235294116,0.12554279170588237,https://htihle.github.io/weirdml_v2.html,SE ±1.77 · OpenRouter,inkling@max,2026-12-16
+claude-haiku-3.5,Haiku 3.5,weirdml-v2,30.733803921568626,0.05748017882352941,https://htihle.github.io/weirdml_v2.html,SE ±1.35 · OpenRouter,claude-haiku-3.5@medium,2026-12-16
+qwen-3-30b-a3b,Qwen 3 30B-A3B,weirdml-v2,29.750882352941183,0.00814814155279503,https://htihle.github.io/weirdml_v2.html,SE ±0.95 · OpenRouter,qwen-3-30b-a3b@none,2026-12-16
+gpt-5-nano,GPT-5 Nano,weirdml-v2,25.888166666666667,0.004474679117647059,https://htihle.github.io/weirdml_v2.html,SE ±0.90 · OpenAI responses,gpt-5-nano@low,2026-12-16
+gemini-2.0-flash,Gemini 2.0 Flash,weirdml-v2,25.769647058823526,0.006734424117647061,https://htihle.github.io/weirdml_v2.html,SE ±1.10 · OpenRouter,gemini-2.0-flash@medium,2026-12-16
+gpt-4o,GPT-4o,weirdml-v2,25.12492156862745,0.08355605882352943,https://htihle.github.io/weirdml_v2.html,SE ±1.26 · OpenRouter,gpt-4o@high,2026-12-16
+llama-4-maverick,Llama 4 Maverick,weirdml-v2,24.465862745098043,0.006132220588235295,https://htihle.github.io/weirdml_v2.html,SE ±1.06 · OpenRouter,llama-4-maverick@high,2026-12-16
+grok-2,Grok 2,weirdml-v2,22.2363137254902,0.11412654117647059,https://htihle.github.io/weirdml_v2.html,SE ±1.53 · OpenRouter,grok-2@default,2026-12-16
+llama-3.1-405b,Llama 3.1 405b,weirdml-v2,21.383764705882353,0.02029766588235294,https://htihle.github.io/weirdml_v2.html,SE ±1.40 · OpenRouter,llama-3.1-405b@none,2026-12-16
+claude-opus-3,Opus 3,weirdml-v2,19.219771241830063,0.856788,https://htihle.github.io/weirdml_v2.html,SE ±1.17 · Anthropic messages,claude-opus-3@none,2026-12-16
+gpt-4.1-nano,GPT-4.1 Nano,weirdml-v2,18.98449813258637,0.002581717475728155,https://htihle.github.io/weirdml_v2.html,SE ±1.15 · OpenRouter,gpt-4.1-nano@high,2026-12-16
+gpt-4-turbo,GPT-4 Turbo,weirdml-v2,18.00694117647059,0.3210278313253012,https://htihle.github.io/weirdml_v2.html,SE ±1.48 · OpenRouter,gpt-4-turbo@high,2026-12-16
+qwen-2.5-72b,Qwen 2.5 72B,weirdml-v2,15.965437908496732,0.011327742138364781,https://htihle.github.io/weirdml_v2.html,SE ±0.86 · OpenRouter,qwen-2.5-72b@none,2026-12-16
+llama-3.3-70b,Llama 3.3 70b,weirdml-v2,14.441392156862745,0.001469489388235294,https://htihle.github.io/weirdml_v2.html,SE ±1.27 · OpenRouter,llama-3.3-70b@none,2026-12-16
+gpt-4,GPT-4,weirdml-v2,12.357372549019608,0.6376224705882352,https://htihle.github.io/weirdml_v2.html,SE ±1.74 · OpenRouter,gpt-4@none,2026-12-16
+gpt-4o-mini,GPT-4o mini,weirdml-v2,11.75729411764706,0.0052607625,https://htihle.github.io/weirdml_v2.html,SE ±1.38 · OpenRouter,gpt-4o-mini@high,2026-12-16
+qwen-2-72b,Qwen 2 72B,weirdml-v2,11.301680672268906,0.010191000000000006,https://htihle.github.io/weirdml_v2.html,SE ±1.17 · Ollama,qwen-2-72b@none,2026-12-16
+claude-sonnet-3,Sonnet 3,weirdml-v2,10.16264705882353,0.17829060714285716,https://htihle.github.io/weirdml_v2.html,SE ±1.61 · OpenRouter,claude-sonnet-3@none,2026-12-16
+claude-haiku-3,Haiku 3,weirdml-v2,9.83764705882353,0.014075108823529409,https://htihle.github.io/weirdml_v2.html,SE ±1.14 · OpenRouter,claude-haiku-3@medium,2026-12-16
+llama-3.1-70b,Llama 3.1 70b,weirdml-v2,8.971058823529411,0.0032226698823529408,https://htihle.github.io/weirdml_v2.html,SE ±1.32 · OpenRouter,llama-3.1-70b@none,2026-12-16
+aa-claude-21,Claude 2.1,weirdml-v2,7.057411764705882,0.1724719012345679,https://htihle.github.io/weirdml_v2.html,SE ±0.87 · OpenRouter,aa-claude-21@none,2026-12-16
+gpt-3.5,GPT-3.5,weirdml-v2,3.4796078431372544,0.04237081395348838,https://htihle.github.io/weirdml_v2.html,SE ±0.64 · OpenRouter,gpt-3.5@high,2026-12-16
+aa-mistral-8x22b-instruct,Mixtral 8x22B Instruct,weirdml-v2,3.171764705882353,0.03903073333333333,https://htihle.github.io/weirdml_v2.html,SE ±0.70 · OpenRouter,aa-mistral-8x22b-instruct@none,2026-12-16
+llama-3.1-8b,Llama 3.1 8b,weirdml-v2,1.729411764705882,0.00041039552941176473,https://htihle.github.io/weirdml_v2.html,SE ±0.54 · OpenRouter,llama-3.1-8b@medium,2026-12-16

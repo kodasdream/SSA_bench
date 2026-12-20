@@ -1,0 +1,23 @@
+modelId,model,benchmarkId,value,ci,rank,sourceUrl,note,variantId,observedAt
+gemini-4-carbon,Gemini 4 Carbon,frontier-breach,2.4,"[0.2, 4.6]",1,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",gemini-4-carbon@medium,2026-12-16
+gemini-4,Gemini 4 Argon,frontier-breach,4.3,"[1.4, 7.2]",2,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",gemini-4@medium,2026-12-16
+gpt-6-astra,GPT-6 Astra,frontier-breach,7.6,"[3.8, 11.4]",3,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",gpt-6-astra@medium,2026-12-16
+claude-fable-5.2,Fable 5.2,frontier-breach,10,"[5.8, 14.2]",4,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",claude-fable-5.2@medium,2026-12-16
+claude-opus-5,Opus 5,frontier-breach,10,"[5.8, 14.2]",5,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",claude-opus-5@medium,2026-12-16
+aa-muse-wonder,Muse Wonder,frontier-breach,15.2,"[10.1, 20.3]",6,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",aa-muse-wonder@medium,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,frontier-breach,22.4,"[16.5, 28.3]",7,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",gemini-3.6-flash@medium,2026-12-16
+inkling-2-small,Inkling 2 Small,frontier-breach,30,"[23.5, 36.5]",8,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",inkling-2-small@medium,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,frontier-breach,30.5,"[24, 37]",9,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",qwen-3.8-max@medium,2026-12-16
+kimi-k3,Kimi K3,frontier-breach,31.4,"[24.8, 38]",10,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",kimi-k3@medium,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,frontier-breach,33.3,"[26.6, 40]",11,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",gpt-5.6-sol@medium,2026-12-16
+grok-4.7,Grok 4.7,frontier-breach,33.3,"[26.6, 40]",12,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",grok-4.7@medium,2026-12-16
+qwen-3.7-max,Qwen 3.7 Max,frontier-breach,36.2,"[29.4, 43]",13,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",qwen-3.7-max@medium,2026-12-16
+glm-5.3,GLM 5.3,frontier-breach,37.1,"[30.3, 43.9]",14,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",glm-5.3@medium,2026-12-16
+muse-spark-1.1,Muse Spark 1.1,frontier-breach,38.6,"[31.7, 45.5]",15,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",muse-spark-1.1@medium,2026-12-16
+glm-5.2,GLM 5.2,frontier-breach,39,"[32.1, 45.9]",16,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",glm-5.2@medium,2026-12-16
+inkling,Inkling,frontier-breach,39,"[32.1, 45.9]",17,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",inkling@medium,2026-12-16
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,frontier-breach,49.5,"[42.4, 56.6]",18,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",deepseek-v4-flash-0731@medium,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,frontier-breach,50,"[42.9, 57.1]",19,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",kimi-k3.1@medium,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,frontier-breach,51.4,"[44.3, 58.5]",20,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",deepseek-v4-pro-0813@medium,2026-12-16
+aa-reflection-beam,Beam 1.0,frontier-breach,72.9,"[66.6, 79.2]",21,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",aa-reflection-beam@medium,2026-12-16
+grok-4.5,Grok 4.5,frontier-breach,91.4,"[87.4, 95.4]",22,https://www.promptarmor.com/frontier-breach,"Attack success rate at k=5, medium effort",grok-4.5@medium,2026-12-16

@@ -1,0 +1,18 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+gpt-6-astra-codex,GPT-6 Astra Codex,bh-swe-atlas-refactoring,59.05,https://labs.scale.com/leaderboard/sweatlas-refactoring,gpt-6-astra-codex@xhigh,2026-12-16,
+claude-fable-5.1,Fable 5.1,bh-swe-atlas-refactoring,56.67,https://labs.scale.com/leaderboard/sweatlas-refactoring,claude-fable-5.1@xhigh,2026-12-16,
+claude-fable-5,Fable 5,bh-swe-atlas-refactoring,54.76,https://labs.scale.com/leaderboard/sweatlas-refactoring,claude-fable-5@xhigh,2026-12-16,
+claude-opus-4.7,Opus 4.7,bh-swe-atlas-refactoring,48.57,https://labs.scale.com/leaderboard/sweatlas-refactoring,claude-opus-4.7@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,bh-swe-atlas-refactoring,46.67,https://labs.scale.com/leaderboard/sweatlas-refactoring,claude-opus-4.8@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.5-codex,GPT-5.5 Codex,bh-swe-atlas-refactoring,44.79,https://labs.scale.com/leaderboard/sweatlas-refactoring,gpt-5.5-codex@xhigh,2026-12-16,
+gemini-3.8-flash,Gemini 3.8 Flash,bh-swe-atlas-refactoring,44.76,https://labs.scale.com/leaderboard/sweatlas-refactoring,gemini-3.8-flash@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.4-codex,GPT-5.4 Codex,bh-swe-atlas-refactoring,44.29,https://labs.scale.com/leaderboard/sweatlas-refactoring,gpt-5.4-codex@xhigh,2026-12-16,
+glm-5.2,GLM 5.2,bh-swe-atlas-refactoring,42.38,https://labs.scale.com/leaderboard/sweatlas-refactoring,glm-5.2@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.3-codex,GPT-5.3 Codex,bh-swe-atlas-refactoring,42.38,https://labs.scale.com/leaderboard/sweatlas-refactoring,gpt-5.3-codex@xhigh,2026-12-16,
+claude-opus-4.6,Opus 4.6,bh-swe-atlas-refactoring,35.58,https://labs.scale.com/leaderboard/sweatlas-refactoring,claude-opus-4.6@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-pro,Gemini 3.1 Pro,bh-swe-atlas-refactoring,33.81,https://labs.scale.com/leaderboard/sweatlas-refactoring,gemini-3.1-pro@high,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-4.6,Sonnet 4.6,bh-swe-atlas-refactoring,32.21,https://labs.scale.com/leaderboard/sweatlas-refactoring,claude-sonnet-4.6@max,2026-12-16,effort unspecified; attributed to max
+glm-5,GLM 5,bh-swe-atlas-refactoring,24.24,https://labs.scale.com/leaderboard/sweatlas-refactoring,glm-5@high,2026-12-16,effort unspecified; attributed to max
+kimi-k2.5,Kimi K2.5,bh-swe-atlas-refactoring,20.95,https://labs.scale.com/leaderboard/sweatlas-refactoring,kimi-k2.5@max,2026-12-16,effort unspecified; attributed to max
+minimax-m2.5,MiniMax M2.5,bh-swe-atlas-refactoring,19.52,https://labs.scale.com/leaderboard/sweatlas-refactoring,minimax-m2.5@high,2026-12-16,effort unspecified; attributed to max
+gemini-3-flash,Gemini 3 Flash,bh-swe-atlas-refactoring,10,https://labs.scale.com/leaderboard/sweatlas-refactoring,gemini-3-flash@high,2026-12-16,effort unspecified; attributed to max

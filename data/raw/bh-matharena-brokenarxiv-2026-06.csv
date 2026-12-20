@@ -1,0 +1,31 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+claude-opus-5.5,Opus 5.5,bh-matharena-brokenarxiv-2026-06,100,https://matharena.ai/competition_tables/arxiv_false--june,claude-opus-5.5@high,2026-12-16,
+gpt-6.1-sol,GPT-6.1 Sol,bh-matharena-brokenarxiv-2026-06,100,https://matharena.ai/competition_tables/arxiv_false--june,gpt-6.1-sol@max,2026-12-16,
+gpt-6-astra,GPT-6 Astra,bh-matharena-brokenarxiv-2026-06,99.07,https://matharena.ai/competition_tables/arxiv_false--june,gpt-6-astra@max,2026-12-16,
+gpt-6-astra,GPT-6 Astra,bh-matharena-brokenarxiv-2026-06,97.69,https://matharena.ai/competition_tables/arxiv_false--june,gpt-6-astra@low,2026-12-16,
+gpt-6-sol,GPT-6 Sol,bh-matharena-brokenarxiv-2026-06,95.37,https://matharena.ai/competition_tables/arxiv_false--june,gpt-6-sol@max,2026-12-16,
+claude-opus-5,Opus 5,bh-matharena-brokenarxiv-2026-06,90.74,https://matharena.ai/competition_tables/arxiv_false--june,claude-opus-5@max,2026-12-16,
+claude-fable-5.1,Fable 5.1,bh-matharena-brokenarxiv-2026-06,86.57,https://matharena.ai/competition_tables/arxiv_false--june,claude-fable-5.1@low,2026-12-16,
+gpt-5.5,GPT-5.5,bh-matharena-brokenarxiv-2026-06,69.44,https://matharena.ai/competition_tables/arxiv_false--june,gpt-5.5@xhigh,2026-12-16,
+gpt-5.6-sol,GPT-5.6 Sol,bh-matharena-brokenarxiv-2026-06,67.28,https://matharena.ai/competition_tables/arxiv_false--june,gpt-5.6-sol@max,2026-12-16,
+muse-spark-1.3,Muse Spark 1.3,bh-matharena-brokenarxiv-2026-06,53.24,https://matharena.ai/competition_tables/arxiv_false--june,muse-spark-1.3@max,2026-12-16,effort unspecified; attributed to max
+grok-4.7,Grok 4.7,bh-matharena-brokenarxiv-2026-06,52.78,https://matharena.ai/competition_tables/arxiv_false--june,grok-4.7@xhigh,2026-12-16,
+kimi-k3,Kimi K3,bh-matharena-brokenarxiv-2026-06,51.85,https://matharena.ai/competition_tables/arxiv_false--june,kimi-k3@max,2026-12-16,effort unspecified; attributed to max
+muse-spark-1.1,Muse Spark 1.1,bh-matharena-brokenarxiv-2026-06,50.62,https://matharena.ai/competition_tables/arxiv_false--june,muse-spark-1.1@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5,Fable 5,bh-matharena-brokenarxiv-2026-06,47.84,https://matharena.ai/competition_tables/arxiv_false--june,claude-fable-5@max,2026-12-16,
+qwen-3.8-max,Qwen 3.8 Max,bh-matharena-brokenarxiv-2026-06,43.98,https://matharena.ai/competition_tables/arxiv_false--june,qwen-3.8-max@max,2026-12-16,effort unspecified; attributed to max
+aa-muse-spark-open,Muse Spark Open,bh-matharena-brokenarxiv-2026-06,42.28,https://matharena.ai/competition_tables/arxiv_false--june,aa-muse-spark-open@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,bh-matharena-brokenarxiv-2026-06,41.67,https://matharena.ai/competition_tables/arxiv_false--june,claude-opus-4.8@max,2026-12-16,
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bh-matharena-brokenarxiv-2026-06,39.35,https://matharena.ai/competition_tables/arxiv_false--june,deepseek-v4.1-flash@max,2026-12-16,
+grok-4.5,Grok 4.5,bh-matharena-brokenarxiv-2026-06,29.32,https://matharena.ai/competition_tables/arxiv_false--june,grok-4.5@max,2026-12-16,effort unspecified; attributed to max
+mistral-large-4,Mistral Large 4,bh-matharena-brokenarxiv-2026-06,22.22,https://matharena.ai/competition_tables/arxiv_false--june,mistral-large-4@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.8-flash,Gemini 3.8 Flash,bh-matharena-brokenarxiv-2026-06,20.83,https://matharena.ai/competition_tables/arxiv_false--june,gemini-3.8-flash@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-pro,Gemini 3.1 Pro,bh-matharena-brokenarxiv-2026-06,17.59,https://matharena.ai/competition_tables/arxiv_false--june,gemini-3.1-pro@high,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-flash,DeepSeek V4 Flash,bh-matharena-brokenarxiv-2026-06,16.67,https://matharena.ai/competition_tables/arxiv_false--june,deepseek-v4-flash@max,2026-12-16,
+aa-step-3-7-flash,Step 3.7 Flash,bh-matharena-brokenarxiv-2026-06,15.74,https://matharena.ai/competition_tables/arxiv_false--june,aa-step-3-7-flash@high,2026-12-16,effort unspecified; attributed to max
+glm-5.2,GLM 5.2,bh-matharena-brokenarxiv-2026-06,14.2,https://matharena.ai/competition_tables/arxiv_false--june,glm-5.2@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.5-flash,Gemini 3.5 Flash,bh-matharena-brokenarxiv-2026-06,12.35,https://matharena.ai/competition_tables/arxiv_false--june,gemini-3.5-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+gemini-3.6-flash,Gemini 3.6 Flash,bh-matharena-brokenarxiv-2026-06,12.04,https://matharena.ai/competition_tables/arxiv_false--june,gemini-3.6-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+gemini-3.7-flash,Gemini 3.7 Flash,bh-matharena-brokenarxiv-2026-06,11.11,https://matharena.ai/competition_tables/arxiv_false--june,gemini-3.7-flash@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.6-35b,Qwen 3.6 35B,bh-matharena-brokenarxiv-2026-06,3.4,https://matharena.ai/competition_tables/arxiv_false--june,qwen-3.6-35b@default,2026-12-16,
+qwen-3.5-2b,Qwen 3.5 2B,bh-matharena-brokenarxiv-2026-06,2.78,https://matharena.ai/competition_tables/arxiv_false--june,qwen-3.5-2b@low,2026-12-16,effort unspecified; attributed to max

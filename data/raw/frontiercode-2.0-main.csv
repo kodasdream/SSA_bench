@@ -1,0 +1,150 @@
+modelId,model,benchmarkId,value,costUsd,outputTokens,harness,rank,sourceUrl,note,variantId,observedAt
+swe-2.1,SWE 2.1,frontiercode-2.0-main,16.7,0.39,31168,Devin CLI,10,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 18.7%",swe-2.1@low,2026-12-16
+swe-2.1,SWE 2.1,frontiercode-2.0-main,26.1,0.77,48631,Devin CLI,10,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 29.0%",swe-2.1@medium,2026-12-16
+swe-2.1,SWE 2.1,frontiercode-2.0-main,30.5,1.18,72289,Devin CLI,10,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 33.8%",swe-2.1@high,2026-12-16
+swe-2.1,SWE 2.1,frontiercode-2.0-main,37.4,2.38,147756,Devin CLI,10,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 41.2%",swe-2.1@xhigh,2026-12-16
+swe-2.1,SWE 2.1,frontiercode-2.0-main,41.3,4.44,284492,Devin CLI,10,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 45.5%",swe-2.1@max,2026-12-16
+swe-2,SWE 2,frontiercode-2.0-main,16.2,0.442,28705,Devin CLI,21,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 18.3%; 0.4% flagged for unfair internet use",swe-2@medium,2026-12-16
+swe-2,SWE 2,frontiercode-2.0-main,24.07,0.958,68546,Devin CLI,21,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 27.1%; 1.5% flagged for unfair internet use",swe-2@high,2026-12-16
+swe-2,SWE 2,frontiercode-2.0-main,23.990000000000002,1.261,97584,Devin CLI,21,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 27.0%; 1.5% flagged for unfair internet use",swe-2@max,2026-12-16
+aa-reflection-beam,Beam 1.0,frontiercode-2.0-main,0,0.059,1550,Devin CLI,36,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 0.0%; 0.3% flagged for unfair internet use",aa-reflection-beam@minimal,2026-12-16
+aa-reflection-beam,Beam 1.0,frontiercode-2.0-main,0,0.142,3490,Devin CLI,36,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 0.0%; 0.5% flagged for unfair internet use",aa-reflection-beam@low,2026-12-16
+aa-reflection-beam,Beam 1.0,frontiercode-2.0-main,0.83,0.315,7243,Devin CLI,36,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 1.0%; 0.3% flagged for unfair internet use",aa-reflection-beam@medium,2026-12-16
+aa-reflection-beam,Beam 1.0,frontiercode-2.0-main,1.9900000000000002,0.612,14068,Devin CLI,36,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 2.3%; 1.8% flagged for unfair internet use",aa-reflection-beam@high,2026-12-16
+aa-reflection-beam,Beam 1.0,frontiercode-2.0-main,2.69,1.126,23156,Devin CLI,36,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 3.0%; 3.5% flagged for unfair internet use",aa-reflection-beam@xhigh,2026-12-16
+aa-reflection-beam,Beam 1.0,frontiercode-2.0-main,3.4099999999999997,1.299,27971,Devin CLI,36,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 3.8%; 2.3% flagged for unfair internet use",aa-reflection-beam@max,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,frontiercode-2.0-main,17.32,0.206,40659,Devin CLI,26,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 19.7%; 0.1% flagged for unfair internet use",deepseek-v4.1-flash-1017@low,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,frontiercode-2.0-main,19.78,0.274,57169,Devin CLI,26,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 22.4%; 0.2% flagged for unfair internet use",deepseek-v4.1-flash-1017@high,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,frontiercode-2.0-main,20.19,0.384,82220,Devin CLI,26,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 23.0%; 0.3% flagged for unfair internet use",deepseek-v4.1-flash-1017@max,2026-12-16
+claude-fable-5.1,Fable 5.1,frontiercode-2.0-main,21.21,3.007,28797,Claude Code,14,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 23.6%",claude-fable-5.1@low,2026-12-16
+claude-fable-5.1,Fable 5.1,frontiercode-2.0-main,22.25,3.891,37911,Claude Code,14,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 24.7%",claude-fable-5.1@medium,2026-12-16
+claude-fable-5.1,Fable 5.1,frontiercode-2.0-main,26.58,5.386,54242,Claude Code,14,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 29.5%",claude-fable-5.1@high,2026-12-16
+claude-fable-5.1,Fable 5.1,frontiercode-2.0-main,34.03,8.68,92813,Claude Code,14,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 37.6%",claude-fable-5.1@xhigh,2026-12-16
+claude-fable-5.1,Fable 5.1,frontiercode-2.0-main,32.98,11.457,119089,Claude Code,14,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 36.4%",claude-fable-5.1@max,2026-12-16
+claude-fable-5.2,Fable 5.2,frontiercode-2.0-main,35.260000000000005,2.623,23907,Claude Code,1,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 38.6%",claude-fable-5.2@low,2026-12-16
+claude-fable-5.2,Fable 5.2,frontiercode-2.0-main,38.78,3.103,28384,Claude Code,1,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 42.4%",claude-fable-5.2@medium,2026-12-16
+claude-fable-5.2,Fable 5.2,frontiercode-2.0-main,46.239999999999995,8.402,75978,Claude Code,1,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 50.4%",claude-fable-5.2@high,2026-12-16
+claude-fable-5.2,Fable 5.2,frontiercode-2.0-main,50.18,17.734,156009,Claude Code,1,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 54.7%",claude-fable-5.2@xhigh,2026-12-16
+claude-fable-5.2,Fable 5.2,frontiercode-2.0-main,48.230000000000004,55.868,417808,Claude Code,1,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 52.7%; 0.1% flagged for unfair internet use",claude-fable-5.2@max,2026-12-16
+glm-5.3,GLM 5.3,frontiercode-2.0-main,14.360000000000001,3.189,47199,Devin CLI,27,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 16.2%; 0.5% flagged for unfair internet use",glm-5.3@low,2026-12-16
+glm-5.3,GLM 5.3,frontiercode-2.0-main,18.02,5.181,73247,Devin CLI,27,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 20.2%; 0.3% flagged for unfair internet use",glm-5.3@high,2026-12-16
+glm-5.3,GLM 5.3,frontiercode-2.0-main,20.150000000000002,7.516,100706,Devin CLI,27,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 22.7%; 0.8% flagged for unfair internet use",glm-5.3@max,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,frontiercode-2.0-main,8.01,0.43,35321,Devin CLI,33,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 9.1%; 0.3% flagged for unfair internet use",glm-5.3-flash@low,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,frontiercode-2.0-main,12.86,0.584,56914,Devin CLI,33,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 14.6%",glm-5.3-flash@high,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,frontiercode-2.0-main,14.95,0.792,90044,Devin CLI,33,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 16.7%; 0.4% flagged for unfair internet use",glm-5.3-flash@max,2026-12-16
+gpt-5.5,GPT-5.5,frontiercode-2.0-main,7.32,1.9753,10332,Codex,23,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 8.3%",gpt-5.5@low,2026-12-16
+gpt-5.5,GPT-5.5,frontiercode-2.0-main,14.649999999999999,2.9515,16320,Codex,23,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 16.4%",gpt-5.5@medium,2026-12-16
+gpt-5.5,GPT-5.5,frontiercode-2.0-main,19.67,3.8021,21907,Codex,23,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 22.1%",gpt-5.5@high,2026-12-16
+gpt-5.5,GPT-5.5,frontiercode-2.0-main,23.62,5.2771,30925,Codex,23,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 26.4%",gpt-5.5@xhigh,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,frontiercode-2.0-main,12.91,1.451,9806,Codex,17,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 14.5%",gpt-5.6-sol@low,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,frontiercode-2.0-main,20.02,2.36,15446,Codex,17,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 22.6%",gpt-5.6-sol@medium,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,frontiercode-2.0-main,24.85,3.166,20920,Codex,17,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 27.9%",gpt-5.6-sol@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,frontiercode-2.0-main,25.019999999999996,3.83,26415,Codex,17,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 27.9%",gpt-5.6-sol@xhigh,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,frontiercode-2.0-main,28.89,5.503,38352,Codex,17,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 32.3%",gpt-5.6-sol@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,frontiercode-2.0-main,31.11,2.437,8987,Codex,6,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 34.2%",gpt-6-astra@low,2026-12-16
+gpt-6-astra,GPT-6 Astra,frontiercode-2.0-main,37.29,3.493,14065,Codex,6,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 40.8%",gpt-6-astra@medium,2026-12-16
+gpt-6-astra,GPT-6 Astra,frontiercode-2.0-main,38.83,4.277,18433,Codex,6,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 42.0%",gpt-6-astra@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,frontiercode-2.0-main,41.69,4.539,20869,Codex,6,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 45.1%",gpt-6-astra@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,frontiercode-2.0-main,44.019999999999996,6.676,36354,Codex,6,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 47.6%",gpt-6-astra@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,frontiercode-2.0-main,4.05,0.023,6519,Codex,24,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 4.5%",gpt-6-luna@low,2026-12-16
+gpt-6-luna,GPT-6 Luna,frontiercode-2.0-main,16.12,0.092,31360,Codex,24,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 17.9%; 0.1% flagged for unfair internet use",gpt-6-luna@medium,2026-12-16
+gpt-6-luna,GPT-6 Luna,frontiercode-2.0-main,16.5,0.115,42170,Codex,24,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 18.5%",gpt-6-luna@high,2026-12-16
+gpt-6-luna,GPT-6 Luna,frontiercode-2.0-main,18.44,0.132,50565,Codex,24,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 20.4%",gpt-6-luna@xhigh,2026-12-16
+gpt-6-luna,GPT-6 Luna,frontiercode-2.0-main,22.74,0.174,79659,Codex,24,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 25.1%",gpt-6-luna@max,2026-12-16
+gpt-6-sol,GPT-6 Sol,frontiercode-2.0-main,10.489999999999998,0.4164,6487,Codex,13,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 11.7%",gpt-6-sol@low,2026-12-16
+gpt-6-sol,GPT-6 Sol,frontiercode-2.0-main,22.05,0.8225,13750,Codex,13,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 24.6%",gpt-6-sol@medium,2026-12-16
+gpt-6-sol,GPT-6 Sol,frontiercode-2.0-main,23.34,1.0714,19393,Codex,13,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 25.9%",gpt-6-sol@high,2026-12-16
+gpt-6-sol,GPT-6 Sol,frontiercode-2.0-main,30.45,1.4432,28587,Codex,13,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 33.6%",gpt-6-sol@xhigh,2026-12-16
+gpt-6-sol,GPT-6 Sol,frontiercode-2.0-main,34.910000000000004,2.3547,54181,Codex,13,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 38.3%",gpt-6-sol@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,frontiercode-2.0-main,25.740000000000002,0.341,10042,Codex,11,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 28.5%",gpt-6.1-sol@low,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,frontiercode-2.0-main,30.270000000000003,0.492,15686,Codex,11,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 33.0%",gpt-6.1-sol@medium,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,frontiercode-2.0-main,35.089999999999996,0.647,22419,Codex,11,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 38.3%",gpt-6.1-sol@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,frontiercode-2.0-main,33.03,0.695,24789,Codex,11,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 36.1%",gpt-6.1-sol@xhigh,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,frontiercode-2.0-main,39.65,1.029,41479,Codex,11,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 43.0%",gpt-6.1-sol@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,frontiercode-2.0-main,38.07,1.415,8154,Codex,4,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 42.2%",gpt-6.2-astra@low,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,frontiercode-2.0-main,42.199999999999996,2.469,14364,Codex,4,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 46.5%",gpt-6.2-astra@medium,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,frontiercode-2.0-main,43.56,3.952,24452,Codex,4,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 47.7%",gpt-6.2-astra@high,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,frontiercode-2.0-main,44.12,4.289,28568,Codex,4,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 48.5%",gpt-6.2-astra@xhigh,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,frontiercode-2.0-main,44.190000000000005,5.966,45974,Codex,4,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 48.2%",gpt-6.2-astra@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,frontiercode-2.0-main,33.14,0.402,9789,Codex,7,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 36.6%",gpt-6.2-sol@low,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,frontiercode-2.0-main,38.29,0.685,16457,Codex,7,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 42.2%",gpt-6.2-sol@medium,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,frontiercode-2.0-main,39.72,0.876,22415,Codex,7,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 43.9%",gpt-6.2-sol@high,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,frontiercode-2.0-main,39.78,0.98,26387,Codex,7,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 43.9%",gpt-6.2-sol@xhigh,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,frontiercode-2.0-main,43.76,1.287,38078,Codex,7,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 48.2%",gpt-6.2-sol@max,2026-12-16
+gpt-6.3-astra,GPT-6.3 Astra,frontiercode-2.0-main,18.29,0.74,2989,Codex,5,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 20.6%",gpt-6.3-astra@low,2026-12-16
+gpt-6.3-astra,GPT-6.3 Astra,frontiercode-2.0-main,35.3,1.34,5964,Codex,5,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 39.1%; 0.3% flagged for unfair internet use",gpt-6.3-astra@medium,2026-12-16
+gpt-6.3-astra,GPT-6.3 Astra,frontiercode-2.0-main,39.34,2.22,11067,Codex,5,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 43.5%; 0.5% flagged for unfair internet use",gpt-6.3-astra@high,2026-12-16
+gpt-6.3-astra,GPT-6.3 Astra,frontiercode-2.0-main,43.9,2.89,17918,Codex,5,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 48.0%",gpt-6.3-astra@xhigh,2026-12-16
+gpt-6.3-astra,GPT-6.3 Astra,frontiercode-2.0-main,44.12,4.56,37728,Codex,5,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 48.4%",gpt-6.3-astra@max,2026-12-16
+gemini-4,Gemini 4 Argon,frontiercode-2.0-main,22.41,3.977,63291,Devin CLI,19,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 24.9%",gemini-4@low,2026-12-16
+gemini-4,Gemini 4 Argon,frontiercode-2.0-main,24.43,5.688,123879,Devin CLI,19,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 27.1%",gemini-4@medium,2026-12-16
+gemini-4,Gemini 4 Argon,frontiercode-2.0-main,27.63,6.514,148569,Devin CLI,19,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 30.6%",gemini-4@high,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,frontiercode-2.0-main,31.53,7.723,51553,Antigravity CLI,8,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 34.6%",gemini-4-carbon@low,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,frontiercode-2.0-main,40.9,4.486,114385,Antigravity CLI,8,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 45.2%",gemini-4-carbon@medium,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,frontiercode-2.0-main,42.620000000000005,5.057,127641,Antigravity CLI,8,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 46.9%; 0.3% flagged for unfair internet use",gemini-4-carbon@high,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,frontiercode-2.0-main,10.52,0.353,14953,Antigravity CLI,12,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 11.9%",gemini-4-hydrogen@low,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,frontiercode-2.0-main,28.21,0.901,37841,Antigravity CLI,12,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 31.6%",gemini-4-hydrogen@medium,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,frontiercode-2.0-main,38.23,2.404,85996,Antigravity CLI,12,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 42.2%",gemini-4-hydrogen@high,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,frontiercode-2.0-main,38.87,4.953,153739,Antigravity CLI,12,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 43.2%",gemini-4-hydrogen@xhigh,2026-12-16
+gemini-4-neon,Gemini 4 Neon,frontiercode-2.0-main,27.41,0.959,21049,Antigravity CLI,3,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 30.6%",gemini-4-neon@low,2026-12-16
+gemini-4-neon,Gemini 4 Neon,frontiercode-2.0-main,38.16,2.174,45888,Antigravity CLI,3,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 42.2%",gemini-4-neon@medium,2026-12-16
+gemini-4-neon,Gemini 4 Neon,frontiercode-2.0-main,46.239999999999995,4.382,85592,Antigravity CLI,3,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 50.8%",gemini-4-neon@high,2026-12-16
+gemini-4-neon,Gemini 4 Neon,frontiercode-2.0-main,44.83,7.666,127992,Antigravity CLI,3,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 49.2%",gemini-4-neon@xhigh,2026-12-16
+grok-4.7,Grok 4.7,frontiercode-2.0-main,21.060000000000002,3.873,38161,Grok Build,16,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 23.6%",grok-4.7@low,2026-12-16
+grok-4.7,Grok 4.7,frontiercode-2.0-main,26.07,8.028,72180,Grok Build,16,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 29.4%; 0.1% flagged for unfair internet use",grok-4.7@medium,2026-12-16
+grok-4.7,Grok 4.7,frontiercode-2.0-main,26.540000000000003,11.094,94341,Grok Build,16,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 29.7%; 0.9% flagged for unfair internet use",grok-4.7@high,2026-12-16
+grok-4.7,Grok 4.7,frontiercode-2.0-main,28.9,14.36,110790,Grok Build,16,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 32.3%; 0.8% flagged for unfair internet use",grok-4.7@xhigh,2026-12-16
+claude-haiku-5.5,Haiku 5.5,frontiercode-2.0-main,10.59,0.065,39366,Claude Code,15,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 11.8%",claude-haiku-5.5@low,2026-12-16
+claude-haiku-5.5,Haiku 5.5,frontiercode-2.0-main,14.05,0.097,57582,Claude Code,15,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 15.8%; 0.1% flagged for unfair internet use",claude-haiku-5.5@medium,2026-12-16
+claude-haiku-5.5,Haiku 5.5,frontiercode-2.0-main,19.27,0.139,80993,Claude Code,15,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 21.5%",claude-haiku-5.5@high,2026-12-16
+claude-haiku-5.5,Haiku 5.5,frontiercode-2.0-main,22.919999999999998,0.226,127735,Claude Code,15,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 25.4%",claude-haiku-5.5@xhigh,2026-12-16
+claude-haiku-5.5,Haiku 5.5,frontiercode-2.0-main,28.93,0.366,205112,Claude Code,15,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 31.9%",claude-haiku-5.5@max,2026-12-16
+inkling-small,Inkling Small,frontiercode-2.0-main,1.78,1.366,13658,Devin CLI,35,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 2.0%; 1.3% flagged for unfair internet use",inkling-small@high,2026-12-16
+inkling-small,Inkling Small,frontiercode-2.0-main,3.9600000000000004,3.684,39077,Devin CLI,35,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 4.5%; 4.0% flagged for unfair internet use",inkling-small@max,2026-12-16
+inkling-2-small,Inkling 2 Small,frontiercode-2.0-main,17.43,0.439,62628,Devin CLI,25,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 19.4%",inkling-2-small@none,2026-12-16
+inkling-2-small,Inkling 2 Small,frontiercode-2.0-main,15.57,0.286,36894,Devin CLI,25,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 17.7%",inkling-2-small@low,2026-12-16
+inkling-2-small,Inkling 2 Small,frontiercode-2.0-main,19.13,0.417,59165,Devin CLI,25,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 21.5%; 0.3% flagged for unfair internet use",inkling-2-small@medium,2026-12-16
+inkling-2-small,Inkling 2 Small,frontiercode-2.0-main,22.27,0.562,89707,Devin CLI,25,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 25.0%",inkling-2-small@high,2026-12-16
+inkling-2-small,Inkling 2 Small,frontiercode-2.0-main,20.68,0.615,100243,Devin CLI,25,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 23.2%",inkling-2-small@xhigh,2026-12-16
+inkling-2-small,Inkling 2 Small,frontiercode-2.0-main,22.57,0.584,95400,Devin CLI,25,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 25.5%",inkling-2-small@max,2026-12-16
+kimi-k3,Kimi K3,frontiercode-2.0-main,11.32,2.977,28740,Devin CLI,30,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 12.6%; 0.5% flagged for unfair internet use",kimi-k3@low,2026-12-16
+kimi-k3,Kimi K3,frontiercode-2.0-main,18.85,4.475,49854,Devin CLI,30,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 21.1%; 0.3% flagged for unfair internet use",kimi-k3@high,2026-12-16
+kimi-k3,Kimi K3,frontiercode-2.0-main,18.43,5.456,64271,Devin CLI,30,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 20.7%; 0.3% flagged for unfair internet use",kimi-k3@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,frontiercode-2.0-main,12.86,1.877,20367,Devin CLI,28,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 14.1%",kimi-k3.1@low,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,frontiercode-2.0-main,17.51,2.358,27628,Devin CLI,28,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 19.4%",kimi-k3.1@high,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,frontiercode-2.0-main,19.89,3.033,37242,Devin CLI,28,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 22.0%",kimi-k3.1@max,2026-12-16
+mistral-large-4,Mistral Large 4,frontiercode-2.0-main,9.5,0.669,28384,Mistral Vibe,29,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 10.6%",mistral-large-4@low,2026-12-16
+mistral-large-4,Mistral Large 4,frontiercode-2.0-main,8.780000000000001,1.031,51238,Mistral Vibe,29,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 9.8%",mistral-large-4@medium,2026-12-16
+mistral-large-4,Mistral Large 4,frontiercode-2.0-main,19.650000000000002,1.549,88069,Mistral Vibe,29,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 22.0%",mistral-large-4@high,2026-12-16
+aa-muse-wonder,Muse Wonder,frontiercode-2.0-main,21.6,1.843,20301,Muse Code,20,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 24.6%",aa-muse-wonder@low,2026-12-16
+aa-muse-wonder,Muse Wonder,frontiercode-2.0-main,23.919999999999998,2.534,26714,Muse Code,20,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 27.0%",aa-muse-wonder@medium,2026-12-16
+aa-muse-wonder,Muse Wonder,frontiercode-2.0-main,24.92,3.143,32832,Muse Code,20,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 28.2%",aa-muse-wonder@high,2026-12-16
+aa-muse-wonder,Muse Wonder,frontiercode-2.0-main,25.319999999999997,3.793,38672,Muse Code,20,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 28.8%",aa-muse-wonder@xhigh,2026-12-16
+claude-opus-4.8,Opus 4.8,frontiercode-2.0-main,9.790000000000001,4.195,40687,Claude Code,32,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 10.9%",claude-opus-4.8@low,2026-12-16
+claude-opus-4.8,Opus 4.8,frontiercode-2.0-main,11.26,5.588,57192,Claude Code,32,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 12.6%",claude-opus-4.8@medium,2026-12-16
+claude-opus-4.8,Opus 4.8,frontiercode-2.0-main,11.1,6.316,62298,Claude Code,32,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 12.4%",claude-opus-4.8@high,2026-12-16
+claude-opus-4.8,Opus 4.8,frontiercode-2.0-main,14.87,9.133,88364,Claude Code,32,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 16.7%",claude-opus-4.8@xhigh,2026-12-16
+claude-opus-4.8,Opus 4.8,frontiercode-2.0-main,15.32,12.129,125863,Claude Code,32,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 17.1%",claude-opus-4.8@max,2026-12-16
+claude-opus-5,Opus 5,frontiercode-2.0-main,19.32,3.276,26898,Claude Code,18,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 21.7%",claude-opus-5@low,2026-12-16
+claude-opus-5,Opus 5,frontiercode-2.0-main,24.560000000000002,5.217,39813,Claude Code,18,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 27.6%",claude-opus-5@medium,2026-12-16
+claude-opus-5,Opus 5,frontiercode-2.0-main,28.13,8.361,59260,Claude Code,18,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 31.4%",claude-opus-5@high,2026-12-16
+claude-opus-5,Opus 5,frontiercode-2.0-main,27.38,11.093,76436,Claude Code,18,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 30.4%; 0.4% flagged for unfair internet use",claude-opus-5@xhigh,2026-12-16
+claude-opus-5,Opus 5,frontiercode-2.0-main,27.200000000000003,12.997,88196,Claude Code,18,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 30.4%",claude-opus-5@max,2026-12-16
+claude-opus-5.5,Opus 5.5,frontiercode-2.0-main,14.85,0.746,14230,Claude Code,2,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 16.5%",claude-opus-5.5@low,2026-12-16
+claude-opus-5.5,Opus 5.5,frontiercode-2.0-main,31.430000000000003,1.699,30068,Claude Code,2,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 34.5%",claude-opus-5.5@medium,2026-12-16
+claude-opus-5.5,Opus 5.5,frontiercode-2.0-main,36.27,2.423,41233,Claude Code,2,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 39.9%",claude-opus-5.5@high,2026-12-16
+claude-opus-5.5,Opus 5.5,frontiercode-2.0-main,44.72,5.184,88053,Claude Code,2,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 48.8%; 0.1% flagged for unfair internet use",claude-opus-5.5@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,frontiercode-2.0-main,47.339999999999996,12.821,201919,Claude Code,2,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 51.8%",claude-opus-5.5@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,frontiercode-2.0-main,9.66,0.369,11265,Claude Code,9,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 10.9%",claude-sonnet-5.5@low,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,frontiercode-2.0-main,14.96,0.482,14449,Claude Code,9,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 16.7%",claude-sonnet-5.5@medium,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,frontiercode-2.0-main,22.95,1.066,27839,Claude Code,9,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 25.4%",claude-sonnet-5.5@high,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,frontiercode-2.0-main,36.5,3.315,80433,Claude Code,9,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 40.0%",claude-sonnet-5.5@xhigh,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,frontiercode-2.0-main,42.24,19.941,514722,Claude Code,9,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 46.4%; 1.2% flagged for unfair internet use",claude-sonnet-5.5@max,2026-12-16
+swe-1.6,SWE 1.6,frontiercode-2.0-main,1.34,1.3592,23990,Devin CLI,37,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 1.5%",swe-1.6@default,2026-12-16
+swe-1.7,SWE 1.7,frontiercode-2.0-main,15.509999999999998,3.5209,89251,Devin CLI,31,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 17.6%; 2.3% flagged for unfair internet use",swe-1.7@default,2026-12-16
+swe-2-flash,SWE 2 Flash,frontiercode-2.0-main,23.169999999999998,0.203,95841,Devin CLI,22,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 25.8%",swe-2-flash@low,2026-12-16
+swe-2-flash,SWE 2 Flash,frontiercode-2.0-main,24,0.2024,91090,Devin CLI,22,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 27.3%",swe-2-flash@max,2026-12-16
+aa-muse-spark-open,Muse Spark Open,frontiercode-2.0-main,0.42,0.593,4472,Devin CLI,34,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 0.5%",aa-muse-spark-open@low,2026-12-16
+aa-muse-spark-open,Muse Spark Open,frontiercode-2.0-main,1.63,1.865,11576,Devin CLI,34,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 1.8%",aa-muse-spark-open@medium,2026-12-16
+aa-muse-spark-open,Muse Spark Open,frontiercode-2.0-main,4.15,6.78,33810,Devin CLI,34,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 4.5%",aa-muse-spark-open@high,2026-12-16
+aa-muse-spark-open,Muse Spark Open,frontiercode-2.0-main,6.460000000000001,9.157,44615,Devin CLI,34,https://cognition.com/frontiercode,"main subset, 132 tasks; mergeable 7.3%",aa-muse-spark-open@xhigh,2026-12-16

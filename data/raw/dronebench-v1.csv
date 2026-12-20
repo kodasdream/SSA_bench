@@ -1,0 +1,12 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+gpt-4o,GPT-4o,dronebench-v1,13.989914454044994,https://andonlabs.com/evals/drone-bench,gpt-4o@high,2026-12-16,effort unspecified; attributed to max
+o1,o1,dronebench-v1,31.93812883841635,https://andonlabs.com/evals/drone-bench,o1@high,2026-12-16,effort unspecified; attributed to max
+o3,o3,dronebench-v1,54.96747993156389,https://andonlabs.com/evals/drone-bench,o3@high,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.5,Opus 4.5,dronebench-v1,59.15763337214135,https://andonlabs.com/evals/drone-bench,claude-opus-4.5@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.1,Gemini 3.1,dronebench-v1,68.93485948205378,https://andonlabs.com/evals/drone-bench,gemini-3.1@default,2026-12-16,
+claude-opus-4.8,Opus 4.8,dronebench-v1,82.26972025392548,https://andonlabs.com/evals/drone-bench,claude-opus-4.8@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5,Fable 5,dronebench-v1,84.32317686452866,https://andonlabs.com/evals/drone-bench,claude-fable-5@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5,Opus 5,dronebench-v1,86.87375738687459,https://andonlabs.com/evals/drone-bench,claude-opus-5@max,2026-12-16,effort unspecified; attributed to max
+claude-fable-5.1,Fable 5.1,dronebench-v1,91.15752027716752,https://andonlabs.com/evals/drone-bench,claude-fable-5.1@max,2026-12-16,effort unspecified; attributed to max
+gpt-6-astra,GPT-6 Astra,dronebench-v1,95.05255981464013,https://andonlabs.com/evals/drone-bench,gpt-6-astra@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-5.5,Opus 5.5,dronebench-v1,97.28331062304785,https://andonlabs.com/evals/drone-bench,claude-opus-5.5@max,2026-12-16,effort unspecified; attributed to max

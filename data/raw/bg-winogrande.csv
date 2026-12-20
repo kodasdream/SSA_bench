@@ -1,0 +1,23 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+llama-3.1-405b,Llama 3.1 405b,bg-winogrande,True,89.2,https://epoch.ai/data/external_benchmarks/wino_grande.csv,llama-3.1-405b@default,2026-12-16
+claude-opus-3,Opus 3,bg-winogrande,True,88.5,https://epoch.ai/data/external_benchmarks/wino_grande.csv,claude-opus-3@default,2026-12-16
+gpt-4,GPT-4,bg-winogrande,True,87.5,https://epoch.ai/data/external_benchmarks/wino_grande.csv,gpt-4@default,2026-12-16
+deepseek-v2,DeepSeek V2,bg-winogrande,True,86.3,https://epoch.ai/data/external_benchmarks/wino_grande.csv,deepseek-v2@default,2026-12-16
+deepseek-v3,DeepSeek V3,bg-winogrande,True,85.2,https://epoch.ai/data/external_benchmarks/wino_grande.csv,deepseek-v3@default,2026-12-16
+llama-3-70b,Llama 3 70b,bg-winogrande,True,83.5,https://epoch.ai/data/external_benchmarks/wino_grande.csv,llama-3-70b@default,2026-12-16
+qwen-2.5-72b,Qwen 2.5 72B,bg-winogrande,True,82.3,https://epoch.ai/data/external_benchmarks/wino_grande.csv,qwen-2.5-72b@default,2026-12-16
+gpt-3.5,GPT-3.5,bg-winogrande,True,81.6,https://epoch.ai/data/external_benchmarks/wino_grande.csv,gpt-3.5@default,2026-12-16
+qwen-2.5-coder,Qwen 2.5 Coder,bg-winogrande,True,80.80000000000001,https://epoch.ai/data/external_benchmarks/wino_grande.csv,qwen-2.5-coder@default,2026-12-16
+llama-2-70b,Llama 2 70b,bg-winogrande,True,80.2,https://epoch.ai/data/external_benchmarks/wino_grande.csv,llama-2-70b@default,2026-12-16
+aa-mixtral-8x7b-instruct,Mixtral 8x7B Instruct,bg-winogrande,True,77.2,https://epoch.ai/data/external_benchmarks/wino_grande.csv,aa-mixtral-8x7b-instruct@default,2026-12-16
+llama-6-5b,Llama 6 5b,bg-winogrande,True,77,https://epoch.ai/data/external_benchmarks/wino_grande.csv,llama-6-5b@default,2026-12-16
+llama-2-34b,Llama 2 34b,bg-winogrande,True,76.7,https://epoch.ai/data/external_benchmarks/wino_grande.csv,llama-2-34b@default,2026-12-16
+llama-3-3b,Llama 3 3b,bg-winogrande,True,76,https://epoch.ai/data/external_benchmarks/wino_grande.csv,llama-3-3b@default,2026-12-16
+llama-3-8b,Llama 3 8b,bg-winogrande,True,75.7,https://epoch.ai/data/external_benchmarks/wino_grande.csv,llama-3-8b@default,2026-12-16
+mistral,Mistral,bg-winogrande,True,75.3,https://epoch.ai/data/external_benchmarks/wino_grande.csv,mistral@default,2026-12-16
+claude-sonnet-3,Sonnet 3,bg-winogrande,True,75.1,https://epoch.ai/data/external_benchmarks/wino_grande.csv,claude-sonnet-3@default,2026-12-16
+claude-haiku-3,Haiku 3,bg-winogrande,True,74.2,https://epoch.ai/data/external_benchmarks/wino_grande.csv,claude-haiku-3@default,2026-12-16
+llama-1-3b,Llama 1 3b,bg-winogrande,True,73,https://epoch.ai/data/external_benchmarks/wino_grande.csv,llama-1-3b@default,2026-12-16
+llama-2-13b,Llama 2 13b,bg-winogrande,True,72.8,https://epoch.ai/data/external_benchmarks/wino_grande.csv,llama-2-13b@default,2026-12-16
+llama-2-7b,Llama 2 7b,bg-winogrande,True,69.19999999999999,https://epoch.ai/data/external_benchmarks/wino_grande.csv,llama-2-7b@default,2026-12-16
+gpt-2,GPT-2,bg-winogrande,True,58.3,https://epoch.ai/data/external_benchmarks/wino_grande.csv,gpt-2@default,2026-12-16

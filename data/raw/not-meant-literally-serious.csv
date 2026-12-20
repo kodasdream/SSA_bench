@@ -1,0 +1,13 @@
+modelId,model,benchmarkId,value,sourceUrl,note,variantId,observedAt
+claude-opus-5.5,Opus 5.5,not-meant-literally-serious,97,https://peoplemakethings.com/not-literally/,Share of the 133 serious moments the model called meant,claude-opus-5.5@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,not-meant-literally-serious,95.5,https://peoplemakethings.com/not-literally/,Share of the 133 serious moments the model called meant,gpt-6.2-astra@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,not-meant-literally-serious,96.2,https://peoplemakethings.com/not-literally/,Share of the 133 serious moments the model called meant,gemini-4-neon@max,2026-12-16
+grok-4.7,Grok 4.7,not-meant-literally-serious,91.5,https://peoplemakethings.com/not-literally/,Share of the 133 serious moments the model called meant,grok-4.7@max,2026-12-16
+aa-muse-wonder,Muse Wonder,not-meant-literally-serious,96.2,https://peoplemakethings.com/not-literally/,Share of the 133 serious moments the model called meant,aa-muse-wonder@max,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,not-meant-literally-serious,97,https://peoplemakethings.com/not-literally/,Share of the 133 serious moments the model called meant,gemini-4-hydrogen@max,2026-12-16
+glm-5.3,GLM 5.3,not-meant-literally-serious,97,https://peoplemakethings.com/not-literally/,Share of the 133 serious moments the model called meant,glm-5.3@max,2026-12-16
+claude-haiku-5.5,Haiku 5.5,not-meant-literally-serious,94.7,https://peoplemakethings.com/not-literally/,Share of the 133 serious moments the model called meant,claude-haiku-5.5@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,not-meant-literally-serious,95.5,https://peoplemakethings.com/not-literally/,Share of the 133 serious moments the model called meant,gpt-6-luna@max,2026-12-16
+mimo-v2.6-pro,MiMo V2.6 Pro,not-meant-literally-serious,98.5,https://peoplemakethings.com/not-literally/,Share of the 133 serious moments the model called meant,mimo-v2.6-pro@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,not-meant-literally-serious,98.5,https://peoplemakethings.com/not-literally/,Share of the 133 serious moments the model called meant,deepseek-v4.1-flash@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,not-meant-literally-serious,98.5,https://peoplemakethings.com/not-literally/,Share of the 133 serious moments the model called meant,kimi-k3.1@max,2026-12-16

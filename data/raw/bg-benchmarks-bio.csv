@@ -1,0 +1,17 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+claude-opus-5.5,Opus 5.5,bg-benchmarks-bio,True,42.42212667792723,https://benchmarks.bio/,claude-opus-5.5@default,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,bg-benchmarks-bio,True,37.611081747207926,https://benchmarks.bio/,claude-sonnet-5.5@default,2026-12-16
+gemini-4,Gemini 4 Argon,bg-benchmarks-bio,True,35.832760739018426,https://benchmarks.bio/,gemini-4@default,2026-12-16
+claude-fable-5.1,Fable 5.1,bg-benchmarks-bio,True,35.65156952690428,https://benchmarks.bio/,claude-fable-5.1@default,2026-12-16
+gpt-6-astra,GPT-6 Astra,bg-benchmarks-bio,True,33.89623915655217,https://benchmarks.bio/,gpt-6-astra@default,2026-12-16
+claude-opus-5,Opus 5,bg-benchmarks-bio,True,33.56082891699088,https://benchmarks.bio/,claude-opus-5@default,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,bg-benchmarks-bio,True,32.42739775864659,https://benchmarks.bio/,gpt-6.1-sol@default,2026-12-16
+grok-4.7,Grok 4.7,bg-benchmarks-bio,True,30.62701372233667,https://benchmarks.bio/,grok-4.7@default,2026-12-16
+grok-4.6,Grok 4.6,bg-benchmarks-bio,True,28.763570689056305,https://benchmarks.bio/,grok-4.6@default,2026-12-16
+gpt-6.1-terra,GPT-6.1 Terra,bg-benchmarks-bio,True,28.379251569391123,https://benchmarks.bio/,gpt-6.1-terra@default,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bg-benchmarks-bio,True,24.558510010884262,https://benchmarks.bio/,deepseek-v4.1-flash@default,2026-12-16
+claude-sonnet-5,Sonnet 5,bg-benchmarks-bio,True,22.93861626307821,https://benchmarks.bio/,claude-sonnet-5@default,2026-12-16
+mistral-large-4,Mistral Large 4,bg-benchmarks-bio,True,20.332576227252485,https://benchmarks.bio/,mistral-large-4.0@default,2026-12-16
+glm-5.3,GLM 5.3,bg-benchmarks-bio,True,19.389092475493964,https://benchmarks.bio/,glm-5.3@default,2026-12-16
+nemotron-3-ultra,Nemotron 3 Ultra,bg-benchmarks-bio,True,12.917766599717453,https://benchmarks.bio/,nemotron-3-ultra@default,2026-12-16
+aa-nemotron-3-5-lightning,Nemotron 3.5 Lightning,bg-benchmarks-bio,True,7.075789954939815,https://benchmarks.bio/,aa-nemotron-3-5-lightning@default,2026-12-16

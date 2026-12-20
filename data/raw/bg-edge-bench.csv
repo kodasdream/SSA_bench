@@ -1,0 +1,6 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt,note
+claude-opus-4.8,Opus 4.8,bg-edge-bench,True,51.300000000000004,https://edge-bench.org/,claude-opus-4.8@default,2026-12-02,carried from 2026-12-02
+gpt-5.5,GPT-5.5,bg-edge-bench,True,48.4,https://edge-bench.org/,gpt-5.5@default,2026-12-02,carried from 2026-12-02
+gpt-5.4,GPT-5.4,bg-edge-bench,True,39.3,https://edge-bench.org/,gpt-5.4@default,2026-12-02,carried from 2026-12-02
+glm-5.1,GLM 5.1,bg-edge-bench,True,37.4,https://edge-bench.org/,glm-5.1@default,2026-12-02,carried from 2026-12-02
+deepseek-v4-pro,DeepSeek V4 Pro,bg-edge-bench,True,31,https://edge-bench.org/,deepseek-v4-pro@default,2026-12-02,carried from 2026-12-02

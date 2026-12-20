@@ -1,0 +1,109 @@
+modelId,model,benchmarkId,value,sourceUrl,harness,note,variantId,observedAt
+claude-opus-4.5,Opus 4.5,bh-swe-bench-verified,79.2,https://www.swebench.com/,Sonar Foundation Agent,self-reported by the model's vendor,claude-opus-4.5@max,2026-12-16
+claude-opus-4.5,Opus 4.5,bh-swe-bench-verified,79.2,https://www.swebench.com/,live-SWE-agent,self-reported by the model's vendor,claude-opus-4.5@medium,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bh-swe-bench-verified,77.4,https://www.swebench.com/,live-SWE-agent,self-reported by the model's vendor,gemini-3-pro@high,2026-12-16
+claude-sonnet-4,Sonnet 4,bh-swe-bench-verified,76.8,https://www.swebench.com/,EPAM AI/Run Developer Agent,self-reported by the model's vendor,claude-sonnet-4@high,2026-12-16
+claude-opus-4.5,Opus 4.5,bh-swe-bench-verified,76.8,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,claude-opus-4.5@high,2026-12-16
+gemini-3-flash,Gemini 3 Flash,bh-swe-bench-verified,75.8,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gemini-3-flash@high,2026-12-16
+minimax-m2.5,MiniMax M2.5,bh-swe-bench-verified,75.8,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,minimax-m2.5@high,2026-12-16
+claude-opus-4.6,Opus 4.6,bh-swe-bench-verified,75.6,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,claude-opus-4.6@max,2026-12-16
+claude-opus-4,Opus 4,bh-swe-bench-verified,75.2,https://www.swebench.com/,TRAE,self-reported by the model's vendor,claude-opus-4@medium,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,bh-swe-bench-verified,74.8,https://www.swebench.com/,Sonar Foundation Agent,self-reported by the model's vendor,claude-sonnet-4.5@high,2026-12-16
+claude-sonnet-4,Sonnet 4,bh-swe-bench-verified,74.6,https://www.swebench.com/,Lingxi-v1.5,self-reported by the model's vendor,claude-sonnet-4@high,2026-12-16
+claude-sonnet-4,Sonnet 4,bh-swe-bench-verified,74.6,https://www.swebench.com/,JoyCode,self-reported by the model's vendor,claude-sonnet-4@high,2026-12-16
+claude-sonnet-4,Sonnet 4,bh-swe-bench-verified,74.4,https://www.swebench.com/,Refact.ai Agent,self-reported by the model's vendor,claude-sonnet-4@high,2026-12-16
+gpt-5,GPT-5,bh-swe-bench-verified,74.4,https://www.swebench.com/,Prometheus-v1.2.1,self-reported by the model's vendor,gpt-5@high,2026-12-16
+claude-opus-4.5,Opus 4.5,bh-swe-bench-verified,74.4,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,claude-opus-4.5@medium,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bh-swe-bench-verified,74.2,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gemini-3-pro@high,2026-12-16
+claude-opus-4,Opus 4,bh-swe-bench-verified,73.2,https://www.swebench.com/,Tools,self-reported by the model's vendor,claude-opus-4@medium,2026-12-16
+glm-5,GLM 5,bh-swe-bench-verified,72.8,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,glm-5@high,2026-12-16
+gpt-5.2,GPT-5.2,bh-swe-bench-verified,72.8,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-5.2@high,2026-12-16
+gpt-5.2-codex,GPT-5.2 Codex,bh-swe-bench-verified,72.8,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-5.2-codex@xhigh,2026-12-16
+claude-sonnet-4,Sonnet 4,bh-swe-bench-verified,72.4,https://www.swebench.com/,Tools,self-reported by the model's vendor,claude-sonnet-4@high,2026-12-16
+gpt-5,GPT-5,bh-swe-bench-verified,71.8,https://www.swebench.com/,OpenHands,self-reported by the model's vendor,gpt-5@high,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,bh-swe-bench-verified,71.4,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,claude-sonnet-4.5@high,2026-12-16
+gpt-5,GPT-5,bh-swe-bench-verified,71.2,https://www.swebench.com/,Prometheus-v1.2,self-reported by the model's vendor,gpt-5@high,2026-12-16
+kimi-k2,Kimi K2,bh-swe-bench-verified,71.2,https://www.swebench.com/,Lingxi v1.5,self-reported by the model's vendor,kimi-k2@medium,2026-12-16
+claude-sonnet-4,Sonnet 4,bh-swe-bench-verified,70.8,https://www.swebench.com/,Moatless Tools,self-reported by the model's vendor,claude-sonnet-4@high,2026-12-16
+kimi-k2.5,Kimi K2.5,bh-swe-bench-verified,70.8,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,kimi-k2.5@high,2026-12-16
+claude-sonnet-4,Sonnet 4,bh-swe-bench-verified,70.4,https://www.swebench.com/,OpenHands,self-reported by the model's vendor,claude-sonnet-4@high,2026-12-16
+deepseek-v3.2,DeepSeek V3.2,bh-swe-bench-verified,70,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,deepseek-v3.2@high,2026-12-16
+qwen-3-coder,Qwen 3 Coder,bh-swe-bench-verified,69.6,https://www.swebench.com/,OpenHands,self-reported by the model's vendor,qwen-3-coder@medium,2026-12-16
+gpt-5.2,GPT-5.2,bh-swe-bench-verified,69,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-5.2@xhigh,2026-12-16
+glm-4.6,GLM 4.6,bh-swe-bench-verified,68.2,https://www.swebench.com/,Undisclosed,self-reported by the model's vendor,glm-4.6@none,2026-12-16
+claude-opus-4,Opus 4,bh-swe-bench-verified,67.6,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,claude-opus-4@medium,2026-12-16
+claude-sonnet-4,Sonnet 4,bh-swe-bench-verified,66.6,https://www.swebench.com/,SWE-agent,self-reported by the model's vendor,claude-sonnet-4@high,2026-12-16
+claude-haiku-4.5,Haiku 4.5,bh-swe-bench-verified,66.6,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,claude-haiku-4.5@high,2026-12-16
+claude-sonnet-3.7,Sonnet 3.7,bh-swe-bench-verified,66.4,https://www.swebench.com/,Aime-coder v1,self-reported by the model's vendor,claude-sonnet-3.7@medium,2026-12-16
+gpt-5.1,GPT-5.1,bh-swe-bench-verified,66,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-5.1@medium,2026-12-16
+gpt-5.1-codex,GPT-5.1 Codex,bh-swe-bench-verified,66,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-5.1-codex@medium,2026-12-16
+kimi-k2,Kimi K2,bh-swe-bench-verified,65.4,https://www.swebench.com/,OpenHands,self-reported by the model's vendor,kimi-k2@medium,2026-12-16
+gpt-5,GPT-5,bh-swe-bench-verified,65,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-5@medium,2026-12-16
+claude-sonnet-4,Sonnet 4,bh-swe-bench-verified,64.93,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,claude-sonnet-4@high,2026-12-16
+o1,o1,bh-swe-bench-verified,64.6,https://www.swebench.com/,W&B Programmer O1 crosscheck5,self-reported by the model's vendor,o1@high,2026-12-16
+glm-4.5,GLM 4.5,bh-swe-bench-verified,64.2,https://www.swebench.com/,Undisclosed,self-reported by the model's vendor,glm-4.5@xhigh,2026-12-16
+kimi-k2-thinking,Kimi K2 Thinking,bh-swe-bench-verified,63.4,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,kimi-k2-thinking@default,2026-12-16
+claude-sonnet-3.7,Sonnet 3.7,bh-swe-bench-verified,63.2,https://www.swebench.com/,Tools,self-reported by the model's vendor,claude-sonnet-3.7@medium,2026-12-16
+claude-sonnet-3.7,Sonnet 3.7,bh-swe-bench-verified,62.4,https://www.swebench.com/,SWE-agent,self-reported by the model's vendor,claude-sonnet-3.7@medium,2026-12-16
+minimax-m2,MiniMax M2,bh-swe-bench-verified,61,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,minimax-m2@default,2026-12-16
+qwen-3-coder,Qwen 3 Coder,bh-swe-bench-verified,60.4,https://www.swebench.com/,EntroPO + R2E,self-reported by the model's vendor,qwen-3-coder@medium,2026-12-16
+gpt-5-mini,GPT-5 Mini,bh-swe-bench-verified,59.8,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-5-mini@medium,2026-12-16
+o3,o3,bh-swe-bench-verified,58.4,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,o3@high,2026-12-16
+devstral-small-2512,Devstral Small 2512,bh-swe-bench-verified,56.4,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,devstral-small-2512@default,2026-12-16
+gpt-5-mini,GPT-5 Mini,bh-swe-bench-verified,56.2,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-5-mini@high,2026-12-16
+qwen-3-coder,Qwen 3 Coder,bh-swe-bench-verified,55.4,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,qwen-3-coder@medium,2026-12-16
+glm-4.6,GLM 4.6,bh-swe-bench-verified,55.4,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,glm-4.6@none,2026-12-16
+glm-4.5,GLM 4.5,bh-swe-bench-verified,54.2,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,glm-4.5@xhigh,2026-12-16
+devstral-2512,Devstral 2512,bh-swe-bench-verified,53.8,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,devstral-2512@default,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,bh-swe-bench-verified,53.6,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gemini-2.5-pro@high,2026-12-16
+kimi-k2,Kimi K2,bh-swe-bench-verified,53.4,https://www.swebench.com/,CodeSweep - SWE-agent,self-reported by the model's vendor,kimi-k2@medium,2026-12-16
+claude-sonnet-3.6,Sonnet 3.6,bh-swe-bench-verified,53,https://www.swebench.com/,OpenHands,self-reported by the model's vendor,claude-sonnet-3.6@default,2026-12-16
+claude-sonnet-3.7,Sonnet 3.7,bh-swe-bench-verified,52.8,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,claude-sonnet-3.7@medium,2026-12-16
+gemini-2.0-flash,Gemini 2.0 Flash,bh-swe-bench-verified,52.2,https://www.swebench.com/,Google Jules,self-reported by the model's vendor,gemini-2.0-flash@medium,2026-12-16
+claude-sonnet-3.6,Sonnet 3.6,bh-swe-bench-verified,51.6,https://www.swebench.com/,AutoCodeRover-v2.1,self-reported by the model's vendor,claude-sonnet-3.6@default,2026-12-16
+claude-sonnet-3.6,Sonnet 3.6,bh-swe-bench-verified,50.8,https://www.swebench.com/,Agentless-1.5,self-reported by the model's vendor,claude-sonnet-3.6@default,2026-12-16
+devstral-small-2505,Devstral Small 2505,bh-swe-bench-verified,46.8,https://www.swebench.com/,OpenHands,self-reported by the model's vendor,devstral-small-2505@default,2026-12-16
+claude-sonnet-3.6,Sonnet 3.6,bh-swe-bench-verified,46.2,https://www.swebench.com/,AutoCodeRover-v2.0,self-reported by the model's vendor,claude-sonnet-3.6@default,2026-12-16
+o4-mini,o4 mini,bh-swe-bench-verified,45,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,o4-mini@high,2026-12-16
+gemini-2.0-flash,Gemini 2.0 Flash,bh-swe-bench-verified,44.2,https://www.swebench.com/,CodeShellAgent,self-reported by the model's vendor,gemini-2.0-flash@medium,2026-12-16
+kimi-k2,Kimi K2,bh-swe-bench-verified,43.8,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,kimi-k2@medium,2026-12-16
+o3-mini,o3 mini,bh-swe-bench-verified,42.4,https://www.swebench.com/,Agentless Lite,self-reported by the model's vendor,o3-mini@high,2026-12-16
+llama-3,Llama 3,bh-swe-bench-verified,41.2,https://www.swebench.com/,Agentless Mini,self-reported by the model's vendor,llama-3@default,2026-12-16
+claude-haiku-3.5,Haiku 3.5,bh-swe-bench-verified,40.6,https://www.swebench.com/,Tools,self-reported by the model's vendor,claude-haiku-3.5@medium,2026-12-16
+qwen-2.5-72b,Qwen 2.5 72B,bh-swe-bench-verified,40.6,https://www.swebench.com/,Nebius AI,self-reported by the model's vendor,qwen-2.5-72b@none,2026-12-16
+gpt-4.1,GPT-4.1,bh-swe-bench-verified,39.58,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-4.1@high,2026-12-16
+gpt-4o,GPT-4o,bh-swe-bench-verified,38.8,https://www.swebench.com/,Agentless-1.5,self-reported by the model's vendor,gpt-4o@high,2026-12-16
+gpt-4o,GPT-4o,bh-swe-bench-verified,38.4,https://www.swebench.com/,AutoCodeRover,self-reported by the model's vendor,gpt-4o@high,2026-12-16
+devstral-small-2507,Devstral Small 2507,bh-swe-bench-verified,38,https://www.swebench.com/,SWE-agent,self-reported by the model's vendor,devstral-small-2507@default,2026-12-16
+gpt-5-nano,GPT-5 Nano,bh-swe-bench-verified,34.8,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-5-nano@medium,2026-12-16
+qwen-2.5-7b,Qwen 2.5 7B,bh-swe-bench-verified,32.8,https://www.swebench.com/,SWE-Fixer,self-reported by the model's vendor,qwen-2.5-7b@default,2026-12-16
+gpt-4o,GPT-4o,bh-swe-bench-verified,32.6,https://www.swebench.com/,MASAI,self-reported by the model's vendor,gpt-4o@high,2026-12-16
+gemini-2.5-flash,Gemini 2.5 Flash,bh-swe-bench-verified,28.73,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gemini-2.5-flash@medium,2026-12-16
+gpt-4o,GPT-4o,bh-swe-bench-verified,27,https://www.swebench.com/,EPAM AI/Run Developer Agent,self-reported by the model's vendor,gpt-4o@high,2026-12-16
+gpt-4o,GPT-4o,bh-swe-bench-verified,26.2,https://www.swebench.com/,AppMap Navie,self-reported by the model's vendor,gpt-4o@high,2026-12-16
+gpt-oss-120b,gpt-oss-120b,bh-swe-bench-verified,26,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-oss-120b@high,2026-12-16
+gpt-4.1-mini,GPT-4.1 Mini,bh-swe-bench-verified,23.94,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-4.1-mini@high,2026-12-16
+gpt-4o,GPT-4o,bh-swe-bench-verified,23.2,https://www.swebench.com/,SWE-agent,self-reported by the model's vendor,gpt-4o@high,2026-12-16
+gpt-4,GPT-4,bh-swe-bench-verified,22.4,https://www.swebench.com/,SWE-agent,self-reported by the model's vendor,gpt-4@none,2026-12-16
+gpt-4o,GPT-4o,bh-swe-bench-verified,21.62,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gpt-4o@high,2026-12-16
+llama-4-maverick,Llama 4 Maverick,bh-swe-bench-verified,21.04,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,llama-4-maverick@high,2026-12-16
+claude-opus-3,Opus 3,bh-swe-bench-verified,15.8,https://www.swebench.com/,SWE-agent,self-reported by the model's vendor,claude-opus-3@none,2026-12-16
+gemini-2.0-flash,Gemini 2.0 Flash,bh-swe-bench-verified,13.52,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,gemini-2.0-flash@medium,2026-12-16
+llama-4-scout,Llama 4 Scout,bh-swe-bench-verified,9.06,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,llama-4-scout@medium,2026-12-16
+qwen-2.5-coder,Qwen 2.5 Coder,bh-swe-bench-verified,9,https://www.swebench.com/,mini-SWE-agent,self-reported by the model's vendor,qwen-2.5-coder@none,2026-12-16
+claude-opus-3,Opus 3,bh-swe-bench-verified,7,https://www.swebench.com/,RAG baseline,self-reported by the model's vendor,claude-opus-3@none,2026-12-16
+gpt-4,GPT-4,bh-swe-bench-verified,2.8,https://www.swebench.com/,RAG baseline,self-reported by the model's vendor,gpt-4@none,2026-12-16
+llama-1-3b,Llama 1 3b,bh-swe-bench-verified,1.2,https://www.swebench.com/,RAG baseline,self-reported by the model's vendor,llama-1-3b@default,2026-12-16
+devstral-2,Devstral 2,bh-swe-bench-verified,72.2,https://mistral.ai/news/devstral-2-vibe-cli/,,self-reported by the model's vendor,devstral-2@none,2026-12-16
+devstral-small-2,Devstral Small 2,bh-swe-bench-verified,68,https://mistral.ai/news/devstral-2-vibe-cli/,,self-reported by the model's vendor,devstral-small-2@none,2026-12-16
+deepseek-v3,DeepSeek V3,bh-swe-bench-verified,42,https://arxiv.org/pdf/2412.19437v2,"agentless framework (Xia et al., 2024)",self-reported by the model's vendor,deepseek-v3@none,2026-12-16
+qwen-3.6-35b-a3b,Qwen 3.6 35B-A3B,bh-swe-bench-verified,73.4,https://huggingface.co/Qwen/Qwen3.6-27B/raw/main/README.md,internal agent scaffold (bash + file-edit tools),self-reported by the model's vendor,qwen-3.6-35b-a3b@max,2026-12-16
+qwen-3.6-27b,Qwen 3.6 27B,bh-swe-bench-verified,77.2,https://huggingface.co/Qwen/Qwen3.6-27B/raw/main/README.md,internal agent scaffold (bash + file-edit tools),self-reported by the model's vendor,qwen-3.6-27b@max,2026-12-16
+nex-n2-pro,Nex-N2-Pro,bh-swe-bench-verified,80.8,https://huggingface.co/nex-agi/Nex-N2-Pro/raw/main/README.md,,self-reported by the model's vendor,nex-n2-pro@default,2026-12-16
+qwen-3.5-27b,Qwen 3.5 27B,bh-swe-bench-verified,75,https://huggingface.co/Qwen/Qwen3.6-27B/raw/main/README.md,internal agent scaffold (bash + file-edit tools),self-reported by the model's vendor,qwen-3.5-27b@high,2026-12-16
+claude-opus-4.8,Opus 4.8,bh-swe-bench-verified,88.6,https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf,,self-reported by the model's vendor,claude-opus-4.8@max,2026-12-16
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,bh-swe-bench-verified,76.2,https://huggingface.co/Qwen/Qwen3.6-27B/raw/main/README.md,internal agent scaffold (bash + file-edit tools),self-reported by the model's vendor,qwen-3.5-397b-a17b@max,2026-12-16
+kimi-k2.6,Kimi K2.6,bh-swe-bench-verified,80.2,https://huggingface.co/moonshotai/Kimi-K2.6,"in-house evaluation framework adapted from SWE-agent (minimal tools: bash, createfile, insert, view, strreplace, submit)",self-reported by the model's vendor,kimi-k2.6@max,2026-12-16
+aa-k2-horizon-7b,K2 Horizon 7B,bh-swe-bench-verified,70.6,https://huggingface.co/IFM/K2-Horizon-7B,,self-reported by the model's vendor,aa-k2-horizon-7b@default,2026-12-16
+claude-opus-4.7,Opus 4.7,bh-swe-bench-verified,87.6,https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf,,self-reported by the model's vendor,claude-opus-4.7@max,2026-12-16
+mimo-v2-flash,MiMo V2 Flash,bh-swe-bench-verified,73.4,https://raw.githubusercontent.com/XiaomiMiMo/MiMo-V2-Flash/main/README.md,,self-reported by the model's vendor,mimo-v2-flash@high,2026-12-16

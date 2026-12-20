@@ -1,0 +1,18 @@
+modelId,model,benchmarkId,value,sourceUrl,ci,details,variantId,observedAt
+claude-opus-5.5,Opus 5.5,owe-bench,41.6,https://www.mercor.com/apex/,"[36, 47.2]","{""mercorModelId"": ""claude-opus-5-5"", ""best-8"": 58.4, ""elo"": 1987}",claude-opus-5.5@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,owe-bench,41.2,https://www.mercor.com/apex/,"[34.300000000000004, 48.1]","{""mercorModelId"": ""gpt-6-1-sol"", ""best-8"": 57.1, ""elo"": 1981}",gpt-6.1-sol@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,owe-bench,39,https://www.mercor.com/apex/,"[30.8, 47.2]","{""mercorModelId"": ""claude-sonnet-5-5"", ""best-8"": 52.7, ""elo"": 1929}",claude-sonnet-5.5@max,2026-12-16
+gemini-4,Gemini 4 Argon,owe-bench,24.1,https://www.mercor.com/apex/,"[18.3, 29.900000000000002]","{""mercorModelId"": ""gemini-4-argon"", ""best-8"": 42.2, ""elo"": 1694}",gemini-4@high,2026-12-16
+glm-5.3,GLM 5.3,owe-bench,11.8,https://www.mercor.com/apex/,"[8.4, 15.200000000000001]","{""mercorModelId"": ""glm-5-3"", ""best-8"": 21, ""elo"": 1410}",glm-5.3@max,2026-12-16
+grok-4.7,Grok 4.7,owe-bench,7,https://www.mercor.com/apex/,"[4.4, 9.6]","{""mercorModelId"": ""grok-4.7"", ""best-8"": 13.8, ""elo"": 1246}",grok-4.7@xhigh,2026-12-16
+claude-fable-5.1,Fable 5.1,owe-bench,29.1,https://www.mercor.com/apex/,"[24.1, 34.1]","{""mercorModelId"": ""claude-fable-5.1"", ""best-8"": 45.6, ""elo"": 1759}",claude-fable-5.1@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,owe-bench,44.2,https://www.mercor.com/apex/,"[36.5, 51.900000000000006]","{""mercorModelId"": ""gpt-6-astra-max"", ""best-8"": 58.3, ""elo"": 2026}",gpt-6-astra@max,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,owe-bench,32.8,https://www.mercor.com/apex/,"[27.199999999999996, 38.4]","{""mercorModelId"": ""gemini-4-carbon"", ""best-8"": 51, ""elo"": 1829}",gemini-4-carbon@high,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,owe-bench,13.6,https://www.mercor.com/apex/,"[9.8, 17.4]","{""mercorModelId"": ""kimi-k3.1-pro"", ""best-8"": 20.6, ""elo"": 1434}",kimi-k3.1@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,owe-bench,12.4,https://www.mercor.com/apex/,"[9.3, 15.5]","{""mercorModelId"": ""deepseek-v4-1-flash"", ""best-8"": 23.4, ""elo"": 1418}",deepseek-v4.1-flash@max,2026-12-16
+aa-reflection-beam,Beam 1.0,owe-bench,3.3,https://www.mercor.com/apex/,"[2.0999999999999996, 4.5]","{""mercorModelId"": ""beam-1-0-max"", ""best-8"": 8.9, ""elo"": 1163}",aa-reflection-beam@max,2026-12-16
+inkling,Inkling,owe-bench,1.1,https://www.mercor.com/apex/,"[0.40000000000000013, 1.8]","{""mercorModelId"": ""inkling-max"", ""best-8"": 3.8, ""elo"": 1072}",inkling@max,2026-12-16
+claude-fable-5.2,Fable 5.2,owe-bench,54.6,https://www.mercor.com/apex/,"[46.2, 63]","{""mercorModelId"": ""claude-fable-5-2"", ""best-8"": 68.3, ""elo"": 2181}",claude-fable-5.2@max,2026-12-16
+aa-muse-wonder,Muse Wonder,owe-bench,12.7,https://www.mercor.com/apex/,"[8.399999999999999, 17]","{""mercorModelId"": ""muse-wonder-1-0-max"", ""best-8"": 23.6, ""elo"": 1431}",aa-muse-wonder@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,owe-bench,67.2,https://www.mercor.com/apex/,"[58.5, 75.9]","{""mercorModelId"": ""responses/aurora-alpha"", ""best-8"": 78.7, ""elo"": 2387}",gpt-6.2-astra@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,owe-bench,38.1,https://www.mercor.com/apex/,"[31.1, 45.1]","{""mercorModelId"": ""gemini-4-neon"", ""best-8"": 61.7, ""elo"": 1944}",gemini-4-neon@xhigh,2026-12-16

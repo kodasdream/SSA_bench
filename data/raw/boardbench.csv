@@ -1,0 +1,9 @@
+modelId,model,benchmarkId,value,sourceUrl,note,details,variantId,observedAt
+claude-haiku-5.5,Haiku 5.5,boardbench,39.017,https://boardbench.dev/models/claude-haiku-5.5-high,slug claude-haiku-5.5-high,"{""costPerAnswerUsd"": 0.0027741533333333337, ""label"": ""Claude Haiku 5.5 High""}",claude-haiku-5.5@high,2026-12-16
+claude-opus-5.5,Opus 5.5,boardbench,37.6,https://boardbench.dev/models/claude-opus-5.5-high,slug claude-opus-5.5-high,"{""costPerAnswerUsd"": 0.0773388, ""label"": ""Claude Opus 5.5 High""}",claude-opus-5.5@high,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,boardbench,39.88633333333334,https://boardbench.dev/models/deepseek-v4.1-flash-high,slug deepseek-v4.1-flash-high,"{""costPerAnswerUsd"": 0.034342344999999996, ""label"": ""DeepSeek V4.1 Flash High""}",deepseek-v4.1-flash@high,2026-12-16
+gemini-4,Gemini 4 Argon,boardbench,66.31733333333334,https://boardbench.dev/models/gemini-4-argon-high,slug gemini-4-argon-high,"{""costPerAnswerUsd"": 0.27796266666666664, ""label"": ""Gemini 4 Argon High""}",gemini-4@high,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,boardbench,43.92066666666666,https://boardbench.dev/models/glm-5.3-flash-high,slug glm-5.3-flash-high,"{""costPerAnswerUsd"": 0.012307658333333334, ""label"": ""GLM-5.3 Flash High""}",glm-5.3-flash@high,2026-12-16
+gpt-6-astra,GPT-6 Astra,boardbench,67.226,https://boardbench.dev/models/gpt-6-astra-high,slug gpt-6-astra-high,"{""costPerAnswerUsd"": 0.5617973333333333, ""label"": ""GPT-6 Astra High""}",gpt-6-astra@high,2026-12-16
+gpt-6-luna,GPT-6 Luna,boardbench,42.477,https://boardbench.dev/models/gpt-6-luna-high,slug gpt-6-luna-high,"{""costPerAnswerUsd"": 0.00382134, ""label"": ""GPT-6 Luna High""}",gpt-6-luna@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,boardbench,56.35566666666667,https://boardbench.dev/models/gpt-6.1-sol-high,slug gpt-6.1-sol-high,"{""costPerAnswerUsd"": 0.09933613333333333, ""label"": ""GPT-6.1 Sol High""}",gpt-6.1-sol@high,2026-12-16

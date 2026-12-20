@@ -1,0 +1,2 @@
+modelId,model,benchmarkId,variantId,value,note,observedAt,sourceUrl,harness
+gemini-4-helium,Gemini 4 Helium,graphwalks-bfs-256k-1m,gemini-4-helium@dec18-helium-8,86.8,Supplied Google DeepMind table · GraphWalks 256k–1M BFS F1,,https://deepmind.google/models/evals-methodology-gemini-helium,GraphWalks 256k–1M BFS F1

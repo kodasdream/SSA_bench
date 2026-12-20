@@ -1,0 +1,300 @@
+modelId,model,benchmarkId,value,costUsd,sourceUrl,note,variantId,observedAt
+claude-fable-5,Fable 5,arc-agi-1,98.5,2.1101577000000007,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5@max,2026-12-16
+claude-fable-5,Fable 5,arc-agi-1,98.5,1.0224337000000001,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,arc-agi-1,98.5,0.3470552,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-astra@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,arc-agi-1,98.5,0.2837032,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-astra@high,2026-12-16
+claude-opus-5.5,Opus 5.5,arc-agi-1,98.5,0.15798964,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-5.5@high,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,arc-agi-1,98.5,0.2057069925,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.8-flash@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,arc-agi-1,98.5,0.07374294,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.1-sol@xhigh,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,arc-agi-1,98.5,0.05925544,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.1-sol@high,2026-12-16
+gemini-4,Gemini 4 Argon,arc-agi-1,98.5,0.16167408,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-4@high,2026-12-16
+gemini-4,Gemini 4 Argon,arc-agi-1,98.5,0.06468048,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-4@medium,2026-12-16
+claude-fable-5.2,Fable 5.2,arc-agi-1,98.5,0.35813128,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5.2@xhigh,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,arc-agi-1,98.5,0.16245298,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-4-carbon@medium,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,arc-agi-1,98.5,0.35054056,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.2-astra@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,arc-agi-1,98.5,0.21907936,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.2-astra@xhigh,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,arc-agi-1,98.5,0.19499136,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.2-astra@high,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,arc-agi-1,98.5,0.17494016,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.2-astra@medium,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,arc-agi-1,98.5,0.16908976,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.2-astra@low,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,arc-agi-1,98.5,0.60132993,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-4-hydrogen@xhigh,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,arc-agi-1,98.5,0.18332617499999995,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-4-hydrogen@high,2026-12-16
+gemini-4-neon,Gemini 4 Neon,arc-agi-1,98.5,1.3548444600000003,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-4-neon@xhigh,2026-12-16
+gemini-4-neon,Gemini 4 Neon,arc-agi-1,98.5,0.28269236999999997,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-4-neon@medium,2026-12-16
+gemini-4-neon,Gemini 4 Neon,arc-agi-1,98.5,0.1734244199999999,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-4-neon@low,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,arc-agi-1,98,0.5223,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.1-pro@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,arc-agi-1,97.5,0.3957852,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-sol@xhigh,2026-12-16
+claude-opus-5,Opus 5,arc-agi-1,97.5,0.47,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-5@high,2026-12-16
+claude-opus-5,Opus 5,arc-agi-1,97.5,0.7,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-5@max,2026-12-16
+claude-fable-5.1,Fable 5.1,arc-agi-1,97.5,1.3997611,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5.1@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,arc-agi-1,97.5,0.4328827,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-astra@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,arc-agi-1,97.5,0.2398342,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-astra@medium,2026-12-16
+claude-opus-5.5,Opus 5.5,arc-agi-1,97.5,0.64073264,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-5.5@max,2026-12-16
+claude-opus-5.5,Opus 5.5,arc-agi-1,97.5,0.22304864,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-5.5@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,arc-agi-1,97.5,0.15227524,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-5.5@medium,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,arc-agi-1,97.5,0.1075499925,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.8-flash@medium,2026-12-16
+claude-fable-5.2,Fable 5.2,arc-agi-1,97.5,0.92092232,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5.2@max,2026-12-16
+claude-fable-5.2,Fable 5.2,arc-agi-1,97.5,0.32930168,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5.2@high,2026-12-16
+claude-fable-5.2,Fable 5.2,arc-agi-1,97.5,0.26395848,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5.2@medium,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,arc-agi-1,97.5,0.40691868,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-4-carbon@high,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,arc-agi-1,97.5,0.10600663999999994,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.2-sol@max,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,arc-agi-1,97.5,0.05921554,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.2-sol@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,arc-agi-1,97,0.3019125,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-sol@high,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,arc-agi-1,97,0.07874864,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.2-sol@xhigh,2026-12-16
+gpt-5.5-pro,GPT-5.5 Pro,arc-agi-1,96.5,4.53,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.5-pro@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,arc-agi-1,96.5,0.53656895,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-sol@max,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,arc-agi-1,96.5,0.5479058,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-terra@max,2026-12-16
+claude-fable-5.1,Fable 5.1,arc-agi-1,96.5,0.9578876000000003,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5.1@xhigh,2026-12-16
+gpt-6-astra,GPT-6 Astra,arc-agi-1,96.5,0.2265077,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-astra@low,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,arc-agi-1,96.5,0.09543634,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.1-sol@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,arc-agi-1,96.5,0.50190558,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-5.5@max,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,arc-agi-1,96.5,0.14334072,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-5.5@xhigh,2026-12-16
+inkling-2-small,Inkling 2 Small,arc-agi-1,96.5,0.081880836,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,inkling-2-small@xhigh,2026-12-16
+gemini-4-neon,Gemini 4 Neon,arc-agi-1,96.5,0.4084138800000001,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-4-neon@high,2026-12-16
+gemini-3-deep-think,Gemini 3 Deep Think,arc-agi-1,96,7.171,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3-deep-think@default,2026-12-16
+claude-fable-5.1,Fable 5.1,arc-agi-1,96,0.5169491,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5.1@high,2026-12-16
+claude-fable-5,Fable 5,arc-agi-1,95.5,0.7666246999999999,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5@high,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,arc-agi-1,95.5,0.12013233,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.7-flash@high,2026-12-16
+gpt-6-sol,GPT-6 Sol,arc-agi-1,95.5,0.14080454,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-sol@max,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,arc-agi-1,95.5,0.04992494,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.1-sol@medium,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,arc-agi-1,95.5,0.13037398499999997,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-4-hydrogen@medium,2026-12-16
+gpt-5.5,GPT-5.5,arc-agi-1,95,0.73,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.5@xhigh,2026-12-16
+gpt-5.5-pro,GPT-5.5 Pro,arc-agi-1,95,4.52,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.5-pro@xhigh,2026-12-16
+gpt-5.4-pro,GPT-5.4 Pro,arc-agi-1,94.5,7.21,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.4-pro@xhigh,2026-12-16
+gpt-5.5,GPT-5.5,arc-agi-1,94.5,0.56,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.5@high,2026-12-16
+kimi-k3,Kimi K3,arc-agi-1,94.5,0.7704815999999995,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,kimi-k3@max,2026-12-16
+claude-fable-5.1,Fable 5.1,arc-agi-1,94.5,0.4425576000000001,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5.1@medium,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,arc-agi-1,94.5,0.065688054,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4.1-flash@max,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,arc-agi-1,94.5,0.055511946,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4.1-flash-1017@high,2026-12-16
+claude-fable-5.2,Fable 5.2,arc-agi-1,94.5,0.22964648,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5.2@low,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,arc-agi-1,94.5,0.050111240000000015,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.2-sol@medium,2026-12-16
+claude-opus-4.6,Opus 4.6,arc-agi-1,94,1.3948,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.6@high,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,arc-agi-1,94,0.26125125,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-terra@xhigh,2026-12-16
+gpt-5.4,GPT-5.4,arc-agi-1,93.67,0.62,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.4@xhigh,2026-12-16
+claude-opus-4.7,Opus 4.7,arc-agi-1,93.5,1.41,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.7@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,arc-agi-1,93.5,0.04687054,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.1-sol@low,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,arc-agi-1,93.5,0.064591278,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4.1-flash-1017@max,2026-12-16
+claude-opus-4.6,Opus 4.6,arc-agi-1,93,1.8791,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.6@max,2026-12-16
+gpt-5.4,GPT-5.4,arc-agi-1,92.67,0.37,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.4@high,2026-12-16
+gpt-6-sol,GPT-6 Sol,arc-agi-1,92.66666666666666,0.10230234,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-sol@xhigh,2026-12-16
+claude-opus-4.8,Opus 4.8,arc-agi-1,92.5,2.332,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.8@max,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,arc-agi-1,92.5,0.4278,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.5-flash@high,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,arc-agi-1,92.5,0.2227437,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-sol@medium,2026-12-16
+claude-fable-5,Fable 5,arc-agi-1,92.5,0.6638002000000002,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5@medium,2026-12-16
+gpt-5.5,GPT-5.5,arc-agi-1,92.17,0.39,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.5@medium,2026-12-16
+claude-opus-4.6,Opus 4.6,arc-agi-1,92,0.9647,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.6@medium,2026-12-16
+claude-opus-4.8,Opus 4.8,arc-agi-1,92,1.0416,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.8@high,2026-12-16
+claude-opus-4.7,Opus 4.7,arc-agi-1,92,2.58,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.7@max,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,arc-agi-1,92,0.1949193,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-terra@high,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,arc-agi-1,92,0.10514802,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-5.5@high,2026-12-16
+claude-opus-4.8,Opus 4.8,arc-agi-1,91.5,0.9115,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.8@medium,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,arc-agi-1,91.5,0.050426526,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4.1-flash-1017@low,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,arc-agi-1,91.16666666666666,0.33563630999999994,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.6-flash@high,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,arc-agi-1,91.16666666666666,0.060503167499999996,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.7-flash@medium,2026-12-16
+claude-opus-4.7,Opus 4.7,arc-agi-1,91,0.76,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.7@low,2026-12-16
+claude-opus-4.7,Opus 4.7,arc-agi-1,91,1.04,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.7@medium,2026-12-16
+gpt-6-sol,GPT-6 Sol,arc-agi-1,91,0.08336574,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-sol@high,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,arc-agi-1,91,0.0430698225,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,glm-5.3-flash@max,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,arc-agi-1,90.66666666666666,0.06538362,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-luna@max,2026-12-16
+gpt-5.2-pro,GPT-5.2 Pro,arc-agi-1,90.5,11.6542,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.2-pro@xhigh,2026-12-16
+claude-fable-5,Fable 5,arc-agi-1,90.5,0.5076897000000001,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5@low,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,arc-agi-1,90.5,0.17823142919999996,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4-pro-0813@low,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,arc-agi-1,90.5,0.06661188,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.8-flash@low,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,arc-agi-1,90.5,0.047985174,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4.1-flash@low,2026-12-16
+grok-4.7,Grok 4.7,arc-agi-1,90.16666666666666,0.64232594,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-4.7@high,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,arc-agi-1,90,0.29617841879999995,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4-pro-0813@max,2026-12-16
+claude-fable-5.1,Fable 5.1,arc-agi-1,90,0.36604360000000014,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-fable-5.1@low,2026-12-16
+grok-4.7,Grok 4.7,arc-agi-1,90,0.52099436,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-4.7@medium,2026-12-16
+grok-4.20,Grok 4.20,arc-agi-1,89.5,0.35,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-4.20@xhigh,2026-12-16
+grok-4.7,Grok 4.7,arc-agi-1,89.5,0.77844976,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-4.7@xhigh,2026-12-16
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,arc-agi-1,89,0.020511353200000002,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4-flash-0731@max,2026-12-16
+claude-haiku-5.5,Haiku 5.5,arc-agi-1,89,0.051328288,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-haiku-5.5@max,2026-12-16
+aa-muse-spark-open,Muse Spark Open,arc-agi-1,89,0.287208805,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,aa-muse-spark-open@xhigh,2026-12-16
+claude-opus-5.5,Opus 5.5,arc-agi-1,88.5,0.12007964,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-5.5@low,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,arc-agi-1,88.5,0.063288198,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4.1-flash@high,2026-12-16
+aa-muse-spark-open,Muse Spark Open,arc-agi-1,88.5,0.2312493525,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,aa-muse-spark-open@high,2026-12-16
+claude-opus-4.8,Opus 4.8,arc-agi-1,88,0.6711,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.8@low,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,arc-agi-1,87.67,0.20557391,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-luna@xhigh,2026-12-16
+gemini-3-deep-think-preview,Gemini 3 Deep Think Preview,arc-agi-1,87.5,44.25900135,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3-deep-think-preview@default,2026-12-16
+grok-4.6,Grok 4.6,arc-agi-1,87.5,0.30111846000000003,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-4.6@medium,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,arc-agi-1,87.5,0.21523628600000005,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,qwen-3.8-27b@xhigh,2026-12-16
+claude-haiku-5.5,Haiku 5.5,arc-agi-1,87.5,0.030129036,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-haiku-5.5@xhigh,2026-12-16
+grok-4.5,Grok 4.5,arc-agi-1,87.17,0.31298292,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-4.5@medium,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,arc-agi-1,87.16666666666666,0.3070726955999999,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4-pro-0813@high,2026-12-16
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,arc-agi-1,87,0.021402901000000005,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4-flash-0731@high,2026-12-16
+grok-4.6,Grok 4.6,arc-agi-1,87,0.348182,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-4.6@xhigh,2026-12-16
+grok-4.6,Grok 4.6,arc-agi-1,87,0.3268656,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-4.6@high,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,arc-agi-1,87,0.07813941000000005,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-4-hydrogen@low,2026-12-16
+gpt-6-luna,GPT-6 Luna,arc-agi-1,86.66666666666667,0.018388257,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-luna@max,2026-12-16
+kimi-k3,Kimi K3,arc-agi-1,86.66666666666666,0.47977101000000005,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,kimi-k3@high,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,arc-agi-1,86.5,1.1908,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-4.6@high,2026-12-16
+gpt-5.2,GPT-5.2,arc-agi-1,86.17,0.952327005,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.2@xhigh,2026-12-16
+gpt-5.4,GPT-5.4,arc-agi-1,86.17,0.25,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.4@medium,2026-12-16
+claude-opus-4.6,Opus 4.6,arc-agi-1,86,0.648,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.6@low,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,arc-agi-1,86,1.452,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-4.6@max,2026-12-16
+gpt-6-astra,GPT-6 Astra,arc-agi-1,86,0.2142737,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-astra@none,2026-12-16
+gpt-5.2-pro,GPT-5.2 Pro,arc-agi-1,85.67,5.8694,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.2-pro@high,2026-12-16
+grok-4.5,Grok 4.5,arc-agi-1,85.67,0.33050322,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-4.5@high,2026-12-16
+gemini-4-carbon,Gemini 4 Carbon,arc-agi-1,85.5,0.06439898,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-4-carbon@low,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,arc-agi-1,85.16666666666666,0.0422072925,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.7-flash@low,2026-12-16
+gemini-3-flash,Gemini 3 Flash,arc-agi-1,84.67,0.17429837,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3-flash@high,2026-12-16
+inkling-2-mini,Inkling 2 Mini,arc-agi-1,84.5,0.057380572999999976,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,inkling-2-mini@xhigh,2026-12-16
+inkling-small,Inkling Small,arc-agi-1,84,0.11498211,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,inkling-small@xhigh,2026-12-16
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,arc-agi-1,84,0.0117880906,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4-flash-0731@low,2026-12-16
+gpt-6.2-sol,GPT-6.2 Sol,arc-agi-1,84,0.04426864,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.2-sol@low,2026-12-16
+gpt-6-sol,GPT-6 Sol,arc-agi-1,83.66666666666666,0.06730014,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-sol@medium,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,arc-agi-1,83.16666666666666,0.24685820999999994,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.6-flash@medium,2026-12-16
+claude-haiku-5.5,Haiku 5.5,arc-agi-1,81.5,0.016372071,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-haiku-5.5@high,2026-12-16
+gpt-5.2-pro,GPT-5.2 Pro,arc-agi-1,81.17,3.97741806,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.2-pro@medium,2026-12-16
+claude-opus-4.5,Opus 4.5,arc-agi-1,80,1.46754655,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.5@default~arc-thinking-64k,2026-12-16
+inkling,Inkling,arc-agi-1,79.5,0.30047416199999993,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,inkling@max,2026-12-16
+grok-4.5,Grok 4.5,arc-agi-1,79.17,0.17506326,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-4.5@low,2026-12-16
+gpt-5.2,GPT-5.2,arc-agi-1,78.67,0.519618365,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.2@high,2026-12-16
+inkling-small,Inkling Small,arc-agi-1,78,0.06685550999999999,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,inkling-small@high,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,arc-agi-1,78,0.027887352,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-luna@high,2026-12-16
+aa-muse-spark-open,Muse Spark Open,arc-agi-1,77.66666666666666,0.119197805,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,aa-muse-spark-open@medium,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,arc-agi-1,77,0.13172355,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-terra@medium,2026-12-16
+glm-5.2,GLM 5.2,arc-agi-1,77,0.1916,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,glm-5.2@max,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,arc-agi-1,76.5,0.12124633500000005,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.6-flash@low,2026-12-16
+gemini-4,Gemini 4 Argon,arc-agi-1,76.5,0.04284068,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-4@low,2026-12-16
+gpt-5.5,GPT-5.5,arc-agi-1,76.17,0.2,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.5@low,2026-12-16
+claude-opus-4.5,Opus 4.5,arc-agi-1,75.83,0.95,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.5@default~arc-thinking-32k,2026-12-16
+gemini-3-pro,Gemini 3 Pro,arc-agi-1,75,0.49256006,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3-pro@high,2026-12-16
+grok-4.6,Grok 4.6,arc-agi-1,74.83333333333334,0.10347528000000006,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-4.6@low,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,arc-agi-1,74.5,0.1748802,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-sol@low,2026-12-16
+aa-reflection-beam,Beam 1.0,arc-agi-1,74,0.305812976,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,aa-reflection-beam@xhigh,2026-12-16
+gpt-6-luna,GPT-6 Luna,arc-agi-1,73,0.012172242,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-luna@xhigh,2026-12-16
+gpt-5.1,GPT-5.1,arc-agi-1,72.83,0.6672907,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.1@high,2026-12-16
+gpt-5.2,GPT-5.2,arc-agi-1,72.67,0.344813385,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.2@medium,2026-12-16
+gpt-6-sol,GPT-6 Sol,arc-agi-1,72.16666666666666,0.05310846,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-sol@low,2026-12-16
+claude-opus-4.5,Opus 4.5,arc-agi-1,72,0.62253995,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.5@default~arc-thinking-16k,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,arc-agi-1,71.83333333333334,0.027894894000000007,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,glm-5.3-flash@high,2026-12-16
+gpt-6-luna,GPT-6 Luna,arc-agi-1,70.33333333333333,0.009497197,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-luna@high,2026-12-16
+gpt-5-pro,GPT-5 Pro,arc-agi-1,70.17,4.77847365,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5-pro@high,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,arc-agi-1,70,0.07046252,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-5.5@medium,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,arc-agi-1,69.16666666666666,0.11966541400000001,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,qwen-3.8-27b@low,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,arc-agi-1,68.66666666666666,0.13081506799999995,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,qwen-3.8-27b@medium,2026-12-16
+gpt-5.4,GPT-5.4,arc-agi-1,68.17,0.15,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.4@low,2026-12-16
+aa-reflection-beam,Beam 1.0,arc-agi-1,67.66666666666666,0.202663845,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,aa-reflection-beam@high,2026-12-16
+inkling-small,Inkling Small,arc-agi-1,67,0.03488058600000001,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,inkling-small@medium,2026-12-16
+claude-sonnet-5.5,Sonnet 5.5,arc-agi-1,67,0.06077602,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-5.5@low,2026-12-16
+grok-4,Grok 4,arc-agi-1,66.67,1.01360886,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-4@high,2026-12-16
+gpt-5,GPT-5,arc-agi-1,65.67,0.5087,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5@high,2026-12-16
+kimi-k3,Kimi K3,arc-agi-1,65.66666666666666,0.18061866,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,kimi-k3@low,2026-12-16
+kimi-k2.5,Kimi K2.5,arc-agi-1,65.33,0.15,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,kimi-k2.5@max,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,arc-agi-1,63.67,0.51932085,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-4.5@default~arc-thinking-32k,2026-12-16
+minimax-m2.5,MiniMax M2.5,arc-agi-1,63.67,0.07,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,minimax-m2.5@high,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,arc-agi-1,63.67,0.51,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.4-mini@xhigh,2026-12-16
+grok-4.7,Grok 4.7,arc-agi-1,63.33333333333333,0.1001882,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-4.7@low,2026-12-16
+gpt-6-luna,GPT-6 Luna,arc-agi-1,61,0.006108437,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-luna@medium,2026-12-16
+o3,o3,arc-agi-1,60.83,0.5002,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,o3@high,2026-12-16
+gpt-5.6-terra,GPT-5.6 Terra,arc-agi-1,60.17,0.09437415,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-terra@low,2026-12-16
+o4-mini,o4 mini,arc-agi-1,58.67,0.4058,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,o4-mini@high,2026-12-16
+claude-opus-4.5,Opus 4.5,arc-agi-1,58.67,0.38,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.5@default~arc-thinking-8k,2026-12-16
+aa-muse-spark-open,Muse Spark Open,arc-agi-1,58.5,0.06451433,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,aa-muse-spark-open@low,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,arc-agi-1,57.99999999999999,0.27,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.4-mini@high,2026-12-16
+gpt-5.1,GPT-5.1,arc-agi-1,57.67,0.3148720125,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.1@medium,2026-12-16
+gemini-3-flash,Gemini 3 Flash,arc-agi-1,57.67,0.06122507,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3-flash@medium,2026-12-16
+claude-haiku-5.5,Haiku 5.5,arc-agi-1,57.33333333333333,0.008431991,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-haiku-5.5@medium,2026-12-16
+deepseek-v3.2,DeepSeek V3.2,arc-agi-1,56.99999999999999,0.08,https://arcprize.org/leaderboard,type Base LLM; ARC-AGI-1 semi-private,deepseek-v3.2@high,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,arc-agi-1,56.49999999999999,0.05783868,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-luna@medium,2026-12-16
+gpt-5,GPT-5,arc-agi-1,56.169999999999995,0.3301,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5@medium,2026-12-16
+gpt-5.2,GPT-5.2,arc-agi-1,55.669999999999995,0.165698505,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.2@low,2026-12-16
+aa-reflection-beam,Beam 1.0,arc-agi-1,55.666666666666664,0.124347767,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,aa-reflection-beam@medium,2026-12-16
+gpt-5-mini,GPT-5 Mini,arc-agi-1,54.33,0.116,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5-mini@high,2026-12-16
+o3,o3,arc-agi-1,53.83,0.2882,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,o3@medium,2026-12-16
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,arc-agi-1,53.5,0.092850542,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.5-flash-lite@high,2026-12-16
+inkling-small,Inkling Small,arc-agi-1,52.5,0.026465645999999992,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,inkling-small@low,2026-12-16
+gpt-5.4-nano,GPT-5.4 Nano,arc-agi-1,51.5,0.13,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.4-nano@xhigh,2026-12-16
+claude-haiku-5.5,Haiku 5.5,arc-agi-1,50.33333333333334,0.005280606,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-haiku-5.5@low,2026-12-16
+gemini-3.5-flash,Gemini 3.5 Flash,arc-agi-1,48.83,0.0645,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.5-flash@minimal,2026-12-16
+grok-4-fast,Grok 4 Fast,arc-agi-1,48.5,0.030724801,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-4-fast@none,2026-12-16
+inkling-small,Inkling Small,arc-agi-1,48.5,0.02370018599999999,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,inkling-small@minimal,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,arc-agi-1,48.33,0.26826366,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-4.5@default~arc-thinking-16k,2026-12-16
+claude-haiku-4.5,Haiku 4.5,arc-agi-1,47.67,0.25580377,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-haiku-4.5@default~arc-thinking-32k,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,arc-agi-1,46.99999999999999,0.02015415399999999,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,glm-5.3-flash@low,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,arc-agi-1,46.5,0.17763801,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-4.5@default~arc-thinking-8k,2026-12-16
+aa-reflection-beam,Beam 1.0,arc-agi-1,45,0.075046547,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,aa-reflection-beam@low,2026-12-16
+glm-5,GLM 5,arc-agi-1,44.67,0.17,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,glm-5@high,2026-12-16
+gpt-5,GPT-5,arc-agi-1,44,0.153138475,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5@low,2026-12-16
+o4-mini,o4 mini,arc-agi-1,41.83,0.150024974,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,o4-mini@medium,2026-12-16
+o3,o3,arc-agi-1,41.5,0.1764446,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,o3@low,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,arc-agi-1,41,0.4839,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-2.5-pro@default~arc-thinking-16k,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,arc-agi-1,40.83,0.16,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.4-mini@medium,2026-12-16
+claude-sonnet-4,Sonnet 4,arc-agi-1,40,0.3658,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-4@default~arc-thinking-16k,2026-12-16
+claude-opus-4.5,Opus 4.5,arc-agi-1,40,0.1348963,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4.5@none,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,arc-agi-1,39.5,0.008206092,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-luna@low,2026-12-16
+gpt-5.4-nano,GPT-5.4 Nano,arc-agi-1,38.17,0.07,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.4-nano@high,2026-12-16
+gpt-6-luna,GPT-6 Luna,arc-agi-1,37.666666666666664,0.003209962,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-luna@low,2026-12-16
+gpt-5-mini,GPT-5 Mini,arc-agi-1,37.330000000000005,0.0401,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5-mini@medium,2026-12-16
+claude-haiku-4.5,Haiku 4.5,arc-agi-1,37.330000000000005,0.10420677,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-haiku-4.5@default~arc-thinking-16k,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,arc-agi-1,37,0.5123,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-2.5-pro@default~arc-thinking-32k,2026-12-16
+claude-opus-4,Opus 4,arc-agi-1,35.67,1.2496,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4@default~arc-thinking-16k,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,arc-agi-1,34.5,0.04124886,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.6-flash@minimal,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,arc-agi-1,34,0.04125527700000001,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,qwen-3.8-27b@none,2026-12-16
+gemini-2.5-flash,Gemini 2.5 Flash,arc-agi-1,33.33,0.0371,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-2.5-flash@medium,2026-12-16
+gpt-5.1,GPT-5.1,arc-agi-1,33.17,0.099987675,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.1@low,2026-12-16
+gpt-5.4-nano,GPT-5.4 Nano,arc-agi-1,33,0.04,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.4-nano@medium,2026-12-16
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,arc-agi-1,32.33333333333333,0.03326929199999999,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.5-flash-lite@medium,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,arc-agi-1,31,0.09277356,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-4.5@default~arc-thinking-1k,2026-12-16
+claude-opus-4,Opus 4,arc-agi-1,30.669999999999998,0.7408,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4@default~arc-thinking-8k,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,arc-agi-1,29.5,0.2947,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-2.5-pro@medium,2026-12-16
+gpt-6-sol,GPT-6 Sol,arc-agi-1,29.333333333333332,0.04286974,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-sol@none,2026-12-16
+claude-sonnet-4,Sonnet 4,arc-agi-1,28.999999999999996,0.1952,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-4@default~arc-thinking-8k,2026-12-16
+gemini-3-flash,Gemini 3 Flash,arc-agi-1,28.999999999999996,0.01628459,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3-flash@low,2026-12-16
+claude-sonnet-3.7,Sonnet 3.7,arc-agi-1,28.599999999999998,0.33,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-3.7@medium,2026-12-16
+claude-sonnet-4,Sonnet 4,arc-agi-1,28.000000000000004,0.0937,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-sonnet-4@default~arc-thinking-1k,2026-12-16
+claude-opus-4,Opus 4,arc-agi-1,27,0.5021,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4@default~arc-thinking-1k,2026-12-16
+gpt-5-mini,GPT-5 Mini,arc-agi-1,26.33,0.0135380675,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5-mini@low,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,arc-agi-1,25.5,0.08078928,https://arcprize.org/leaderboard,type Base LLM; ARC-AGI-1 semi-private,claude-sonnet-4.5@none,2026-12-16
+claude-haiku-4.5,Haiku 4.5,arc-agi-1,25.5,0.06866662,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-haiku-4.5@default~arc-thinking-8k,2026-12-16
+claude-sonnet-4,Sonnet 4,arc-agi-1,23.830000000000002,0.0806,https://arcprize.org/leaderboard,type Base LLM; ARC-AGI-1 semi-private,claude-sonnet-4@none,2026-12-16
+aa-nemotron-3-5-super-vl,Nemotron 3.5 Super VL,arc-agi-1,22.666666666666668,0.031481127,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,aa-nemotron-3-5-super-vl@high,2026-12-16
+claude-opus-4,Opus 4,arc-agi-1,22.5,0.4036,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-opus-4@none,2026-12-16
+o3-mini,o3 mini,arc-agi-1,22.33,0.190695802,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,o3-mini@medium,2026-12-16
+gemini-3-flash,Gemini 3 Flash,arc-agi-1,21.5,0.01203596,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3-flash@minimal,2026-12-16
+o4-mini,o4 mini,arc-agi-1,21.33,0.04060727,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,o4-mini@low,2026-12-16
+deepseek-r1,DeepSeek R1,arc-agi-1,21,0.0458946734,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-r1@xhigh,2026-12-16
+gpt-5-nano,GPT-5 Nano,arc-agi-1,20.71,0.0124,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5-nano@medium,2026-12-16
+aa-nemotron-3-5-super-vl,Nemotron 3.5 Super VL,arc-agi-1,20.166666666666668,0.012162935,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,aa-nemotron-3-5-super-vl@medium,2026-12-16
+gpt-5.4-nano,GPT-5.4 Nano,arc-agi-1,18.33,0.01,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.4-nano@low,2026-12-16
+o1-preview,o1-preview,arc-agi-1,18,1.6414899,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,o1-preview@high,2026-12-16
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,arc-agi-1,17,0.011111616999999996,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.5-flash-lite@low,2026-12-16
+claude-haiku-4.5,Haiku 4.5,arc-agi-1,16.830000000000002,0.03061657,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,claude-haiku-4.5@default~arc-thinking-1k,2026-12-16
+gpt-5-nano,GPT-5 Nano,arc-agi-1,16.669999999999998,0.0292,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5-nano@high,2026-12-16
+grok-3-mini,Grok 3 Mini,arc-agi-1,16.5,0.009863853,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,grok-3-mini@low,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,arc-agi-1,16,0.0573,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-2.5-pro@low,2026-12-16
+o3-mini,o3 mini,arc-agi-1,14.499999999999998,0.051857806,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,o3-mini@low,2026-12-16
+claude-haiku-4.5,Haiku 4.5,arc-agi-1,14.330000000000002,0.0263,https://arcprize.org/leaderboard,type Base LLM; ARC-AGI-1 semi-private,claude-haiku-4.5@none,2026-12-16
+o1-mini,o1 mini,arc-agi-1,14.000000000000002,0.134971606,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,o1-mini@high,2026-12-16
+gpt-5.4-mini,GPT-5.4 Mini,arc-agi-1,13,0.04,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.4-mini@low,2026-12-16
+deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,arc-agi-1,13,0.023428376399999996,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4-pro-0813@none,2026-12-16
+deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,arc-agi-1,11.833333333333334,0.0023310715999999994,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4-flash-0731@none,2026-12-16
+qwen-3-235b-a22b,Qwen 3 235B-A22B,arc-agi-1,11,0.0025498929,https://arcprize.org/leaderboard,type Base LLM; ARC-AGI-1 semi-private,qwen-3-235b-a22b@xhigh,2026-12-16
+gpt-4.5,GPT-4.5,arc-agi-1,10.299999999999999,0.29,https://arcprize.org/leaderboard,type Base LLM; ARC-AGI-1 semi-private,gpt-4.5@default,2026-12-16
+gpt-6-luna,GPT-6 Luna,arc-agi-1,8.833333333333334,0.0021481470000000004,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6-luna@none,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,arc-agi-1,7.833333333333332,0.005873886,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4.1-flash@none,2026-12-16
+gemini-3.5-flash-lite,Gemini 3.5 Flash-Lite,arc-agi-1,7.5,0.008311016999999997,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gemini-3.5-flash-lite@minimal,2026-12-16
+magistral-medium,Magistral Medium,arc-agi-1,6,0.09689126,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,magistral-medium@default,2026-12-16
+gpt-5,GPT-5,arc-agi-1,6,0.033516075,https://arcprize.org/leaderboard,type Base LLM; ARC-AGI-1 semi-private,gpt-5@minimal,2026-12-16
+gpt-5.1,GPT-5.1,arc-agi-1,5.83,0.033833675,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.1@none,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,arc-agi-1,5.666666666666667,0.005872482,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,deepseek-v4.1-flash-1017@none,2026-12-16
+gpt-4.1,GPT-4.1,arc-agi-1,5.5,0.03898588,https://arcprize.org/leaderboard,type Base LLM; ARC-AGI-1 semi-private,gpt-4.1@high,2026-12-16
+grok-3,Grok 3,arc-agi-1,5.5,0.0930975,https://arcprize.org/leaderboard,type Base LLM; ARC-AGI-1 semi-private,grok-3@none,2026-12-16
+inkling-small,Inkling Small,arc-agi-1,5.5,0.005879189999999999,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,inkling-small@none,2026-12-16
+gpt-5-mini,GPT-5 Mini,arc-agi-1,5.33,0.00569195,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5-mini@minimal,2026-12-16
+magistral-small,Magistral Small,arc-agi-1,5,0.03988709,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,magistral-small@default,2026-12-16
+gpt-4o,GPT-4o,arc-agi-1,4.5,0.05,https://arcprize.org/leaderboard,type Base LLM; ARC-AGI-1 semi-private,gpt-4o@high,2026-12-16
+llama-4-maverick,Llama 4 Maverick,arc-agi-1,4.333333333333334,0.0077488917,https://arcprize.org/leaderboard,type Base LLM; ARC-AGI-1 semi-private,llama-4-maverick@high,2026-12-16
+gpt-5-nano,GPT-5 Nano,arc-agi-1,4.04,0.0033,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5-nano@low,2026-12-16
+gpt-4.1-mini,GPT-4.1 Mini,arc-agi-1,3.5000000000000004,0.007786808,https://arcprize.org/leaderboard,type Base LLM; ARC-AGI-1 semi-private,gpt-4.1-mini@high,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,arc-agi-1,3.3333333333333335,0.00465828,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5.6-luna@none,2026-12-16
+aa-nemotron-3-5-super-vl,Nemotron 3.5 Super VL,arc-agi-1,2,0.00379984,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,aa-nemotron-3-5-super-vl@none,2026-12-16
+gpt-5-nano,GPT-5 Nano,arc-agi-1,1.5,0.0015438115,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-5-nano@minimal,2026-12-16
+llama-4-scout,Llama 4 Scout,arc-agi-1,0.5,0.0041,https://arcprize.org/leaderboard,type Base LLM; ARC-AGI-1 semi-private,llama-4-scout@medium,2026-12-16
+gpt-4.1-nano,GPT-4.1 Nano,arc-agi-1,0,0.002108454,https://arcprize.org/leaderboard,type Base LLM; ARC-AGI-1 semi-private,gpt-4.1-nano@high,2026-12-16
+gpt-6.3-astra,GPT-6.3 Astra,arc-agi-1,98.5,0.2744689600000002,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.3-astra@max,2026-12-17
+gpt-6.3-astra,GPT-6.3 Astra,arc-agi-1,98.5,0.18177936000000008,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.3-astra@high,2026-12-17
+gpt-6.3-astra,GPT-6.3 Astra,arc-agi-1,98.5,0.17411895999999996,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.3-astra@medium,2026-12-17
+gpt-6.3-astra,GPT-6.3 Astra,arc-agi-1,98,0.17209815999999997,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.3-astra@low,2026-12-17
+gpt-6.3-astra,GPT-6.3 Astra,arc-agi-1,97.5,0.19766575999999994,https://arcprize.org/leaderboard,type CoT; ARC-AGI-1 semi-private,gpt-6.3-astra@xhigh,2026-12-17
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,arc-agi-1,95.5,0.04,https://arcprize.org/leaderboard,Owner-supplied ARC Prize result · max effort,deepseek-v4.1-flash-1214@dec18-arc-agi-1-max,

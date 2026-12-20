@@ -1,0 +1,12 @@
+modelId,model,harness,sourceUrl,benchmarkId,value,note,variantId,observedAt
+claude-opus-5.5,Opus 5.5,SWE-agent-like scaffold,https://longtail-swe.com/,longtail-swe-dart,78.6,Pass@1 over 14 Dart tasks,claude-opus-5.5@high,2026-12-16
+gpt-6.1-sol,GPT-6.1 Sol,SWE-agent-like scaffold,https://longtail-swe.com/,longtail-swe-dart,76.2,Pass@1 over 14 Dart tasks,gpt-6.1-sol@high,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,SWE-agent-like scaffold,https://longtail-swe.com/,longtail-swe-dart,90.5,Pass@1 over 14 Dart tasks,kimi-k3.1@max,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,SWE-agent-like scaffold,https://longtail-swe.com/,longtail-swe-dart,88.1,Pass@1 over 14 Dart tasks,gpt-5.6-sol@high,2026-12-16
+deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,SWE-agent-like scaffold,https://longtail-swe.com/,longtail-swe-dart,73.8,Pass@1 over 14 Dart tasks,deepseek-v4.1-flash-1017@max,2026-12-16
+kimi-k3,Kimi K3,SWE-agent-like scaffold,https://longtail-swe.com/,longtail-swe-dart,83.3,Pass@1 over 14 Dart tasks,kimi-k3@max,2026-12-16
+gpt-5.6-luna,GPT-5.6 Luna,SWE-agent-like scaffold,https://longtail-swe.com/,longtail-swe-dart,85.7,Pass@1 over 14 Dart tasks,gpt-5.6-luna@xhigh,2026-12-16
+deepseek-v4-flash,DeepSeek V4 Flash,SWE-agent-like scaffold,https://longtail-swe.com/,longtail-swe-dart,69,Pass@1 over 14 Dart tasks,deepseek-v4-flash@high,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,SWE-agent-like scaffold,https://longtail-swe.com/,longtail-swe-dart,47.6,Pass@1 over 14 Dart tasks,glm-5.3-flash@max,2026-12-16
+qwen-3.8-27b,Qwen 3.8 27B,SWE-agent-like scaffold,https://longtail-swe.com/,longtail-swe-dart,45.2,Pass@1 over 14 Dart tasks,qwen-3.8-27b@xhigh,2026-12-16
+qwen-3.6-27b,Qwen 3.6 27B,SWE-agent-like scaffold,https://longtail-swe.com/,longtail-swe-dart,14.3,Pass@1 over 14 Dart tasks,qwen-3.6-27b@max,2026-12-16

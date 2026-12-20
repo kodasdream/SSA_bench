@@ -1,0 +1,28 @@
+modelId,model,benchmarkId,value,sourceUrl,harness,variantId,observedAt
+claude-fable-5.1,Fable 5.1,bh-apprenticebench-api,70,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-fable-5.1@max,2026-12-16
+gpt-6-astra-codex,GPT-6 Astra Codex,bh-apprenticebench-api,65,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-6-astra-codex@max,2026-12-16
+claude-opus-5,Opus 5,bh-apprenticebench-api,49,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-opus-5@max,2026-12-16
+claude-fable-5,Fable 5,bh-apprenticebench-api,45,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-fable-5@max,2026-12-16
+grok-4.6,Grok 4.6,bh-apprenticebench-api,45,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,grok-4.6@max,2026-12-16
+grok-4.5,Grok 4.5,bh-apprenticebench-api,38,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,grok-4.5@max,2026-12-16
+gemini-3.8-flash,Gemini 3.8 Flash,bh-apprenticebench-api,34,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,gemini-3.8-flash@high,2026-12-16
+gemini-3.7-flash,Gemini 3.7 Flash,bh-apprenticebench-api,32,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,gemini-3.7-flash@high,2026-12-16
+gpt-5.6-sol-codex,GPT-5.6 Sol Codex,bh-apprenticebench-api,30,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-5.6-sol-codex@max,2026-12-16
+claude-opus-4.8,Opus 4.8,bh-apprenticebench-api,28,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-opus-4.8@max,2026-12-16
+gpt-5.5-codex,GPT-5.5 Codex,bh-apprenticebench-api,27,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-5.5-codex@xhigh,2026-12-16
+claude-sonnet-5,Sonnet 5,bh-apprenticebench-api,26,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-sonnet-5@max,2026-12-16
+kimi-k3,Kimi K3,bh-apprenticebench-api,25,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,kimi-k3@max,2026-12-16
+qwen-3.8-max,Qwen 3.8 Max,bh-apprenticebench-api,24,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,qwen-3.8-max@max,2026-12-16
+muse-spark-1.3,Muse Spark 1.3,bh-apprenticebench-api,24,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,muse-spark-1.3@max,2026-12-16
+gpt-5.6-terra-codex,GPT-5.6 Terra Codex,bh-apprenticebench-api,21,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-5.6-terra-codex@max,2026-12-16
+deepseek-v4-pro,DeepSeek V4 Pro,bh-apprenticebench-api,21,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,deepseek-v4-pro@max,2026-12-16
+glm-5.3-flash,GLM 5.3 Flash,bh-apprenticebench-api,21,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,glm-5.3-flash@max,2026-12-16
+muse-spark-1.2,Muse Spark 1.2,bh-apprenticebench-api,19,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,muse-spark-1.2@max,2026-12-16
+deepseek-v4-flash,DeepSeek V4 Flash,bh-apprenticebench-api,18,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,deepseek-v4-flash@max,2026-12-16
+glm-5.2,GLM 5.2,bh-apprenticebench-api,17,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,glm-5.2@max,2026-12-16
+claude-opus-4.7,Opus 4.7,bh-apprenticebench-api,14,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,claude-opus-4.7@max,2026-12-16
+gpt-5.6-luna-codex,GPT-5.6 Luna Codex,bh-apprenticebench-api,13,https://apprenticebench.com/assets/index-CwoZhdR2.js,Codex,gpt-5.6-luna-codex@max,2026-12-16
+gemini-3.6-flash,Gemini 3.6 Flash,bh-apprenticebench-api,12,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,gemini-3.6-flash@high,2026-12-16
+muse-spark-1.1,Muse Spark 1.1,bh-apprenticebench-api,12,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,muse-spark-1.1@max,2026-12-16
+kimi-k2.6,Kimi K2.6,bh-apprenticebench-api,10,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,kimi-k2.6@max,2026-12-16
+qwen-3.8-flash,Qwen 3.8 Flash,bh-apprenticebench-api,10,https://apprenticebench.com/assets/index-CwoZhdR2.js,Claude Code,qwen-3.8-flash@max,2026-12-16

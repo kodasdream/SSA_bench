@@ -1,0 +1,17 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gemini-1.5-pro,Gemini 1.5 Pro,bg-bbh,True,89.2,https://epoch.ai/data/external_benchmarks/bbh.csv,gemini-1.5-pro@default,2026-12-16
+deepseek-v3,DeepSeek V3,bg-bbh,True,87.5,https://epoch.ai/data/external_benchmarks/bbh.csv,deepseek-v3@default,2026-12-16
+llama-3.1-405b,Llama 3.1 405b,bg-bbh,True,82.89999999999999,https://epoch.ai/data/external_benchmarks/bbh.csv,llama-3.1-405b@default,2026-12-16
+qwen-2.5-72b,Qwen 2.5 72B,bg-bbh,True,79.80000000000001,https://epoch.ai/data/external_benchmarks/bbh.csv,qwen-2.5-72b@default,2026-12-16
+deepseek-v2,DeepSeek V2,bg-bbh,True,78.8,https://epoch.ai/data/external_benchmarks/bbh.csv,deepseek-v2@default,2026-12-16
+gpt-4,GPT-4,bg-bbh,True,75.12,https://epoch.ai/data/external_benchmarks/bbh.csv,gpt-4@default,2026-12-16
+llama-2-70b,Llama 2 70b,bg-bbh,True,64.9,https://epoch.ai/data/external_benchmarks/bbh.csv,llama-2-70b@default,2026-12-16
+gpt-3.5,GPT-3.5,bg-bbh,True,61.59,https://epoch.ai/data/external_benchmarks/bbh.csv,gpt-3.5@default,2026-12-16
+llama-6-5b,Llama 6 5b,bg-bbh,True,58.4,https://epoch.ai/data/external_benchmarks/bbh.csv,llama-6-5b@default,2026-12-16
+llama-2-13b,Llama 2 13b,bg-bbh,True,58.199999999999996,https://epoch.ai/data/external_benchmarks/bbh.csv,llama-2-13b@default,2026-12-16
+mistral,Mistral,bg-bbh,True,56.10000000000001,https://epoch.ai/data/external_benchmarks/bbh.csv,mistral@default,2026-12-16
+llama-3-3b,Llama 3 3b,bg-bbh,True,50,https://epoch.ai/data/external_benchmarks/bbh.csv,llama-3-3b@default,2026-12-16
+llama-2-34b,Llama 2 34b,bg-bbh,True,44.1,https://epoch.ai/data/external_benchmarks/bbh.csv,llama-2-34b@default,2026-12-16
+llama-2-7b,Llama 2 7b,bg-bbh,True,39.160000000000004,https://epoch.ai/data/external_benchmarks/bbh.csv,llama-2-7b@default,2026-12-16
+llama-1-3b,Llama 1 3b,bg-bbh,True,37.9,https://epoch.ai/data/external_benchmarks/bbh.csv,llama-1-3b@default,2026-12-16
+qwen-1,Qwen 1,bg-bbh,True,28.199999999999996,https://epoch.ai/data/external_benchmarks/bbh.csv,qwen-1@default,2026-12-16

@@ -1,0 +1,29 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gemini-3.5-flash,Gemini 3.5 Flash,bg-mathvista,True,90.4,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gemini-3.5-flash@default,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bg-mathvista,True,89.4,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gemini-3-pro@default,2026-12-16
+gemini-2.5-pro,Gemini 2.5 Pro,bg-mathvista,True,84.6,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gemini-2.5-pro@default,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-mathvista,True,84.1,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,claude-opus-4.8@default,2026-12-16
+gemma-4-26b,Gemma 4 26B,bg-mathvista,True,84.08163265306122,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gemma-4-26b@default,2026-12-16
+gemma-4-31b-it,Gemma 4 31B IT,bg-mathvista,True,83.48348348348348,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gemma-4-31b-it@default,2026-12-16
+gpt-5,GPT-5,bg-mathvista,True,82.69999999999999,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gpt-5@default,2026-12-16
+gemini-2.5-flash,Gemini 2.5 Flash,bg-mathvista,True,81.2,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gemini-2.5-flash@default,2026-12-16
+o3,o3,bg-mathvista,True,81.10000000000001,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,o3@default,2026-12-16
+o4-mini,o4 mini,bg-mathvista,True,77.8,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,o4-mini@default,2026-12-16
+claude-opus-4.1,Opus 4.1,bg-mathvista,True,74.4,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,claude-opus-4.1@default,2026-12-16
+claude-opus-4,Opus 4,bg-mathvista,True,73,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,claude-opus-4@default,2026-12-16
+claude-sonnet-4,Sonnet 4,bg-mathvista,True,72.7,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,claude-sonnet-4@default,2026-12-16
+grok-4,Grok 4,bg-mathvista,True,72.23340040241449,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,grok-4@default,2026-12-16
+gemini-2.0-flash,Gemini 2.0 Flash,bg-mathvista,True,72.2,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gemini-2.0-flash@default,2026-12-16
+o1,o1,bg-mathvista,True,72.1,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,o1@default,2026-12-16
+gpt-4.1,GPT-4.1,bg-mathvista,True,70.39999999999999,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gpt-4.1@default,2026-12-16
+gemini-1.5-pro,Gemini 1.5 Pro,bg-mathvista,True,68.30000000000001,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gemini-1.5-pro@default,2026-12-16
+claude-sonnet-3.7,Sonnet 3.7,bg-mathvista,True,67.7,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,claude-sonnet-3.7@default,2026-12-16
+claude-sonnet-3.5,Sonnet 3.5,bg-mathvista,True,66.2,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,claude-sonnet-3.5@default,2026-12-16
+gemma-3-27b-it,Gemma 3 27B IT,bg-mathvista,True,63.3,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gemma-3-27b-it@default,2026-12-16
+gemini-1.5-flash,Gemini 1.5 Flash,bg-mathvista,True,60.5,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gemini-1.5-flash@default,2026-12-16
+gpt-4o,GPT-4o,bg-mathvista,True,59.8,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gpt-4o@default,2026-12-16
+gemma-3-12b-it,Gemma 3 12B IT,bg-mathvista,True,59.4,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gemma-3-12b-it@default,2026-12-16
+claude-haiku-3.5,Haiku 3.5,bg-mathvista,True,55.2,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,claude-haiku-3.5@default,2026-12-16
+gpt-4o-mini,GPT-4o mini,bg-mathvista,True,52.5,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gpt-4o-mini@default,2026-12-16
+gemma-3-4b-it,Gemma 3 4B IT,bg-mathvista,True,50,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,gemma-3-4b-it@default,2026-12-16
+deepseek-v3.1,DeepSeek V3.1,bg-mathvista,True,37.8,https://www.kaggle.com/benchmarks/open-benchmarks/mathvista,deepseek-v3.1@default,2026-12-16

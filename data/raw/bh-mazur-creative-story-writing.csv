@@ -1,0 +1,69 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+gpt-6.3-astra,GPT-6.3 Astra,bh-mazur-creative-story-writing,4.254,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gpt-6.3-astra@high,2026-12-16,
+gpt-6.2-astra,GPT-6.2 Astra,bh-mazur-creative-story-writing,4.222,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gpt-6.2-astra@high,2026-12-16,
+claude-fable-5.2,Fable 5.2,bh-mazur-creative-story-writing,3.477,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,claude-fable-5.2@high,2026-12-16,
+qwen-4-max,Qwen 4 Max,bh-mazur-creative-story-writing,3.45,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,qwen-4-max@high,2026-12-16,
+claude-fable-5.1,Fable 5.1,bh-mazur-creative-story-writing,3.439,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,claude-fable-5.1@high,2026-12-16,
+claude-opus-5,Opus 5,bh-mazur-creative-story-writing,3.38,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,claude-opus-5@xhigh,2026-12-16,
+claude-opus-5.5,Opus 5.5,bh-mazur-creative-story-writing,3.259,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,claude-opus-5.5@high,2026-12-16,
+gpt-6-astra,GPT-6 Astra,bh-mazur-creative-story-writing,3.088,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gpt-6-astra@high,2026-12-16,
+claude-opus-5,Opus 5,bh-mazur-creative-story-writing,2.978,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,claude-opus-5@high,2026-12-16,
+claude-fable-5,Fable 5,bh-mazur-creative-story-writing,2.526,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,claude-fable-5@high,2026-12-16,
+glm-5.3,GLM 5.3,bh-mazur-creative-story-writing,2.51,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,glm-5.3@max,2026-12-16,
+kimi-k3.1,Kimi K3.1-Pro,bh-mazur-creative-story-writing,2.276,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,kimi-k3.1@high,2026-12-16,
+gpt-5.6-sol,GPT-5.6 Sol,bh-mazur-creative-story-writing,2.14,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gpt-5.6-sol@xhigh,2026-12-16,
+gpt-5.5,GPT-5.5,bh-mazur-creative-story-writing,2.11,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gpt-5.5@xhigh,2026-12-16,
+kimi-k3,Kimi K3,bh-mazur-creative-story-writing,2.041,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,kimi-k3@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-sol,GPT-5.6 Sol,bh-mazur-creative-story-writing,1.951,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gpt-5.6-sol@high,2026-12-16,
+hy-4,Hy4,bh-mazur-creative-story-writing,1.949,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,hy-4@high,2026-12-16,
+gpt-5.4,GPT-5.4,bh-mazur-creative-story-writing,1.63,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gpt-5.4@medium,2026-12-16,
+gpt-5.4,GPT-5.4,bh-mazur-creative-story-writing,1.625,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gpt-5.4@xhigh,2026-12-16,
+gemini-4-carbon,Gemini 4 Carbon,bh-mazur-creative-story-writing,1.539,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gemini-4-carbon@high,2026-12-16,
+aa-muse-wonder,Muse Wonder,bh-mazur-creative-story-writing,1.524,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,aa-muse-wonder@high,2026-12-16,
+claude-opus-4.7,Opus 4.7,bh-mazur-creative-story-writing,1.437,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,claude-opus-4.7@high,2026-12-16,
+claude-sonnet-4.6,Sonnet 4.6,bh-mazur-creative-story-writing,1.325,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,claude-sonnet-4.6@max,2026-12-16,effort unspecified; attributed to max
+mimo-v2.6-pro,MiMo V2.6 Pro,bh-mazur-creative-story-writing,1.115,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,mimo-v2.6-pro@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.6,Opus 4.6,bh-mazur-creative-story-writing,0.791,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,claude-opus-4.6@max,2026-12-16,effort unspecified; attributed to max
+claude-opus-4.8,Opus 4.8,bh-mazur-creative-story-writing,0.442,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,claude-opus-4.8@xhigh,2026-12-16,
+muse-spark-1.1,Muse Spark 1.1,bh-mazur-creative-story-writing,0.438,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,muse-spark-1.1@high,2026-12-16,
+gemini-4,Gemini 4 Argon,bh-mazur-creative-story-writing,0.387,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gemini-4@high,2026-12-16,
+muse-spark-1.3,Muse Spark 1.3,bh-mazur-creative-story-writing,0.166,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,muse-spark-1.3@high,2026-12-16,
+glm-5.2,GLM 5.2,bh-mazur-creative-story-writing,0.122,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,glm-5.2@max,2026-12-16,
+deepseek-v4-pro,DeepSeek V4 Pro,bh-mazur-creative-story-writing,0.074,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,deepseek-v4-pro@high,2026-12-16,
+gpt-5.2,GPT-5.2,bh-mazur-creative-story-writing,-0.005,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gpt-5.2@medium,2026-12-16,
+grok-4.7,Grok 4.7,bh-mazur-creative-story-writing,-0.043,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,grok-4.7@high,2026-12-16,
+claude-opus-4.8,Opus 4.8,bh-mazur-creative-story-writing,-0.07,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,claude-opus-4.8@high,2026-12-16,
+gemini-3.8-flash,Gemini 3.8 Flash,bh-mazur-creative-story-writing,-0.211,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gemini-3.8-flash@high,2026-12-16,
+qwen-3.8-max,Qwen 3.8 Max,bh-mazur-creative-story-writing,-0.242,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,qwen-3.8-max@max,2026-12-16,effort unspecified; attributed to max
+aa-step-5,Step 5 Preview,bh-mazur-creative-story-writing,-0.243,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,aa-step-5@high,2026-12-16,
+kimi-k2.6,Kimi K2.6,bh-mazur-creative-story-writing,-0.25,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,kimi-k2.6@max,2026-12-16,effort unspecified; attributed to max
+muse-spark-1.2,Muse Spark 1.2,bh-mazur-creative-story-writing,-0.392,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,muse-spark-1.2@high,2026-12-16,
+minimax-m3,MiniMax M3,bh-mazur-creative-story-writing,-0.448,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,minimax-m3@max,2026-12-16,effort unspecified; attributed to max
+mistral-medium-3.1,Mistral Medium 3.1,bh-mazur-creative-story-writing,-0.72,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,mistral-medium-3.1@none,2026-12-16,effort unspecified; attributed to max
+seed-2.1-pro,Seed 2.1 Pro,bh-mazur-creative-story-writing,-0.725,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,seed-2.1-pro@high,2026-12-16,effort unspecified; attributed to max
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,bh-mazur-creative-story-writing,-0.861,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,deepseek-v4.1-flash@high,2026-12-16,
+deepseek-v4-pro,DeepSeek V4 Pro,bh-mazur-creative-story-writing,-0.874,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,deepseek-v4-pro@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-27b,Qwen 3.8 27B,bh-mazur-creative-story-writing,-1.006,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,qwen-3.8-27b@max,2026-12-16,effort unspecified; attributed to max
+mimo-v2.5-pro,MiMo V2.5 Pro,bh-mazur-creative-story-writing,-1.017,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,mimo-v2.5-pro@xhigh,2026-12-16,effort unspecified; attributed to max
+qwen-3-max,Qwen 3 Max,bh-mazur-creative-story-writing,-1.019,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,qwen-3-max@max,2026-12-16,effort unspecified; attributed to max
+gemini-3.7-flash,Gemini 3.7 Flash,bh-mazur-creative-story-writing,-1.056,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gemini-3.7-flash@high,2026-12-16,
+qwen-3.6-max,Qwen 3.6 Max,bh-mazur-creative-story-writing,-1.266,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,qwen-3.6-max@max,2026-12-16,effort unspecified; attributed to max
+glm-5.1,GLM 5.1,bh-mazur-creative-story-writing,-1.361,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,glm-5.1@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.5,Kimi K2.5,bh-mazur-creative-story-writing,-1.418,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,kimi-k2.5@max,2026-12-16,effort unspecified; attributed to max
+mimo-v2-pro,MiMo V2 Pro,bh-mazur-creative-story-writing,-1.548,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,mimo-v2-pro@default,2026-12-16,
+ernie-5.1,ERNIE 5.1,bh-mazur-creative-story-writing,-1.554,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,ernie-5.1@default,2026-12-16,
+mistral-large-4,Mistral Large 4,bh-mazur-creative-story-writing,-1.941,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,mistral-large-4@high,2026-12-16,
+gemma-4-31b,Gemma 4 31B,bh-mazur-creative-story-writing,-2.092,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gemma-4-31b@max,2026-12-16,effort unspecified; attributed to max
+mistral-large-3,Mistral Large 3,bh-mazur-creative-story-writing,-2.106,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,mistral-large-3@none,2026-12-16,effort unspecified; attributed to max
+seed-2.0-pro,Seed 2.0 Pro,bh-mazur-creative-story-writing,-2.242,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,seed-2.0-pro@high,2026-12-16,effort unspecified; attributed to max
+gemini-3.5-flash,Gemini 3.5 Flash,bh-mazur-creative-story-writing,-2.311,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gemini-3.5-flash@xhigh,2026-12-16,effort unspecified; attributed to max
+gemini-3.1-pro,Gemini 3.1 Pro,bh-mazur-creative-story-writing,-2.5,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gemini-3.1-pro@high,2026-12-16,effort unspecified; attributed to max
+qwen-3.6-plus,Qwen 3.6 Plus,bh-mazur-creative-story-writing,-2.612,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,qwen-3.6-plus@max,2026-12-16,effort unspecified; attributed to max
+mistral-medium-3.5,Mistral Medium 3.5,bh-mazur-creative-story-writing,-2.732,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,mistral-medium-3.5@high,2026-12-16,effort unspecified; attributed to max
+qwen-3.7-max,Qwen 3.7 Max,bh-mazur-creative-story-writing,-2.989,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,qwen-3.7-max@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v3.2,DeepSeek V3.2,bh-mazur-creative-story-writing,-3.197,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,deepseek-v3.2@high,2026-12-16,effort unspecified; attributed to max
+grok-4.6,Grok 4.6,bh-mazur-creative-story-writing,-3.234,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,grok-4.6@high,2026-12-16,
+gpt-oss-120b,gpt-oss-120b,bh-mazur-creative-story-writing,-3.316,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,gpt-oss-120b@high,2026-12-16,effort unspecified; attributed to max
+minimax-m2.7,MiniMax M2.7,bh-mazur-creative-story-writing,-4.084,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,minimax-m2.7@high,2026-12-16,effort unspecified; attributed to max
+grok-4.3,Grok 4.3,bh-mazur-creative-story-writing,-4.574,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,grok-4.3@xhigh,2026-12-16,effort unspecified; attributed to max
+grok-4.5,Grok 4.5,bh-mazur-creative-story-writing,-5.408,https://raw.githubusercontent.com/lechmazur/writing/main/README.md,grok-4.5@high,2026-12-16,

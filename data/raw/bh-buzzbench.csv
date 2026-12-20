@@ -1,0 +1,22 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+claude-sonnet-3.5,Sonnet 3.5,bh-buzzbench,61.94,https://eqbench.com/buzzbench.js,claude-sonnet-3.5@medium,2026-12-16,effort unspecified; attributed to max
+llama-3.1-405b,Llama 3.1 405b,bh-buzzbench,45.94,https://eqbench.com/buzzbench.js,llama-3.1-405b@none,2026-12-16,effort unspecified; attributed to max
+llama-3.2-1b,Llama 3.2 1b,bh-buzzbench,9.51,https://eqbench.com/buzzbench.js,llama-3.2-1b@none,2026-12-16,effort unspecified; attributed to max
+llama-3.2-3b,Llama 3.2 3b,bh-buzzbench,26.55,https://eqbench.com/buzzbench.js,llama-3.2-3b@none,2026-12-16,effort unspecified; attributed to max
+deepseek-v3,DeepSeek V3,bh-buzzbench,51.63,https://eqbench.com/buzzbench.js,deepseek-v3@none,2026-12-16,effort unspecified; attributed to max
+o1-mini,o1 mini,bh-buzzbench,46.18,https://eqbench.com/buzzbench.js,o1-mini@high,2026-12-16,effort unspecified; attributed to max
+o1,o1,bh-buzzbench,59.28,https://eqbench.com/buzzbench.js,o1@high,2026-12-16,effort unspecified; attributed to max
+llama-3.3-70b,Llama 3.3 70b,bh-buzzbench,45.7,https://eqbench.com/buzzbench.js,llama-3.3-70b@none,2026-12-16,effort unspecified; attributed to max
+gpt-3.5,GPT-3.5,bh-buzzbench,39,https://eqbench.com/buzzbench.js,gpt-3.5@high,2026-12-16,effort unspecified; attributed to max
+qwen-2.5-7b,Qwen 2.5 7B,bh-buzzbench,31.42,https://eqbench.com/buzzbench.js,qwen-2.5-7b@default,2026-12-16,
+mistral-large-2411,Mistral Large 2411,bh-buzzbench,47.48,https://eqbench.com/buzzbench.js,mistral-large-2411@default,2026-12-16,
+claude-haiku-3.5,Haiku 3.5,bh-buzzbench,53.34,https://eqbench.com/buzzbench.js,claude-haiku-3.5@medium,2026-12-16,effort unspecified; attributed to max
+llama-3.1-8b,Llama 3.1 8b,bh-buzzbench,32.88,https://eqbench.com/buzzbench.js,llama-3.1-8b@medium,2026-12-16,effort unspecified; attributed to max
+qwen-2.5-72b,Qwen 2.5 72B,bh-buzzbench,45.89,https://eqbench.com/buzzbench.js,qwen-2.5-72b@none,2026-12-16,effort unspecified; attributed to max
+grok-2,Grok 2,bh-buzzbench,51.76,https://eqbench.com/buzzbench.js,grok-2@default,2026-12-16,
+deepseek-r1,DeepSeek R1,bh-buzzbench,62.73,https://eqbench.com/buzzbench.js,deepseek-r1@xhigh,2026-12-16,effort unspecified; attributed to max
+aa-phi-4,Phi-4,bh-buzzbench,38.67,https://eqbench.com/buzzbench.js,aa-phi-4@none,2026-12-16,effort unspecified; attributed to max
+gemini-2.0-flash,Gemini 2.0 Flash,bh-buzzbench,54.39,https://eqbench.com/buzzbench.js,gemini-2.0-flash@medium,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-3.7,Sonnet 3.7,bh-buzzbench,68.2,https://eqbench.com/buzzbench.js,claude-sonnet-3.7@medium,2026-12-16,effort unspecified; attributed to max
+gpt-4.1,GPT-4.1,bh-buzzbench,67.1,https://eqbench.com/buzzbench.js,gpt-4.1@high,2026-12-16,effort unspecified; attributed to max
+gemini-2.5-pro,Gemini 2.5 Pro,bh-buzzbench,71.09,https://eqbench.com/buzzbench.js,gemini-2.5-pro@high,2026-12-16,effort unspecified; attributed to max

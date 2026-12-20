@@ -1,0 +1,16 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+grok-4.5,Grok 4.5,bh-japanese-rp-bench-tegnike-2,95.76,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,grok-4.5@max,2026-12-16,effort unspecified; attributed to max
+grok-4.6,Grok 4.6,bh-japanese-rp-bench-tegnike-2,95.34,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,grok-4.6@max,2026-12-16,effort unspecified; attributed to max
+kimi-k2.6,Kimi K2.6,bh-japanese-rp-bench-tegnike-2,95.08,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,kimi-k2.6@max,2026-12-16,effort unspecified; attributed to max
+hy-3,Hy3,bh-japanese-rp-bench-tegnike-2,94.56,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,hy-3@xhigh,2026-12-16,effort unspecified; attributed to max
+minimax-m3,MiniMax M3,bh-japanese-rp-bench-tegnike-2,93.62,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,minimax-m3@max,2026-12-16,effort unspecified; attributed to max
+glm-5.2,GLM 5.2,bh-japanese-rp-bench-tegnike-2,93.73,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,glm-5.2@max,2026-12-16,effort unspecified; attributed to max
+gpt-5.6-luna,GPT-5.6 Luna,bh-japanese-rp-bench-tegnike-2,89.99,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,gpt-5.6-luna@max,2026-12-16,effort unspecified; attributed to max
+kimi-k3,Kimi K3,bh-japanese-rp-bench-tegnike-2,89.59,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,kimi-k3@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.7-max,Qwen 3.7 Max,bh-japanese-rp-bench-tegnike-2,88.24,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,qwen-3.7-max@max,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-pro,DeepSeek V4 Pro,bh-japanese-rp-bench-tegnike-2,88.19,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,deepseek-v4-pro@max,2026-12-16,effort unspecified; attributed to max
+minimax-m2.7,MiniMax M2.7,bh-japanese-rp-bench-tegnike-2,80.5,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,minimax-m2.7@high,2026-12-16,effort unspecified; attributed to max
+qwen-3.8-max,Qwen 3.8 Max,bh-japanese-rp-bench-tegnike-2,87.66,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,qwen-3.8-max@max,2026-12-16,effort unspecified; attributed to max
+qwen-3.7-plus,Qwen 3.7 Plus,bh-japanese-rp-bench-tegnike-2,85.38,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,qwen-3.7-plus@high,2026-12-16,effort unspecified; attributed to max
+deepseek-v4-flash,DeepSeek V4 Flash,bh-japanese-rp-bench-tegnike-2,86.62,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,deepseek-v4-flash@max,2026-12-16,effort unspecified; attributed to max
+mimo-v2.5-pro,MiMo V2.5 Pro,bh-japanese-rp-bench-tegnike-2,85.67,https://raw.githubusercontent.com/tegnike/Japanese-RP-Bench/main/README.md,mimo-v2.5-pro@xhigh,2026-12-16,effort unspecified; attributed to max

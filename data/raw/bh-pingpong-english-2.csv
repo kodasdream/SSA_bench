@@ -1,0 +1,30 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+deepseek-v3,DeepSeek V3,bh-pingpong-english-2,4.75,https://ilyagusev.github.io/ping_pong_bench/en_v2,deepseek-v3@none,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-3.6,Sonnet 3.6,bh-pingpong-english-2,4.72,https://ilyagusev.github.io/ping_pong_bench/en_v2,claude-sonnet-3.6@default,2026-12-16,
+claude-sonnet-3.7,Sonnet 3.7,bh-pingpong-english-2,4.78,https://ilyagusev.github.io/ping_pong_bench/en_v2,claude-sonnet-3.7@medium,2026-12-16,effort unspecified; attributed to max
+gemini-2.5-pro,Gemini 2.5 Pro,bh-pingpong-english-2,4.66,https://ilyagusev.github.io/ping_pong_bench/en_v2,gemini-2.5-pro@high,2026-12-16,effort unspecified; attributed to max
+gpt-4.5,GPT-4.5,bh-pingpong-english-2,4.65,https://ilyagusev.github.io/ping_pong_bench/en_v2,gpt-4.5@default,2026-12-16,
+gpt-4o,GPT-4o,bh-pingpong-english-2,4.71,https://ilyagusev.github.io/ping_pong_bench/en_v2,gpt-4o@high,2026-12-16,effort unspecified; attributed to max
+llama-3.1-405b,Llama 3.1 405b,bh-pingpong-english-2,4.65,https://ilyagusev.github.io/ping_pong_bench/en_v2,llama-3.1-405b@default,2026-12-16,
+llama-3.3-70b,Llama 3.3 70b,bh-pingpong-english-2,4.61,https://ilyagusev.github.io/ping_pong_bench/en_v2,llama-3.3-70b@default,2026-12-16,
+llama-3.1-70b,Llama 3.1 70b,bh-pingpong-english-2,4.65,https://ilyagusev.github.io/ping_pong_bench/en_v2,llama-3.1-70b@default,2026-12-16,
+llama-3-70b,Llama 3 70b,bh-pingpong-english-2,4.61,https://ilyagusev.github.io/ping_pong_bench/en_v2,llama-3-70b@none,2026-12-16,effort unspecified; attributed to max
+grok-2,Grok 2,bh-pingpong-english-2,4.57,https://ilyagusev.github.io/ping_pong_bench/en_v2,grok-2@none,2026-12-16,effort unspecified; attributed to max
+llama-3.1,Llama 3.1,bh-pingpong-english-2,4.76,https://ilyagusev.github.io/ping_pong_bench/en_v2,llama-3.1@default,2026-12-16,
+gpt-4o-mini,GPT-4o mini,bh-pingpong-english-2,4.56,https://ilyagusev.github.io/ping_pong_bench/en_v2,gpt-4o-mini@high,2026-12-16,effort unspecified; attributed to max
+claude-opus-3,Opus 3,bh-pingpong-english-2,4.71,https://ilyagusev.github.io/ping_pong_bench/en_v2,claude-opus-3@none,2026-12-16,effort unspecified; attributed to max
+gemma-2-27b-it,Gemma 2 27B IT,bh-pingpong-english-2,4.51,https://ilyagusev.github.io/ping_pong_bench/en_v2,gemma-2-27b-it@default,2026-12-16,
+gemma-2-27b,Gemma 2 27B,bh-pingpong-english-2,4.5,https://ilyagusev.github.io/ping_pong_bench/en_v2,gemma-2-27b@default,2026-12-16,
+qwen-2.5-72b,Qwen 2.5 72B,bh-pingpong-english-2,4.51,https://ilyagusev.github.io/ping_pong_bench/en_v2,qwen-2.5-72b@default,2026-12-16,
+gemini-2.0-flash,Gemini 2.0 Flash,bh-pingpong-english-2,4.49,https://ilyagusev.github.io/ping_pong_bench/en_v2,gemini-2.0-flash@medium,2026-12-16,effort unspecified; attributed to max
+qwen-2-72b,Qwen 2 72B,bh-pingpong-english-2,4.49,https://ilyagusev.github.io/ping_pong_bench/en_v2,qwen-2-72b@none,2026-12-16,effort unspecified; attributed to max
+mistral,Mistral,bh-pingpong-english-2,4.56,https://ilyagusev.github.io/ping_pong_bench/en_v2,mistral@none,2026-12-16,effort unspecified; attributed to max
+llama-3,Llama 3,bh-pingpong-english-2,4.53,https://ilyagusev.github.io/ping_pong_bench/en_v2,llama-3@default,2026-12-16,
+mistral-large,Mistral Large,bh-pingpong-english-2,4.44,https://ilyagusev.github.io/ping_pong_bench/en_v2,mistral-large@none,2026-12-16,effort unspecified; attributed to max
+aa-nova-pro,Nova Pro,bh-pingpong-english-2,4.44,https://ilyagusev.github.io/ping_pong_bench/en_v2,aa-nova-pro@none,2026-12-16,effort unspecified; attributed to max
+mistral-small,Mistral Small,bh-pingpong-english-2,4.44,https://ilyagusev.github.io/ping_pong_bench/en_v2,mistral-small@none,2026-12-16,effort unspecified; attributed to max
+deepseek-v2,DeepSeek V2,bh-pingpong-english-2,4.34,https://ilyagusev.github.io/ping_pong_bench/en_v2,deepseek-v2@default,2026-12-16,
+claude-haiku-3,Haiku 3,bh-pingpong-english-2,4.43,https://ilyagusev.github.io/ping_pong_bench/en_v2,claude-haiku-3@medium,2026-12-16,effort unspecified; attributed to max
+aa-jamba-1-5-large,Jamba 1.5 Large,bh-pingpong-english-2,4.12,https://ilyagusev.github.io/ping_pong_bench/en_v2,aa-jamba-1-5-large@none,2026-12-16,effort unspecified; attributed to max
+qwen-2,Qwen 2,bh-pingpong-english-2,4.11,https://ilyagusev.github.io/ping_pong_bench/en_v2,qwen-2@default,2026-12-16,
+qwen-2.5-14b,Qwen 2.5 14B,bh-pingpong-english-2,3.96,https://ilyagusev.github.io/ping_pong_bench/en_v2,qwen-2.5-14b@default,2026-12-16,

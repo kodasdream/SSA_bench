@@ -1,0 +1,20 @@
+modelId,model,benchmarkId,value,sourceUrl,variantId,observedAt,note
+claude-opus-3,Opus 3,bh-japanese-rp-bench-aratako,4.403,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,claude-opus-3@none,2026-12-16,effort unspecified; attributed to max
+claude-sonnet-3.5,Sonnet 3.5,bh-japanese-rp-bench-aratako,4.397,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,claude-sonnet-3.5@medium,2026-12-16,effort unspecified; attributed to max
+gpt-4o-mini,GPT-4o mini,bh-japanese-rp-bench-aratako,4.324,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,gpt-4o-mini@high,2026-12-16,effort unspecified; attributed to max
+gemini-1.5-pro,Gemini 1.5 Pro,bh-japanese-rp-bench-aratako,4.268,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,gemini-1.5-pro@none,2026-12-16,effort unspecified; attributed to max
+gpt-4o,GPT-4o,bh-japanese-rp-bench-aratako,4.242,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,gpt-4o@high,2026-12-16,effort unspecified; attributed to max
+qwen-2.5-72b,Qwen 2.5 72B,bh-japanese-rp-bench-aratako,4.206,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,qwen-2.5-72b@none,2026-12-16,effort unspecified; attributed to max
+o1-preview,o1-preview,bh-japanese-rp-bench-aratako,4.179,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,o1-preview@high,2026-12-16,effort unspecified; attributed to max
+gemini-1.5-flash,Gemini 1.5 Flash,bh-japanese-rp-bench-aratako,4.162,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,gemini-1.5-flash@none,2026-12-16,effort unspecified; attributed to max
+claude-haiku-3,Haiku 3,bh-japanese-rp-bench-aratako,4.15,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,claude-haiku-3@medium,2026-12-16,effort unspecified; attributed to max
+qwen-2.5-32b,Qwen 2.5 32B,bh-japanese-rp-bench-aratako,4.132,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,qwen-2.5-32b@none,2026-12-16,effort unspecified; attributed to max
+o1-mini,o1 mini,bh-japanese-rp-bench-aratako,4.117,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,o1-mini@high,2026-12-16,effort unspecified; attributed to max
+mistral-large-2407,Mistral Large 2407,bh-japanese-rp-bench-aratako,4.114,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,mistral-large-2407@default,2026-12-16,
+gemma-2-27b-it,Gemma 2 27B IT,bh-japanese-rp-bench-aratako,4.06,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,gemma-2-27b-it@default,2026-12-16,
+llama-3.1-405b,Llama 3.1 405b,bh-japanese-rp-bench-aratako,3.975,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,llama-3.1-405b@none,2026-12-16,effort unspecified; attributed to max
+mistral-small-2409,Mistral Small 2409,bh-japanese-rp-bench-aratako,3.749,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,mistral-small-2409@default,2026-12-16,
+qwen-2.5-7b,Qwen 2.5 7B,bh-japanese-rp-bench-aratako,3.661,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,qwen-2.5-7b@default,2026-12-16,
+mistral,Mistral,bh-japanese-rp-bench-aratako,3.535,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,mistral@none,2026-12-16,effort unspecified; attributed to max
+llama-3.1-70b,Llama 3.1 70b,bh-japanese-rp-bench-aratako,3.517,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,llama-3.1-70b@none,2026-12-16,effort unspecified; attributed to max
+llama-3.1-8b,Llama 3.1 8b,bh-japanese-rp-bench-aratako,2.986,https://raw.githubusercontent.com/Aratako/Japanese-RP-Bench/main/README.md,llama-3.1-8b@medium,2026-12-16,effort unspecified; attributed to max

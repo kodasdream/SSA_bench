@@ -1,0 +1,26 @@
+modelId,model,benchmarkId,effortUnstated,value,rank,sourceUrl,variantId,observedAt
+qwen-3.8-max,Qwen 3.8 Max,bg-babyvision,True,91.3,1,https://unipat.ai/benchmarks/BabyVision,qwen-3.8-max@default,2026-12-16
+claude-fable-5,Fable 5,bg-babyvision,True,90.5,2,https://unipat.ai/benchmarks/BabyVision,claude-fable-5@default,2026-12-16
+gpt-5.6-sol,GPT-5.6 Sol,bg-babyvision,True,88.9,3,https://unipat.ai/benchmarks/BabyVision,gpt-5.6-sol@max,2026-12-16
+kimi-k3,Kimi K3,bg-babyvision,True,85.7,4,https://unipat.ai/benchmarks/BabyVision,kimi-k3@default,2026-12-16
+gpt-5.5,GPT-5.5,bg-babyvision,True,83.6,5,https://unipat.ai/benchmarks/BabyVision,gpt-5.5@xhigh,2026-12-16
+claude-opus-4.8,Opus 4.8,bg-babyvision,True,81.2,7,https://unipat.ai/benchmarks/BabyVision,claude-opus-4.8@default,2026-12-16
+muse-spark-1.1,Muse Spark 1.1,bg-babyvision,True,76.3,8,https://unipat.ai/benchmarks/BabyVision,muse-spark-1.1@default,2026-12-16
+seed-2.1-pro,Seed 2.1 Pro,bg-babyvision,True,73.7,9,https://unipat.ai/benchmarks/BabyVision,seed-2.1-pro@default,2026-12-16
+qwen-3.7-plus,Qwen 3.7 Plus,bg-babyvision,True,70.4,10,https://unipat.ai/benchmarks/BabyVision,qwen-3.7-plus@default,2026-12-16
+kimi-k2.6,Kimi K2.6,bg-babyvision,True,68.5,11,https://unipat.ai/benchmarks/BabyVision,kimi-k2.6@default,2026-12-16
+seed-2.0-pro,Seed 2.0 Pro,bg-babyvision,False,60.6,12,https://unipat.ai/benchmarks/BabyVision,seed-2.0-pro@high,2026-12-16
+gemini-3.1-pro,Gemini 3.1 Pro,bg-babyvision,True,51.6,13,https://unipat.ai/benchmarks/BabyVision,gemini-3.1-pro@default,2026-12-16
+gemini-3-pro,Gemini 3 Pro,bg-babyvision,True,49.7,14,https://unipat.ai/benchmarks/BabyVision,gemini-3-pro@default,2026-12-16
+gpt-5.4,GPT-5.4,bg-babyvision,False,49.7,15,https://unipat.ai/benchmarks/BabyVision,gpt-5.4@xhigh,2026-12-16
+qwen-3.5-397b-a17b,Qwen 3.5 397B-A17B,bg-babyvision,True,43.3,16,https://unipat.ai/benchmarks/BabyVision,qwen-3.5-397b-a17b@default,2026-12-16
+kimi-k2.5,Kimi K2.5,bg-babyvision,True,36.5,17,https://unipat.ai/benchmarks/BabyVision,kimi-k2.5@default,2026-12-16
+gpt-5.2,GPT-5.2,bg-babyvision,True,34.4,18,https://unipat.ai/benchmarks/BabyVision,gpt-5.2@default,2026-12-16
+seed-1.8,Seed 1.8,bg-babyvision,True,30.2,19,https://unipat.ai/benchmarks/BabyVision,seed-1.8@default,2026-12-16
+internvl-3.5-241b,InternVL3.5 241B,bg-babyvision,True,19.2,21,https://unipat.ai/benchmarks/BabyVision,internvl-3.5-241b@default,2026-12-16
+qwen-3-vl,Qwen 3 VL,bg-babyvision,True,19.2,22,https://unipat.ai/benchmarks/BabyVision,qwen-3-vl@default,2026-12-16
+glm-4.6-v,GLM 4.6 V,bg-babyvision,True,17.6,23,https://unipat.ai/benchmarks/BabyVision,glm-4.6-v@default,2026-12-16
+grok-4,Grok 4,bg-babyvision,True,16.2,24,https://unipat.ai/benchmarks/BabyVision,grok-4@default,2026-12-16
+claude-opus-4.6,Opus 4.6,bg-babyvision,True,14.800000000000002,26,https://unipat.ai/benchmarks/BabyVision,claude-opus-4.6@default,2026-12-16
+step-3,Step 3,bg-babyvision,True,14.7,27,https://unipat.ai/benchmarks/BabyVision,step-3@default,2026-12-16
+claude-opus-4.5,Opus 4.5,bg-babyvision,True,14.2,28,https://unipat.ai/benchmarks/BabyVision,claude-opus-4.5@default,2026-12-16

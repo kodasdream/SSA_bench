@@ -1,0 +1,17 @@
+modelId,model,benchmarkId,value,sourceUrl,note,variantId,observedAt
+o3,o3,osworld-verified,23,https://os-world.github.io/,100 max steps · 83.03/361,o3@high,2026-12-16
+claude-sonnet-3.7,Sonnet 3.7,osworld-verified,35.8,https://os-world.github.io/,50 max steps · 129.34/361,claude-sonnet-3.7@medium,2026-12-16
+claude-sonnet-4,Sonnet 4,osworld-verified,43.9,https://os-world.github.io/,50 max steps · 158.42/361,claude-sonnet-4@high,2026-12-16
+qwen-2.5-vl-32b,Qwen 2.5 VL 32B,osworld-verified,3.88,https://os-world.github.io/,100 max steps · 14.00/361,qwen-2.5-vl-32b@default,2026-12-16
+qwen-2.5-vl-72b,Qwen 2.5 VL 72B,osworld-verified,5,https://os-world.github.io/,100 max steps · 18.00/361,qwen-2.5-vl-72b@default,2026-12-16
+qwen-3-vl,Qwen 3 VL,osworld-verified,41.57,https://os-world.github.io/,100 max steps · 150.07/361,qwen-3-vl@default,2026-12-16
+claude-sonnet-4.5,Sonnet 4.5,osworld-verified,62.88,https://os-world.github.io/,100 max steps · 226.35/360,claude-sonnet-4.5@high,2026-12-16
+seed-1.8,Seed 1.8,osworld-verified,61.87,https://os-world.github.io/,100 max steps · 222.12/359,seed-1.8@high,2026-12-16
+kimi-k2.5,Kimi K2.5,osworld-verified,63.3,https://os-world.github.io/,100 max steps · 228.65/361,kimi-k2.5@max,2026-12-16
+claude-sonnet-4.6,Sonnet 4.6,osworld-verified,72.11,https://os-world.github.io/,100 max steps · 256.71/356,claude-sonnet-4.6@max,2026-12-16
+kimi-k2.6,Kimi K2.6,osworld-verified,73.06,https://os-world.github.io/,100 max steps · 261.58/358,kimi-k2.6@max,2026-12-16
+qwen-3.7-plus,Qwen 3.7 Plus,osworld-verified,73.3,https://os-world.github.io/,100 max steps · 264 / 360,qwen-3.7-plus@high,2026-12-16
+minimax-m3,MiniMax M3,osworld-verified,75.19,https://os-world.github.io/,100 max steps · 269.18 / 358,minimax-m3@max,2026-12-16
+muse-spark-1.1,Muse Spark 1.1,osworld-verified,80.67,https://os-world.github.io/,100 max steps · 291.22 / 361,muse-spark-1.1@max,2026-12-16
+claude-fable-5,Fable 5,osworld-verified,85.96,https://os-world.github.io/,100 max steps · 307.73 / 358,claude-fable-5@max,2026-12-16
+claude-opus-5,Opus 5,osworld-verified,83.39,https://os-world.github.io/,100 max steps · 300.2 / 360,claude-opus-5@max,2026-12-16

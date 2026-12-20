@@ -1,0 +1,13 @@
+modelId,model,benchmarkId,value,ci,sourceUrl,note,variantId,observedAt
+claude-opus-5.5,Opus 5.5,not-meant-literally-balanced,78.5,"[74.2, 82.9]",https://peoplemakethings.com/not-literally/,"Jokes caught and serious lines kept, averaged, 95% range",claude-opus-5.5@max,2026-12-16
+gpt-6.2-astra,GPT-6.2 Astra,not-meant-literally-balanced,77.9,"[73.3, 82.2]",https://peoplemakethings.com/not-literally/,"Jokes caught and serious lines kept, averaged, 95% range",gpt-6.2-astra@max,2026-12-16
+gemini-4-neon,Gemini 4 Neon,not-meant-literally-balanced,77.2,"[72.8, 81.3]",https://peoplemakethings.com/not-literally/,"Jokes caught and serious lines kept, averaged, 95% range",gemini-4-neon@max,2026-12-16
+grok-4.7,Grok 4.7,not-meant-literally-balanced,76.8,"[72.2, 81.7]",https://peoplemakethings.com/not-literally/,"Jokes caught and serious lines kept, averaged, 95% range",grok-4.7@max,2026-12-16
+aa-muse-wonder,Muse Wonder,not-meant-literally-balanced,74,"[69.5, 78.4]",https://peoplemakethings.com/not-literally/,"Jokes caught and serious lines kept, averaged, 95% range",aa-muse-wonder@max,2026-12-16
+gemini-4-hydrogen,Gemini 4 Hydrogen,not-meant-literally-balanced,73.7,"[69.3, 77.9]",https://peoplemakethings.com/not-literally/,"Jokes caught and serious lines kept, averaged, 95% range",gemini-4-hydrogen@max,2026-12-16
+glm-5.3,GLM 5.3,not-meant-literally-balanced,73.3,"[68.9, 77.9]",https://peoplemakethings.com/not-literally/,"Jokes caught and serious lines kept, averaged, 95% range",glm-5.3@max,2026-12-16
+claude-haiku-5.5,Haiku 5.5,not-meant-literally-balanced,72.5,"[67.8, 77]",https://peoplemakethings.com/not-literally/,"Jokes caught and serious lines kept, averaged, 95% range",claude-haiku-5.5@max,2026-12-16
+gpt-6-luna,GPT-6 Luna,not-meant-literally-balanced,72.2,"[67.4, 77]",https://peoplemakethings.com/not-literally/,"Jokes caught and serious lines kept, averaged, 95% range",gpt-6-luna@max,2026-12-16
+mimo-v2.6-pro,MiMo V2.6 Pro,not-meant-literally-balanced,72.1,"[67.7, 76.4]",https://peoplemakethings.com/not-literally/,"Jokes caught and serious lines kept, averaged, 95% range",mimo-v2.6-pro@max,2026-12-16
+deepseek-v4.1-flash,DeepSeek V4.1 Flash,not-meant-literally-balanced,71.3,"[67, 75.8]",https://peoplemakethings.com/not-literally/,"Jokes caught and serious lines kept, averaged, 95% range",deepseek-v4.1-flash@max,2026-12-16
+kimi-k3.1,Kimi K3.1-Pro,not-meant-literally-balanced,71,"[66.8, 75.4]",https://peoplemakethings.com/not-literally/,"Jokes caught and serious lines kept, averaged, 95% range",kimi-k3.1@max,2026-12-16

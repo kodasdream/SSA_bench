@@ -1,0 +1,19 @@
+modelId,model,benchmarkId,effortUnstated,value,sourceUrl,variantId,observedAt
+gpt-4,GPT-4,bg-hellaswag,True,95.3,https://epoch.ai/data/external_benchmarks/hella_swag.csv,gpt-4@default,2026-12-16
+llama-3.1-405b,Llama 3.1 405b,bg-hellaswag,True,89.2,https://epoch.ai/data/external_benchmarks/hella_swag.csv,llama-3.1-405b@default,2026-12-16
+deepseek-v3,DeepSeek V3,bg-hellaswag,True,88.9,https://epoch.ai/data/external_benchmarks/hella_swag.csv,deepseek-v3@default,2026-12-16
+deepseek-v2,DeepSeek V2,bg-hellaswag,True,87.1,https://epoch.ai/data/external_benchmarks/hella_swag.csv,deepseek-v2@default,2026-12-16
+aa-mixtral-8x7b-instruct,Mixtral 8x7B Instruct,bg-hellaswag,True,86.7,https://epoch.ai/data/external_benchmarks/hella_swag.csv,aa-mixtral-8x7b-instruct@default,2026-12-16
+gpt-3.5,GPT-3.5,bg-hellaswag,True,85.5,https://epoch.ai/data/external_benchmarks/hella_swag.csv,gpt-3.5@default,2026-12-16
+llama-2-70b,Llama 2 70b,bg-hellaswag,True,85.3,https://epoch.ai/data/external_benchmarks/hella_swag.csv,llama-2-70b@default,2026-12-16
+qwen-2.5-72b,Qwen 2.5 72B,bg-hellaswag,True,84.8,https://epoch.ai/data/external_benchmarks/hella_swag.csv,qwen-2.5-72b@default,2026-12-16
+llama-6-5b,Llama 6 5b,bg-hellaswag,True,84.2,https://epoch.ai/data/external_benchmarks/hella_swag.csv,llama-6-5b@default,2026-12-16
+qwen-2.5-coder,Qwen 2.5 Coder,bg-hellaswag,True,83,https://epoch.ai/data/external_benchmarks/hella_swag.csv,qwen-2.5-coder@default,2026-12-16
+llama-3-3b,Llama 3 3b,bg-hellaswag,True,82.8,https://epoch.ai/data/external_benchmarks/hella_swag.csv,llama-3-3b@default,2026-12-16
+mistral,Mistral,bg-hellaswag,True,81,https://epoch.ai/data/external_benchmarks/hella_swag.csv,mistral@default,2026-12-16
+llama-2-13b,Llama 2 13b,bg-hellaswag,True,80.7,https://epoch.ai/data/external_benchmarks/hella_swag.csv,llama-2-13b@default,2026-12-16
+llama-1-3b,Llama 1 3b,bg-hellaswag,True,79.2,https://epoch.ai/data/external_benchmarks/hella_swag.csv,llama-1-3b@default,2026-12-16
+gpt-3,GPT-3,bg-hellaswag,True,77.5,https://epoch.ai/data/external_benchmarks/hella_swag.csv,gpt-3@default,2026-12-16
+llama-2-7b,Llama 2 7b,bg-hellaswag,True,77.2,https://epoch.ai/data/external_benchmarks/hella_swag.csv,llama-2-7b@default,2026-12-16
+gpt-3,GPT-3,bg-hellaswag,True,43.5,https://epoch.ai/data/external_benchmarks/hella_swag.csv,gpt-3@medium,2026-12-16
+gpt-2,GPT-2,bg-hellaswag,True,40,https://epoch.ai/data/external_benchmarks/hella_swag.csv,gpt-2@default,2026-12-16

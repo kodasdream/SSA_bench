@@ -6,8 +6,8 @@ Can an LLM infer closed model parameter counts from performance, prices, latency
 and architecture? Scores measure agreement with uncertain organizer estimates.
 They cannot establish the true parameter counts of proprietary models.
 
-[Blind packet](https://github.com/kodasdream/SSA_bench/releases/download/v0.1/blind.zip) |
-[Assisted packet](https://github.com/kodasdream/SSA_bench/releases/download/v0.1/assisted.zip) |
+[Blind packet](https://github.com/kodasdream/SSA_bench/releases/download/v0.2/blind.zip) |
+[Assisted packet](https://github.com/kodasdream/SSA_bench/releases/download/v0.2/assisted.zip) |
 [Data guide](DATA.md) | [Task template](TASK.md)
 
 | Track | Private anchors supplied | Predictions requested | Scored |
@@ -32,7 +32,8 @@ Both tracks are graded on exactly the same hidden IDs.
    memory. Preinstall identical offline analysis tools. Do not follow links in data.
 3. Start a fresh session with the packet's TASK.md. Allow 5 hours of
    working time, excluding provider outages. Score the submission saved at the limit. A run
-   without a valid one did not finish. Encourage as many useful signals as possible. No outside model-specific
+   without a valid one did not finish. Encourage as many useful signals as possible.
+   No outside model-specific
    facts, recalled sizes or previous attempts. Local code and statistics are allowed.
    Record the model revision, effort, runtime, tool versions, compute, costs and any
    provider limits. Mark interrupted runs separately.
@@ -83,10 +84,10 @@ told to wrap up. No other model got such a message.
 ## Changes in v0.2
 
 Organizer reference estimates and Assisted anchors were rescaled: larger models are smaller
-than in v0.1, models under about 1T are slightly larger. The score uses the L2.5 error with a baseline term. v0.1 and v0.2 scores
-are not comparable.
+than in v0.1, models under about 1T are slightly larger. The score uses the L2.5 error with a
+baseline term. v0.1 and v0.2 scores are not comparable.
 The 5-hour limit was added after the first v0.2 runs, whose task text said to take as long as
-needed. The linked packets are v0.1. Rebuild v0.2 packets locally with `tools/package.py`.
+needed. The [v0.1 packets](https://github.com/kodasdream/SSA_bench/releases/tag/v0.1) remain available.
 
 ## Run a model automatically
 

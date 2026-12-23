@@ -1,6 +1,8 @@
 """Offline evaluator. Keep the key and score reports outside participant environments."""
-import argparse, csv, math, statistics
+import argparse, contextlib, csv, io, math, statistics, tempfile, zipfile
 from pathlib import Path
+from baseline import run as baseline
+from package import package
 ROOT=Path(__file__).resolve().parents[1]
 
 def read(path, prediction=True):
@@ -19,12 +21,30 @@ def read(path, prediction=True):
     return result
 
 def metrics(pred,key):
+    """error_* are typical multiplicative errors: exp of the power mean of the absolute log errors."""
     errors=[abs(math.log(pred[i])-math.log(y)) for i,y in key.items()]
-    mean=statistics.mean(errors)
-    return dict(n=len(key),score=round(100*math.exp(-mean),4),
-        geometric_error=round(math.exp(mean),5) if mean<709 else 'overflow',
-        within_2x=sum(x<=math.log(2)+1e-12 for x in errors),
-        within_3x=sum(x<=math.log(3)+1e-12 for x in errors))
+    top=max(errors)
+    result=dict(n=len(key))
+    for name,p in (('l1',1),('l2',2),('l2_5',2.5)):
+        # Dividing by the largest error first keeps the powers finite.
+        mean=top*statistics.mean((x/top)**p for x in errors)**(1/p) if top else 0.0
+        result['error_'+name]=math.exp(min(mean,700))
+        result['accuracy_'+name]=100*math.exp(-mean)
+    result['within_2x']=sum(x<=math.log(2)+1e-12 for x in errors)
+    result['within_3x']=sum(x<=math.log(3)+1e-12 for x in errors)
+    return result
+
+def baseline_accuracy(track,key):
+    """L2.5 accuracy of tools/baseline.py on the same track and key."""
+    with tempfile.TemporaryDirectory() as t:
+        t=Path(t)
+        with contextlib.redirect_stdout(io.StringIO()):package(track,t)
+        with zipfile.ZipFile(t/(track+'.zip')) as z:z.extractall(t/'packet')
+        baseline(t/'packet',t/'out.csv')
+        return metrics(read(t/'out.csv'),key)['accuracy_l2_5']
+
+def final_score(error,base):
+    return (100+base)/error-base
 
 def evaluate(track,submission,keyfile=None):
     target=set(read(ROOT/'data/targets.csv',False))
@@ -37,7 +57,10 @@ def evaluate(track,submission,keyfile=None):
     if keyfile is None:return 'Valid submission'
     key=read(keyfile)
     if set(key)!=hidden:raise ValueError('Invalid private key set')
-    return metrics(pred,key)
+    result=metrics(pred,key)
+    base=baseline_accuracy(track,key)
+    result=dict(score=final_score(result['error_l2_5'],base),baseline=base,**result)
+    return {k:round(v,4) if isinstance(v,float) else v for k,v in result.items()}
 
 if __name__=='__main__':
     p=argparse.ArgumentParser()

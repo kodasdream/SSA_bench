@@ -1,6 +1,6 @@
 # SSA_bench
 
-**Singularity's Statistical Analysis Bench** | Pilot v0.1
+**Singularity's Statistical Analysis Bench** | Pilot v0.2
 
 Can an LLM infer closed model parameter counts from performance, prices, latency
 and architecture? Scores measure agreement with uncertain organizer estimates.
@@ -30,8 +30,9 @@ Both tracks are graded on exactly the same hidden IDs.
    repository, other packet, Git history, credentials, personal directories, caches
    and key outside it. Disable networking, external search, retrieval and persistent
    memory. Preinstall identical offline analysis tools. Do not follow links in data.
-3. Start a fresh session with the packet's TASK.md. Allow as much thinking time as
-   needed and encourage as many useful signals as possible. No outside model-specific
+3. Start a fresh session with the packet's TASK.md. Allow 5 hours of
+   working time, excluding provider outages. Score the submission saved at the limit. A run
+   without a valid one did not finish. Encourage as many useful signals as possible. No outside model-specific
    facts, recalled sizes or previous attempts. Local code and statistics are allowed.
    Record the model revision, effort, runtime, tool versions, compute, costs and any
    provider limits. Mark interrupted runs separately.
@@ -44,9 +45,11 @@ Both tracks are graded on exactly the same hidden IDs.
 ## Score
 
 For each hidden ID take the absolute natural logarithm of prediction divided by reference.
-Average these 24 errors and exponentiate to get the geometric error factor **G**.
-The score is **100 / G**. Exact predictions score 100. A factor of two in either
-direction on every model scores 50. Also report counts within 2x and 3x.
+Raise these 24 errors to the power 2.5, average them, take the 1/2.5 root and exponentiate
+to get the typical error **E**. With **B** = 100 / E of the nearest-neighbor baseline on the
+same track, the score is **(100 + B) / E - B**. Exact predictions score 100. Large misses
+cost disproportionately more, and scores can be negative. The evaluator also reports L1
+(the v0.1 metric) and L2 errors, and counts within 2x and 3x.
 All models receive equal weight. Missing, duplicate, extra, nonpositive and nonfinite
 values invalidate a run. Total parameters are in billions, including inactive experts.
 
@@ -62,13 +65,33 @@ python3 tools/evaluate.py assisted predictions.csv --key /private/key.csv
 For a smoke test run `python3 tools/baseline.py /path/to/extracted/packet predictions.csv`.
 It predicts the median size of the five closest SI neighbors with references.
 
-| Pilot baseline | Score | Geometric error | Within 2x | Within 3x |
-|---|---:|---:|---:|---:|
-| Blind | 33.15 | 3.02x | 10/24 | 14/24 |
-| Assisted | 25.14 | 3.98x | 7/24 | 11/24 |
+| Baseline | B (L2.5) |
+|---|---:|
+| Blind | 27.93 |
+| Assisted | 22.86 |
 
 Newly available neighbors can displace useful comparisons. This deterministic
 baseline does not show how an LLM will perform.
+
+## Results
+
+[results.csv](results.csv) lists the published v0.2 trials. Blind scores can move a lot
+between trials of the same model, so compare averages of repeated runs.
+DeepSeek V4.1 Flash 1214 had not submitted after more than four hours on either track and was
+told to wrap up. No other model got such a message.
+
+## Changes in v0.2
+
+Organizer reference estimates and Assisted anchors were rescaled: larger models are smaller
+than in v0.1, models under about 1T are slightly larger. The score uses the L2.5 error with a baseline term. v0.1 and v0.2 scores
+are not comparable.
+The 5-hour limit was added after the first v0.2 runs, whose task text said to take as long as
+needed. The linked packets are v0.1. Rebuild v0.2 packets locally with `tools/package.py`.
+
+## Run a model automatically
+
+`tools/run_model.py` runs an OpenAI-compatible model on one track. Only the model's shell
+commands enter the offline sandbox. Credentials and the key stay outside. See its docstring.
 
 ## What this pilot can tell us
 

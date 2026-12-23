@@ -1,0 +1,13 @@
+version,model,effort,track,trial,score,baseline,error_l2_5,error_l2,error_l1,within_2x,within_3x,minutes,note
+0.2,DeepSeek V4.1 Flash 1214,max,assisted,1,42.3333,22.8629,1.8845,1.7625,1.5061,20,22,265,told to submit after 261 min; time includes about 30 min of connection hangs
+0.2,GPT-6.3 Astra,medium,assisted,1,41.0483,22.8629,1.9224,1.8204,1.6019,19,22,4,
+0.2,Haiku 5.5,xhigh,assisted,1,35.9606,22.8629,2.0887,1.9146,1.5716,19,22,14,
+0.2,Opus 5.5,xhigh,assisted,1,51.3603,22.8629,1.6553,1.5221,1.2687,22,22,15,
+0.2,Opus 5.6,low,assisted,1,51.7251,22.8629,1.6472,1.5705,1.4296,22,22,3,
+0.2,Opus 5.6,xhigh,assisted,1,54.6499,22.8629,1.5851,1.5142,1.3727,22,24,8,
+0.2,DeepSeek V4.1 Flash 1214,max,blind,1,49.1555,27.9257,1.6596,1.5852,1.4387,21,23,372,told to submit after 330 min; time includes about 30 min of connection hangs
+0.2,GPT-6.3 Astra,medium,blind,1,33.5216,27.9257,2.0819,1.945,1.6716,17,22,6,
+0.2,Haiku 5.5,xhigh,blind,1,17.4239,27.9257,2.8209,2.6327,2.1703,10,17,22,
+0.2,Opus 5.5,xhigh,blind,1,55.9384,27.9257,1.5254,1.4702,1.367,22,24,26,
+0.2,Opus 5.6,low,blind,1,55.2694,27.9257,1.5377,1.5077,1.4209,24,24,16,
+0.2,Opus 5.6,xhigh,blind,1,58.1452,27.9257,1.4863,1.461,1.3885,24,24,7,

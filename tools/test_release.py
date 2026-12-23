@@ -1,7 +1,7 @@
 import csv,unittest,tempfile,zipfile,math
 from pathlib import Path
 from package import package
-from evaluate import read,evaluate,metrics,ROOT
+from evaluate import read,evaluate,metrics,final_score,ROOT
 from baseline import run
 class Tests(unittest.TestCase):
     def test_packets(self):
@@ -30,6 +30,11 @@ class Tests(unittest.TestCase):
                 f.write_text('id,total_b\n'+tail)
                 self.assertRaises(ValueError,read,f)
     def test_score(self):
-        self.assertEqual(metrics({'a':2,'b':.5},{'a':1,'b':1})['score'],50)
-        self.assertEqual(metrics({'a':1},{'a':1})['score'],100)
+        for name in ('l1','l2','l2_5'):
+            self.assertAlmostEqual(metrics({'a':2,'b':.5},{'a':1,'b':1})['accuracy_'+name],50)
+            self.assertEqual(metrics({'a':1},{'a':1})['accuracy_'+name],100)
+        m=metrics({'a':1,'b':4},{'a':1,'b':1})
+        self.assertAlmostEqual(math.log(m['error_l2_5']),math.log(4)*.5**.4)
+        self.assertEqual(final_score(1,20),100)
+        self.assertEqual(final_score(2,20),40)
 if __name__=='__main__':unittest.main()

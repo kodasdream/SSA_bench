@@ -1,4 +1,4 @@
-# SSA_bench
+# <img src="icon.svg" width="36" alt=""> SSA_bench
 
 **Singularity's Statistical Analysis Bench** | Pilot v0.2
 

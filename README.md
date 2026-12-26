@@ -80,6 +80,8 @@ baseline does not show how an LLM will perform.
 between trials of the same model, so compare averages of repeated runs.
 DeepSeek V4.1 Flash 1214 had not submitted after more than four hours on either track and was
 told to wrap up. No other model got such a message.
+Gemini 4 models ran through Antigravity, which cuts long tool output, so they saw at most 9,500
+characters per command. The other models could see 30,000. Waits for usage quotas are not counted as working time.
 
 ## Changes in v0.2
 
